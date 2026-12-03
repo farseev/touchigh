@@ -1,0 +1,125 @@
+== title ==
+Model Context Protocol untuk Pemasar: Stack MCP untuk Pasukan Dua Orang
+== seo_title ==
+Model Context Protocol: Stack Pemasaran MCP | ToucHigh
+== desc ==
+Alat pemasaran mana yang sudah ada pelayan Model Context Protocol, bagaimana satu klien AI menjalankan laporan mingguan dan penghasilan kandungan, serta kebenaran akses yang diperlukan oleh pasukan kecil.
+== dek ==
+Alat analitik, iklan, CRM dan media sosial anda satu demi satu mendapat pelayan MCP. Begini cara pasukan dua orang boleh menyambungkannya kepada satu pembantu AI tanpa membazir konteks atau menyerahkan akses yang terlalu luas.
+== section ==
+Iklan untuk PKS
+== tags ==
+Model Context Protocol | Pelayan MCP | Ejen AI pemasaran | Stack pemasaran | Kebenaran akses
+== keywords ==
+model context protocol, mcp server, apa itu mcp dalam AI, ejen AI untuk pemasaran, mcp untuk pemasaran digital, google ads mcp server, alat pemasaran AI untuk PKS
+== read ==
+5
+== q ==
+Kami berdua menguruskan pemasaran untuk sebuah kedai rentas sempadan. Semua orang bercakap tentang Model Context Protocol. Alat kami yang mana sebenarnya boleh disambungkan kepada pembantu AI, dan bagaimana kami mengelakkannya daripada menjadi kucar-kacir?
+== a ==
+Model Context Protocol (MCP) ialah standard terbuka yang membolehkan pembantu AI memanggil alat-alat anda yang lain. Menurut Airbyte, HubSpot, Klaviyo, Google Ads dan Google Analytics sudah mempunyai pelayan MCP, dan Amazon Ads mempunyai satu dalam open beta. Sambungkan satu klien AI kepada beberapa pelayan yang diperlukan oleh setiap tugas sahaja, mulakan setiap sambungan dalam mod baca sahaja, dan kekalkan kelulusan manusia bagi apa-apa yang membelanjakan wang, mengubah audiens atau menerbitkan sesuatu. Setiap pelayan yang disambungkan juga menambah definisi tool ke dalam konteks model, jadi sambungan yang sedikit dan dipilih dengan baik berfungsi lebih baik daripada sambungan yang banyak.
+== takeaways ==
+- Airbyte melaporkan bahawa HubSpot, Salesforce Marketing Cloud Engagement, Klaviyo, Google Ads dan GA4 kini menyediakan pelayan MCP, setiap satu hanya merangkumi platformnya sendiri.
+- Amazon Ads telah memperkenalkan pelayan MCP dalam open beta, menurut artikel tajaannya di Digiday.
+- MCP Registry rasmi menyenaraikan 47,267 pelayan aktif pada 21 Oktober 2026, berbanding 1,204 yang mula-mula diterbitkan menjelang akhir 2025, menurut Digital Applied.
+- Klien AI memuatkan definisi tool ke dalam konteks model sebelum mana-mana tool digunakan, dan definisi yang tidak digunakan tetap mengambil ruang, jelas Airbyte.
+- Mulakan setiap pelayan dalam mod baca sahaja dan letakkan pintu kelulusan untuk perubahan audiens, pelancaran kempen dan apa-apa yang dihantar keluar, seperti yang disyorkan oleh Airbyte.
+== alt ==
+Sebuah meja tanah liat dengan dua figura kecil dan satu komputer riba di tengah, dengan kabel dari komputer riba ke blok aplikasi kecil berbentuk carta, pembesar suara, sampul surat dan kalendar yang tersusun kemas dalam separuh bulatan.
+== body ==
+<p>Pasukan pemasaran dua orang menghabiskan sebahagian besar masa mingguan yang mengejutkan hanya untuk memindahkan angka antara tab. Perbelanjaan dari Google Ads, sesi dari GA4, pesanan dari kedai, hasil e-mel dari Klaviyo, kemudian satu slaid untuk bos. Model Context Protocol (MCP) menawarkan persediaan yang berbeza: satu pembantu AI yang boleh membaca terus daripada setiap alat itu, dan bertindak dalam sebahagian daripadanya apabila anda membenarkannya.</p>
+
+<p>Artikel ini ialah pelan praktikal untuk persediaan tersebut. Ia merangkumi alat yang sudah menyokong MCP, cara satu klien menyatukannya, kos sambungan itu dari segi konteks dan kebenaran yang perlu ditetapkan terlebih dahulu.</p>
+
+<h2>Apakah Model Context Protocol, dan mengapa pasukan kecil perlu ambil peduli sekarang?</h2>
+
+<p>MCP ialah standard terbuka untuk menyambungkan aplikasi AI kepada alat dan data. Vendor alat menerbitkan pelayan MCP; klien AI anda, seperti Claude atau ChatGPT, menyambung kepadanya dan kemudian boleh memanggil fungsi alat itu dalam perbualan.</p>
+
+<p>Penggunaannya berkembang pantas. <a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol">Statistik penggunaan MCP oleh Digital Applied</a> melaporkan bahawa MCP Registry rasmi menyenaraikan 47,267 pelayan aktif pada 21 Oktober 2026. Daripada pelayan yang masih disenaraikan, 1,204 mula-mula diterbitkan menjelang akhir 2025. Halaman yang sama memberi amaran bahawa angka 9,400 pelayan yang kerap diulang tiada sumber primer, dan bahawa kiraan registry termasuk pelayan yang dibina oleh komuniti. Anggap sebarang kiraan pelayan sebagai gambaran pada tarikh tertentu.</p>
+
+<p>Minat carian menunjukkan arah yang sama. Apabila kami menyemak Google Keyword Planner pada Disember 2026, "model context protocol" berada dalam julat 10,000 hingga 100,000 carian bulanan di AS dan menunjukkan kenaikan mendadak dalam tempoh tiga bulan sebelumnya.</p>
+
+<h2>Alat pemasaran mana yang sudah menyediakan pelayan MCP?</h2>
+
+<p>Lebih banyak daripada jangkaan kebanyakan pasukan. Menurut <a href="https://airbyte.com/agentic-data/mcp-for-marketing">panduan Airbyte tentang MCP untuk pemasaran</a>, HubSpot, Salesforce Marketing Cloud Engagement, Klaviyo, Google Ads dan GA4 semuanya menyediakan pelayan MCP. Airbyte mencatatkan bahawa pelayan jauh HubSpot sudah tersedia secara umum, dan Google telah menjadikan pelayan Google Ads sebagai sumber terbuka serta menyediakan satu pelayan eksperimen untuk Google Analytics. Bagi penjual Amazon, Amazon Ads <a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows">menyatakan dalam artikel tajaan di Digiday</a> bahawa ia telah memperkenalkan pelayan MCP dalam open beta.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Tugas</th><th>Alat dengan pelayan MCP</th><th>Mulakan dengan</th><th>Pintu kelulusan manusia</th></tr></thead>
+<tbody>
+<tr><td>Trafik dan penukaran mingguan</td><td>GA4 (pelayan eksperimen Google)</td><td>Laporan baca sahaja</td><td>Tidak perlu untuk membaca</td></tr>
+<tr><td>Prestasi iklan carian</td><td>Google Ads (pelayan sumber terbuka Google)</td><td>Baca perbelanjaan, klik, penukaran</td><td>Luluskan sebarang perubahan bajet atau bidaan</td></tr>
+<tr><td>Iklan marketplace</td><td>Amazon Ads (open beta)</td><td>Baca hasil kempen</td><td>Luluskan setiap kempen baharu</td></tr>
+<tr><td>CRM dan e-mel</td><td>HubSpot atau Klaviyo</td><td>Baca kenalan dan hasil kempen</td><td>Luluskan setiap penghantaran dan perubahan audiens</td></tr>
+<tr><td>Penerbitan media sosial</td><td>Penerbit MCP-first seperti Postly</td><td>Draf sahaja</td><td>Luluskan setiap siaran</td></tr>
+</tbody>
+</table></div>
+
+<p>Untuk baris media sosial, lihat panduan kami tentang <a href="/blog/postly-mcp-ai-agent-publishing/">membiarkan ejen AI menjadualkan siaran melalui Postly</a>. Untuk Amazon, artikel kami tentang <a href="/blog/en/amazon-ads-agent-sellers/">ejen iklan AI Amazon</a> menerangkan apa yang patut diserahkan dahulu.</p>
+
+<h2>Bagaimanakah satu klien AI menyatukan semua alat itu?</h2>
+
+<p>Klien ialah hab. Anda menyambungkan pelayan-pelayan kepada satu pembantu, kemudian bertanya soalan yang merentasi semuanya. Dua rutin sesuai untuk pasukan kecil.</p>
+
+<h3>Laporan hari Isnin</h3>
+
+<ol>
+<li>Minta pembantu menarik data perbelanjaan dan penukaran minggu lepas dari Google Ads, dan dari Amazon Ads jika anda menjual di sana.</li>
+<li>Tarik data sesi dan pembelian mengikut saluran dari GA4.</li>
+<li>Tarik hasil e-mel dan pertumbuhan senarai dari Klaviyo atau HubSpot.</li>
+<li>Minta ia membandingkan setiap angka dengan minggu sebelumnya dan menandakan apa-apa yang berubah lebih daripada jangkaan anda.</li>
+<li>Simpan prompt itu dan guna semula perkataan demi perkataan, supaya laporan setiap minggu dibina dengan cara yang sama.</li>
+</ol>
+
+<h3>Penghasilan kandungan</h3>
+
+<p>Tanya pembantu produk mana yang memacu jualan minggu lepas, minta ia mendraf siaran media sosial dan satu e-mel tentang produk itu, kemudian simpan siaran sebagai draf dalam alat penerbit anda dan e-mel sebagai draf dalam alat e-mel anda. Seseorang menyemak kedua-duanya sebelum apa-apa dihantar.</p>
+
+<p>Airbyte menekankan satu had yang patut anda tahu. Setiap pelayan hanya melihat platformnya sendiri, dan sistem-sistem ini tidak berkongsi kunci pelanggan yang sama, jadi ejen perlu memadankan rekod sendiri, dan padanan itu boleh berbeza dari satu pertanyaan ke pertanyaan seterusnya. Bagi pasukan kecil, penyelesaiannya mudah: buat laporan pada peringkat saluran, tetapkan definisi anda dalam prompt yang disimpan, dan jangan minta ejen mencantumkan perjalanan pelanggan individu.</p>
+
+<h2>Mengapa setiap alat yang disambungkan menggunakan konteks anda?</h2>
+
+<p>Kerana model membaca penerangan setiap tool sebelum melakukan apa-apa. Airbyte menjelaskan bahawa klien memuatkan definisi tool ke dalam konteks model sebelum tool dipanggil, dan definisi yang tidak digunakan tetap menggunakan ruang. Sambungkan cukup banyak pelayan, dan sebahagian besar konteks sudah habis sebelum anda bertanya soalan pertama. Airbyte juga memetik kajian Anthropic yang mendapati penggunaan token sahaja menjelaskan 80% varians dalam prestasi ejen.</p>
+
+<p>Pelayan yang besar menjadikan perkara ini nyata. Direktori <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">penyenaraian Glama untuk penyambung MCP Postly</a> menunjukkan 91 tool pada Disember 2026 dan memberi skor 1 daripada 5 untuk bilangan tool, dengan amaran tentang risiko salah pilih dan konteks yang membengkak. Itu bukan alasan untuk mengelak pelayan besar, tetapi alasan untuk menyambungkan hanya apa yang diperlukan oleh setiap rutin. Jika klien AI anda menyokong projek atau profil berasingan, sediakan satu untuk laporan dan satu untuk kandungan, masing-masing dengan senarai pelayan pendeknya sendiri.</p>
+
+<h2>Kebenaran apa yang perlu ditetapkan dahulu oleh pasukan dua orang?</h2>
+
+<p>Tentukan akses baca atau tulis bagi setiap pelayan sebelum perkara lain. Airbyte menegaskan bahawa akses baca sahaja pun mendedahkan semua yang boleh dilihat oleh akaun itu, manakala akses tulis kepada CRM atau akaun iklan boleh mengubah kempen yang sedang berjalan. Nasihatnya ialah mengehadkan setiap kelayakan kepada objek dan tindakan yang diperlukan oleh aliran kerja, mewajibkan kelulusan manusia untuk perubahan audiens, pelancaran kempen dan penghantaran keluar, serta menyimpan log audit tentang ejen mana menggunakan pelayan mana dan apa yang dilakukannya.</p>
+
+<p>Penerangan Amazon sendiri sepadan dengan corak ini: tool MCP-nya boleh menukar satu prompt menjadi kempen yang "sedia untuk disemak dan diluluskan", bukannya kempen yang disiarkan dengan sendirinya. Kekalkan langkah semakan itu. Selain itu, pasang pelayan hanya daripada penyenaraian rasmi vendor. Digital Applied mengira 382 rekod kerentanan dalam US National Vulnerability Database yang menyebut MCP pada 21 Oktober 2026, termasuk kelemahan dalam pelayan pihak ketiga.</p>
+
+<h2>Stack permulaan yang boleh anda sediakan bulan ini</h2>
+
+<ol>
+<li><strong>Minggu 1:</strong> sambungkan GA4 dan akaun iklan utama anda dalam mod baca sahaja, dan jalankan laporan hari Isnin secara manual bersama versi AI untuk menyemaknya.</li>
+<li><strong>Minggu 2:</strong> tambah pelayan e-mel atau CRM anda, baca sahaja, dan luaskan laporan itu.</li>
+<li><strong>Minggu 3:</strong> tambah penerbit media sosial dalam mod draf sahaja dan cuba satu pusingan penghasilan kandungan.</li>
+<li><strong>Minggu 4:</strong> tuliskan siapa meluluskan apa, dan barulah pertimbangkan akses tulis yang terhad, satu pelayan pada satu masa.</li>
+</ol>
+
+<p>Jika anda masih memilih alat asasnya, <a href="/blog/lean-marketing-stack-smes-under-500/">stack pemasaran ringkas di bawah $500 sebulan</a> kami sesuai digandingkan dengan pelan ini.</p>
+== insight_quote ==
+Setiap alat yang anda sambungkan ialah satu lagi pilihan yang perlu ditimbang oleh model.
+== insight ==
+Hukum Hick, daripada eksperimen psikologi tahun 1950-an, mendapati orang mengambil masa lebih lama untuk membuat keputusan apabila bilangan pilihan bertambah. Ejen AI bukan manusia, tetapi semakan Glama terhadap pelayan dengan 91 tool menunjukkan pertukaran yang serupa: lebih banyak tool untuk dipilih bermakna lebih banyak peluang memilih yang salah, sebab itulah sambungan kecil yang khusus untuk tugas tertentu lazimnya berfungsi lebih baik.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+Jika anda tidak mahu memasang dan mengawasi keseluruhan stack sendiri, ToucHigh mengendalikan bahagian yang paling sukar bagi pasukan rentas sempadan yang kecil:
+== prop_items ==
+- Social Autopilot menulis siaran dalam bahasa Inggeris AS yang asli dan menerbitkannya selepas anda meluluskan setiap satu;
+- kreatif iklan mendapat skor jangkaan prestasi sebelum dilancarkan (ramalan, bukan jaminan);
+- GEO Autopilot menjejak bahagian petikan AI anda dan menghantar pembetulan di tempat pembantu AI terlepas jenama anda.
+== prop_outro ==
+Tempah panggilan 30 minit dan kami akan memetakan bahagian pemasaran anda yang patut disentuh oleh klien AI, dan bahagian yang boleh dijalankan oleh ToucHigh untuk anda.
+== faq ==
+Q: Apakah Model Context Protocol dalam bahasa mudah?
+A: Ia ialah standard terbuka yang membolehkan pembantu AI menyambung kepada perisian lain melalui pelayan yang disediakan oleh vendor perisian itu. Setelah disambungkan, pembantu boleh membaca data daripada alat itu dan, jika anda benarkan, mengambil tindakan di sana.
+Q: Adakah kami memerlukan pembangun untuk menyediakan pelayan MCP?
+A: Tidak semestinya. Banyak vendor kini menawarkan pelayan yang dihoskan, dan Digital Applied melaporkan bahawa 66% pelayan aktif dalam registry rasmi menyenaraikan endpoint jauh. Sesetengah pelayan masih perlu dipasang secara setempat, jadi semak panduan persediaan setiap vendor.
+Q: Adakah selamat untuk memberi pembantu AI akses tulis kepada akaun iklan kami?
+A: Mulakan dengan baca sahaja. Airbyte mengesyorkan kelayakan berskop, kelulusan manusia untuk pelancaran kempen dan perubahan audiens, serta log audit tindakan ejen. Tambah akses tulis satu pelayan pada satu masa setelah anda yakin dengan rutin itu.
+Q: Berapa banyak pelayan MCP yang patut kami sambungkan serentak?
+A: Sesedikit yang diperlukan oleh setiap rutin. Definisi tool dimuatkan ke dalam konteks model walaupun tidak digunakan, jadi persediaan laporan dan persediaan kandungan dengan senarai pelayan pendek yang berasingan biasanya berfungsi lebih baik daripada satu persediaan dengan semua alat disambungkan.
+== note ==
+Kami menulis ini kerana pasukan kecil sering bertanya kepada kami alat mana yang boleh mereka sambungkan kepada pembantu AI, dan jawapan jujurnya ialah lebih banyak daripada yang mereka sangka, dengan beberapa peraturan yang perlu dipatuhi.

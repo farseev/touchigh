@@ -1,0 +1,120 @@
+== title ==
+Google AI Mode Cut Clicks in a 1,100-Person Test. What Sellers Should Do
+== seo_title ==
+Google AI Mode Cuts Clicks: Inside a 1,100-User Test | ToucHigh
+== desc ==
+A randomized experiment found Google AI Mode cut clicks to websites by 18.8 points and didn't raise satisfaction. What it means for stores and what to change.
+== dek ==
+Researchers forced 1,100 people's Google searches into different versions of Google for a week. The AI Mode group clicked far less and liked it less. Here's the study in plain terms, Google's reply, and the changes worth making.
+== section ==
+SEO
+== tags ==
+Google AI Mode | AI Overviews | Zero-click search | Organic traffic | Research
+== keywords ==
+google ai mode, google ai mode clicks study, ai mode website traffic, ai overviews seo, zero click search, ai mode experiment
+== read ==
+5
+== q ==
+Everyone says Google AI Mode is killing clicks, but is there real evidence? And if it's true, what should a small online store actually change?
+== a ==
+Yes, there is now experimental evidence. In a preregistered field experiment with about 1,100 US users, researchers from the University of Pennsylvania and Northeastern University found that people moved into Google AI Mode clicked through to outside websites at a rate 18.8 percentage points lower than people on ordinary Google, and rated search less satisfying. Google argues its AI features complement websites. For a store, the practical response is to track branded demand rather than raw sessions, build pages that answer specific comparison questions, and stop relying on broad head terms for traffic.
+== takeaways ==
+- In the experiment, Google AI Mode lowered the click-through rate to outside websites by 18.8 percentage points compared with normal Google.
+- The AI Mode group rated Google lower on satisfaction, usefulness and trust, and said they were more likely to try Bing.
+- Hiding AI Overviews raised clicks by 2.7 points in the main analysis, a result the paper did not find statistically significant.
+- The paper was posted to arXiv on 18 August 2026, is not peer reviewed and still carries a "Draft" watermark.
+- Reuters Institute figures based on Chartbeat data show Google search traffic to publishers fell 33% globally and 38% in the US in the year to November 2025.
+== alt ==
+A clay search bar at the top with a large glowing answer card beneath it, while small website tiles sit far below, linked by a thin dotted path that only a few tiny cursors reach.
+== body ==
+<p>Google AI Mode has quickly become something people search for by name. When we checked Google Keyword Planner in December 2026, US searches for "google ai mode" sat in the 100,000 to 1 million a month range, about ten times the level of a year earlier. Store owners keep asking the same thing: when people search this way, do they still click through to my site?</p>
+
+<p>Most of the evidence so far has been traffic charts that fall while AI features spread. That shows timing, not cause. A randomized field experiment by researchers at the University of Pennsylvania and Northeastern University gets much closer to cause and effect. Here is what it did, what it found, what Google says, and what a small store should change.</p>
+
+<h2>What did the Google AI Mode study test?</h2>
+
+<p>The researchers recruited US participants in March 2026 and asked them to install a browser extension. After three days of normal searching to set a baseline, each person was randomly assigned to one of three versions of Google for seven days, according to <a href="https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/">PPC Land's detailed review of the paper</a>:</p>
+
+<ul>
+<li><strong>Current Search:</strong> ordinary Google, AI Overviews included. This was the control group.</li>
+<li><strong>No AI Search:</strong> Google with AI Overviews hidden.</li>
+<li><strong>AI Mode Search:</strong> every Google search sent straight into AI Mode.</li>
+</ul>
+
+<p>Of 1,444 people who enrolled, 1,100 produced usable browsing data, split roughly evenly across the groups. The hypotheses were preregistered on the Open Science Framework, so the team committed to what it would test before seeing any results. Random assignment is what makes this study different: the groups were alike in every way except the version of Google they used.</p>
+
+<h2>How much did AI Mode cut clicks to websites?</h2>
+
+<p>By a wide margin. People pushed into AI Mode clicked through to outside websites at a rate 18.8 percentage points lower than the control group. When the researchers counted each AI Mode conversation as a single search, which is kinder to AI Mode, the gap was still 14.9 points.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Measure (AI Mode vs. ordinary Google)</th><th>Change reported in the paper</th></tr></thead>
+<tbody>
+<tr><td>Click-through rate to outside websites</td><td>18.8 points lower</td></tr>
+<tr><td>External clicks per person per day</td><td>2.27 fewer</td></tr>
+<tr><td>Share of users who clicked an ad</td><td>42.7 points lower (AI Mode showed no ads at the time)</td></tr>
+<tr><td>Share of users who clicked through to Reddit</td><td>21.2 points lower</td></tr>
+<tr><td>Satisfaction (survey)</td><td>0.73 standard deviations lower</td></tr>
+<tr><td>Intention to switch to Bing (7-point scale)</td><td>1.25 points higher</td></tr>
+</tbody>
+</table></div>
+
+<p>The satisfaction result is the surprise. The usual case for answer-first search is that people get what they need faster, so fewer clicks don't matter. Here the AI Mode group rated Google lower on usefulness, satisfaction, trust and their sense of control. In open-ended answers, some said it was harder to reach the specific websites they wanted.</p>
+
+<h2>Did hiding AI Overviews bring clicks back?</h2>
+
+<p>Possibly a little, but this part of the evidence is weak. The No AI group's click-through rate was 2.7 points higher than the control group's, which the paper did not find statistically significant in its main analysis. A change to Google's page code broke the extension's filter during the study, so only about half of AI Overviews were actually hidden.</p>
+
+<p>Adjusting for that, the authors estimate an increase of 8.8 points. PPC Land points out that this adjustment was not in the preregistered plan, which the paper acknowledges. The fair reading: AI Overviews may cost some clicks, and AI Mode costs many more.</p>
+
+<h2>What does Google say about AI Mode and website traffic?</h2>
+
+<p>Google's position, as the paper and PPC Land describe it, is that its AI features complement the open web and keep referral traffic steady. In August 2025 Google Search executive Liz Reid said organic click volume was relatively stable year over year and that slightly more quality clicks were going out. In May 2026 Google said AI Mode had passed 1 billion monthly active users.</p>
+
+<p>Stable totals and falling click rates can coexist if people search more often. But outside data points the other way. The Reuters Institute's 2026 trends report, using Chartbeat data covered by <a href="https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/">Press Gazette</a>, found Google search traffic to publishers fell by 33% globally and 38% in the US in the year to November 2025. A Pew Research Center analysis cited in the paper found people clicked a traditional result on 8% of visits that showed an AI summary, against 15% of visits without one.</p>
+
+<h2>How much weight should a seller give one study?</h2>
+
+<p>Treat it as strong evidence about direction, not a forecast for your store. The paper was posted to arXiv on 18 August 2026, has not been peer reviewed, and every page of the PDF still carries a "Draft" watermark. Participants were recruited online and skewed young and college-educated.</p>
+
+<p>The setup was also more extreme than daily life. Before assignment, only 0.6% of participants' searches used AI Mode, and the study then forced all of them into it. It measured clicks to news sites, Reddit and the wider web, not shopping journeys specifically. Even so, it is the cleanest test available, and it agrees with the traffic data.</p>
+
+<h2>What should a store change as Google AI Mode grows?</h2>
+
+<p>You can't switch AI Mode off for your customers. What you can control is which pages still earn a click and how you judge success when fewer clicks arrive.</p>
+
+<ol>
+<li><strong>Track brand demand, not only sessions.</strong> In Search Console, split branded queries (your store or product name) from generic ones. If branded impressions hold while generic clicks fall, AI answers are handling early research and buyers still find you later. Our guide to <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">reading AI Overviews and AI Mode traffic in Search Console</a> shows where to look.</li>
+<li><strong>Build pages that answer comparison questions.</strong> Specific questions, such as which bamboo cutting board survives a dishwasher or what MOQ a silicone mold factory accepts, are where an AI answer leans on detailed pages and where a buyer still clicks to check. Use comparison tables, real specs and honest trade-offs.</li>
+<li><strong>Stop betting on head terms.</strong> Broad one- and two-word queries are the easiest for an AI answer to settle without a click. Ranking for them is worth less each quarter.</li>
+<li><strong>Offer what a summary can't.</strong> Sizing tools, shipping times to US states, real product photos, a sample request form: reasons to visit that an answer card can't replace.</li>
+<li><strong>Re-check paid search inside AI Mode.</strong> The ad-click drop in the study happened when AI Mode carried no ads. Google introduced sponsored shopping ads in AI Mode in February 2026, so test rather than assume your campaigns behave as before.</li>
+<li><strong>Aim to be named in the answer.</strong> When an AI answer cites your brand, you stay in the buyer's mind even without a click. Our explainer on <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO and AEO</a> covers how that differs from ranking, and our piece on <a href="/blog/en/ai-overviews-branded-queries-seo-traffic/">AI Overviews and branded searches</a> shows why brand terms need watching too.</li>
+</ol>
+
+<p>The study doesn't mean search is finished as a channel. It means clicks are becoming the reward for pages that answer something an AI summary can't, and visibility in the answer itself is becoming a goal of its own. Our <a href="/#geo">GEO service</a> is built around that second goal.</p>
+== insight_quote ==
+When the answer comes first, the click becomes optional.
+== insight ==
+Economists separate complements, goods that raise demand for each other, from substitutes, which replace each other. Google says AI answers complement websites; this experiment is one of the first randomized tests of that claim, and for AI Mode its results point towards substitution.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+ToucHigh's GEO Autopilot is built for a search world where fewer people click:
+== prop_items ==
+- an audit of where your store is missing from answers in ChatGPT, Perplexity, Google AI Mode and AI Overviews;
+- comparison pages, answers and product facts written and shipped for you, aimed at the specific questions buyers ask;
+- AI-citation share tracked next to branded search, so you can see visibility that never shows up as a click.
+== prop_outro ==
+Book a 30-minute strategy call and we'll look at how your store appears in AI answers today.
+== faq ==
+Q: What is Google AI Mode?
+A: It is Google's conversational search mode, which replies with an AI-written answer and a small set of links instead of a list of results. Google said in May 2026 that AI Mode had passed 1 billion monthly active users.
+Q: Did the study prove that AI Overviews reduce clicks?
+A: Not conclusively. Hiding AI Overviews raised clicks by 2.7 points in the main analysis, which was not statistically significant, partly because a Google page change stopped the filter from working for much of the study. The strong result is for AI Mode.
+Q: Is the AI Mode clicks study peer reviewed?
+A: No. It was posted to arXiv on 18 August 2026 as a preprint and still carries a "Draft" watermark. It was preregistered, which makes it more credible than most traffic analyses, but its findings could change in review.
+Q: How can I tell whether AI Mode is hurting my store's traffic?
+A: Compare Search Console clicks and impressions for branded and non-branded queries over several months. Falling generic clicks with steady impressions and steady branded demand suggest AI answers are absorbing early research rather than buyers losing interest in you.
+== note ==
+We wrote this because store owners keep sending us traffic charts and asking whether AI Mode is to blame, and this is the first study that answers with an experiment rather than a correlation.

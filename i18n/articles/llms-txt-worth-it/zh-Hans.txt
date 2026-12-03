@@ -1,0 +1,124 @@
+== title ==
+llms.txt值得花功夫吗？2026年的数据真实说明了什么
+== seo_title ==
+llms.txt有必要做吗？2026年数据解读 | ToucHigh
+== desc ==
+Ahrefs发现，2026年5月97%的llms.txt文件没有收到任何请求，Google也说不需要它。llms.txt值得花30分钟的场景，以及应该先修好的地方。
+== dek ==
+llms.txt搜索量不小，炒作也不少。但2026年的数据讲的是一个更冷静的故事：有相当一部分网站发布了它，真正读取它的AI系统却很少，Google也说不需要。本文告诉你它值得花多少时间。
+== section ==
+GEO / AI 搜索
+== tags ==
+llms.txt | AI爬虫 | 技术GEO | AI SEO | 研究解读
+== keywords ==
+llms.txt, llms.txt有用吗, ChatGPT会读取llms.txt吗, llms.txt Google, AI SEO, AI爬虫, Shopify llms.txt
+== read ==
+4
+== q ==
+有代理公司跟我们说，每个网站都必须有llms.txt文件，才能出现在ChatGPT里。这是真的吗？我们该在这上面花多少时间？
+== a ==
+按目前的证据，不是。Ahrefs研究了13.7万个网站，发现其中发布了llms.txt的网站，97%在2026年5月没有收到任何对该文件的请求；Google关于其生成式AI功能的指南也说，不需要llms.txt这类文件。如果将来AI代理开始依赖它，一个基础文件仍是低成本的“对冲”。给llms.txt大约30分钟就够了，前提是你已确认AI爬虫能访问网站，且核心页面能回答买家的问题。
+== takeaways ==
+- Jeremy Howard于2024年9月3日提出llms.txt：在网站根目录放一个markdown文件，概述网站并链接到最有用的页面。
+- 在Ahrefs对137,210个域名的研究中，发布了llms.txt的网站有97%在2026年5月没有收到任何对该文件的请求。
+- SEO审计工具、身份不明的机器人和通用网络爬虫，每一类发出的llms.txt请求都比任何单个AI机器人多。
+- SEOmator在2026年9月13日的扫描发现，前100,000个域名中有8,598个发布了真正的llms.txt，.ai域名的采用率远高于.com。
+- 据Ahrefs，2026年5月下旬Google关于生成式AI功能的指南表示，不需要llms.txt这类机器可读文件。
+== alt ==
+一个小小的黏土文本文件图标站在网站正门的迎宾垫上，而黏土机器人爬虫从它身旁走过，径直走向主楼敞开的窗户。
+== body ==
+<p>在GEO话题里，llms.txt是被人说得最笃定的之一。2026年12月我们查看Google Keyword Planner时，“llms txt”在美国的月搜索量在1,000到10,000之间，不少代理公司把它当作必备项来卖。Google Trends的数据却不一样：在全球范围内，llms.txt的关注度和“AI SEO”这类宽泛搜索词相比小得多。</p>
+
+<p>本文看看2026年的数据：谁在发布这个文件、谁在读取它、Google怎么说，然后给出一个直白的建议：它值得花多少时间。</p>
+
+<h2>llms.txt是什么？</h2>
+
+<p>它是一个提议中的标准，不是官方标准。Answer.AI联合创始人Jeremy Howard在<a href="https://www.answer.ai/posts/2024-09-03-llmstxt">2024年9月3日提出了llms.txt</a>。思路是在<code>yoursite.com/llms.txt</code>放一个markdown文件，简要介绍网站，并链接到更详细的markdown页面，供语言模型作为上下文使用。</p>
+
+<p>它不是robots.txt。robots.txt告诉爬虫可以访问哪些内容；llms.txt只是建议哪些内容值得读。它既不能屏蔽也不能放行任何东西，也没有哪家AI公司有义务使用它。</p>
+
+<p>有些网站还会发布<code>llms-full.txt</code>，一个承载更完整内容的配套长文件。SEOmator统计到2,516个域名发布了它，约占发布llms.txt网站的29%。</p>
+
+<h2>有多少网站发布了llms.txt？</h2>
+
+<p>是相当一部分，但比一些标题数字要少。<a href="https://seomator.com/blog/llms-txt-adoption">SEOmator的普查</a>在2026年9月13日检查了Cloudflare Radar排行榜前100,000个域名，发现其中8,598个有真正的llms.txt，占有响应域名的11.4%。另有10,775个域名在这个地址返回的是普通网页，所以只看“200 OK”状态码的检查方法，会把真实数量高估一倍以上。</p>
+
+<p>采用率和受众有关。在有响应的域名中，.ai网站有39.3%发布了llms.txt，.com网站只有13.4%。很多文件是平台自动生成的，而不是手写的：SEOmator在其中18.2%的文件里发现了Shopify的标记。作为对比，据SEOmator 2026年7月的另一项扫描，81.2%的头部域名在robots.txt中设置了AI爬虫规则。</p>
+
+<p><a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs的研究</a>得出的比例高得多，在其样本的137,210个域名中占28%，但作者认为这是上限，因为Ahrefs的客户偏技术型、更懂SEO。</p>
+
+<h2>ChatGPT等AI系统会读取llms.txt吗？</h2>
+
+<p>很少。Ahrefs研究了2026年5月有流量的网站。在发布了llms.txt的网站中，97%当月没有收到任何对该文件的请求。剩下3%、约1,100个域名，收到了Ahrefs统计到的全部约22,000次请求。而且这些请求大多来自工具，而不是AI助手：</p>
+
+<div class="tw"><table>
+<thead><tr><th>谁在请求llms.txt文件（Ahrefs，2026年5月）</th><th>请求占比</th></tr></thead>
+<tbody>
+<tr><td>SEO审计工具</td><td>21.7%</td></tr>
+<tr><td>其他及身份不明的机器人</td><td>14.9%</td></tr>
+<tr><td>通用网络爬虫</td><td>13.1%</td></tr>
+<tr><td>GPTBot（单个AI机器人中最多）</td><td>4.51%</td></tr>
+<tr><td>ClaudeBot</td><td>0.8%</td></tr>
+<tr><td>OAI-SearchBot（AI检索机器人中最多）</td><td>0.74%</td></tr>
+</tbody>
+</table></div>
+
+<p>所有AI机器人加起来占请求的19.5%。Googlebot当月抓取llms.txt文件约900次，作者认为这只是正常抓取，并不代表对这个文件感兴趣。他们的结论是：就AI搜索可见度而言，llms.txt目前“基本是摆设”。</p>
+
+<h2>Google怎么看llms.txt？</h2>
+
+<p>Google说做搜索不需要它。据Ahrefs介绍，Google在2026年5月下旬发布的生成式AI功能优化指南中，有一节专讲网站主“不需要做的事”，其中说明：出现在生成式AI搜索中，不需要llms.txt这类机器可读文件。</p>
+
+<p>信号也并非完全一边倒。几天后，Chrome在Lighthouse的实验性Agentic Browsing审计中加入了llms.txt检查。这暗示该文件对代用户浏览网页的AI代理，可能比对搜索排名更有意义。值得关注，但不值得立项。</p>
+
+<h2>做llms.txt之前，应该先修好什么？</h2>
+
+<p>如果AI引擎从不引用你的店铺或工厂，原因几乎肯定不在llms.txt。先把下面几件事做好：</p>
+
+<ol>
+<li><strong>爬虫访问。</strong>确认robots.txt、CDN和安全插件都放行AI搜索爬虫。我们的<a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">AI爬虫robots.txt设置指南</a>讲了该放行哪些爬虫。</li>
+<li><strong>能回答买家问题的页面。</strong>参数规格、起订量、交期、认证和对比，用纯文本写在可抓取的页面上。</li>
+<li><strong>结构化数据。</strong>与页面内容一致的Organization和Product标记。参见我们的<a href="/blog/en/factory-website-schema-markup/">工厂官网Schema标记指南</a>。</li>
+<li><strong>效果衡量。</strong>追踪AI答案有没有提到你，而不只是有没有带来点击。我们关于<a href="/blog/zero-click-search-what-to-measure/">零点击搜索该衡量什么</a>的文章给出了一张简单的记分卡。</li>
+</ol>
+
+<p>想了解这些环节如何配合，可以从我们关于<a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO、GEO和AEO</a>的解读开始。</p>
+
+<h2>30分钟怎么搞定llms.txt？</h2>
+
+<p>基础工作做完之后，一个简单的文件成本很低，将来也许对AI代理有用。我们在touchigh.ai上发布了<code>llms.txt</code>和<code>llms-full.txt</code>，原因正在于此：把它当作低成本的对冲，而不是排名杠杆。时间控制在半小时内：</p>
+
+<ol>
+<li><strong>先看是否已经有了。</strong>打开<code>yoursite.com/llms.txt</code>。Shopify、Yoast等平台可能已经自动生成。</li>
+<li><strong>确认它是真正的文本文件。</strong>如果这个地址返回的是你的普通网页，那就是SEOmator在10,000多个域名上发现的“软404”问题。</li>
+<li><strong>写一个简短的文件：</strong>用公司名作标题，一段话说明你卖什么、卖给谁，然后链接到10到20个最有用的页面，每个配一句说明。</li>
+<li><strong>像对待代码一样对待它。</strong>Ahrefs建议仔细审核这个文件，因为面向AI系统的文本可能带来提示词注入风险。不要让任何人往里加你不愿意放在首页上的指令。</li>
+<li><strong>一个月后查看服务器日志</strong>，看有没有谁请求过它。然后就去做别的事。</li>
+</ol>
+
+<p>如果一个月后没有任何请求，这很正常：按Ahrefs的数据，大多数网站都是如此。保留文件，把接下来的一小时花在一个能回答真实买家问题的页面上。</p>
+== insight_quote ==
+llms.txt是低成本的对冲，不是排名杠杆。
+== insight ==
+在金融中，当成本小且有上限、而收益不确定时，持有一份期权是划算的。花半小时做的llms.txt，就是押注一个未必会普及的标准的这种期权；花一周去做，就把便宜的对冲变成了昂贵的赌注。
+== prop_eyebrow ==
+GEO自执行
+== prop_intro ==
+ToucHigh的GEO Autopilot按证据支持的先后顺序投入你的GEO精力：
+== prop_items ==
+- 先审计爬虫访问、核心页面和实体数据在ChatGPT、Perplexity、Google AI和Gemini中的表现，再考虑附加项；
+- 为你撰写并上线修复内容；如果需要，最后再加一个基础的llms.txt；
+- 之后持续追踪AI引用份额，看清哪些改动真正起了作用。
+== prop_outro ==
+可以预约30分钟策略沟通，我们和你一起检查网站AI可见度的基础项。
+== faq ==
+Q: llms.txt能提升Google排名吗？
+A: 没有证据表明可以。据Ahrefs，Google在2026年5月下旬的生成式AI功能指南中表示，出现在生成式AI搜索中不需要llms.txt这类文件。
+Q: ChatGPT会读取llms.txt吗？
+A: 按Ahrefs 2026年5月的数据，很少。OpenAI的搜索爬虫OAI-SearchBot只占llms.txt请求的0.74%，OpenAI的训练爬虫GPTBot占4.51%，SEO审计工具的请求比两者都多得多。
+Q: llms.txt和robots.txt是一回事吗？
+A: 不是。robots.txt告诉爬虫可以访问网站的哪些部分；llms.txt是一个提议中的markdown摘要，为语言模型指出有用的页面，它不能放行或屏蔽任何东西。
+Q: Shopify店铺需要加llms.txt吗？
+A: 先检查是否已经有了。SEOmator在其统计的llms.txt文件中，有18.2%带有Shopify的标记。如果已存在且列出了核心页面，就保持不动；如果没有，手写一个简短的文件大约需要30分钟。
+== note ==
+我们写这篇，是因为卖家们总被告知llms.txt必不可少，而我们更希望他们把时间花在有证据支持的爬虫访问和更好的页面上。

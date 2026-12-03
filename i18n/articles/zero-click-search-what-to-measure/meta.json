@@ -1,0 +1,37 @@
+{
+ "num": "t85",
+ "original": "en",
+ "cat": "measurement",
+ "hero": "t85",
+ "published": "2027-02-27T08:15:00+08:00",
+ "related": [
+  "ai-citation-rate-kpi",
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations"
+ ],
+ "sources": [
+  {
+   "name": "In 2026, Less than One Third of Google Searches Still Send a Click",
+   "url": "https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/",
+   "publisher": "SparkToro"
+  },
+  {
+   "name": "Google Search Traffic To Open Web Drops To 23%, Data Shows",
+   "url": "https://searchenginejournal.com/google-search-sends-23-of-queries-to-the-open-web/578724/",
+   "publisher": "Search Engine Journal",
+   "date": "2026-06-10"
+  },
+  {
+   "name": "68% of U.S. Google Searches Ended Without a Click in Early 2026, SparkToro Data Shows",
+   "url": "https://www.techwyse.com/news/reports-data/google-zero-click-searches-68-percent-2026",
+   "publisher": "TechWyse",
+   "date": "2026-06-11"
+  },
+  {
+   "name": "Ländervergleich: Am wenigsten Zero Click Searches in Deutschland",
+   "url": "https://onlinemarketing.de/seo/deutschland-am-wenigsten-zero-click-searches",
+   "publisher": "OnlineMarketing.de",
+   "date": "2026-06-19"
+  }
+ ]
+}

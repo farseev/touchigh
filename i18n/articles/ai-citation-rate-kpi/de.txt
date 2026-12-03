@@ -1,0 +1,120 @@
+== title ==
+KI-Zitierungsrate: Die KPI für Sichtbarkeit in der KI-Suche, die das Ranking-Tracking ablöst
+== seo_title ==
+KPI für KI-Sichtbarkeit: Zitierungsrate tracken | ToucHigh
+== desc ==
+Wenn die Shortlist in einer KI-Antwort entsteht, funktioniert Ranking-Tracking nicht mehr. Wie Sie die Sichtbarkeit in der KI-Suche mit Zitierungsrate, Prompt-Panel und Umsatzdaten messen.
+== dek ==
+Aus „Auf welcher Position ranken wir?“ wird „Bei welchem Anteil der Käuferfragen werden wir genannt?“. So definieren Sie diese Zahl, bauen ein kleines Prompt-Panel zum Tracking auf und lesen sie zusammen mit Markensuchen und Umsatz.
+== section ==
+Messung
+== tags ==
+Sichtbarkeit in der KI-Suche | Zitierungsrate | GEO-Messung | KPIs | Prompt-Tracking
+== keywords ==
+Sichtbarkeit KI-Suche, KI Zitierungsrate, KI-Sichtbarkeit messen, AI SEO KPI, GEO Kennzahlen, Share of Voice in KI-Antworten, ChatGPT Markenerwähnungen tracken
+== read ==
+5
+== q ==
+Unser SEO-Report zeigt noch Keyword-Rankings, aber Käufer fragen heute ChatGPT und Google AI Mode nach Empfehlungen. Was sollten wir stattdessen messen?
+== a ==
+Messen Sie die KI-Zitierungsrate: den Anteil relevanter Käufer-Prompts in den von Ihnen getrackten KI-Assistenten, bei denen Ihre Marke genannt wird. Sie kommt einem Ranking für die Sichtbarkeit in der KI-Suche am nächsten, und der GEO-Leitfaden von Similarweb nutzt eine ähnliche Hauptkennzahl: den Anteil der KI-Antworten auf ein Prompt-Set, die die Marke enthalten. Bauen Sie ein festes Panel aus 20 bis 50 Prompts ohne Markennamen auf, lassen Sie es jeden Monat in 4 oder 5 Assistenten laufen und erfassen Sie auch Position, Darstellung und zitierte Quellen. Lesen Sie die Zahl dann zusammen mit Markensuchen, KI-Referrals und Umsatz, denn die Zitierungsrate ist ein Frühindikator, kein Umsatz.
+== takeaways ==
+- Laut Similarweb nutzen 35 % der US-Verbraucher KI in der Phase der Produktsuche, gegenüber 13,6 %, die eine Suchmaschine nutzen; eine Zitierung in der KI-Antwort gilt dort als neuer Conversion-Punkt.
+- Similarwebs zentrale GEO-Kennzahl, der Brand Visibility Score, ist der Anteil der KI-Antworten auf ein Prompt-Set, die die Marke enthalten.
+- Eine kritische Übersichtsarbeit zur GEO-Forschung vom Juli 2026 stellt fest, dass kommerzielle Audits geringe Quellenüberschneidung und erhebliche Schwankungen zwischen Durchläufen zeigen, sodass Einzelprüfungen in die Irre führen.
+- In Kumars Studie vom Juni 2026 wurden 77,5 % der Kombinationen aus Marke, Prompt und Engine über alle Durchläufe hinweg entweder immer oder nie erwähnt, während die Tonalität etwa 6,7-mal häufiger wechselte als die Erwähnung.
+- Die Sichtbarkeit beim ersten Messdurchlauf reichte in derselben Studie von 73 % bei bekannten Marken über 44 % bei mittelgroßen Marken bis zu 11 % bei Nischen- und kleinen Marken.
+== alt ==
+Ein Raster aus Ton mit kleinen Sprechblasen, angeordnet nach Prompts und Engines, von denen einige orange leuchten, wo die Marke genannt wird, steht neben einer Prozentanzeige.
+== body ==
+<p>Zwanzig Jahre lang begann der SEO-Report mit einem Ranking: Position 3 für „Stofftaschen bedrucken“, vorher Position 7. Diese Zahl setzte eine Seite mit zehn blauen Links voraus. Wenn ein Käufer ChatGPT oder Google AI Mode nach Optionen fragt und eine kurze geschriebene Antwort erhält, gibt es keine Positionen 1 bis 10 mehr zu tracken. Es bleibt nur eine Frage: Wurden Sie genannt oder nicht?</p>
+
+<p>Dieser Leitfaden definiert eine Ersatzkennzahl, die KI-Zitierungsrate, und zeigt, wie ein kleines Team sie mit wenigen Stunden Aufwand pro Monat tracken kann.</p>
+
+<h2>Warum funktioniert Ranking-Tracking in KI-Antworten nicht mehr?</h2>
+
+<p>Weil die Antwort selbst die Shortlist ist. Laut Similarwebs Generative AI Brand Visibility Index 2026 nutzen inzwischen 35 % der US-Verbraucher KI in der Phase der Produktsuche, gegenüber 13,6 %, die eine Suchmaschine nutzen. Der <a href="https://aisearch.similarweb.com/blog/what-is-geo/">GEO-Leitfaden von Similarweb</a> bringt die Folge auf den Punkt: „In der Antwort zitiert zu werden, ist jetzt das Conversion-Ereignis.“</p>
+
+<p>KI-Antworten ändern sich außerdem von Durchlauf zu Durchlauf. Olivier Martinez' <a href="https://www.alphaxiv.org/abs/2607.14035">kritische Übersichtsarbeit zur GEO-Forschung vom Juli 2026</a> berichtet, dass kommerzielle Audits eine geringe Überschneidung bei den zitierten Quellen und erhebliche Schwankungen zwischen wiederholten Durchläufen feststellen. Ein einzelner Screenshot einer Antwort ist eine Anekdote, keine Kennzahl.</p>
+
+<h2>Was ist die KI-Zitierungsrate?</h2>
+
+<p>Die KI-Zitierungsrate ist der Anteil relevanter Prompts in den von Ihnen getrackten Assistenten, bei denen Ihre Marke genannt wird. Wenn Sie 30 Prompts in 4 Assistenten tracken, sind das 120 Prüfungen. Werden Sie in 18 davon genannt, liegt Ihre Zitierungsrate bei 15 %.</p>
+
+<p>Anbieter verwenden für ähnliche Versionen dieser Zahl unterschiedliche Namen. Similarwebs Hauptkennzahl ist ein Brand Visibility Score: der Anteil der KI-Antworten auf ein Prompt-Set, die die Marke enthalten. Eine arXiv-Arbeit von Pratyush Kumar vom Juni 2026, die <a href="https://arxiv.org/abs/2606.20065">die Markensichtbarkeit in fünf KI-Engines misst</a>, nennt sie Sichtbarkeit und definiert sie pro Engine als den Anteil der Prompts einer Marke, bei denen sie erwähnt wird. Im April 2026 kündigte die GEO-Firma GenOptima an, was sie als den <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">ersten branchenweiten AI Citation Rate Benchmark</a> bezeichnete, eine standardisierte Methode, um zu verfolgen, wie oft KI-Suchmaschinen Marken zitieren. Das ist eine Anbietermitteilung, verstehen Sie sie also als Sichtweise eines Unternehmens und nicht als Branchenstandard.</p>
+
+<p>Zwei ergänzende Zahlen machen die Rate nützlicher. Die durchschnittliche Position zeigt, ob Sie die erste oder die fünfte Empfehlung sind. Der Share of Voice teilt Ihre Erwähnungen durch die Summe Ihrer Erwähnungen und der Ihrer Wettbewerber. Kumar weist diese Werte getrennt aus, zusammen mit der Tonalität, statt sie zu einem einzigen Score zu vermischen, und das ist eine gute Gewohnheit zum Übernehmen.</p>
+
+<h2>Wie bauen Sie ein Prompt-Panel für die Sichtbarkeit in der KI-Suche auf?</h2>
+
+<ol>
+<li><strong>Wählen Sie 20 bis 50 Prompts</strong>, die ein echter Käufer eingeben würde, überwiegend ohne Ihren Markennamen: „beste isolierte Brotdose für Kinder“, „OEM-Hersteller für Schneidebretter aus Bambus mit FSC-Zertifizierung“. Unser <a href="/blog/en/chatgpt-supplier-shortlist-audit/">Shortlist-Audit mit 30 Prompts</a> zeigt, wie Sie sie formulieren.</li>
+<li><strong>Wählen Sie 4 oder 5 Assistenten</strong>, die Ihre Käufer nutzen, etwa ChatGPT, Google AI Mode, Gemini, Perplexity und Claude.</li>
+<li><strong>Führen Sie jeden Prompt mehr als einmal</strong> pro Zyklus in einer neuen Sitzung aus und zählen Sie, in wie vielen Durchläufen Sie genannt werden.</li>
+<li><strong>Erfassen Sie jedes Mal dieselben Felder</strong>, anhand der Tabelle unten.</li>
+<li><strong>Halten Sie das Panel mindestens ein Quartal lang unverändert.</strong> Wer Prompts mittendrin austauscht, zerstört die Trendlinie.</li>
+<li><strong>Wiederholen Sie die Messung monatlich</strong>, jeweils in derselben Woche des Monats.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Feld</th><th>Was Sie erfassen</th><th>Warum es wichtig ist</th></tr></thead>
+<tbody>
+<tr><td>Genannt?</td><td>Ja oder nein, pro Durchlauf</td><td>Die Zitierungsrate selbst</td></tr>
+<tr><td>Position</td><td>1., 2., 3. oder später in der Antwort</td><td>Die erste Empfehlung zu sein ist mehr wert als eine Erwähnung am Ende</td></tr>
+<tr><td>Darstellung</td><td>Empfohlen, unter den Optionen aufgeführt, beiläufig erwähnt oder negativ</td><td>Trennt eine echte Empfehlung von einer Fußnote</td></tr>
+<tr><td>Zitierte Quellen</td><td>Jede URL, auf die die Antwort verlinkt</td><td>Zeigt, welche Seiten Sie verbessern und welche Listen von Dritten Sie ansprechen sollten</td></tr>
+<tr><td>Genannte Wettbewerber</td><td>Jede erwähnte Marke</td><td>Liefert Ihnen den Share of Voice</td></tr>
+</tbody>
+</table></div>
+
+<p>Die Spalte mit den zitierten Quellen erweist sich oft als die nützlichste. Wenn immer wieder dieselben Testübersichten auftauchen, erklärt unser Leitfaden, <a href="/blog/best-of-listicles-ai-citations/">wie Sie auf „Die besten …“-Listen kommen</a>, wie es weitergeht.</p>
+
+<h2>Was ist eine gute KI-Zitierungsrate?</h2>
+
+<p>Das hängt davon ab, wie bekannt Sie sind. Vergleichen Sie sich daher mit Ihren eigenen früheren Werten und mit Ihren direkten Wettbewerbern. Kumars Daten geben eine Vorstellung von der Größenordnung. Beim ersten Messdurchlauf erschienen bekannte Marken in 73 % der relevanten KI-Antworten, etablierte mittelgroße Marken in 44 % und Nischen- und kleine Marken in 11 %.</p>
+
+<p>Lassen Sie Ihren Markennamen in den meisten Prompts weg. Kumar stellte fest, dass Prompts mit Markennamen die genannte Marke in jeder Engine in 94 % der Fälle oder öfter erkennen. Ein Panel voller Prompts mit Ihrem eigenen Namen schönt also das Ergebnis. Prompts ohne Markennamen sind der ehrliche Test.</p>
+
+<h2>Wie stark schwankt die Zahl?</h2>
+
+<p>Erwähnungen sind stabiler, als man erwarten würde; die Tonalität ist es nicht. In Kumars Daten wurden 77,5 % der Kombinationen aus Marke, Prompt und Engine über wiederholte Durchläufe hinweg entweder immer oder nie erwähnt. Ob die Marke positiv oder negativ dargestellt wurde, wechselte etwa 6,7-mal häufiger als die Frage, ob sie überhaupt erwähnt wurde. Machen Sie die Erwähnungsrate zu Ihrer Hauptkennzahl und behandeln Sie die Tonalität als Hinweis, dem Sie nachgehen, nicht als Wert, über den Sie berichten.</p>
+
+<p>Martinez' Übersichtsarbeit empfiehlt allen, die GEO-Effekte untersuchen, wiederholte Messungen, umformulierte Prompts und Kontrollgruppen. Ein kleiner Händler braucht kein Forschungsprotokoll, aber dieselbe Idee gilt: mehrere Durchläufe pro Prompt, gleichbleibende Formulierungen und ein Vergleich mit Wettbewerbern.</p>
+
+<h2>Wie lesen Sie die Zitierungsrate zusammen mit Markensuchen und Umsatz?</h2>
+
+<p>Die Zitierungsrate ist ein Frühindikator. Lesen Sie sie zusammen mit Zahlen, die zeigen, dass Käufer auf das Gesehene reagiert haben:</p>
+
+<ul>
+<li><strong>Markensuchen</strong> in der Google Search Console. Wenn KI-Antworten Sie häufiger nennen, sollten mehr Menschen gezielt nach Ihrem Namen suchen.</li>
+<li><strong>KI-Referrals und Direktzugriffe</strong> in Ihrer Webanalyse, für die Sitzungen, die von KI-Assistenten kommen.</li>
+<li><strong>Antworten auf „Wie sind Sie auf uns aufmerksam geworden?“</strong> im Checkout oder in Anfrageformularen. Unser <a href="/blog/en/ai-attribution-post-purchase-survey/">Leitfaden zu Post-Purchase-Umfragen</a> zeigt, wie Sie KI-Assistenten als Antwortoption ergänzen.</li>
+<li><strong>Umsatz oder Anfragen</strong> für die Produkte und Kategorien, die Ihr Panel abdeckt.</li>
+</ul>
+
+<p>Achten Sie auf Bewegungen in dieselbe Richtung über zwei oder drei Monate statt auf Übereinstimmungen von Woche zu Woche. Steigt die Zitierungsrate, während Markensuchen und Umfrageantworten flach bleiben, prüfen Sie, welche Prompts sich verbessert haben. Vielleicht gewinnen Sie Fragen, die nur wenige Käufer tatsächlich stellen.</p>
+== insight_quote ==
+In der KI-Suche gibt es keine zweite Seite. Sie werden genannt oder nicht.
+== insight ==
+Statistiker trennen das Signal einer Messung vom Rauschen, indem sie wiederholt Stichproben ziehen und die Methode konstant halten. Eine Zitierungsrate, die genauso aufgebaut ist, mit festen Prompts, mehreren Durchläufen und monatlichem Rhythmus, macht aus einem Strom unvorhersehbarer Antworten einen Trend, den Sie steuern können. Genau das muss jede operative KPI leisten.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot von ToucHigh ist rund um diese Kennzahl aufgebaut:
+== prop_items ==
+- ein festes Prompt-Panel für Ihre Kategorie, das jeden Monat in ChatGPT, Perplexity, Google AI und Gemini läuft;
+- Zitierungsrate, Position, Darstellung und zitierte Quellen, direkt neben den Werten Ihrer Wettbewerber ausgewiesen;
+- Korrekturen, die wir für die Prompts schreiben und umsetzen, bei denen Sie fehlen, damit die Zahl etwas hat, das sie bewegt.
+== prop_outro ==
+Buchen Sie ein 30-minütiges Strategiegespräch, und wir führen live eine Auswahl der Prompts Ihrer Käufer aus und zeigen Ihnen, wo Sie heute genannt werden.
+== faq ==
+Q: Was ist der Unterschied zwischen Zitierungsrate und Share of Voice?
+A: Die Zitierungsrate ist der Anteil der Prompts, bei denen Sie genannt werden. Der Share of Voice vergleicht Ihre Erwähnungen mit denen Ihrer Wettbewerber und zeigt damit, welchen Anteil am Gespräch Sie haben, wenn überhaupt Marken genannt werden.
+Q: Wie viele Prompts brauchen wir?
+A: Für eine kleine Marke reichen 20 bis 50 Käufer-Prompts ohne Markennamen in 4 oder 5 Assistenten, um einen Trend zu erkennen. Halten Sie das Set mindestens ein Quartal lang unverändert und führen Sie jeden Prompt mehr als einmal pro Zyklus aus.
+Q: Sollten wir Prompts mit unserem Markennamen einbeziehen?
+A: Nur wenige, und berichten Sie sie separat. Kumars Studie vom Juni 2026 ergab, dass Prompts mit Markennamen die genannte Marke in jeder Engine in 94 % der Fälle oder öfter erkennen, was die Rate aufbläht.
+Q: Bedeutet eine höhere Zitierungsrate mehr Umsatz?
+A: Nicht für sich allein. Similarweb betrachtet eine Zitierung in der KI-Antwort als neuen Conversion-Punkt, Sie sollten das aber über zwei oder drei Monate mit Markensuchen, KI-Referrals, Umfrageantworten und Umsatz bestätigen.
+== note ==
+Wir haben diesen Beitrag geschrieben, weil Kunden uns immer wieder fragen, warum ihre Keyword-Rankings gut aussehen, während Käufer sagen, sie hätten einen Wettbewerber über ChatGPT gefunden. Die Zitierungsrate ist die Zahl, mit der wir diese Lücke schließen.

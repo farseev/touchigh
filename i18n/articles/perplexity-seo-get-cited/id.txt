@@ -1,0 +1,119 @@
+== title ==
+SEO Perplexity: Menurut Riset, Ini yang Membuat Halaman Dikutip
+== seo_title ==
+SEO Perplexity: Apa Kata Riset tentang Halaman yang Dikutip | ToucHigh
+== desc ==
+SEO Perplexity secara sederhana: dua studi tentang mengapa answer engine hanya mengutip sedikit dari halaman yang dibacanya, dan sinyal halaman yang terkait dengan sitasi, dari tanggal hingga spesifikasi.
+== dek ==
+Answer engine seperti Perplexity membaca banyak halaman tetapi hanya mengutip sedikit. Dua studi akademik menunjukkan fitur halaman mana yang cenderung memenangkan langkah terakhir itu, dan mana yang ternyata kurang penting dibanding yang sering disarankan.
+== section ==
+GEO & pencarian AI
+== tags ==
+Perplexity | GEO | Sitasi AI | Riset | Website B2B
+== keywords ==
+seo perplexity, cara dikutip perplexity, generative engine optimization, visibilitas di pencarian AI, faktor sitasi AI, riset GEO, optimasi website untuk AI search
+== read ==
+4
+== q ==
+Perplexity menemukan halaman produk kami, tetapi yang dikutip justru pesaing atau sebuah direktori. Menurut riset, apa yang membuat sebuah halaman dikutip, dan apa yang perlu kami ubah lebih dulu?
+== a ==
+Ditemukan saja tidak cukup: answer engine mengambil banyak halaman tetapi hanya mengutip sedikit, jadi sitasi adalah titik sempitnya. Sebuah studi terkontrol di SIGIR 2026 menemukan bahwa relevansi topik dan posisi paling berpengaruh, sementara harga yang dicantumkan secara eksplisit dan timestamp terbaru juga konsisten membantu, sedangkan perubahan format semata hampir tidak berdampak. Sebuah studi observasional atas 1.702 sitasi dari Brave, Google AI Overviews, dan Perplexity paling kuat mengaitkan sitasi dengan metadata dan kesegaran konten, HTML semantik, serta data terstruktur. Untuk SEO Perplexity, buat setiap halaman menjawab satu pertanyaan dengan fakta yang spesifik, tampilkan tanggal yang jelas, dan tambahkan markup yang rapi.
+== takeaways ==
+- Studi SIGIR 2026 oleh Vishwakarma, Kumar, dan Jamidar memandang pemilihan sitasi sebagai titik sempit visibilitas, karena answer engine hanya mengutip sedikit dari halaman yang diambilnya.
+- Dalam 252.000 uji coba terkontrol di enam model bahasa, relevansi topik dan posisi dalam daftar paling berpengaruh; harga eksplisit dan timestamp terbaru juga konsisten membantu.
+- Studi yang sama menemukan bahwa perubahan format semata, seperti mengubah teks padat menjadi teks terstruktur tanpa konten baru, hanya berdampak kecil.
+- Studi GEO-16 mengumpulkan 1.702 sitasi dari Brave Summary, Google AI Overviews, dan Perplexity di 70 prompt B2B dengan niat produk.
+- Dalam GEO-16, halaman yang dikutip oleh beberapa engine memiliki skor kualitas 71% lebih tinggi daripada halaman yang dikutip oleh satu engine, dan metadata serta kesegaran konten, HTML semantik, dan data terstruktur paling terkait dengan sitasi.
+== alt ==
+Dua kartu dokumen dari tanah liat berdampingan di atas podium; satu dengan lencana jam kecil dan judul-judul rapi yang menyala oranye sedang dipilih oleh penunjuk tanah liat berbentuk tangan, satunya lagi polos dan abu-abu.
+== body ==
+<p>Sebuah situs B2B bisa rutin dikunjungi crawler Perplexity namun tetap tidak pernah muncul di jawabannya. Halamannya dibaca; halaman lain yang dikutip. Celah antara diambil dan dikutip itulah tempat SEO Perplexity yang sesungguhnya terjadi.</p>
+
+<p>Dua studi akademik meneliti celah itu secara langsung. Keduanya bukan resep, tetapi bersama-sama memberi situs pabrik atau merek daftar prioritas yang lebih baik daripada kebanyakan saran umum.</p>
+
+<h2>Apa itu SEO Perplexity, dan mengapa sitasi menjadi titik sempitnya?</h2>
+
+<p>SEO Perplexity berarti membuat halaman Anda dikutip dalam jawaban Perplexity, bukan sekadar terindeks. Ini adalah salah satu bagian dari generative engine optimization; penjelasan kami tentang <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO, dan AEO</a> membahas kaitan istilah-istilah ini.</p>
+
+<p>Gagasan titik sempit ini berasal dari makalah yang dipresentasikan di SIGIR 2026, konferensi tahunan ACM untuk riset information retrieval: <a href="https://arxiv.org/abs/2605.25517">"What Gets Cited"</a> (Apa yang Dikutip) karya Rahul Vishwakarma, Shushant Kumar, dan Ratnesh Jamidar dari Sprinklr. Kerangka berpikir mereka sederhana. Answer engine menyusun jawaban dari halaman yang diambil, tetapi hanya memberi kredit kepada segelintir halaman, sehingga visibilitas bergantung pada memenangkan sitasi, bukan sekadar peringkat dalam pengambilan.</p>
+
+<p>Minat pencarian ikut naik seiring topik ini. Saat kami mengecek Google Keyword Planner pada Desember 2026, pencarian "perplexity seo" di AS masih di kisaran ratusan per bulan, tetapi naik tajam dibanding tahun sebelumnya.</p>
+
+<h2>Menurut eksperimen SIGIR 2026, apa yang membuat halaman dikutip lebih dulu?</h2>
+
+<p>Para peneliti menjalankan uji head-to-head. Dalam setiap uji coba, sebuah model menerima tepat dua halaman kandidat yang berbeda dalam satu fitur, lalu mereka mencatat halaman mana yang mendapat sitasi pertama. Mereka memakai 100 artikel ulasan produk dari 50 kategori konsumen, mengganti nama merek dengan nama fiktif, menukar urutan halaman untuk menetralkan efek posisi, dan menjalankan 252.000 uji coba di enam model, termasuk versi Gemini, GPT-5, Claude, dan Kimi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Fitur yang diuji</th><th>Temuan studi</th><th>Artinya bagi halaman Anda</th></tr></thead>
+<tbody>
+<tr><td>Relevansi topik</td><td>Termasuk efek terkuat</td><td>Satu halaman per pertanyaan pembeli, yang menjawab tepat pertanyaan itu</td></tr>
+<tr><td>Posisi dalam daftar sumber</td><td>Termasuk efek terkuat</td><td>Kemungkinan terkait dengan peringkat Anda di pencarian biasa</td></tr>
+<tr><td>Harga eksplisit</td><td>Konsisten membantu</td><td>Cantumkan harga atau rentang harga, bahkan "mulai $X FOB"</td></tr>
+<tr><td>Timestamp terbaru</td><td>Konsisten membantu</td><td>Tampilkan tanggal "diperbarui" yang terlihat dan jujur</td></tr>
+<tr><td>Spesifikasi, bukti, social proof</td><td>Peningkatan lebih kecil tetapi nyata di banyak model</td><td>Tambahkan spesifikasi, data uji, dan nama pelanggan atau sertifikasi</td></tr>
+<tr><td>Perubahan format semata</td><td>Dampak kecil</td><td>Jangan berharap bullet point saja bisa memenangkan sitasi</td></tr>
+</tbody>
+</table></div>
+
+<p>Timestamp lama hanya sedikit lebih baik daripada tanpa timestamp sama sekali, jadi tanggalnya harus baru agar berpengaruh. Para penulis terbuka soal keterbatasannya: engine sungguhan menimbang lima hingga sepuluh halaman atau lebih, bukan dua, dan menyembunyikan nama merek menghilangkan kepercayaan yang dibawa domain yang sudah dikenal. Model-model itu diberi hasil pencarian dalam pengaturan simulasi, jadi Perplexity sendiri tidak diuji.</p>
+
+<h2>Apa temuan studi GEO-16 di Perplexity, Google, dan Brave?</h2>
+
+<p>Studi kedua meneliti engine yang berjalan langsung. Dalam <a href="https://arxiv.org/abs/2509.10762">makalah GEO-16</a>, Arlen Kumar dan Leanid Palkhouski menjalankan 70 prompt berniat produk di bidang software B2B, mengumpulkan 1.702 sitasi dari Brave Summary, Google AI Overviews, dan Perplexity, lalu mengaudit sekitar 1.100 halaman unik yang dikutip berdasarkan 16 pilar kualitas.</p>
+
+<p>Tiga temuan penting bagi tim kecil:</p>
+
+<ul>
+<li><strong>Sitasi lintas engine jatuh ke halaman yang lebih kuat.</strong> Halaman yang dikutip oleh lebih dari satu engine memiliki skor kualitas 71% lebih tinggi daripada halaman yang hanya dikutip oleh satu engine.</li>
+<li><strong>Tiga pilar menonjol.</strong> Metadata dan kesegaran konten, HTML semantik, dan data terstruktur paling kuat terkait dengan dikutip.</li>
+<li><strong>Ada ambang kasar.</strong> Halaman dengan skor minimal 0,70 pada kerangka ini dan memenuhi 12 pilar atau lebih terkait dengan tingkat sitasi yang jauh lebih tinggi.</li>
+</ul>
+
+<p>Ada satu detail khusus untuk Perplexity: dalam sampel ini, halaman yang dikutipnya rata-rata memiliki skor lebih rendah daripada yang dikutip Brave atau Google. Skor kualitas tinggi bukan jaminan dikutip Perplexity, tetapi itulah jalan terbaik untuk dikutip beberapa engine sekaligus. Studi ini bersifat observasional, jadi temuannya berupa asosiasi, bukan bukti sebab-akibat.</p>
+
+<h2>Apakah struktur halaman penting untuk sitasi AI atau tidak?</h2>
+
+<p>Keduanya benar, tergantung apa yang Anda maksud dengan struktur. GEO-16 menemukan bahwa HTML semantik dan data terstruktur beriringan dengan sitasi. Eksperimen SIGIR menemukan bahwa memformat ulang konten yang sama hampir tidak mengubah halaman mana yang dikutip.</p>
+
+<p>Kedua hasil itu saling melengkapi. Heading yang rapi, tanggal di dalam markup, dan schema membantu engine membaca dan memercayai sebuah halaman; semua itu tidak membuat konten yang tipis layak dikutip. Struktur adalah kemasan bagi fakta yang spesifik, bukan penggantinya. Jika Anda sedang menimbang file tambahan seperti llms.txt, ulasan kami tentang <a href="/blog/llms-txt-worth-it/">apakah llms.txt layak dibuat</a> menerapkan uji yang sama.</p>
+
+<h2>Checklist SEO Perplexity untuk satu halaman</h2>
+
+<p>Pilih satu halaman yang seharusnya dikutip, misalnya halaman produk fitting stainless atau koleksi kompor kemah di Shopify, lalu kerjakan daftar ini:</p>
+
+<ol>
+<li><strong>Cek akses.</strong> Pastikan PerplexityBot tidak diblokir oleh robots.txt atau firewall Anda; lihat <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">panduan robots.txt untuk crawler AI</a> kami.</li>
+<li><strong>Cocokkan dengan satu pertanyaan.</strong> Tulis ulang bagian pembuka agar menjawab tepat pertanyaan pembeli yang ditargetkan halaman itu.</li>
+<li><strong>Cantumkan harga.</strong> Harga resmi, rentang harga, atau rentang berdasarkan MOQ.</li>
+<li><strong>Tampilkan tanggal pembaruan yang nyata</strong> di halaman dan di markup, dan ubah hanya saat kontennya berubah.</li>
+<li><strong>Tambahkan detail spesifik.</strong> Spesifikasi, hasil uji, sertifikasi, dan perbandingan dengan alternatif.</li>
+<li><strong>Gunakan HTML semantik dan schema.</strong> Satu h1, h2 yang logis, tabel untuk spesifikasi, dan schema Product atau Organization. <a href="/blog/en/factory-website-schema-markup/">Panduan schema untuk website pabrik</a> kami membahas dasar-dasarnya.</li>
+<li><strong>Uji ulang setiap bulan.</strong> Ajukan pertanyaan target ke Perplexity dan catat apakah Anda dikutip, dan siapa yang dikutip sebagai gantinya.</li>
+</ol>
+
+<p>Ubah beberapa hal saja setiap kali dan simpan catatan, agar Anda tahu perubahan mana yang membuat perbedaan. Jawaban bisa berbeda dari satu percobaan ke percobaan lain, jadi nilai trennya selama dua atau tiga bulan, bukan dari satu kali pengecekan.</p>
+== insight_quote ==
+Dibaca itu biasa. Dikutip itulah yang langka.
+== insight ==
+Dalam ilmu ekonomi, sumber daya yang langka dialokasikan kepada siapa pun yang menawarkan paling banyak untuknya. Answer engine hanya punya ruang untuk beberapa sitasi, jadi halaman-halaman bersaing pada hal yang paling dihargai engine: relevansi, fakta spesifik, dan tanda-tanda kesegaran.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot dari ToucHigh menerapkan riset ini pada halaman Anda sendiri:
+== prop_items ==
+- panel prompt yang melacak apakah Perplexity, ChatGPT, dan Google AI mengutip halaman Anda, dan halaman mana yang mereka kutip sebagai gantinya;
+- perbaikan halaman yang ditulis dan diterbitkan untuk Anda, mencakup jawaban, harga, tanggal, spesifikasi, dan schema;
+- pengujian ulang bulanan, sehingga Anda bisa melihat perubahan mana yang menggerakkan sitasi dan mana yang tidak.
+== prop_outro ==
+Pesan panggilan 30 menit dan kita akan menguji salah satu halaman utama Anda di Perplexity bersama-sama.
+== faq ==
+Q: Apakah Perplexity lebih menyukai konten yang segar?
+A: Riset mengarah ke sana. Dalam eksperimen SIGIR 2026, timestamp terbaru konsisten membantu, sementara timestamp lama hanya sedikit lebih baik daripada tanpa timestamp. GEO-16 juga mengaitkan metadata dan kesegaran konten dengan sitasi di Brave, Google AI Overviews, dan Perplexity.
+Q: Apakah memformat halaman dengan bullet point membantu agar dikutip?
+A: Tidak dengan sendirinya. Studi SIGIR 2026 menemukan bahwa perubahan format semata hanya berdampak kecil jika kontennya tetap sama. Struktur membantu engine membaca fakta yang spesifik; struktur tidak menggantikannya.
+Q: Apakah SEO Perplexity berbeda dari SEO Google?
+A: SEO Perplexity dibangun di atas fondasi yang sama, karena posisi di antara sumber yang diambil berpengaruh dalam eksperimen SIGIR. Langkah tambahannya adalah memenangkan sitasi, yang bergantung pada relevansi, fakta spesifik, dan kesegaran.
+Q: Bagaimana saya tahu apakah Perplexity mengutip situs saya?
+A: Ajukan pertanyaan pembeli Anda ke Perplexity dan periksa sumber yang dicantumkannya. Simpan daftar prompt yang tetap, jalankan setiap bulan, dan catat siapa yang dikutip saat Anda tidak dikutip.
+== note ==
+Kami menulis ini karena klien sering meminta "algoritma Perplexity", dan jawaban paling berguna yang kami temukan berasal dari riset terkontrol, bukan dari rumor.

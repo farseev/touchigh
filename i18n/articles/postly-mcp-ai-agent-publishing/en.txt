@@ -1,0 +1,113 @@
+== title ==
+Postly and the New MCP Publishers: Letting an AI Agent Schedule Your Posts
+== seo_title ==
+Postly MCP: Let an AI Agent Schedule Your Posts | ToucHigh
+== desc ==
+How Postly and other MCP-first publishers let an AI agent draft, validate and schedule social posts without seeing your passwords, and what still needs a human.
+== dek ==
+A new kind of social media scheduling tool is built for AI agents first. Here's how Postly's MCP server works, what it means for a small team, and where a person still has to sign off.
+== section ==
+Social media
+== tags ==
+Postly | MCP server | AI agents | Social scheduling | Small teams
+== keywords ==
+postly, postly mcp, mcp server social media, social media scheduling tool, ai agent schedule social posts, mcp publishing tool
+== read ==
+5
+== q ==
+I already write captions with ChatGPT or Claude. Can I now let the assistant schedule them through something like Postly, and is it safe to connect our brand accounts?
+== a ==
+Yes, that is what MCP-first publishers such as Postly are built for. The assistant works through a limited set of tools, while Postly keeps the social account connections, so the model never handles your passwords or tokens. You can restrict an API key to selected workspaces, and Postly saves a draft when no publishing mode is given. A human should still approve what goes out, check which accounts the post targets and confirm delivery afterwards.
+== takeaways ==
+- Postly describes itself as the secure execution layer between the AI client and your connected accounts; the model doesn't need social credentials.
+- Postly's docs say API keys can be limited to selected workspaces, and agents should discover destinations with list tools rather than invent channel IDs.
+- If an MCP request gives no publishing mode, Postly saves it as a draft; approvals, where required, still wait in a Pending approval queue.
+- Glama's directory listed 91 Postly tools in December 2026 and scored the tool count 1 out of 5, so a big tool surface has a cost.
+- Posterly, another agent-first scheduler covering 18 platforms, tells users to keep a human in the loop when agents post.
+== alt ==
+A small clay robot at a desk places post cards into a calendar, next to a locked clay key box marked with a shield icon and connected to app tiles.
+== body ==
+<p>For years, social media scheduling tools were built for people clicking buttons. A newer group is built for AI agents first. You connect your accounts to the tool once, then an assistant such as ChatGPT or Claude drafts, checks and schedules posts by calling the tool through MCP (Model Context Protocol), the open standard that lets AI apps use outside tools. If you need a primer, start with our explainer on <a href="/blog/what-is-a-social-media-mcp-server/">what a social media MCP server is</a>.</p>
+
+<p>Postly is a clear example of this category, so we'll use it to show how the setup works. ToucHigh has no relationship with Postly; everything below comes from Postly's own pages and an independent directory listing.</p>
+
+<h2>What is Postly's MCP server, and what can an agent do with it?</h2>
+
+<p>It is a set of tools an AI assistant can call to run publishing tasks inside Postly. According to the <a href="https://postly.ai/mcp">Postly MCP page</a>, the current tools cover discovering workspaces and connected channels, validating content, saving drafts, publishing immediately, scheduling, checking post status, importing media and reading analytics. Postly lists ChatGPT, Claude and Gemini among supported assistants, with OAuth or API keys depending on the client.</p>
+
+<p>One practical detail matters for anyone generating images or video with AI. Postly says an agent can pass generated media straight into the create or update step, so nobody has to host the file somewhere first. It also warns that temporary file references can expire, so generation and publishing work best in the same request.</p>
+
+<h2>Why doesn't the AI need your social media passwords?</h2>
+
+<p>Because the publishing tool holds the connection, not the model. Postly describes itself as the execution layer between the AI client and your connected accounts, and says workspace boundaries, validation and publishing controls stay inside the product rather than in prompt instructions.</p>
+
+<p>For a seller this is the main shift. Before, "letting AI post" usually meant browser automation or pasting tokens into scripts. Now the agent asks Postly to act, and Postly says agents go through the same publishing pipeline and channel rules your human users rely on. Your Instagram login never enters the chat.</p>
+
+<h2>How does the workflow look in practice?</h2>
+
+<p>Postly's <a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">MCP agent workflow guide</a> sets out an order that is worth copying whatever tool you choose:</p>
+
+<ol>
+<li><strong>Connect channels in Postly first.</strong> The agent can only use destinations you have already authorized.</li>
+<li><strong>Let the agent discover destinations.</strong> It should call the list tools for workspaces and social accounts. The guide says plainly that agents should never invent channel IDs.</li>
+<li><strong>Validate before creating.</strong> A schema tool returns each platform's limits and a validation tool checks text, settings and destinations before anything is scheduled.</li>
+<li><strong>Choose the publishing mode on purpose.</strong> Requests can be <code>draft</code>, <code>publish_now</code> or <code>schedule</code>. If no mode is given, the MCP create action saves a draft.</li>
+<li><strong>Check delivery afterwards.</strong> Status is reported per channel, so a post can go live on LinkedIn while Instagram still needs attention.</li>
+</ol>
+
+<p>Picture a Shopify store selling into the US. On Monday the owner asks Claude for five posts about a new product, with images. The assistant validates them against each platform's limits, saves them as drafts in the brand's workspace and lists the proposed times. The owner reads them on a phone, fixes one caption and approves. Nothing reaches the public until that approval.</p>
+
+<h2>What should a small team limit before connecting an agent?</h2>
+
+<p>Start with scope. Postly's docs say an API key can cover all workspaces or only selected ones, and give the example of a key that can reach one client's workspace but not another's, even if the agent supplies the other workspace ID. If you run separate stores, or an agency runs several brands, give each assistant connection its own narrow key.</p>
+
+<p>Then look at what the tool exposes. The independent directory <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Glama's Postly listing</a> showed 91 tools in early December 2026, covering posts, email, ads, campaigns, workspaces, media and channels. Glama's quality review, dated 1 December 2026, scored the tool definitions 2.9 out of 5 and gave the tool count 1 out of 5, saying the volume creates selection risk. It also noted that campaigns appear read-only and ads lack a delete path. In the tool list itself, media tools cover upload and listing, and we found no tool for replying to comments. Plan to handle community replies another way.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Task</th><th>Agent can do it through MCP</th><th>Still needs a person</th></tr></thead>
+<tbody>
+<tr><td>Draft captions and attach generated images</td><td>Yes, with inline media import</td><td>Brand voice and claims check</td></tr>
+<tr><td>Pick the right account</td><td>Yes, by listing connected destinations</td><td>Confirm the workspace is the intended brand</td></tr>
+<tr><td>Fit each platform's limits</td><td>Yes, via schema and validation tools</td><td>Judge whether the shortened version still reads well</td></tr>
+<tr><td>Schedule or publish</td><td>Yes</td><td>Approve the final post and time</td></tr>
+<tr><td>Remove a live post</td><td>Partly: deleting in Postly removes only the Postly record</td><td>Remove it on the platform itself</td></tr>
+<tr><td>Reply to comments</td><td>Not in the listed tools</td><td>Handle in the native app or another tool</td></tr>
+</tbody>
+</table></div>
+
+<h2>Are there other MCP-first publishers besides Postly?</h2>
+
+<p>Yes, and the pattern is similar. <a href="https://www.poster.ly/agents">Posterly's agent page</a> says it reaches 18 platforms and offers an MCP server, a REST API, a command-line tool and agent skills. Its demo flow is draft, validate, then approve, with a validation tool called before a post is created. The page is also direct about supervision: "Always keep a human in the loop when using AI agents to post." Older suites are adding agent access too; we compared some of them in <a href="/blog/hootsuite-alternatives-ai-agents/">our look at Hootsuite alternatives for AI agents</a>.</p>
+
+<p>Interest is still early. When we checked Google Keyword Planner in December 2026, "postly" sat in the 100 to 1,000 US monthly searches range, and it barely registered in worldwide Google Trends, while "MCP server" had climbed steadily to a peak around July 2026. The protocol is getting attention faster than any single publisher.</p>
+
+<h2>What still needs a human after you connect an agent?</h2>
+
+<p>Three things: approval, destinations and cleanup. Approval, because the agent can write fluent copy that makes a claim your product can't back up. Destinations, because a post meant for your US store's account should never land on a client's page. Cleanup, because Postly's guide warns that deleting a post in Postly does not confirm it was removed from any platform.</p>
+
+<p>Keep a simple weekly rhythm: the agent drafts and validates, a named person approves, and someone reviews the status report once the posts go out. If you want a lightweight system around that, our <a href="/blog/social-media-system-for-busy-founders/">two-hour-a-week social media system</a> fits well with an agent doing the drafting.</p>
+== insight_quote ==
+Let the agent prepare the post. Let a person press publish.
+== insight ==
+Accounting has long used separation of duties: the person who prepares a payment is not the person who approves it, which makes a single error or bad decision less likely to go through unnoticed. MCP publishers make the same split cheap for social media, because the agent can prepare everything while approval stays with a named human.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+ToucHigh's Social Autopilot is built around the same draft-then-approve rhythm:
+== prop_items ==
+- native US-English posts drafted for each platform in your brand voice;
+- your team approves, edits or rejects each post before it goes live, or lets approved content publish on schedule;
+- a predicted engagement score for each post before it's scheduled (a pre-launch reference, not a guarantee).
+== prop_outro ==
+Book a 30-minute call and we'll walk through how this would work for your channels.
+== faq ==
+Q: Is Postly connected to ToucHigh?
+A: No. ToucHigh has no partnership with Postly. We use it here as an example of MCP-first publishing tools, based on Postly's own documentation and an independent directory listing.
+Q: Does the AI assistant get my Instagram or Facebook password?
+A: Not with this setup. Postly says it holds the connections to your accounts and acts as the execution layer, so the model does not need your social credentials.
+Q: Will the agent publish without asking me?
+A: Postly saves a draft when an MCP request gives no publishing mode, and posts that require approval wait in a Pending approval queue. Whether a post can go out immediately depends on how you set permissions, so turn on approvals before connecting an agent.
+Q: Can an agent delete a post that went out by mistake?
+A: Only partly. Postly's guide says deleting a post through the API or MCP removes it from Postly, not from the social platform. You still need to remove the live post on the platform or through Postly's dashboard option for deleting on platforms.
+== note ==
+We wrote this because more of the sellers we talk to already draft posts with an AI assistant, and the next question is always whether it is safe to let that assistant schedule them too.

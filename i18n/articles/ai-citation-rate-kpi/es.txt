@@ -1,0 +1,120 @@
+== title ==
+Tasa de citación en IA: el KPI de visibilidad en búsqueda con IA que reemplaza al seguimiento de rankings
+== seo_title ==
+KPI de visibilidad en búsqueda con IA: la tasa de citación | ToucHigh
+== desc ==
+Cuando la lista corta se arma dentro de una respuesta de IA, el seguimiento de rankings deja de funcionar. Cómo medir la visibilidad en búsqueda con IA con la tasa de citación, un panel de prompts y las ventas.
+== dek ==
+"¿En qué posición estamos?" se está convirtiendo en "¿en qué porcentaje de las preguntas de los compradores nos mencionan?". Aquí te mostramos cómo definir ese número, armar un pequeño panel de prompts para medirlo y leerlo junto a las búsquedas de marca y las ventas.
+== section ==
+Medición
+== tags ==
+Visibilidad en búsqueda con IA | Tasa de citación | Medición de GEO | KPI | Seguimiento de prompts
+== keywords ==
+visibilidad en búsqueda con IA, tasa de citación en IA, cómo medir la visibilidad en IA, KPI de AI SEO, métricas de GEO, share of voice en respuestas de IA, menciones de marca en ChatGPT
+== read ==
+5
+== q ==
+Nuestro reporte de SEO todavía muestra rankings de palabras clave, pero ahora los compradores le piden recomendaciones a ChatGPT y a Google AI Mode. ¿Qué deberíamos medir en su lugar?
+== a ==
+Mide la tasa de citación en IA: el porcentaje de prompts relevantes de compradores, en los asistentes de IA que monitoreas, en los que se menciona tu marca. Es lo más parecido a un ranking para la visibilidad en búsqueda con IA, y la guía de GEO de Similarweb usa una métrica principal similar: el porcentaje de respuestas de IA a un conjunto de prompts que incluyen la marca. Arma un panel fijo de 20 a 50 prompts sin marca, ejecútalo en 4 o 5 asistentes cada mes y registra también la posición, el encuadre y las fuentes citadas. Después léelo junto a las búsquedas de marca, las referencias desde IA y las ventas, porque la tasa de citación es un indicador adelantado, no ingresos.
+== takeaways ==
+- Similarweb informa que el 35% de los consumidores de EE. UU. usa IA en la etapa de descubrimiento de productos, frente al 13,6% que usa buscadores, y considera que una cita dentro de la respuesta de IA es el nuevo punto de conversión.
+- La métrica principal de GEO de Similarweb, el brand visibility score, es el porcentaje de respuestas de IA a un conjunto de prompts que incluyen la marca.
+- Una revisión crítica de la investigación sobre GEO publicada en julio de 2026 señala que las auditorías comerciales muestran poca coincidencia de fuentes y una variabilidad considerable entre ejecuciones, así que las revisiones aisladas engañan.
+- En el estudio de Kumar de junio de 2026, el 77,5% de las combinaciones de marca, prompt y motor se mencionaron siempre o nunca entre ejecuciones, mientras que el sentimiento cambió unas 6,7 veces más a menudo que la mención.
+- En el mismo estudio, la visibilidad en la primera medición fue del 73% para las marcas muy conocidas, del 44% para las marcas medianas y del 11% para las marcas de nicho y pequeñas.
+== alt ==
+Una cuadrícula de arcilla con pequeños globos de chat ordenados por prompts y motores, algunos iluminados en naranja donde se menciona la marca, junto a un dial de porcentaje.
+== body ==
+<p>Durante veinte años, el reporte de SEO empezaba con un ranking: posición 3 para "bolsas de tela personalizadas", arriba desde la 7. Ese número suponía una página de diez enlaces azules. Cuando un comprador le pide opciones a ChatGPT o a Google AI Mode y recibe una respuesta breve por escrito, no hay posiciones del 1 al 10 que seguir. Solo queda una pregunta: ¿te mencionaron o no?</p>
+
+<p>Esta guía define una métrica de reemplazo, la tasa de citación en IA, y muestra cómo un equipo pequeño puede medirla en unas pocas horas al mes.</p>
+
+<h2>¿Por qué el seguimiento de rankings deja de funcionar en las respuestas de IA?</h2>
+
+<p>Porque la respuesta es la lista corta. Según el Generative AI Brand Visibility Index 2026 de Similarweb, el 35% de los consumidores de EE. UU. ya usa IA en la etapa de descubrimiento de productos, frente al 13,6% que usa buscadores. La <a href="https://aisearch.similarweb.com/blog/what-is-geo/">guía de GEO de Similarweb</a> lo deja claro: "Ser citado en la respuesta es ahora el evento de conversión".</p>
+
+<p>Las respuestas de la IA además cambian de una ejecución a otra. La <a href="https://www.alphaxiv.org/abs/2607.14035">revisión crítica de la investigación sobre GEO de julio de 2026</a> de Olivier Martinez informa que las auditorías comerciales encuentran poca coincidencia en las fuentes citadas y una variación considerable entre ejecuciones repetidas. Una sola captura de pantalla de una respuesta es una anécdota, no una métrica.</p>
+
+<h2>¿Qué es la tasa de citación en IA?</h2>
+
+<p>La tasa de citación en IA es el porcentaje de prompts relevantes, en los asistentes que monitoreas, en los que se menciona tu marca. Si sigues 30 prompts en 4 asistentes, son 120 revisiones. Si te mencionan en 18 de ellas, tu tasa de citación es del 15%.</p>
+
+<p>Los proveedores usan nombres distintos para versiones parecidas de este número. La métrica principal de Similarweb es el brand visibility score: el porcentaje de respuestas de IA a un conjunto de prompts que incluyen la marca. Un artículo de arXiv de junio de 2026 de Pratyush Kumar, que <a href="https://arxiv.org/abs/2606.20065">mide la visibilidad de marca en cinco motores de IA</a>, la llama visibilidad y la define, por motor, como el porcentaje de los prompts de una marca en los que se la menciona. En abril de 2026, la firma de GEO GenOptima anunció lo que describió como el <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">primer AI Citation Rate Benchmark de toda la industria</a>, una forma estándar de medir con qué frecuencia los motores de búsqueda con IA citan a las marcas. Es un anuncio de un proveedor, así que tómalo como el enfoque de una empresa y no como un estándar de la industria.</p>
+
+<p>Dos números complementarios hacen más útil la tasa. La posición promedio te dice si eres la primera recomendación o la quinta. El share of voice divide tus menciones entre tus menciones más las de tus competidores. Kumar reporta estas cifras por separado, junto con el sentimiento, en lugar de mezclarlas en una sola puntuación, y es un buen hábito para copiar.</p>
+
+<h2>¿Cómo armar un panel de prompts para medir la visibilidad en búsqueda con IA?</h2>
+
+<ol>
+<li><strong>Elige entre 20 y 50 prompts</strong> que escribiría un comprador real, en su mayoría sin el nombre de tu marca: "mejor lonchera térmica para niños", "fabricante OEM de tablas de bambú con certificación FSC". Nuestra <a href="/blog/en/chatgpt-supplier-shortlist-audit/">auditoría de lista corta con 30 prompts</a> explica cómo redactarlos.</li>
+<li><strong>Elige 4 o 5 asistentes</strong> que usen tus compradores, como ChatGPT, Google AI Mode, Gemini, Perplexity y Claude.</li>
+<li><strong>Ejecuta cada prompt más de una vez</strong> por ciclo, en una sesión nueva, y cuenta cuántas ejecuciones te mencionan.</li>
+<li><strong>Registra siempre los mismos campos</strong>, usando la tabla de abajo.</li>
+<li><strong>Mantén el panel fijo durante al menos un trimestre.</strong> Cambiar prompts a mitad de camino rompe la línea de tendencia.</li>
+<li><strong>Repite la medición cada mes</strong>, en la misma semana de cada mes.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Campo</th><th>Qué registrar</th><th>Por qué importa</th></tr></thead>
+<tbody>
+<tr><td>¿Mencionada?</td><td>Sí o no, por ejecución</td><td>Es la tasa de citación en sí</td></tr>
+<tr><td>Posición</td><td>1.ª, 2.ª, 3.ª o más adelante en la respuesta</td><td>Ser la primera recomendación vale más que una mención al final</td></tr>
+<tr><td>Encuadre</td><td>Recomendada, incluida entre las opciones, referencia de pasada o negativa</td><td>Distingue una recomendación real de una nota al pie</td></tr>
+<tr><td>Fuentes citadas</td><td>Cada URL que enlaza la respuesta</td><td>Muestra qué páginas corregir y a qué listas de terceros acercarte</td></tr>
+<tr><td>Competidores mencionados</td><td>Cada marca mencionada</td><td>Te da el share of voice</td></tr>
+</tbody>
+</table></div>
+
+<p>La columna de fuentes citadas suele resultar la más útil. Si las mismas recopilaciones de reseñas aparecen una y otra vez, nuestra guía para <a href="/blog/best-of-listicles-ai-citations/">entrar en las listas de "los mejores"</a> explica qué hacer después.</p>
+
+<h2>¿Cuál es una buena tasa de citación en IA?</h2>
+
+<p>Depende de qué tan conocida sea tu marca, así que compárate con tus resultados anteriores y con tus competidores directos. Los datos de Kumar dan una idea de escala. En su primera medición, las marcas muy conocidas aparecieron en el 73% de las respuestas de IA relevantes, las marcas medianas consolidadas en el 44% y las marcas de nicho y pequeñas en el 11%.</p>
+
+<p>Deja el nombre de tu marca fuera de la mayoría de los prompts. Kumar encontró que los prompts con marca reconocen la marca mencionada el 94% de las veces o más en todos los motores, así que un panel lleno de tu propio nombre te hará quedar mejor de lo que estás. Los prompts sin marca son la prueba honesta.</p>
+
+<h2>¿Cuánto ruido tiene el número?</h2>
+
+<p>Las menciones son más estables de lo que podrías esperar; el tono no. En los datos de Kumar, el 77,5% de las combinaciones de marca, prompt y motor se mencionaron siempre o nunca en ejecuciones repetidas. Que la marca se presentara de forma positiva o negativa cambió unas 6,7 veces más a menudo que el hecho de que se la mencionara. Haz de la tasa de mención tu número principal y trata el sentimiento como una nota para investigar, no como una puntuación para reportar.</p>
+
+<p>La revisión de Martinez recomienda mediciones repetidas, prompts parafraseados y controles a quien estudie los efectos de GEO. Un vendedor pequeño no necesita un protocolo de investigación, pero la misma idea aplica: varias ejecuciones por prompt, una redacción constante y una comparación con los competidores.</p>
+
+<h2>¿Cómo leer la tasa de citación junto a las búsquedas de marca y las ventas?</h2>
+
+<p>La tasa de citación es un indicador adelantado. Léela junto a números que muestren que los compradores actuaron según lo que vieron:</p>
+
+<ul>
+<li><strong>Búsquedas de marca</strong> en Google Search Console. Si las respuestas de IA te mencionan más a menudo, más personas deberían buscarte por tu nombre.</li>
+<li><strong>Referencias desde IA y visitas directas</strong> en tu analítica, para las sesiones que llegan desde asistentes de IA.</li>
+<li><strong>Respuestas a "¿Cómo nos conociste?"</strong> en los formularios de pago o de consulta. Nuestra <a href="/blog/en/ai-attribution-post-purchase-survey/">guía de encuestas posteriores a la compra</a> muestra cómo agregar los asistentes de IA como opción.</li>
+<li><strong>Ventas o consultas</strong> de los productos y categorías que cubre tu panel.</li>
+</ul>
+
+<p>Busca movimientos en la misma dirección a lo largo de dos o tres meses, no coincidencias semana a semana. Si la tasa de citación sube pero las búsquedas de marca y las respuestas de las encuestas no se mueven, revisa qué prompts mejoraron. Puede que estés ganando preguntas que pocos compradores hacen en realidad.</p>
+== insight_quote ==
+En la búsqueda con IA no hay segunda página. O te mencionan o no.
+== insight ==
+Los estadísticos separan la señal del ruido de una medida tomando muestras repetidas y manteniendo constante el método. Una tasa de citación construida de la misma manera, con prompts fijos, varias ejecuciones y una frecuencia mensual, convierte un flujo de respuestas impredecibles en una tendencia que puedes gestionar, que es justo lo que necesita cualquier KPI operativo.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot de ToucHigh está construido en torno a esta métrica:
+== prop_items ==
+- un panel fijo de prompts para tu categoría, ejecutado cada mes en ChatGPT, Perplexity, Google AI y Gemini;
+- tasa de citación, posición, encuadre y fuentes citadas, reportados lado a lado con los de tus competidores;
+- correcciones redactadas e implementadas para los prompts en los que no apareces, para que el número tenga algo que lo mueva.
+== prop_outro ==
+Agenda una llamada estratégica de 30 minutos y ejecutaremos en vivo una muestra de los prompts de tus compradores para mostrarte dónde te mencionan hoy.
+== faq ==
+Q: ¿Cuál es la diferencia entre la tasa de citación y el share of voice?
+A: La tasa de citación es el porcentaje de prompts en los que te mencionan. El share of voice compara tus menciones con las de tus competidores, así que te dice cuánta parte de la conversación tienes cuando se mencionan marcas.
+Q: ¿Cuántos prompts necesitamos?
+A: Para una marca pequeña, de 20 a 50 prompts de compradores sin marca en 4 o 5 asistentes bastan para ver una tendencia. Mantén el conjunto fijo durante al menos un trimestre y ejecuta cada prompt más de una vez por ciclo.
+Q: ¿Deberíamos incluir prompts con el nombre de nuestra marca?
+A: Solo unos pocos, y repórtalos por separado. El estudio de Kumar de junio de 2026 encontró que los prompts con marca reconocen la marca mencionada el 94% de las veces o más en todos los motores, lo que infla la tasa.
+Q: ¿Una tasa de citación más alta significa más ventas?
+A: No por sí sola. Similarweb considera que una cita dentro de la respuesta de IA es el nuevo punto de conversión, pero deberías confirmarlo con las búsquedas de marca, las referencias desde IA, las respuestas de las encuestas y las ventas a lo largo de dos o tres meses.
+== note ==
+Escribimos esto porque los clientes nos siguen preguntando por qué sus rankings de palabras clave se ven bien mientras los compradores dicen que encontraron a un competidor a través de ChatGPT. La tasa de citación es el número que usamos para cerrar esa brecha.

@@ -1,0 +1,115 @@
+== title ==
+Recherche zéro clic : deux tiers des recherches Google se terminent sans clic
+== seo_title ==
+Recherche zéro clic en 2026 : quoi mesurer à la place | ToucHigh
+== desc ==
+Selon SparkToro, 68 % des recherches Google aux États-Unis se sont terminées sans clic début 2026. Voici un tableau de bord en cinq indicateurs pour mesurer la visibilité quand le trafic baisse.
+== dek ==
+Les visites sur le site donnaient autrefois une idée assez juste de votre visibilité dans la recherche. Ce lien est en train de se rompre. Voici les chiffres de 2026, ce qu'ils peuvent et ne peuvent pas vous dire, et un tableau de bord simple qu'une petite équipe peut tenir chaque mois.
+== section ==
+Mesure
+== tags ==
+Recherche zéro clic | Mesure | Visibilité dans la recherche IA | Recherche de marque | KPI
+== keywords ==
+recherche zéro clic, zero click search, recherches zéro clic 2026, visibilité recherche ia, mesurer la visibilité de marque sans trafic, ai overviews seo, kpi seo 2026
+== read ==
+4
+== q ==
+Notre trafic organique ne cesse de baisser, mais nos ventes n'ont pas autant chuté. Sommes-nous moins visibles, ou mesurons-nous simplement la mauvaise chose ?
+== a ==
+Probablement la seconde option. L'analyse 2026 de SparkToro, fondée sur les données du panel Similarweb, a montré que 68 % des recherches Google aux États-Unis de janvier à avril 2026 se sont terminées sans clic, et que seules 232 recherches environ sur 1 000 ont envoyé un clic vers le web ouvert. Quand la plupart des recherches se terminent sur Google, une baisse du trafic ne prouve pas une baisse de visibilité. Suivez cinq éléments en plus des sessions : la demande de recherche de marque, la part de citations IA, les conversions assistées, l'engagement sur les réseaux sociaux et les visites directes et récurrentes.
+== takeaways ==
+- SparkToro a constaté que 68 % des recherches Google aux États-Unis de janvier à avril 2026 se sont terminées sans clic, contre environ 60 % dans son étude de 2024, qui utilisait un autre panel de données.
+- Pour 1 000 recherches Google aux États-Unis, environ 232 clics ont atteint le web ouvert, selon la synthèse des données publiée par Search Engine Journal.
+- Seules 0,34 % des recherches de l'échantillon sont passées dans Google AI Mode : pour l'instant, AI Mode explique donc peu de la hausse du zéro clic.
+- La part des clics sur les annonces payantes est passée de 1 % à 6 %, mais Rand Fishkin prévient que le chiffre de 2024 était probablement sous-estimé.
+- Le tracker d'Ahrefs a montré que la part de Google dans le trafic des sites suivis a reculé de 8 points entre juin 2025 et mai 2026.
+== alt ==
+Un tableau de bord en pâte à modeler où l'ancienne jauge des visites est éteinte et grise, tandis que de nouvelles jauges orange pour les mentions de marque, les citations IA et l'engagement brillent intensément.
+== body ==
+<p>Pendant vingt ans, les petites entreprises ont pu considérer le trafic organique comme une note approximative de leur visibilité dans la recherche. Si davantage de gens vous trouvaient sur Google, davantage de gens visitaient votre site. Cette hypothèse ne tient plus. La plupart des recherches Google se terminent désormais sur Google : une boutique peut donc être vue par plus d'acheteurs que l'an dernier et recevoir pourtant moins de visites.</p>
+
+<p>Cet article présente les derniers chiffres sur le zéro clic, leurs limites, et un tableau de bord de remplacement qu'une équipe de deux personnes peut mettre à jour en une heure par mois.</p>
+
+<h2>Quelle est l'ampleur de la recherche zéro clic en 2026 ?</h2>
+
+<p>Une « recherche zéro clic » est une recherche qui se termine sans que la personne clique sur un résultat. Dans <a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/">l'étude 2026 de SparkToro</a>, fondée sur le panel desktop et mobile de Similarweb aux États-Unis, 68 % des recherches Google de janvier à avril 2026 se sont terminées sans clic. <a href="https://www.techwyse.com/news/reports-data/google-zero-click-searches-68-percent-2026">Le compte rendu de l'étude par TechWyse</a> donne les chiffres précis : 68,01 %, contre 60,45 % dans l'étude 2024 de SparkToro.</p>
+
+<p>Le nombre de clics compte davantage que le pourcentage. Comme <a href="https://searchenginejournal.com/google-search-sends-23-of-queries-to-the-open-web/578724/">l'a résumé Search Engine Journal</a>, chaque tranche de 1 000 recherches Google aux États-Unis a produit environ 232 clics vers le web ouvert, c'est-à-dire vers des sites qui n'appartiennent pas à Google. L'étude de 2024, avec un autre panel, en comptait 360.</p>
+
+<p>Les États-Unis ne sont pas le cas extrême. Les chiffres par pays de SparkToro, rapportés par <a href="https://onlinemarketing.de/seo/deutschland-am-wenigsten-zero-click-searches">OnlineMarketing.de</a>, placent le Royaume-Uni en tête des six marchés avec 69,5 % et l'Allemagne en dernière position avec 62,1 %.</p>
+
+<h2>Où vont les clics restants ?</h2>
+
+<p>Selon la répartition de Search Engine Journal, 39 % des recherches se sont terminées sans autre action, 29 % ont mené à une nouvelle recherche Google et 32 % ont produit un clic. Parmi ces clics, 66 % sont allés vers le web ouvert, 27 % vers les propriétés de Google comme YouTube et Maps, et 6 % vers des annonces payantes.</p>
+
+<p>Pour un vendeur, deux points ressortent. Une grande partie des recherches est affinée plutôt qu'abandonnée : les acheteurs continuent donc de se renseigner, ils le font simplement davantage sur Google. Et les propriétés de Google captent plus d'un quart des clics, ce qui explique en partie pourquoi une vidéo YouTube ou une fiche d'établissement Google peut compter autant qu'un article de blog.</p>
+
+<h2>Google AI Mode est-il à l'origine de la hausse du zéro clic ?</h2>
+
+<p>Pas beaucoup, pour l'instant. Seules 0,34 % des recherches de l'échantillon de SparkToro sont passées dans AI Mode, et Fishkin estime qu'il a joué un rôle mineur jusqu'ici. Des données d'Ahrefs citées par Search Engine Journal indiquent que les AI Overviews apparaissent sur plus de 20 % des recherches, avec des taux de clics inférieurs de près de 60 % lorsqu'ils s'affichent, ce qui pèse davantage aujourd'hui.</p>
+
+<p>Cela pourrait changer rapidement. Notre synthèse d'<a href="/blog/google-ai-mode-clicks-study/">une expérience randomisée sur AI Mode et les clics</a> montre à quel point les clics chutent quand les gens recherchent effectivement dans AI Mode. L'échantillon exclut aussi les recherches effectuées dans l'application Google, où Fishkin s'attend à un comportement zéro clic plus fréquent.</p>
+
+<h2>Quel crédit accorder à ces chiffres ?</h2>
+
+<p>Fiez-vous à la tendance et méfiez-vous des comparaisons précises d'une année sur l'autre. Chaque étude a utilisé un panel différent : Jumpshot pour 2016 et 2019, Datos pour 2024 et Similarweb pour 2026. Fishkin lui-même qualifie la comparaison entre années de « un peu comparer des pommes et des oranges ».</p>
+
+<p>La hausse des clics payants de 1 % à 6 % en est un bon exemple. Fishkin met en garde contre une surinterprétation, car le panel de 2024 comptait plus d'utilisateurs de bloqueurs de publicité que la moyenne, si bien que le vrai chiffre de 2024 était probablement plus élevé. Il est aussi juste de préciser que SparkToro vend un logiciel d'étude d'audience et que Fishkin écrit un livre sur le marketing zéro clic.</p>
+
+<p>Google conteste le tableau d'ensemble. Liz Reid, vice-présidente de Google Search, a affirmé que le volume de clics organiques est relativement stable. Search Engine Journal souligne qu'elle parle du volume total, alors que SparkToro mesure les clics par recherche ; les deux peuvent être vrais si les gens font davantage de recherches. D'autres données issues du tracker de trafic d'Ahrefs, également rapportées par Search Engine Journal, ont montré une baisse de 8 points de la part de Google dans le trafic des sites suivis entre juin 2025 et mai 2026.</p>
+
+<h2>Que doit mesurer une petite équipe à la place du trafic ?</h2>
+
+<p>Continuez à suivre les sessions, mais cessez de les considérer comme la note complète. Ces cinq indicateurs montrent si les acheteurs rencontrent votre marque même quand ils ne cliquent pas :</p>
+
+<div class="tw"><table>
+<thead><tr><th>Indicateur</th><th>Ce qu'il vous apprend</th><th>Où l'obtenir</th></tr></thead>
+<tbody>
+<tr><td>Demande de recherche de marque</td><td>Si davantage de gens vous cherchent par votre nom</td><td>Requêtes Search Console contenant votre marque ; Google Trends pour votre nom de marque</td></tr>
+<tr><td>Part de citations IA</td><td>À quelle fréquence les réponses IA vous citent ou vous mettent en lien sur les questions de vos acheteurs</td><td>Une liste fixe de 20 à 30 questions d'achat soumise chaque mois à ChatGPT, Perplexity et Google AI Mode</td></tr>
+<tr><td>Conversions assistées</td><td>Si la recherche, l'IA et les réseaux sociaux jouent un rôle avant le dernier clic</td><td>Chemins de conversion GA4, plus une question « Comment nous avez-vous connus ? » au moment du paiement</td></tr>
+<tr><td>Engagement sur les réseaux sociaux</td><td>Si les gens réagissent à des contenus qui n'envoient jamais de clic</td><td>Enregistrements, partages et commentaires par publication</td></tr>
+<tr><td>Visites directes et récurrentes</td><td>Si les gens reviennent d'eux-mêmes après vous avoir vu ailleurs</td><td>Canal direct et utilisateurs connus dans GA4</td></tr>
+</tbody>
+</table></div>
+
+<p>Les impressions Search Console constituent une sixième ligne utile : elles montrent que Google affiche toujours vos pages, même quand personne ne clique.</p>
+
+<h2>Comment mettre en place un tableau de bord zéro clic ?</h2>
+
+<ol>
+<li><strong>Choisissez un mois de référence</strong> et notez les cinq chiffres, même si certains sont approximatifs.</li>
+<li><strong>Rédigez vos 20 à 30 questions d'achat</strong> une seule fois, avec les mots qu'emploierait un acheteur américain, et réutilisez la même liste chaque mois pour que les résultats restent comparables.</li>
+<li><strong>Isolez les visites provenant de l'IA dans vos statistiques.</strong> Notre guide sur <a href="/blog/en/ga4-ai-assistant-channel/">le canal assistants IA de GA4</a> explique ce qu'il comptabilise et ce qui lui échappe.</li>
+<li><strong>Ajoutez une enquête après achat.</strong> Une seule question repère les acheteurs qui vous ont découvert via une réponse IA ou une publication sur les réseaux sociaux et sont arrivés plus tard en tapant votre URL. Consultez <a href="/blog/en/ai-attribution-post-purchase-survey/">notre guide sur les enquêtes</a>.</li>
+<li><strong>Choisissez des indicateurs sociaux qui reflètent l'intention,</strong> comme les enregistrements et les partages plutôt que le nombre d'abonnés. Notre liste des <a href="/blog/social-media-metrics-that-matter-smes/">indicateurs de réseaux sociaux qui comptent</a> entre dans le détail.</li>
+<li><strong>Faites le point chaque mois, jugez chaque trimestre.</strong> Les chiffres mensuels sont bruités ; cherchez une tendance sur trois mois avant de changer de stratégie.</li>
+</ol>
+
+<p>L'intérêt pour le terme lui-même reste modeste. Lorsque nous avons consulté Google Keyword Planner en décembre 2026, « zero click search » générait entre 100 et 1 000 recherches mensuelles aux États-Unis. La plupart des dirigeants en ressentent l'effet avant même de pouvoir le nommer.</p>
+== insight_quote ==
+Comptez là où les acheteurs vous rencontrent, pas seulement là où ils arrivent.
+== insight ==
+Les psychologues appellent cela l'effet réverbère : on cherche là où il est le plus facile de regarder, pas là où la réponse a le plus de chances de se trouver. Les sessions sont le chiffre le plus simple à obtenir, tandis que la demande de marque et les mentions IA demandent plus d'efforts, mais c'est de plus en plus là que se trouvent les preuves de visibilité.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Publicité
+== prop_intro ==
+ToucHigh est conçu pour mesurer et développer la visibilité qui n'apparaît pas sous forme de clic :
+== prop_items ==
+- GEO Autopilot soumet un ensemble fixe de questions d'acheteurs à ChatGPT, Perplexity et aux fonctionnalités IA de Google, et suit l'évolution de votre part de citations IA ;
+- il rédige et publie les pages et les réponses qui comblent les lacunes qu'il détecte ;
+- Social Autopilot publie des posts adaptés au marché américain et remonte les enregistrements, partages et commentaires, pour que la portée sociale figure dans le même tableau de bord.
+== prop_outro ==
+Réservez un appel stratégique de 30 minutes et nous vous aiderons à établir une base de référence pour le site de votre boutique ou de votre usine.
+== faq ==
+Q: Qu'est-ce qu'une recherche zéro clic ?
+A: Une recherche Google qui se termine sans que la personne clique sur un résultat. Elle peut obtenir la réponse sur la page de résultats ou dans un résumé IA, affiner sa recherche, ou simplement s'arrêter. SparkToro estime que 68 % des recherches Google aux États-Unis se sont terminées ainsi de janvier à avril 2026.
+Q: Le SEO vaut-il encore la peine si la plupart des recherches ne génèrent pas de clic ?
+A: Oui, mais il faut l'évaluer autrement. La recherche envoie encore environ 232 clics vers le web ouvert pour 1 000 recherches aux États-Unis, et les pages bien classées ou citées influencent aussi ce que les réponses IA et les pages de résultats disent de vous. Mesurez les impressions, la demande de marque et les citations, pas seulement les visites.
+Q: Google AI Mode est-il la principale cause des recherches zéro clic ?
+A: Pas encore, d'après les données de SparkToro : seules 0,34 % des recherches sont passées dans AI Mode de janvier à avril 2026. Les AI Overviews, présents sur plus de 20 % des recherches selon des données d'Ahrefs, ont aujourd'hui un effet plus important.
+Q: À quelle fréquence une petite entreprise doit-elle examiner ces indicateurs ?
+A: Relevez-les chaque mois et prenez vos décisions chaque trimestre. Un mois isolé varie pour des raisons sans rapport avec votre travail : cherchez une tendance qui se maintient sur trois mois.
+== note ==
+Nous avons écrit cet article parce que des dirigeants continuent de juger leur marketing à l'aune d'un chiffre de trafic qui ne reflète plus la façon dont les acheteurs les trouvent, et nous voulions leur donner un tableau de bord qu'ils puissent réellement tenir.

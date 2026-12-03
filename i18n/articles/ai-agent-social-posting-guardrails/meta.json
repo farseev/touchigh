@@ -1,0 +1,40 @@
+{
+ "num": "t94",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t94",
+ "published": "2027-05-02T08:45:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "MCP Agent Workflows",
+   "url": "https://postly.ai/docs/help-docs/mcp-agent-workflows",
+   "publisher": "Postly Docs"
+  },
+  {
+   "name": "MCP for social media: let an agent finish the job",
+   "url": "https://mcpservers.org/servers/postmately-com-en-mcp-social-media",
+   "publisher": "Postmately via mcpservers.org",
+   "date": "2026-11-08"
+  },
+  {
+   "name": "Schedule posts from any AI agent",
+   "url": "https://www.poster.ly/agents",
+   "publisher": "Posterly"
+  },
+  {
+   "name": "About AI-generated content",
+   "url": "https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content",
+   "publisher": "TikTok Support"
+  },
+  {
+   "name": "MCP for marketing",
+   "url": "https://airbyte.com/agentic-data/mcp-for-marketing",
+   "publisher": "Airbyte"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postly MCP：让AI智能体替你排期发帖 | ToucHigh</title>
+<meta name="description" content="Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。">
+<link rel="canonical" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="postly, postly mcp, 社媒MCP服务器, 海外社媒排期工具, AI智能体自动发帖, MCP发布工具">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<meta property="og:title" content="Postly与新一代MCP发布工具：让AI智能体替你排期发帖">
+<meta property="og:description" content="Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t84.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Postly与新一代MCP发布工具：让AI智能体替你排期发帖">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:modified_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:section" content="海外社媒">
+<meta property="article:tag" content="Postly">
+<meta property="article:tag" content="MCP服务器">
+<meta property="article:tag" content="AI智能体">
+<meta property="article:tag" content="社媒排期">
+<meta property="article:tag" content="小团队">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Postly与新一代MCP发布工具：让AI智能体替你排期发帖">
+<meta name="twitter:description" content="Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t84.jpg">
+<meta name="twitter:image:alt" content="Postly与新一代MCP发布工具：让AI智能体替你排期发帖">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="ToucHigh 博客" href="/blog/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/#article","url":"https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/","mainEntityOfPage":"https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/","headline":"Postly与新一代MCP发布工具：让AI智能体替你排期发帖","alternativeHeadline":"Postly MCP：让AI智能体替你排期发帖","description":"Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。","abstract":"可以，Postly这类“MCP优先”的发布工具就是为此设计的。AI助手只能调用一组受限的工具，社媒账号的连接由Postly保管，模型接触不到你的密码或令牌。你可以把API密钥限定在指定的工作区，而且请求里没写发布模式时，Postly会默认存为草稿。但发出去的内容仍应由人审批，确认目标账号无误，并在发布后核对投递结果。","image":["https://touchigh.ai/assets/blog/og/t84.jpg","https://touchigh.ai/assets/blog/hero/t84.jpg"],"datePublished":"2027-02-20T08:45:00+08:00","dateModified":"2027-02-20T08:45:00+08:00","inLanguage":"zh-Hans","author":{"@type":"Organization","name":"ToucHigh 研究团队","url":"https://touchigh.ai/blog/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"海外社媒","keywords":"postly, postly mcp, 社媒MCP服务器, 海外社媒排期工具, AI智能体自动发帖, MCP发布工具","wordCount":2616,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/#blog","name":"ToucHigh 博客"},"about":[{"@type":"Thing","name":"Postly"},{"@type":"Thing","name":"MCP服务器"},{"@type":"Thing","name":"AI智能体"},{"@type":"Thing","name":"社媒排期"},{"@type":"Thing","name":"小团队"}],"citation":[{"@type":"CreativeWork","name":"Postly MCP: Connect your agent to social publishing","url":"https://postly.ai/mcp","publisher":{"@type":"Organization","name":"Postly"}},{"@type":"CreativeWork","name":"MCP Agent Workflows","url":"https://postly.ai/docs/help-docs/mcp-agent-workflows","publisher":{"@type":"Organization","name":"Postly Docs"}},{"@type":"CreativeWork","name":"Postly MCP connector","url":"https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp","publisher":{"@type":"Organization","name":"Glama"}},{"@type":"CreativeWork","name":"Schedule posts from any AI agent","url":"https://www.poster.ly/agents","publisher":{"@type":"Organization","name":"Posterly"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Postly和ToucHigh有合作关系吗？","acceptedAnswer":{"@type":"Answer","text":"没有。ToucHigh与Postly没有任何合作。我们只是根据Postly自己的文档和一个独立目录网站的信息，把它当作MCP优先发布工具的例子来讲。"}},{"@type":"Question","name":"AI助手会拿到我的Instagram或Facebook密码吗？","acceptedAnswer":{"@type":"Answer","text":"这种架构下不会。Postly表示，账号连接由它保管，它充当执行层，所以模型不需要你的社媒账号凭证。"}},{"@type":"Question","name":"智能体会不经过我同意就发帖吗？","acceptedAnswer":{"@type":"Answer","text":"MCP请求没有指定发布模式时，Postly会存为草稿；需要审批的帖子会进入“待审批”队列。能否直接发布取决于你的权限设置，所以接入智能体之前，先把审批打开。"}},{"@type":"Question","name":"发错的帖子，智能体能删掉吗？","acceptedAnswer":{"@type":"Answer","text":"只能删一半。Postly的指南说明，通过API或MCP删除帖子，只会从Postly里删除，不会从社媒平台上删除。你仍需要到平台上删除，或使用Postly后台的“在平台上删除”功能。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://touchigh.ai/blog/"},{"@type":"ListItem","position":3,"name":"Postly与新一代MCP发布工具：让AI智能体替你排期发帖","item":"https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">本页目录</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/">首页</a>
+      <a href="/#products">产品</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/pro/">ToucHigh PRO</a>
+      <a href="/blog/" class="on">博客</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="语言: 简体中文"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">中文</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="语言" hidden><li><a href="/blog/zh/postly-mcp-ai-agent-publishing/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文" aria-current="page">简体中文</a></li><li><a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/postly-mcp-ai-agent-publishing/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/postly-mcp-ai-agent-publishing/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">登录</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">预约沟通</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">首页</a><span>/</span><a href="/blog/">博客</a><span>/</span><span>海外社媒</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">海外社媒</div>
+    <h1>Postly与新一代MCP发布工具：让AI智能体替你排期发帖</h1>
+    <p class="dek">一类新的社媒排期工具，从设计之初就是给AI智能体用的。本文拆解Postly的MCP服务器怎么运作、对小团队意味着什么，以及哪些地方仍要人来签字放行。</p>
+    <div class="a-meta"><b>ToucHigh 研究团队</b><span>发布于 <time datetime="2027-02-20T08:45:00+08:00">2027年2月20日</time></span><span>5 分钟阅读</span><span class="lang-badge">简体中文</span></div>
+    <div class="a-langs">其他语言版本<a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ja/postly-mcp-ai-agent-publishing/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('tl','ja')}catch(e){}">日本語</a><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/vi/postly-mcp-ai-agent-publishing/" hreflang="vi" lang="vi" onclick="try{localStorage.setItem('tl','vi')}catch(e){}">Tiếng Việt</a><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t84-768.webp 768w, /assets/blog/hero/t84-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t84.jpg" alt="一个黏土小机器人坐在桌前，把帖子卡片放进日历；旁边是一个带盾牌图标、上了锁的黏土钥匙盒，连着几块应用图标。" width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="这篇文章回答的问题"><span class="qm">“</span><div><div class="eyebrow">这篇文章回答的问题</div><p class="q">我们已经在用ChatGPT或Claude写文案了。现在能不能直接让AI助手通过Postly这类工具帮我们排期发帖？把品牌账号接进去安全吗？</p><p class="ans"><b>一句话回答</b>可以，Postly这类“MCP优先”的发布工具就是为此设计的。AI助手只能调用一组受限的工具，社媒账号的连接由Postly保管，模型接触不到你的密码或令牌。你可以把API密钥限定在指定的工作区，而且请求里没写发布模式时，Postly会默认存为草稿。但发出去的内容仍应由人审批，确认目标账号无误，并在发布后核对投递结果。</p></div></section>
+      <section class="kt takeaways"><h2>要点速览</h2><ul><li>Postly把自己定位为AI客户端与已连接账号之间的安全执行层，模型不需要拿到社媒账号凭证。</li><li>Postly文档说明，API密钥可以只开放给选定的工作区；智能体应通过列表工具查找发布目标，而不是自己编造频道ID。</li><li>MCP请求没有指定发布模式时，Postly会存为草稿；需要审批的内容仍会进入“待审批”（Pending approval）队列。</li><li>2026年12月，Glama目录收录的Postly工具共有91个，其工具数量一项只得了1分（满分5分），工具太多是有代价的。</li><li>另一家面向智能体的排期工具Posterly支持18个平台，它明确提醒用户：让智能体发帖时要始终保留人工把关。</li></ul></section>
+      <div class="prose"><p>过去很多年，社媒排期工具都是给人点按钮用的。现在出现了一批新工具，首先是给AI智能体用的。你只需把账号连接到工具一次，之后ChatGPT或Claude这样的助手就能通过MCP（Model Context Protocol，让AI应用调用外部工具的开放标准）去起草、检查和排期帖子。如果还不熟悉这个概念，可以先看我们的入门文章：<a href="/blog/what-is-a-social-media-mcp-server/">什么是社媒MCP服务器</a>。</p>
+
+<p>Postly是这一类工具里很典型的例子，所以下面用它来说明整套流程。ToucHigh与Postly没有任何合作关系，下文内容都来自Postly自己的页面和一个独立的目录网站。</p>
+
+<h2 id="s1">Postly的MCP服务器是什么？智能体能用它做什么？</h2>
+
+<p>它是一组AI助手可以调用的工具，用来在Postly里完成发布相关的操作。根据<a href="https://postly.ai/mcp">Postly的MCP页面</a>，目前的工具覆盖：查找工作区和已连接频道、校验内容、保存草稿、立即发布、定时排期、查看帖子状态、导入素材和读取数据。Postly列出的支持助手包括ChatGPT、Claude和Gemini，按客户端不同使用OAuth或API密钥认证。</p>
+
+<p>对用AI做图、做视频的卖家来说，有个细节很实用。Postly表示，智能体可以把生成的素材直接传进创建或更新帖子的步骤，不用先找地方托管文件。它也提醒，临时文件链接可能会过期，所以生成和发布最好放在同一次请求里完成。</p>
+
+<h2 id="s2">为什么AI不需要你的社媒账号密码？</h2>
+
+<p>因为账号连接握在发布工具手里，而不是交给模型。Postly把自己描述为AI客户端与已连接账号之间的执行层，并表示工作区边界、内容校验和发布控制都留在产品内部，而不是写进提示词里。</p>
+
+<p>对卖家来说，这是最大的变化。以前所谓“让AI发帖”，往往意味着浏览器自动化，或者把令牌粘贴进脚本。现在是智能体请Postly去执行，而Postly表示，智能体走的是和团队成员同一套发布流程和频道规则。你的Instagram登录信息根本不会出现在对话里。</p>
+
+<h2 id="s3">实际流程是什么样的？</h2>
+
+<p>Postly的<a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">MCP智能体工作流指南</a>给出了一套顺序，不管你最后选哪个工具，都值得照搬：</p>
+
+<ol>
+<li><strong>先在Postly里连接好频道。</strong>智能体只能使用你已经授权过的发布目标。</li>
+<li><strong>让智能体自己查找发布目标。</strong>它应调用工作区和社媒账号的列表工具。指南写得很直接：智能体绝不能编造频道ID。</li>
+<li><strong>先校验，再创建。</strong>一个schema工具会返回各平台的限制，一个校验工具会在排期前检查文案、设置和发布目标。</li>
+<li><strong>有意识地选择发布模式。</strong>请求可以设为<code>draft</code>、<code>publish_now</code>或<code>schedule</code>。没写模式时，MCP的创建操作会存为草稿。</li>
+<li><strong>发布后核对结果。</strong>状态按频道分别返回，可能出现LinkedIn已经发出、Instagram还需要处理的情况。</li>
+</ol>
+
+<p>举个例子：一家面向美国市场的Shopify独立站，周一老板让Claude围绕一款新品写5条带图帖子。助手按各平台限制逐条校验，把它们存成品牌工作区里的草稿，并列出建议发布时间。老板在手机上看一遍，改掉一条文案后点了审批。在审批之前，没有任何内容对外发布。</p>
+
+<h2 id="s4">接入智能体之前，小团队应该先限制什么？</h2>
+
+<p>先限制范围。Postly文档说明，一把API密钥可以覆盖全部工作区，也可以只开放部分工作区；文档举的例子是，某把密钥只能访问客户A的工作区，即使智能体填了客户B的工作区ID也访问不到。如果你有好几个店铺，或者代运营公司同时管多个品牌，就给每个助手连接单独配一把权限收窄的密钥。</p>
+
+<p>再看工具开放了哪些能力。独立目录网站<a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Glama上的Postly页面</a>显示，2026年12月初共有91个工具，覆盖帖子、邮件、广告、营销活动、工作区、素材和频道。Glama在2026年12月1日的质量评估中，给工具定义打了2.9分（满分5分），工具数量一项只给了1分（满分5分），认为数量太多会增加选错工具的风险。评估还指出，营销活动看起来是只读的，广告也没有删除途径。从工具列表本身看，素材类工具只能上传和列出；我们也没找到回复评论的工具。评论互动需要另想办法。</p>
+
+<div class="tw"><table>
+<thead><tr><th>任务</th><th>智能体能否通过MCP完成</th><th>仍需人工的部分</th></tr></thead>
+<tbody>
+<tr><td>起草文案并附上AI生成的图片</td><td>可以，支持素材直接导入</td><td>检查品牌语气和产品宣称</td></tr>
+<tr><td>选对发布账号</td><td>可以，通过列出已连接的发布目标</td><td>确认工作区就是目标品牌</td></tr>
+<tr><td>适配各平台限制</td><td>可以，借助schema和校验工具</td><td>判断压缩后的文案是否依然通顺</td></tr>
+<tr><td>排期或发布</td><td>可以</td><td>审批最终内容和发布时间</td></tr>
+<tr><td>删除已上线的帖子</td><td>部分可以：在Postly里删除只会删掉Postly中的记录</td><td>到平台上删除实际内容</td></tr>
+<tr><td>回复评论</td><td>列出的工具里没有</td><td>在平台原生应用或其他工具里处理</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="s5">除了Postly，还有别的MCP优先发布工具吗？</h2>
+
+<p>有，而且思路相近。<a href="https://www.poster.ly/agents">Posterly的智能体页面</a>称其覆盖18个平台，提供MCP服务器、REST API、命令行工具和智能体技能包。它演示的流程是“起草、校验、再审批”，创建帖子之前先调用校验工具。页面在监督这件事上也说得很直白：“Always keep a human in the loop when using AI agents to post.”（让AI智能体发帖时，始终要有人把关。）一些老牌社媒管理套件也在加入智能体接入能力，我们在<a href="/blog/hootsuite-alternatives-ai-agents/">面向AI智能体的Hootsuite替代方案</a>一文中做过比较。</p>
+
+<p>关注度还处在早期。我们在2026年12月查看Google Keyword Planner时，“postly”在美国的月搜索量处于100到1,000区间，在全球Google Trends上几乎看不到；而“MCP server”则一路走高，在2026年7月前后达到峰值。协议本身受到的关注，增长得比任何一家发布工具都快。</p>
+
+<h2 id="s6">接入智能体之后，哪些事仍然要人来做？</h2>
+
+<p>三件事：审批、核对发布目标、善后。要审批，是因为智能体写得再流畅，也可能写出产品撑不起的宣称。要核对目标，是因为发给美国店铺账号的帖子，绝不能落到客户的主页上。要善后，是因为Postly的指南提醒，在Postly里删除帖子，并不能确认它已从任何平台上移除。</p>
+
+<p>保持一个简单的每周节奏就够了：智能体负责起草和校验，指定一个人负责审批，帖子发出后再有人看一遍状态报告。如果想围绕这个节奏搭一套轻量体系，可以参考我们的<a href="/blog/social-media-system-for-busy-founders/">每周两小时社媒管理法</a>，很适合交给智能体做起草的团队。</p></div>
+      <aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>帖子让智能体准备，发布键留给人来按。</blockquote><p>会计里有一条老原则叫“职责分离”：准备付款的人和批准付款的人不是同一个人，这样单个错误或错误决定就不容易蒙混过关。MCP发布工具让社媒运营也能低成本地做到这种分工：智能体把一切准备好，审批权留在一个指定的人手里。</p></aside>
+      <section class="prop" aria-label="ToucHigh 能帮您做什么">
+        <div class="ph"><div class="eyebrow">社媒自动化</div><h2>ToucHigh 能帮您做什么</h2></div>
+        <div class="pb prose"><p>ToucHigh的Social Autopilot也是围绕“先起草、再审批”的节奏设计的：</p><ul><li>用地道美式英语、按你的品牌语气为各平台起草帖子；</li><li>每条帖子上线前由你的团队审批、修改或驳回，也可以让已审批的内容按排期自动发布；</li><li>每条帖子排期前给出互动表现预测分（仅作发布前参考，不构成保证）。</li></ul><p>可以预约30分钟沟通，我们一起看看这套流程放到你的频道上怎么落地。</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T84')">预约30分钟策略沟通 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T84'})}catch(e){}">登录 ToucHigh</a></div>
+      </section>
+      <section class="faq" aria-label="常见问题"><h2>常见问题</h2><details open><summary>Postly和ToucHigh有合作关系吗？</summary><p>没有。ToucHigh与Postly没有任何合作。我们只是根据Postly自己的文档和一个独立目录网站的信息，把它当作MCP优先发布工具的例子来讲。</p></details><details><summary>AI助手会拿到我的Instagram或Facebook密码吗？</summary><p>这种架构下不会。Postly表示，账号连接由它保管，它充当执行层，所以模型不需要你的社媒账号凭证。</p></details><details><summary>智能体会不经过我同意就发帖吗？</summary><p>MCP请求没有指定发布模式时，Postly会存为草稿；需要审批的帖子会进入“待审批”队列。能否直接发布取决于你的权限设置，所以接入智能体之前，先把审批打开。</p></details><details><summary>发错的帖子，智能体能删掉吗？</summary><p>只能删一半。Postly的指南说明，通过API或MCP删除帖子，只会从Postly里删除，不会从社媒平台上删除。你仍需要到平台上删除，或使用Postly后台的“在平台上删除”功能。</p></details></section>
+      <section class="srcs"><h2>参考来源</h2><ol><li><a href="https://postly.ai/mcp" rel="noopener" target="_blank">Postly MCP: Connect your agent to social publishing</a> — Postly</li><li><a href="https://postly.ai/docs/help-docs/mcp-agent-workflows" rel="noopener" target="_blank">MCP Agent Workflows</a> — Postly Docs</li><li><a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp" rel="noopener" target="_blank">Postly MCP connector</a> — Glama</li><li><a href="https://www.poster.ly/agents" rel="noopener" target="_blank">Schedule posts from any AI agent</a> — Posterly</li></ol></section>
+      <p class="note"><b>我们为什么写这篇</b>我们写这篇，是因为越来越多我们接触的卖家已经在用AI助手写帖子，接下来他们问的总是同一个问题：能不能放心让这个助手顺便把排期也做了。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="本页目录"><h4>本页目录</h4><a href="#s1">Postly的MCP服务器是什么？智能体能用它做什么？</a><a href="#s2">为什么AI不需要你的社媒账号密码？</a><a href="#s3">实际流程是什么样的？</a><a href="#s4">接入智能体之前，小团队应该先限制什么？</a><a href="#s5">除了Postly，还有别的MCP优先发布工具吗？</a><a href="#s6">接入智能体之后，哪些事仍然要人来做？</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>看看您在美国 AI 搜索中的曝光盲区</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">预约沟通</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">登录</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>相关文章</h2>
+  <div class="grid"><a class="card" href="/blog/zh/social-media-management-2026/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t76-768.webp"><img src="/assets/blog/hero/t76.jpg" alt="俯视角度的黏土书桌：日历上只剩几项安排，旁边是一大摞聊天气泡组成的收件箱，还有一枚橙色的小审批印章。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hans"><div class="eyebrow">海外社媒</div><h3>2026年的社媒运营：这份工作现在长什么样</h3><p>搜“社媒管理工具”的人少了，搜AI智能体的人多了。社媒运营的活并没有消失，只是从内容日历挪到了收件箱和审核队列。</p><div class="meta"><span class="lg">简体中文</span><span>5 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/hootsuite-alternatives-ai-agents/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t77-768.webp"><img src="/assets/blog/hero/t77.jpg" alt="一个笨重的黏土控制室仪表盘，布满旋钮，左侧部分已经变暗；右侧一个带插头线的小对话气泡发着橙光，在做同样的工作。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hans"><div class="eyebrow">海外社媒</div><h3>2026年Hootsuite替代方案：小团队还需要社媒管理后台吗？</h3><p>今年秋天，搜索Hootsuite价格的人明显变多，不少团队在重新核算软件账单。换工具之前，先想清楚你要完成哪些工作，以及后台是不是完成这些工作的最好方式。</p><div class="meta"><span class="lg">简体中文</span><span>5 分钟阅读</span></div></div></a><a class="card" href="/blog/zh/what-is-a-social-media-mcp-server/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t78-768.webp"><img src="/assets/blog/hero/t78.jpg" alt="画面中央是一个黏土质感的万能转换插头，一侧连着聊天气泡，另一侧通过整齐的线缆连着几个小小的社媒应用图标，转换插头带橙色高光。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hans"><div class="eyebrow">海外社媒</div><h3>社媒MCP服务器是什么？写给营销人的大白话指南</h3><p>“MCP服务器”是2026年搜索量最高的营销词之一。对一个同时运营Instagram、LinkedIn和TikTok的小团队来说，它到底意味着什么？接入之前又该检查哪些地方？</p><div class="meta"><span class="lg">简体中文</span><span>5 分钟阅读</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/">← 返回博客</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>看看您在美国 AI 搜索中的曝光盲区</h2>
+  <p>预约一次 30 分钟免费通话，我们在线为您的店铺做一次 AI 曝光检测。</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">预约30分钟策略沟通 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">登录 ToucHigh</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">AI search visibility, social and ads on autopilot — for SMEs and cross-border sellers.</p></div>
+      <div><h4>ToucHigh</h4><a href="/">首页</a><a href="/#geo">GEO Autopilot</a><a href="/#social">Social Autopilot</a><a href="/pro/">ToucHigh PRO</a></div>
+      <div><h4>博客</h4><a href="/blog/">博客</a><a href="/blog/feed.xml">RSS</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>登录</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">预约沟通</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

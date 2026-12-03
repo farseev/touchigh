@@ -1,0 +1,25 @@
+{
+ "num": "t79",
+ "original": "en",
+ "cat": "seo",
+ "hero": "t79",
+ "published": "2027-01-15T08:00:00+08:00",
+ "related": [
+  "youtube-chapters-timestamps-ai-citations",
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations"
+ ],
+ "sources": [
+  {
+   "name": "Google's AI Mode cuts clicks to websites by 18.8 points, field test finds",
+   "url": "https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/",
+   "publisher": "PPC Land"
+  },
+  {
+   "name": "Global publisher Google traffic dropped by a third in 2025",
+   "url": "https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/",
+   "publisher": "Press Gazette",
+   "date": "2026-01-12"
+  }
+ ]
+}

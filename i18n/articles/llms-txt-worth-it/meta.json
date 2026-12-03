@@ -1,0 +1,33 @@
+{
+ "num": "t91",
+ "original": "en",
+ "cat": "geo-ai-search",
+ "hero": "t91",
+ "published": "2027-04-11T10:10:00+08:00",
+ "landing": "supplier",
+ "related": [
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations",
+  "best-of-listicles-ai-citations"
+ ],
+ "sources": [
+  {
+   "name": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read",
+   "url": "https://ahrefs.com/blog/llmstxt-study/",
+   "publisher": "Ahrefs",
+   "date": "2026-06-15"
+  },
+  {
+   "name": "llms.txt: We Scanned the Web's Top 100,000 Domains",
+   "url": "https://seomator.com/blog/llms-txt-adoption",
+   "publisher": "SEOmator",
+   "date": "2026-09-13"
+  },
+  {
+   "name": "/llms.txt—a proposal to provide information to help LLMs use websites",
+   "url": "https://www.answer.ai/posts/2024-09-03-llmstxt",
+   "publisher": "Answer.AI",
+   "date": "2024-09-03"
+  }
+ ]
+}

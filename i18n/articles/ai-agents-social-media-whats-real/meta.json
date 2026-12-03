@@ -1,0 +1,31 @@
+{
+ "num": "t88",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t88",
+ "published": "2027-03-20T10:45:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "AI agents for social media: How to use them right now + what to expect",
+   "url": "https://blog.hubspot.com/marketing/ai-agents-for-social-media",
+   "publisher": "HubSpot"
+  },
+  {
+   "name": "Social AI agents for small businesses",
+   "url": "https://www.salesforce.com/blog/small-business/social-ai-agents/",
+   "publisher": "Salesforce",
+   "date": "2026-06-18"
+  },
+  {
+   "name": "Planable vs Buffer vs Hootsuite MCP",
+   "url": "https://planable.io/blog/planable-vs-buffer-vs-hootsuite-mcp/",
+   "publisher": "Planable",
+   "date": "2026-08-03"
+  }
+ ]
+}

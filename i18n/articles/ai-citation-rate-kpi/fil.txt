@@ -1,0 +1,120 @@
+== title ==
+AI Citation Rate: Ang AI Search Visibility KPI na Pumapalit sa Rank Tracking
+== seo_title ==
+AI Search Visibility KPI: I-track ang Citation Rate | ToucHigh
+== desc ==
+Kapag sa loob na ng AI answer nabubuo ang shortlist, hindi na gumagana ang rank tracking. Paano sukatin ang AI search visibility gamit ang citation rate, prompt panel at sales.
+== dek ==
+Ang tanong na "Pang-ilan tayo sa ranking?" ay nagiging "Sa ilang porsyento ng mga tanong ng buyer tayo nababanggit?" Narito kung paano i-define ang numerong iyon, bumuo ng maliit na prompt panel para i-track ito, at basahin ito kasama ng branded search at sales.
+== section ==
+Pagsukat
+== tags ==
+AI search visibility | Citation rate | GEO measurement | KPIs | Prompt tracking
+== keywords ==
+ai search visibility, ai citation rate, paano sukatin ang ai visibility, ai seo kpi, generative engine optimization metrics, share of voice sa ai answers, chatgpt brand mentions tracking
+== read ==
+5
+== q ==
+Keyword rankings pa rin ang ipinapakita ng SEO report namin, pero ngayon nagtatanong na ang mga buyer sa ChatGPT at Google AI Mode para sa rekomendasyon. Ano ang dapat naming sukatin sa halip?
+== a ==
+Sukatin ang AI citation rate: ang bahagi ng mga relevant na buyer prompt, sa lahat ng AI assistant na tina-track mo, kung saan nababanggit ang brand mo. Ito ang pinakamalapit sa rank para sa AI search visibility, at gumagamit ang GEO guide ng Similarweb ng katulad na headline metric: ang bahagi ng mga AI response sa isang prompt set na may kasamang brand. Bumuo ng fixed panel na 20 hanggang 50 unbranded prompt, patakbuhin ito sa 4 o 5 assistant buwan-buwan, at itala rin ang posisyon, framing at mga cited source. Pagkatapos, basahin ito kasama ng branded search, AI referrals at sales, dahil leading indicator ang citation rate, hindi revenue.
+== takeaways ==
+- Ayon sa Similarweb, 35% ng mga consumer sa US ang gumagamit ng AI sa yugto ng product discovery, kumpara sa 13.6% na gumagamit ng search, at itinuturing nito ang citation sa loob ng AI answer bilang bagong conversion point.
+- Ang headline GEO metric ng Similarweb, ang brand visibility score, ay ang bahagi ng mga AI response sa isang prompt set na may kasamang brand.
+- Ayon sa isang critical survey ng GEO research noong Hulyo 2026, mababa ang source overlap at malaki ang pagbabago sa bawat run sa mga commercial audit, kaya nakaliligaw ang isahang check.
+- Sa study ni Kumar noong Hunyo 2026, 77.5% ng mga kombinasyon ng brand, prompt at engine ay laging nababanggit o hindi kailanman nababanggit sa lahat ng run, habang ang sentiment ay nagbago nang mga 6.7 beses na mas madalas kaysa sa mention.
+- Sa parehong study, ang first-run visibility ay mula 73% para sa mga kilalang brand, 44% para sa mga mid-market brand, hanggang 11% para sa mga niche at maliit na brand.
+== alt ==
+Isang clay grid ng maliliit na chat bubble na nakaayos bilang mga prompt ayon sa engine, at ang ilan ay umiilaw na orange kung saan nababanggit ang brand, katabi ng isang percentage dial.
+== body ==
+<p>Sa loob ng dalawampung taon, nagsisimula ang SEO report sa isang rank: position 3 para sa "custom tote bags", mula sa dating 7. Inaakala ng numerong iyon na may isang page na may sampung asul na link. Kapag humingi ang isang buyer ng mga opsyon sa ChatGPT o Google AI Mode at maikling nakasulat na sagot ang nakuha niya, walang position 1 hanggang 10 na mata-track. Isang tanong na lang ang natitira: nabanggit ka ba o hindi?</p>
+
+<p>Dine-define ng gabay na ito ang pamalit na metric, ang AI citation rate, at ipinapakita kung paano ito mata-track ng isang maliit na team sa loob ng ilang oras kada buwan.</p>
+
+<h2>Bakit hindi na gumagana ang rank tracking sa mga AI answer?</h2>
+
+<p>Dahil ang sagot mismo ang shortlist. Ayon sa 2026 Generative AI Brand Visibility Index ng Similarweb, 35% ng mga consumer sa US ang gumagamit na ng AI sa yugto ng product discovery, kumpara sa 13.6% na gumagamit ng search. Malinaw na inilalahad ng <a href="https://aisearch.similarweb.com/blog/what-is-geo/">GEO guide ng Similarweb</a> ang resulta nito: "Ang ma-cite sa loob ng sagot na ngayon ang conversion event."</p>
+
+<p>Nagbabago rin ang mga AI answer mula sa isang run papunta sa susunod. Iniuulat ng <a href="https://www.alphaxiv.org/abs/2607.14035">critical survey ng GEO research noong Hulyo 2026</a> ni Olivier Martinez na nakikita sa mga commercial audit ang mababang overlap ng mga cited source at malaking pagbabago sa pagitan ng mga paulit-ulit na run. Ang isang screenshot ng isang sagot ay anekdota, hindi metric.</p>
+
+<h2>Ano ang AI citation rate?</h2>
+
+<p>Ang AI citation rate ay ang bahagi ng mga relevant na prompt, sa lahat ng assistant na tina-track mo, kung saan nababanggit ang brand mo. Kung nagta-track ka ng 30 prompt sa 4 na assistant, 120 check iyon. Kung nabanggit ka sa 18 sa mga iyon, 15% ang citation rate mo.</p>
+
+<p>Iba-iba ang tawag ng mga provider sa magkakalapit na bersyon ng numerong ito. Ang headline metric ng Similarweb ay ang brand visibility score: ang bahagi ng mga AI response sa isang prompt set na may kasamang brand. Ang isang arXiv paper noong Hunyo 2026 ni Pratyush Kumar, na <a href="https://arxiv.org/abs/2606.20065">sumusukat sa brand visibility sa limang AI engine</a>, ay tinatawag itong visibility at dine-define ito kada engine bilang bahagi ng mga prompt ng isang brand kung saan ito nababanggit. Noong Abril 2026, inanunsyo ng GEO firm na GenOptima ang inilarawan nitong <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">unang industry-wide AI Citation Rate Benchmark</a>, isang standard na paraan para i-track kung gaano kadalas sini-cite ng mga AI search engine ang mga brand. Anunsyo ito ng isang vendor, kaya ituring itong framing ng isang kompanya at hindi industry standard.</p>
+
+<p>Dalawang kasamang numero ang nagpapagamit pa sa rate. Sinasabi ng average position kung ikaw ang unang rekomendasyon o panglima. Hinahati naman ng share of voice ang mga mention mo sa kabuuan ng mga mention mo at ng mga kakumpitensya mo. Hiwa-hiwalay itong nire-report ni Kumar, kasama ng sentiment, sa halip na pagsamahin sa iisang score, at magandang gayahin ang ganitong ugali.</p>
+
+<h2>Paano bumuo ng prompt panel para sa AI search visibility?</h2>
+
+<ol>
+<li><strong>Pumili ng 20 hanggang 50 prompt</strong> na ita-type ng isang totoong buyer, karamihan ay walang pangalan ng brand mo: "best insulated lunch box para sa mga bata", "OEM bamboo cutting board manufacturer na may FSC certification". Ipinapaliwanag ng aming <a href="/blog/en/chatgpt-supplier-shortlist-audit/">30-prompt shortlist audit</a> kung paano isulat ang mga ito.</li>
+<li><strong>Pumili ng 4 o 5 assistant</strong> na ginagamit ng mga buyer mo, gaya ng ChatGPT, Google AI Mode, Gemini, Perplexity at Claude.</li>
+<li><strong>Patakbuhin ang bawat prompt nang higit sa isang beses</strong> kada cycle, sa bagong session, at bilangin kung ilang run ang bumanggit sa iyo.</li>
+<li><strong>Itala ang parehong mga field tuwing magche-check</strong>, gamit ang table sa ibaba.</li>
+<li><strong>Huwag baguhin ang panel nang hindi bababa sa isang quarter.</strong> Nasisira ang trend line kapag nagpalit ng prompt sa gitna.</li>
+<li><strong>Patakbuhin ulit buwan-buwan</strong>, sa parehong linggo bawat buwan.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Field</th><th>Ano ang itatala</th><th>Bakit ito mahalaga</th></tr></thead>
+<tbody>
+<tr><td>Nabanggit?</td><td>Oo o hindi, kada run</td><td>Ito mismo ang citation rate</td></tr>
+<tr><td>Posisyon</td><td>Una, ikalawa, ikatlo, o mas huli sa sagot</td><td>Mas mahalaga ang maging unang rekomendasyon kaysa sa mention sa dulo</td></tr>
+<tr><td>Framing</td><td>Inirekomenda, kasama sa listahan ng mga opsyon, pahapyaw na banggit, o negatibo</td><td>Pinaghihiwalay ang totoong rekomendasyon sa isang footnote</td></tr>
+<tr><td>Cited sources</td><td>Bawat URL na naka-link sa sagot</td><td>Ipinapakita kung aling mga page ang aayusin at aling mga third-party list ang lalapitan</td></tr>
+<tr><td>Mga kakumpitensyang nabanggit</td><td>Bawat brand na binanggit</td><td>Nagbibigay sa iyo ng share of voice</td></tr>
+</tbody>
+</table></div>
+
+<p>Madalas na ang column ng cited sources ang lumalabas na pinakakapaki-pakinabang. Kung paulit-ulit na lumalabas ang parehong mga review roundup, tinatalakay ng aming gabay sa <a href="/blog/best-of-listicles-ai-citations/">pagpasok sa mga "best of" list</a> ang susunod na gagawin.</p>
+
+<h2>Ano ang magandang AI citation rate?</h2>
+
+<p>Depende ito sa kung gaano ka kakilala, kaya ikumpara ang sarili mo sa dati mong resulta at sa mga direktang kakumpitensya mo. Nagbibigay ang data ni Kumar ng ideya ng sukat. Sa unang tracking run, lumabas ang mga kilalang brand sa 73% ng mga relevant na AI answer, ang mga established na mid-market brand sa 44%, at ang mga niche at maliit na brand sa 11%.</p>
+
+<p>Huwag isama ang pangalan ng brand mo sa karamihan ng mga prompt. Natuklasan ni Kumar na nakikilala ng mga branded prompt ang binanggit na brand nang 94% o higit pa sa bawat engine, kaya ang panel na puno ng sarili mong pangalan ay magpapaganda lang sa itsura mo. Ang mga unbranded prompt ang tapat na test.</p>
+
+<h2>Gaano kaingay ang numerong ito?</h2>
+
+<p>Mas matatag ang mga mention kaysa sa inaakala mo; ang tono, hindi. Sa data ni Kumar, 77.5% ng mga kombinasyon ng brand, prompt at engine ay laging nababanggit o hindi kailanman nababanggit sa mga paulit-ulit na run. Kung positibo o negatibo ang pagpapakita sa brand ay nagbago nang mga 6.7 beses na mas madalas kaysa sa kung nabanggit ba ito. Gawing headline number ang mention rate at ituring ang sentiment bilang tala na dapat imbestigahan, hindi score na ire-report.</p>
+
+<p>Inirerekomenda ng survey ni Martinez ang paulit-ulit na pagsukat, paraphrased na mga prompt at mga control para sa sinumang nag-aaral ng epekto ng GEO. Hindi kailangan ng maliit na seller ng research protocol, pero pareho ang ideya: ilang run kada prompt, pare-parehong wording at paghahambing sa mga kakumpitensya.</p>
+
+<h2>Paano basahin ang citation rate kasama ng branded search at sales?</h2>
+
+<p>Leading indicator ang citation rate. Basahin ito kasama ng mga numerong nagpapakitang kumilos ang mga buyer batay sa nakita nila:</p>
+
+<ul>
+<li><strong>Branded search</strong> sa Google Search Console. Kung mas madalas kang binabanggit ng mga AI answer, mas maraming tao ang dapat maghanap sa iyo gamit ang pangalan mo.</li>
+<li><strong>AI referrals at direct visits</strong> sa analytics mo, para sa mga session na galing sa mga AI assistant.</li>
+<li><strong>Mga sagot sa "Paano mo kami nalaman?"</strong> sa checkout o inquiry form. Ipinapakita ng aming <a href="/blog/en/ai-attribution-post-purchase-survey/">gabay sa post-purchase surveys</a> kung paano idagdag ang mga AI assistant bilang opsyon.</li>
+<li><strong>Sales o inquiries</strong> para sa mga produkto at category na sakop ng panel mo.</li>
+</ul>
+
+<p>Hanapin ang paggalaw sa parehong direksyon sa loob ng dalawa o tatlong buwan, hindi ang pagtutugma linggo-linggo. Kung tumaas ang citation rate pero hindi gumalaw ang branded search at mga sagot sa survey, tingnan kung aling mga prompt ang gumanda. Baka nananalo ka sa mga tanong na kakaunti lang talagang buyer ang nagtatanong.</p>
+== insight_quote ==
+Sa AI search, walang page two. Nabanggit ka, o hindi.
+== insight ==
+Pinaghihiwalay ng mga statistician ang signal at noise ng isang sukatan sa pamamagitan ng paulit-ulit na pag-sample at pagpapanatiling pare-pareho ng method. Ang citation rate na binuo sa parehong paraan, na may fixed na mga prompt, ilang run at buwanang timing, ay ginagawang trend na kaya mong i-manage ang tuloy-tuloy na daloy ng mga hindi mahulaang sagot, at iyan mismo ang kailangan ng anumang operating KPI.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+Binuo ang GEO Autopilot ng ToucHigh sa paligid ng metric na ito:
+== prop_items ==
+- fixed prompt panel para sa category mo, pinapatakbo sa ChatGPT, Perplexity, Google AI at Gemini buwan-buwan;
+- citation rate, posisyon, framing at cited sources, nire-report katabi ng mga kakumpitensya mo;
+- mga fix na isinusulat at ipinapatupad para sa mga prompt kung saan hindi ka lumalabas, para may magpagalaw sa numero.
+== prop_outro ==
+Mag-book ng 30-minutong strategy call at live naming patatakbuhin ang ilang prompt ng mga buyer mo at ipapakita kung saan ka nababanggit ngayon.
+== faq ==
+Q: Ano ang pagkakaiba ng citation rate at share of voice?
+A: Ang citation rate ay ang bahagi ng mga prompt kung saan ka nababanggit. Ikinukumpara naman ng share of voice ang mga mention mo sa mga mention ng mga kakumpitensya mo, kaya sinasabi nito kung gaano kalaki ang hawak mo sa usapan kapag may mga brand na nababanggit.
+Q: Ilang prompt ang kailangan namin?
+A: Para sa maliit na brand, sapat na ang 20 hanggang 50 unbranded buyer prompt sa 4 o 5 assistant para makakita ng trend. Huwag baguhin ang set nang hindi bababa sa isang quarter at patakbuhin ang bawat prompt nang higit sa isang beses kada cycle.
+Q: Dapat ba naming isama ang mga prompt na may pangalan ng brand namin?
+A: Iilan lang, at i-report ang mga ito nang hiwalay. Natuklasan ng study ni Kumar noong Hunyo 2026 na nakikilala ng mga branded prompt ang binanggit na brand nang 94% o higit pa sa bawat engine, kaya pinalalaki nito ang rate.
+Q: Ibig bang sabihin ng mas mataas na citation rate ay mas maraming sales?
+A: Hindi nang mag-isa. Itinuturing ng Similarweb ang citation sa loob ng AI answer bilang bagong conversion point, pero dapat mo itong kumpirmahin gamit ang branded search, AI referrals, mga sagot sa survey at sales sa loob ng dalawa o tatlong buwan.
+== note ==
+Isinulat namin ito dahil paulit-ulit na tinatanong ng mga client kung bakit mukhang maayos ang keyword rankings nila habang sinasabi ng mga buyer na nakita nila ang isang kakumpitensya sa ChatGPT. Ang citation rate ang numerong ginagamit namin para isara ang agwat na iyon.

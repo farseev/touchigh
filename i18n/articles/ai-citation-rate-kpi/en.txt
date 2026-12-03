@@ -1,0 +1,120 @@
+== title ==
+AI Citation Rate: The AI Search Visibility KPI That Replaces Rank Tracking
+== seo_title ==
+AI Search Visibility KPI: Track Citation Rate | ToucHigh
+== desc ==
+When the shortlist forms inside an AI answer, rank tracking stops working. How to measure AI search visibility with citation rate, a prompt panel and sales.
+== dek ==
+"What position do we rank?" is turning into "in what share of buyer questions are we named?" Here's how to define that number, build a small prompt panel to track it, and read it next to branded search and sales.
+== section ==
+Measurement
+== tags ==
+AI search visibility | Citation rate | GEO measurement | KPIs | Prompt tracking
+== keywords ==
+ai search visibility, ai citation rate, measure ai visibility, ai seo kpi, generative engine optimization metrics, share of voice in ai answers, chatgpt brand mentions tracking
+== read ==
+5
+== q ==
+Our SEO report still shows keyword rankings, but buyers now ask ChatGPT and Google AI Mode for recommendations. What should we measure instead?
+== a ==
+Measure AI citation rate: the share of relevant buyer prompts, across the AI assistants you track, in which your brand is named. It's the closest thing to a rank for AI search visibility, and Similarweb's GEO guide uses a similar headline metric, the share of AI responses to a prompt set that include the brand. Build a fixed panel of 20 to 50 unbranded prompts, run it on 4 or 5 assistants every month, and record position, framing and cited sources too. Then read it next to branded search, AI referrals and sales, because citation rate is a leading indicator, not revenue.
+== takeaways ==
+- Similarweb reports that 35% of US consumers use AI at the product discovery stage, against 13.6% who use search, and treats a citation inside the AI answer as the new conversion point.
+- Similarweb's headline GEO metric, the brand visibility score, is the share of AI responses to a prompt set that include the brand.
+- A July 2026 critical survey of GEO research notes that commercial audits show low source overlap and substantial run-to-run variability, so single checks mislead.
+- In Kumar's June 2026 study, 77.5% of brand, prompt and engine combinations were either always or never mentioned across runs, while sentiment flipped about 6.7 times more often than mention.
+- First-run visibility in the same study ran from 73% for household names to 44% for mid-market brands and 11% for niche and small brands.
+== alt ==
+A clay grid of small chat bubbles arranged as prompts by engines, some lit orange where the brand is named, sits beside a percentage dial.
+== body ==
+<p>For twenty years the SEO report opened with a rank: position 3 for "custom tote bags", up from 7. That number assumed a page of ten blue links. When a buyer asks ChatGPT or Google AI Mode for options and gets a short written answer, there's no position 1 to 10 to track. There's only a question: were you named or not?</p>
+
+<p>This guide defines a replacement metric, AI citation rate, and shows how a small team can track it in a few hours a month.</p>
+
+<h2>Why does rank tracking stop working in AI answers?</h2>
+
+<p>Because the answer is the shortlist. According to Similarweb's 2026 Generative AI Brand Visibility Index, 35% of US consumers now use AI at the product discovery stage, compared with 13.6% who use search. <a href="https://aisearch.similarweb.com/blog/what-is-geo/">Similarweb's GEO guide</a> spells out the consequence: "Being cited in the answer is now the conversion event."</p>
+
+<p>AI answers also change from one run to the next. Olivier Martinez's <a href="https://www.alphaxiv.org/abs/2607.14035">July 2026 critical survey of GEO research</a> reports that commercial audits find low overlap in cited sources and substantial variation between repeated runs. A single screenshot of one answer is an anecdote, not a metric.</p>
+
+<h2>What is AI citation rate?</h2>
+
+<p>AI citation rate is the share of relevant prompts, across the assistants you track, in which your brand is named. If you track 30 prompts on 4 assistants, that's 120 checks. If you're named in 18 of them, your citation rate is 15%.</p>
+
+<p>Providers use different names for close versions of this number. Similarweb's headline metric is a brand visibility score: the share of AI responses to a prompt set that include the brand. A June 2026 arXiv paper by Pratyush Kumar, <a href="https://arxiv.org/abs/2606.20065">measuring brand visibility across five AI engines</a>, calls it visibility and defines it per engine as the share of a brand's prompts on which it's mentioned. In April 2026 the GEO firm GenOptima announced what it described as the <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">first industry-wide AI Citation Rate Benchmark</a>, a standard way to track how often AI search engines cite brands. That is a vendor announcement, so treat it as one company's framing rather than an industry standard.</p>
+
+<p>Two companion numbers make the rate more useful. Average position tells you whether you're the first recommendation or the fifth. Share of voice divides your mentions by your mentions plus your competitors'. Kumar reports these separately, along with sentiment, rather than blending them into one score, and that's a sensible habit to copy.</p>
+
+<h2>How do you build a prompt panel for AI search visibility?</h2>
+
+<ol>
+<li><strong>Pick 20 to 50 prompts</strong> a real buyer would type, mostly without your brand name: "best insulated lunch box for kids", "OEM bamboo cutting board manufacturer with FSC certification". Our <a href="/blog/en/chatgpt-supplier-shortlist-audit/">30-prompt shortlist audit</a> walks through writing them.</li>
+<li><strong>Choose 4 or 5 assistants</strong> your buyers use, such as ChatGPT, Google AI Mode, Gemini, Perplexity and Claude.</li>
+<li><strong>Run each prompt more than once</strong> per cycle, in a fresh session, and count how many runs name you.</li>
+<li><strong>Record the same fields every time</strong>, using the table below.</li>
+<li><strong>Keep the panel fixed for at least a quarter.</strong> Swapping prompts midway breaks the trend line.</li>
+<li><strong>Re-run monthly</strong>, in the same week each month.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Field</th><th>What to record</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Named?</td><td>Yes or no, per run</td><td>The citation rate itself</td></tr>
+<tr><td>Position</td><td>1st, 2nd, 3rd, or later in the answer</td><td>Being the first recommendation is worth more than a mention at the end</td></tr>
+<tr><td>Framing</td><td>Recommended, listed among options, passing reference, or negative</td><td>Separates a real recommendation from a footnote</td></tr>
+<tr><td>Cited sources</td><td>Every URL the answer links to</td><td>Shows which pages to fix and which third-party lists to approach</td></tr>
+<tr><td>Competitors named</td><td>Each brand mentioned</td><td>Gives you share of voice</td></tr>
+</tbody>
+</table></div>
+
+<p>The cited sources column often turns out to be the most useful. If the same review roundups keep appearing, our guide to <a href="/blog/best-of-listicles-ai-citations/">getting onto "best of" lists</a> covers what to do next.</p>
+
+<h2>What is a good AI citation rate?</h2>
+
+<p>It depends on how well known you are, so compare yourself with your past self and your direct competitors. Kumar's data gives a sense of scale. On their first tracking run, household names appeared in 73% of relevant AI answers, established mid-market brands in 44% and niche and small brands in 11%.</p>
+
+<p>Keep your brand name out of most prompts. Kumar found that branded prompts recognise the named brand 94% of the time or more on every engine, so a panel full of your own name will flatter you. Unbranded prompts are the honest test.</p>
+
+<h2>How noisy is the number?</h2>
+
+<p>Mentions are steadier than you might expect; tone is not. In Kumar's data, 77.5% of brand, prompt and engine combinations were either always or never mentioned across repeated runs. Whether the brand was framed positively or negatively flipped about 6.7 times more often than whether it was mentioned. Make mention rate your headline number and treat sentiment as a note to investigate, not a score to report.</p>
+
+<p>Martinez's survey recommends repeated measurements, paraphrased prompts and controls for anyone studying GEO effects. A small seller doesn't need a research protocol, but the same idea applies: a few runs per prompt, steady wording and a comparison against competitors.</p>
+
+<h2>How do you read citation rate with branded search and sales?</h2>
+
+<p>Citation rate is a leading indicator. Read it next to numbers that show buyers acted on what they saw:</p>
+
+<ul>
+<li><strong>Branded search</strong> in Google Search Console. If AI answers name you more often, more people should look you up by name.</li>
+<li><strong>AI referrals and direct visits</strong> in your analytics, for the sessions that arrive from AI assistants.</li>
+<li><strong>"How did you hear about us?"</strong> answers on checkout or inquiry forms. Our <a href="/blog/en/ai-attribution-post-purchase-survey/">guide to post-purchase surveys</a> shows how to add AI assistants as an option.</li>
+<li><strong>Sales or inquiries</strong> for the products and categories your panel covers.</li>
+</ul>
+
+<p>Look for movement in the same direction over two or three months rather than week-to-week matches. If citation rate rises but branded search and survey answers stay flat, check which prompts improved. You may be winning questions that few buyers actually ask.</p>
+== insight_quote ==
+In AI search there's no page two. You're named or you're not.
+== insight ==
+Statisticians separate a measure's signal from its noise by sampling repeatedly and holding the method constant. A citation rate built the same way, with fixed prompts, several runs and monthly timing, turns a stream of unpredictable answers into a trend you can manage, which is what any operating KPI needs to be.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+ToucHigh's GEO Autopilot is built around this metric:
+== prop_items ==
+- a fixed prompt panel for your category, run across ChatGPT, Perplexity, Google AI and Gemini every month;
+- citation rate, position, framing and cited sources reported side by side with your competitors;
+- fixes written and shipped for the prompts where you're missing, so the number has something to move it.
+== prop_outro ==
+Book a 30-minute strategy call and we'll run a sample of your buyers' prompts live and show you where you're named today.
+== faq ==
+Q: What's the difference between citation rate and share of voice?
+A: Citation rate is the share of prompts in which you're named. Share of voice compares your mentions with your competitors', so it tells you how much of the conversation you hold when brands are named at all.
+Q: How many prompts do we need?
+A: For a small brand, 20 to 50 unbranded buyer prompts across 4 or 5 assistants is enough to see a trend. Keep the set fixed for at least a quarter and run each prompt more than once per cycle.
+Q: Should we include prompts with our brand name?
+A: Only a few, and report them separately. Kumar's June 2026 study found that branded prompts recognise the named brand 94% of the time or more on every engine, which inflates the rate.
+Q: Does a higher citation rate mean more sales?
+A: Not on its own. Similarweb treats a citation inside the AI answer as the new conversion point, but you should confirm it with branded search, AI referrals, survey answers and sales over two or three months.
+== note ==
+We wrote this because clients keep asking why their keyword rankings look fine while buyers say they found a competitor through ChatGPT. Citation rate is the number we use to close that gap.

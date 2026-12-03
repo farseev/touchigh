@@ -1,0 +1,115 @@
+== title ==
+AI时代的视频SEO：用章节让Google引用你视频里的某一刻
+== seo_title ==
+视频SEO：YouTube章节、时间戳与AI引用 | ToucHigh
+== desc ==
+AI搜索时代的视频SEO：Google AI概览会链接到YouTube视频里的具体时刻，ChatGPT则引用整条教程视频。教你设置章节、标题和Shorts，两边都能用上你的视频。
+== dek ==
+Google的AI概览常把用户直接带到YouTube视频的某一秒，ChatGPT则选整条视频，而且多用于“怎么做”类问题。下面讲清楚怎样设置章节、标题和Shorts，让两边都能用上你的素材。
+== section ==
+SEO
+== tags ==
+视频SEO | YouTube章节 | AI概览 | ChatGPT | YouTube Shorts
+== keywords ==
+视频SEO, YouTube章节时间戳, YouTube视频关键时刻, 如何让ChatGPT推荐, YouTube Shorts营销, AI概览视频优化
+== read ==
+4
+== q ==
+我们在YouTube上发产品和教程视频。怎样才能在Google AI概览或ChatGPT回答买家问题时，让我们的视频出现？
+== a ==
+把视频SEO当成两件事来做。BrightEdge在九个行业的追踪发现，Google AI概览引用的YouTube链接中，约有一半指向视频里的某一秒，而ChatGPT几乎从不这样做。所以针对Google，要加章节，用问题式标题命名，并在每个章节的第一句话给出答案。针对ChatGPT，据BrightEdge，其60%的YouTube引用来自“怎么做”类提问，所以要让每条完整视频解决一个标题清晰的任务。
+== takeaways ==
+- BrightEdge报告称，Google AI概览引用的YouTube链接约有一半指向视频中的某一秒；ChatGPT几乎没有。
+- 据BrightEdge，ChatGPT的YouTube引用有60%来自“怎么做”类提问，Google AI概览为22%。
+- YouTube章节要求：第一个时间戳为00:00，至少三个时间戳且按升序排列，每个章节至少10秒。
+- Google表示，可能根据YouTube视频说明生成关键时刻，并优先采用你自己设置的时间戳和标签。
+- 对于自己网站上托管的视频，Google支持用Clip标记来标注关键时刻，也可以用nosnippet退出。
+== alt ==
+黏土做的视频时间轴上排着章节标记，其中一个标记亮着橙色，一条细线把它连到上方的AI答案卡片。
+== body ==
+<p>很多卖家手里其实已经有不少有用的视频：安装教程、产品演示、工厂参观。但大部分都是一整段、没有任何标记地放在YouTube上。以前这样问题不大。现在AI答案引擎会引用YouTube，而且不同引擎的引用方式并不一样。</p>
+
+<p>Google倾向于直接指向视频里的某个时刻，ChatGPT倾向于挑选一整条视频。想让两边都用上你的素材，只需要在上传方式上做几处小调整。</p>
+
+<h2>Google AI概览和ChatGPT引用YouTube有什么不同？</h2>
+
+<p>Google在视频内部“跳转”，ChatGPT在视频之间“挑选”。销售AI搜索追踪工具的BrightEdge，对比了两个引擎在九个行业中引用YouTube的方式。其<a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">数据页</a>显示，Google AI概览引用的YouTube链接中，约有一半指向视频中的某一秒；在ChatGPT上，这样的链接几乎没有。</p>
+
+<p>问题类型也不同。在BrightEdge的<a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">YouTube引用报告</a>中，ChatGPT的YouTube引用有60%来自“怎么做”类提问，Google AI概览只有22%。Google的YouTube引用分布在更广泛的意图上，在测评、对比和购买考虑类查询中最为集中。</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI概览</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>链接到具体时刻</td><td>约占引用YouTube链接的一半</td><td>几乎没有</td></tr>
+<tr><td>来自“怎么做”类提问的YouTube引用</td><td>22%</td><td>60%</td></tr>
+<tr><td>其他高占比的查询类型</td><td>测评、对比、购买考虑</td><td>娱乐（19%）、一般信息（9%）</td></tr>
+<tr><td>该给它什么</td><td>标注清晰的章节</td><td>一条解决一个任务的完整视频</td></tr>
+</tbody>
+</table></div>
+
+<p>这些是厂商自己公布的数据，文件中没有说明样本量和统计时段，所以只能看方向，不要当作基准。关于AI概览引用视频的整体频率，可以看我们的姊妹篇<a href="/blog/youtube-ai-overviews-video-citations/">AI概览中的YouTube引用</a>。</p>
+
+<h2>当AI开始引用“某一刻”，视频SEO意味着什么？</h2>
+
+<p>意味着要让视频的每一段都能被单独找到、单独引用，而不只是整条视频。Google把这些片段叫作“关键时刻”（key moments）。根据Google的<a href="https://developers.google.com/search/docs/data-types/video">视频结构化数据文档</a>，Google会尝试自动识别视频的分段；对于YouTube视频，它也可以使用你在视频说明里写的时间戳和标签，并且优先采用你自己设置的关键时刻。</p>
+
+<p>最后这一点就是机会。交给自动识别，分段从哪开始、叫什么名字，都由Google决定。自己写章节，标签就由你定，你可以直接用买家会问的问题来命名。对跨境卖家来说，这意味着一位德州买家问怎么安装你的配件时，可能被直接带到你们技术员演示安装的那一分钟。</p>
+
+<h2>怎样给YouTube视频添加章节？</h2>
+
+<p>写在视频说明里。<a href="https://support.google.com/youtube/answer/9884579?hl=en">YouTube关于章节的帮助页面</a>规定了以下规则：</p>
+
+<ol>
+<li><strong>从00:00开始。</strong>第一个时间戳必须是零。</li>
+<li><strong>至少列出三个时间戳</strong>，并按升序排列。</li>
+<li><strong>每个章节至少10秒。</strong></li>
+<li><strong>在YouTube Studio中保存。</strong>手动写的章节会覆盖自动章节。</li>
+<li><strong>确认资格。</strong>如果频道有未解除的警告（strike），或视频可能不适合部分观众，章节功能不可用。</li>
+</ol>
+
+<p>比如一家水泵厂的安装视频可以这样写：<code>00:00 What size pump do I need?</code>、<code>00:45 How do I measure flow rate?</code>、<code>01:40 Where does the check valve go?</code>、<code>02:30 Why is my pump losing pressure?</code>。每个标签都是买家会搜索、或会问AI助手的问题。</p>
+
+<p>YouTube也会生成自动章节，新上传视频默认开启。有总比没有好，但YouTube说明并非所有视频都会生成，而且措辞不由你控制。</p>
+
+<h2>每个章节的第一句话该说什么？</h2>
+
+<p>说答案。如果Google把观众带到01:40，他是带着一个问题从视频中间进来的。章节一开头就说“好，在讲这个之前……”，这次点击就浪费了。直接用答案开头，比如“止回阀装在这里”，并立刻在画面里展示。</p>
+
+<p>这对字幕文本也有帮助。字幕会把你说的话变成文字，第一句就说出的答案，会紧挨着清晰的章节标签。尽量上传或校对字幕，不要只依赖自动字幕，型号和技术术语尤其要检查。</p>
+
+<h2>怎样让视频被ChatGPT引用？</h2>
+
+<p>一条视频只讲一个任务，并在标题里写明。在BrightEdge的数据里，ChatGPT的YouTube引用大多来自“怎么做”类提问，所以像“How to replace the filter on a [产品] in 3 minutes”这样的标题，正好对上用户的提问。BrightEdge的数据也显示ChatGPT引用的是整条视频，因此一条从头到尾讲清一个任务的视频，比答案埋在中间的40分钟网络研讨会更有机会被选中。</p>
+
+<p>没有哪个标题能保证被引用。但清晰的标题、准确概括步骤的说明文字，再加上字幕，能让任何引擎都更容易看懂这条视频解决什么问题。</p>
+
+<h2>YouTube Shorts该放在哪里？</h2>
+
+<p>用Shorts回答单个问题。一条Short就是一个问题、一个答案：“最大承重多少？”“支持220 V吗？”。用问题做标题，开头几秒就给答案，再引导观众去看完整视频了解细节。我们的<a href="/blog/short-form-video-plan-small-brand/">短视频计划</a>介绍了怎样把这类内容和Reels、TikTok一起批量拍摄。</p>
+
+<p>放在自己官网上的视频，逻辑相同，只是改用结构化标记。Google的文档介绍了Clip标记，可以标出每个片段的开始、结束和标签；并说明<code>nosnippet</code>标签可以让页面完全退出关键时刻展示。之后想看AI功能有没有给你带来流量，可以参考我们的<a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">在Search Console中查看AI概览流量</a>指南；也可以看看<a href="/#geo">GEO Autopilot</a>如何追踪AI引用。</p>
+== insight_quote ==
+Google要的是那一分钟，ChatGPT要的是那一条视频。
+== insight ==
+图书馆员早就知道，一本书的索引能让它对“不从头读到尾”的人也有用。章节就是视频的索引：它让搜索引擎把人直接送到他需要的那一页，而这正是Google AI概览想做的事。
+== prop_eyebrow ==
+GEO自执行 · 社媒自动化
+== prop_intro ==
+ToucHigh的GEO Autopilot把视频视为AI搜索可见度的一部分，而不是一个独立渠道：
+== prop_items ==
+- 检查买家的哪些问题会被Google AI概览和ChatGPT用YouTube视频来回答，以及它们引用的是谁的视频；
+- 为你已有的视频起草问题式章节标签、标题和说明，由人工审核后使用；
+- 在之后几周追踪你的视频是否开始出现在AI答案中。
+== prop_outro ==
+欢迎预约30分钟沟通，我们一起看看AI引擎目前如何对待你的视频。
+== faq ==
+Q: YouTube章节对视频SEO有帮助吗？
+A: 它给了Google可以链接的、有标签的片段。Google表示可以使用YouTube说明中的时间戳和标签生成关键时刻，并优先采用你设置的；BrightEdge也发现，AI概览中约一半的YouTube链接指向具体的某一秒。
+Q: YouTube章节有哪些规则？
+A: 根据YouTube帮助页面，第一个时间戳必须是00:00，至少需要三个按升序排列的时间戳，每个章节至少10秒。手动写的章节会覆盖自动章节。
+Q: 怎样让视频在ChatGPT里获得推荐？
+A: 没有保证有效的方法。但BrightEdge发现，ChatGPT的YouTube引用有60%来自“怎么做”类提问，而且引用的是整条视频。一条视频一个任务、用“How to”式标题、配上准确的说明，机会最大。
+Q: 能不能不让Google展示我们视频的关键时刻？
+A: 自己网站上的页面可以。Google文档说明，nosnippet元标签可以让页面退出关键时刻展示，包括自动识别。在YouTube上，你可以通过视频说明和自动章节设置来控制章节。
+== note ==
+我们写这篇，是因为合作的很多卖家在YouTube上积累了多年的实用视频，AI引擎却几乎用不上；花几个小时整理章节，就能改变这一点。

@@ -1,0 +1,119 @@
+== title ==
+Perplexity SEO: What Research Says Gets a Page Cited
+== seo_title ==
+Perplexity SEO: What Research Says Gets Pages Cited | ToucHigh
+== desc ==
+Perplexity SEO in plain terms: two studies on why answer engines cite few of the pages they read, and the page signals linked to citation, from dates to specs.
+== dek ==
+Answer engines such as Perplexity read many pages but cite only a few. Two academic studies show which page features tend to win that last step, and which ones matter less than the advice suggests.
+== section ==
+GEO & AI search
+== tags ==
+Perplexity | GEO | AI citations | Research | B2B websites
+== keywords ==
+perplexity seo, how to get cited by perplexity, generative engine optimization, ai search visibility, ai citation factors, geo research
+== read ==
+4
+== q ==
+Perplexity finds our product pages but cites a competitor or a directory instead. What does research say makes a page get cited, and what should we change first?
+== a ==
+Being found is not enough: answer engines retrieve many pages but cite only a few, so citation is the bottleneck. A controlled SIGIR 2026 study found topical relevance and position mattered most, with an explicit price and a recent timestamp also helping consistently, while formatting-only edits did little. An observational study of 1,702 citations from Brave, Google AI Overviews and Perplexity linked citation most strongly to metadata and freshness, semantic HTML and structured data. For Perplexity SEO, make each page answer one question with specific facts, show a clear date and add sound markup.
+== takeaways ==
+- The SIGIR 2026 study by Vishwakarma, Kumar and Jamidar treats citation selection as the visibility bottleneck, because answer engines cite only a few of the pages they retrieve.
+- In 252,000 controlled trials across six language models, topical relevance and list position mattered most; an explicit price and a recent timestamp also helped consistently.
+- The same study found formatting-only edits, such as turning dense text into structured text with no new content, had little effect.
+- The GEO-16 study harvested 1,702 citations from Brave Summary, Google AI Overviews and Perplexity across 70 B2B product-intent prompts.
+- In GEO-16, pages cited by several engines had 71% higher quality scores than pages cited by one, and metadata and freshness, semantic HTML and structured data were most associated with citation.
+== alt ==
+Two clay document cards side by side on a podium, one with a small clock badge and neat headings glowing orange as a hand-shaped clay pointer chooses it, the other plain and grey.
+== body ==
+<p>A B2B site can get regular visits from Perplexity's crawler and still never appear in its answers. The page was read; another page was cited. That gap between being retrieved and being cited is where Perplexity SEO actually happens.</p>
+
+<p>Two academic studies look at that gap directly. Neither is a recipe, but together they give a factory or brand website a better list of priorities than most generic advice.</p>
+
+<h2>What is Perplexity SEO, and why is citation the bottleneck?</h2>
+
+<p>Perplexity SEO means getting your pages cited in Perplexity's answers, not just indexed. It is one part of generative engine optimization; our explainer on <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO and AEO</a> covers how the terms relate.</p>
+
+<p>The bottleneck idea comes from a paper presented at SIGIR 2026, the ACM's annual conference on information retrieval research: <a href="https://arxiv.org/abs/2605.25517">"What Gets Cited"</a> by Rahul Vishwakarma, Shushant Kumar and Ratnesh Jamidar of Sprinklr. Their framing is simple. Answer engines build an answer from retrieved pages but credit only a handful of them, so visibility depends on winning the citation, not just on ranking in retrieval.</p>
+
+<p>Search interest is rising with the topic. When we checked Google Keyword Planner in December 2026, US searches for "perplexity seo" were still in the hundreds a month, but up sharply year over year.</p>
+
+<h2>What did the SIGIR 2026 experiment find gets a page cited first?</h2>
+
+<p>The researchers ran a head-to-head test. In each trial a model received exactly two candidate pages that differed in one feature, and they recorded which page got the first citation. They used 100 product review articles across 50 consumer categories, replaced brand names with fictional ones, swapped the order of the pages to cancel out position effects, and ran 252,000 trials across six models, including versions of Gemini, GPT-5, Claude and Kimi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Feature tested</th><th>What the study found</th><th>What it means for your page</th></tr></thead>
+<tbody>
+<tr><td>Topical relevance</td><td>Among the strongest effects</td><td>One page per buyer question, answering exactly that question</td></tr>
+<tr><td>Position in the list of sources</td><td>Among the strongest effects</td><td>Likely tied to how well you rank in ordinary search</td></tr>
+<tr><td>Explicit price</td><td>Helped consistently</td><td>State a price or price range, even "from $X FOB"</td></tr>
+<tr><td>Recent timestamp</td><td>Helped consistently</td><td>Show a visible, honest "updated" date</td></tr>
+<tr><td>Specifications, evidence, social proof</td><td>Smaller but real gains in many models</td><td>Add specs, test data and named customers or certifications</td></tr>
+<tr><td>Formatting-only changes</td><td>Little effect</td><td>Don't expect bullet points alone to win citations</td></tr>
+</tbody>
+</table></div>
+
+<p>An old timestamp did only slightly better than no timestamp at all, so the date has to be recent to matter. The authors are open about the limits: real engines weigh five to ten or more pages, not two, and hiding brand names removes the trust a known domain carries. The models were given search results in a simulated setup, so Perplexity itself was not tested.</p>
+
+<h2>What did the GEO-16 study find across Perplexity, Google and Brave?</h2>
+
+<p>The second study looked at live engines. In <a href="https://arxiv.org/abs/2509.10762">the GEO-16 paper</a>, Arlen Kumar and Leanid Palkhouski ran 70 product-intent prompts in B2B software, harvested 1,702 citations from Brave Summary, Google AI Overviews and Perplexity, and audited about 1,100 unique cited pages against 16 quality pillars.</p>
+
+<p>Three findings matter for a small team:</p>
+
+<ul>
+<li><strong>Cross-engine citations go to stronger pages.</strong> Pages cited by more than one engine had 71% higher quality scores than pages cited by only one.</li>
+<li><strong>Three pillars stood out.</strong> Metadata and freshness, semantic HTML and structured data were most strongly associated with being cited.</li>
+<li><strong>There is a rough threshold.</strong> Pages scoring at least 0.70 on the framework with 12 or more pillars met were linked to substantially higher citation rates.</li>
+</ul>
+
+<p>One detail is specific to Perplexity: in this sample, the pages it cited scored lower on average than those cited by Brave or Google. A high quality score is no guarantee of a Perplexity citation, but it is the best route to being cited by several engines at once. The study is observational, so these are associations, not proof of cause.</p>
+
+<h2>Does page structure matter for AI citations or not?</h2>
+
+<p>Both, depending on what you mean by structure. GEO-16 found semantic HTML and structured data went with citation. The SIGIR experiment found that reformatting the same content barely changed which page was cited.</p>
+
+<p>The two results fit together. Clean headings, dates in the markup and schema help engines read and trust a page; they don't make thin content worth citing. Structure is the packaging for specific facts, not a substitute for them. If you're weighing extra files such as llms.txt, our look at <a href="/blog/llms-txt-worth-it/">whether llms.txt is worth it</a> applies the same test.</p>
+
+<h2>A Perplexity SEO checklist for one page</h2>
+
+<p>Pick one page that should be cited, such as a product page for a stainless fitting or a Shopify collection of camping stoves, and work through this list:</p>
+
+<ol>
+<li><strong>Check access.</strong> Make sure PerplexityBot isn't blocked by robots.txt or your firewall; see our <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">robots.txt guide for AI crawlers</a>.</li>
+<li><strong>Match one question.</strong> Rewrite the opening so it answers the exact buyer question the page targets.</li>
+<li><strong>State the price.</strong> A list price, price range or MOQ-based range.</li>
+<li><strong>Show a real update date</strong> on the page and in the markup, and only change it when content changes.</li>
+<li><strong>Add specifics.</strong> Specifications, test results, certifications and comparisons with alternatives.</li>
+<li><strong>Use semantic HTML and schema.</strong> One h1, logical h2s, tables for specs, and Product or Organization schema. Our <a href="/blog/en/factory-website-schema-markup/">schema guide for factory websites</a> has the basics.</li>
+<li><strong>Retest monthly.</strong> Ask Perplexity the target question and record whether you are cited and who is cited instead.</li>
+</ol>
+
+<p>Change a few things at a time and keep notes, so you can tell which edit made the difference. Answers vary between runs, so judge the trend over two or three months rather than a single check.</p>
+== insight_quote ==
+Being read is common. Being cited is the scarce part.
+== insight ==
+In economics, a scarce resource gets allocated to whoever offers the most for it. An answer engine has room for only a few citations, so pages compete on what the engine values most: relevance, specific facts and signs of freshness.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+ToucHigh's GEO Autopilot applies this research to your own pages:
+== prop_items ==
+- a prompt panel that tracks whether Perplexity, ChatGPT and Google AI cite your pages, and which pages they cite instead;
+- page fixes written and shipped for you, covering answers, prices, dates, specifications and schema;
+- monthly retesting, so you can see which changes moved citations and which did not.
+== prop_outro ==
+Book a 30-minute call and we'll test one of your key pages in Perplexity together.
+== faq ==
+Q: Does Perplexity prefer fresh content?
+A: The research points that way. In the SIGIR 2026 experiment a recent timestamp helped consistently, while an old one did little better than none. GEO-16 also linked metadata and freshness to citation across Brave, Google AI Overviews and Perplexity.
+Q: Does formatting my page with bullet points help it get cited?
+A: Not on its own. The SIGIR 2026 study found formatting-only edits had little effect when the content stayed the same. Structure helps engines read specific facts; it doesn't replace them.
+Q: Is Perplexity SEO different from Google SEO?
+A: It builds on the same base, since position among retrieved sources mattered in the SIGIR experiment. The extra step is winning the citation, which depends on relevance, specific facts and freshness.
+Q: How do I know if Perplexity cites my site?
+A: Ask Perplexity your buyers' questions and check the sources it lists. Keep a fixed list of prompts, run it monthly and note who is cited when you are not.
+== note ==
+We wrote this because clients often ask for "the Perplexity algorithm", and the most useful answer we have found comes from controlled research rather than rumour.

@@ -1,0 +1,33 @@
+{
+ "num": "t73",
+ "original": "en",
+ "cat": "geo-ai-search",
+ "hero": "t73",
+ "published": "2026-12-04T09:10:00+08:00",
+ "landing": "supplier",
+ "related": [
+  "youtube-ai-overviews-video-citations",
+  "llms-txt-worth-it",
+  "best-of-listicles-ai-citations"
+ ],
+ "sources": [
+  {
+   "name": "What Is Generative Engine Optimization (GEO): A Complete 2026 Guide",
+   "url": "https://aisearch.similarweb.com/blog/what-is-geo/",
+   "publisher": "Similarweb",
+   "date": "2026-03-23"
+  },
+  {
+   "name": "A Critical Survey of Generative Engine Optimization (2023-2026)",
+   "url": "https://www.alphaxiv.org/abs/2607.14035",
+   "publisher": "Olivier Martinez (arXiv 2607.14035)",
+   "date": "2026-07-15"
+  },
+  {
+   "name": "Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines",
+   "url": "https://arxiv.org/abs/2606.20065",
+   "publisher": "Pratyush Kumar (arXiv 2606.20065)",
+   "date": "2026-06-18"
+  }
+ ]
+}

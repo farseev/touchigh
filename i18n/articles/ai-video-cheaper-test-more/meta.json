@@ -1,0 +1,26 @@
+{
+ "num": "t81",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t81",
+ "published": "2027-01-30T09:05:00+08:00",
+ "related": [
+  "ai-video-production-cost-real-numbers",
+  "ai-generated-ads-consumer-trust",
+  "mcp-marketing-stack-small-team"
+ ],
+ "sources": [
+  {
+   "name": "AI Makes Video Cheaper - Brands Should Ask For More, Not Pay Less",
+   "url": "https://videoweek.com/2026/11/02/ai-makes-video-cheaper-brands-should-ask-for-more-not-pay-less/",
+   "publisher": "VideoWeek",
+   "date": "2026-11-02"
+  },
+  {
+   "name": "86% of Marketers Now Use AI in Video Ads, But Many Still Get It Wrong",
+   "url": "https://news.designrush.com/86-use-generative-ai-video-ads-creativity-still-wins",
+   "publisher": "DesignRush",
+   "date": "2025-12-30"
+  }
+ ]
+}

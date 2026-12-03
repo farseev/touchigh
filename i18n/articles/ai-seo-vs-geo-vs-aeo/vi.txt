@@ -1,0 +1,122 @@
+== title ==
+AI SEO, GEO và AEO: Mỗi thuật ngữ nghĩa là gì và nên trả tiền cho cái nào
+== seo_title ==
+AI SEO vs GEO vs AEO: Nên trả tiền cho cái nào | ToucHigh
+== desc ==
+AI SEO, GEO và AEO là những tên gọi cho các công việc chồng lấn nhau. Bài viết giải thích từng thuật ngữ, những gì nghiên cứu chứng minh được và chưa chứng minh được, cùng một nguyên tắc đơn giản để người bán nhỏ quyết định nên mua gì.
+== dek ==
+Ba cái tên, một công việc: giúp thương hiệu của bạn được nhắc tên trong câu trả lời của AI. Dưới đây là nguồn gốc của từng tên gọi, lượng bằng chứng đứng sau mỗi cái, và cách đánh giá một đề xuất dù nó mang tên gì.
+== section ==
+GEO & tìm kiếm AI
+== tags ==
+AI SEO | GEO | AEO | Mức độ hiển thị trên tìm kiếm AI | Hướng dẫn mua dịch vụ
+== keywords ==
+ai seo là gì, geo là gì, generative engine optimization, aeo là gì, geo và aeo khác nhau, tối ưu tìm kiếm AI, dịch vụ geo
+== read ==
+5
+== q ==
+Một agency chào chúng tôi "AI SEO", agency khác chào "GEO", agency thứ ba chào "AEO". Đây có phải là các dịch vụ khác nhau không, và một cửa hàng nhỏ thực sự nên trả tiền cho cái nào?
+== a ==
+Phần lớn đó là một dịch vụ với ba cái tên. GEO (generative engine optimization, tối ưu hóa cho công cụ tạo sinh) là thuật ngữ bao trùm, được đặt tên trong một bài nghiên cứu năm 2024 của Aggarwal và cộng sự; AEO thường được mô tả là phần tập trung vào việc trở thành câu trả lời trực tiếp; còn "AI SEO" chưa có định nghĩa thống nhất. Hãy trả tiền cho công việc, không phải cho cái nhãn: quyền truy cập cho crawler, thông tin rõ ràng trên trang của bạn, sự hiện diện trên các trang bên thứ ba mà AI trích dẫn, và theo dõi hằng tháng tần suất thương hiệu được nhắc tên. Hãy cảnh giác với bất kỳ ai cam kết vị trí hiển thị, vì một bản tổng quan nghiên cứu tháng 7 năm 2026 không tìm thấy kỹ thuật nào có tác động nhân quả ổn định, lâu dài đến khả năng được khám phá.
+== takeaways ==
+- Một bản tổng quan phản biện tháng 7 năm 2026 ghi nhận Aggarwal và cộng sự (2024) là những người đặt tên cho generative engine optimization và đưa ra quy trình thực nghiệm đầu tiên.
+- Hướng dẫn GEO của Similarweb gọi GEO là lĩnh vực rộng hơn bao gồm AEO, và liệt kê "AI search optimization" (tối ưu tìm kiếm AI) là một tên gọi khác của GEO.
+- Báo cáo Generative AI Brand Visibility Index 2026 của Similarweb cho biết 35% người tiêu dùng Mỹ dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm.
+- Bản tổng quan đã xem xét 45 nghiên cứu và không tìm thấy kỹ thuật nào có tác động nhân quả ổn định, dài hạn, xuyên nền tảng đến khả năng được khám phá tự nhiên.
+- Khi chúng tôi kiểm tra Google Trends vào tháng 12 năm 2026, "AI SEO" được tìm kiếm nhiều hơn hẳn so với "generative engine optimization" hay "answer engine optimization".
+== alt ==
+Ba chiếc đĩa đất sét trong mờ có ký hiệu kính lúp, ngôi sao lấp lánh và bong bóng trò chuyện chồng lên nhau thành biểu đồ Venn trên nền xám nhạt, với một cửa hàng nhỏ ở vùng giao nhau.
+== body ==
+<p>Hỏi ba agency xem họ bán gì, bạn có thể nghe ba cái tên: AI SEO, generative engine optimization (GEO) và answer engine optimization (AEO). Một người bán trên Shopify hay một chủ xưởng sản xuất nghĩ rằng đây là ba dịch vụ với ba khoản ngân sách cũng là điều dễ hiểu. Nhưng phần lớn trường hợp, không phải vậy.</p>
+
+<p>Bài hướng dẫn này giải thích nguồn gốc của từng thuật ngữ, những gì nghiên cứu đằng sau chúng cho thấy và chưa cho thấy, cùng một nguyên tắc đơn giản để quyết định nên trả tiền cho cái gì.</p>
+
+<h2>Vì sao cùng một công việc lại có ba cái tên?</h2>
+
+<p>Vì công việc này còn mới và thuật ngữ chưa ổn định. Khi chúng tôi kiểm tra Google Trends vào tháng 12 năm 2026 (toàn cầu, 12 tháng qua), "AI SEO" được tìm kiếm nhiều hơn hẳn so với "generative engine optimization" hay "answer engine optimization". Mức quan tâm đến "AI SEO" đạt đỉnh vào khoảng tháng 4 năm 2026 và từ đó đã giảm xuống còn chưa đến một nửa mức đỉnh, trong khi các thuật ngữ GEO và AEO vẫn ở mức nhỏ nhưng ổn định.</p>
+
+<p>Google Keyword Planner, mà chúng tôi kiểm tra cùng tuần cho thị trường Mỹ, xếp cả ba cụm từ vào cùng một khoảng rộng, khoảng 1.000 đến 10.000 lượt tìm kiếm mỗi tháng. Người mua chọn cách gọi dễ hiểu nhất. Người bán thì thường chọn cách gọi nghe chuyên sâu nhất.</p>
+
+<p>Giới nghiên cứu cũng gặp vấn đề tương tự. <a href="https://www.alphaxiv.org/abs/2607.14035">Bản tổng quan phản biện về nghiên cứu GEO</a> của Olivier Martinez, công bố tháng 7 năm 2026, lưu ý rằng thuật ngữ, chỉ số và tiêu chuẩn bằng chứng vẫn khác nhau giữa các nghiên cứu.</p>
+
+<h2>AI SEO là gì, và nó khác GEO, AEO thế nào?</h2>
+
+<p>Nói ngắn gọn: GEO là khái niệm bao trùm, AEO là một phần của nó, còn "AI SEO" là một cái nhãn lỏng lẻo có thể chỉ một trong hai, hoặc một thứ hoàn toàn khác.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Thuật ngữ</th><th>Các nguồn mô tả thế nào</th><th>Mục tiêu</th><th>Nên hỏi nhà cung cấp điều gì</th></tr></thead>
+<tbody>
+<tr><td>GEO (generative engine optimization)</td><td>Được đặt tên trong bài báo năm 2024 của Aggarwal và cộng sự; Similarweb gọi đây là lĩnh vực rộng hơn bao gồm AEO</td><td>Được truy xuất, trích dẫn và đề xuất trong câu trả lời do AI tạo ra</td><td>Bạn sẽ theo dõi những prompt nào và trợ lý AI nào?</td></tr>
+<tr><td>AEO (answer engine optimization)</td><td>Similarweb mô tả là đưa thương hiệu trở thành câu trả lời trực tiếp được trích dẫn trên các bề mặt như AI Overviews, đoạn trích nổi bật và chat AI</td><td>Trở thành câu trả lời duy nhất cho một câu hỏi cụ thể</td><td>Những câu hỏi nào, và trang nào sẽ trả lời chúng?</td></tr>
+<tr><td>AI SEO</td><td>Chưa có định nghĩa thống nhất; Similarweb liệt kê "AI search optimization" là một tên khác của GEO</td><td>Tùy người bán</td><td>Ý bạn là tối ưu cho tìm kiếm AI, hay dùng công cụ AI để viết nội dung SEO?</td></tr>
+</tbody>
+</table></div>
+
+<p><a href="https://aisearch.similarweb.com/blog/what-is-geo/">Hướng dẫn GEO 2026 của Similarweb</a> cho rằng thuật ngữ này đến từ các nhà nghiên cứu tại Princeton và IIT Delhi. Bản tổng quan của Martinez xác định bài báo đó là Aggarwal và cộng sự (2024), và ghi nhận nó đã đặt tên cho lĩnh vực cũng như đưa ra quy trình thực nghiệm đầu tiên. Một bài báo trên arXiv tháng 6 năm 2026 của Pratyush Kumar, <a href="https://arxiv.org/abs/2606.20065">đo lường mức độ hiển thị thương hiệu trên các công cụ AI</a>, có cùng quan điểm với Similarweb và xem AEO cùng khả năng hiển thị trên AI là các phần của GEO. Nếu bạn muốn đọc phần giải thích dài hơn, chúng tôi đã viết về <a href="/blog/en/seo-aeo-geo-explained-chinese-exporters/">cách SEO, AEO và GEO kết hợp với nhau đối với doanh nghiệp xuất khẩu</a>.</p>
+
+<h2>Vì sao người bán nhỏ nên quan tâm?</h2>
+
+<p>Vì việc khám phá sản phẩm đang chuyển vào câu trả lời của AI. Theo Generative AI Brand Visibility Index 2026 của Similarweb, 35% người tiêu dùng Mỹ hiện dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm. Đây là nghiên cứu của chính nhà cung cấp, nên hãy đọc các con số cụ thể một cách thận trọng. Dù vậy, xu hướng vẫn quan trọng: nếu danh sách lựa chọn của người mua được hình thành trong câu trả lời của AI, thương hiệu không được nhắc tên ở đó sẽ không bao giờ được đem ra so sánh.</p>
+
+<p>Với một người bán trên Amazon hay một xưởng sản xuất có website B2B, câu hỏi hữu ích không phải là nên dùng từ viết tắt nào. Mà là thương hiệu của bạn có được nhắc tên khi một người mua ở Mỹ hỏi trợ lý AI về ngành hàng của bạn hay không.</p>
+
+<h2>Nghiên cứu về GEO thực sự chứng minh được gì?</h2>
+
+<p>Ít hơn nhiều so với những gì các bộ slide bán hàng ngụ ý. Martinez đã xem xét 45 nghiên cứu từ tháng 11 năm 2023 đến tháng 7 năm 2026 và đánh dấu từng nghiên cứu là đã bình duyệt, đã được chấp nhận, bài hội thảo chuyên đề hay bản tiền ấn phẩm, vì một số nghiên cứu đo lường được trích dẫn rộng rãi chưa qua bình duyệt. Các phát hiện chính, nói một cách dễ hiểu:</p>
+
+<ul>
+<li>Mức cải thiện của bài báo nền tảng, thường được trích là "lên đến 40%", được đo khi trang đã nằm sẵn trong ngữ cảnh làm việc của AI. Nó không cho thấy trang trở nên dễ được khám phá hơn, hay mang lại lưu lượng truy cập lâu dài.</li>
+<li>Mức độ liên quan đến chủ đề và vị trí của nội dung trong ngữ cảnh đó là những đòn bẩy có thể tái lập tốt nhất. Các mẹo chung chung chuyển từ bối cảnh này sang bối cảnh khác kém hiệu quả.</li>
+<li>Không kỹ thuật nào được xem xét cho thấy tác động nhân quả ổn định, dài hạn, xuyên nền tảng đến khả năng được khám phá tự nhiên.</li>
+</ul>
+
+<p>Similarweb tóm tắt cùng thí nghiệm nền tảng đó theo cách khác: nội dung được bổ sung số liệu thống kê và trích dẫn có mức hiển thị trong câu trả lời AI cao hơn 30% đến 40%, trong khi nhồi nhét từ khóa cho kết quả kém hơn mức cơ sở. Cả hai cách đọc đều hữu ích. Nhưng không cách nào là lời hứa rằng một nhà cung cấp có thể đưa bạn lên đầu ChatGPT.</p>
+
+<h2>Vậy nên trả tiền cho cái nào?</h2>
+
+<p>Hãy trả tiền cho kết quả, không phải cho từ viết tắt. Dù đề xuất mang tên gì, công việc hữu ích cho người bán nhỏ vẫn là một danh sách ngắn như nhau, đại khái theo thứ tự sau:</p>
+
+<ol>
+<li><strong>Quyền truy cập.</strong> Đảm bảo crawler của các công cụ tìm kiếm AI đọc được website của bạn. Nhiều website xuất khẩu vô tình chặn chúng; <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">hướng dẫn robots.txt cho crawler AI</a> của chúng tôi chỉ cách kiểm tra.</li>
+<li><strong>Thông tin thực tế trên trang của bạn.</strong> Thông số kỹ thuật, giá hoặc số lượng đặt hàng tối thiểu, chứng nhận, thời gian giao hàng và các điểm so sánh, nêu rõ ràng ở gần đầu mỗi trang.</li>
+<li><strong>Hiện diện ở nơi AI tìm đến.</strong> Đánh giá, bài so sánh và danh sách "tốt nhất" trong ngành hàng của bạn, có được nhờ chất lượng chứ không phải mua.</li>
+<li><strong>Đo lường.</strong> Một bộ prompt cố định của người mua, kiểm tra hằng tháng trên các trợ lý AI chính, để bạn thấy có gì thay đổi hay không.</li>
+</ol>
+
+<p>Nguyên tắc quyết định: nếu đề xuất bao gồm bốn việc này và báo cáo chỉ số tỷ lệ xuất hiện trong câu trả lời (share of answers) mỗi tháng, thì tên ghi trên hóa đơn không quan trọng. Nếu họ bán riêng gói GEO và gói AEO hằng tháng cho cùng các trang, hoặc cam kết đưa bạn vào ChatGPT, hãy từ chối. Martinez cũng mô tả GEO như một chuỗi quy trình đi qua tìm kiếm, thu thập dữ liệu và lập chỉ mục trước khi có bất kỳ trích dẫn nào, đó là lý do SEO cơ bản vẫn là nền tảng bên dưới cả ba cái nhãn.</p>
+
+<h2>Nên hỏi nhà cung cấp điều gì trước khi ký hợp đồng?</h2>
+
+<ul>
+<li>Bạn sẽ theo dõi những prompt nào, trên trợ lý AI nào và bao lâu một lần?</li>
+<li>Câu trả lời của AI thay đổi giữa các lần chạy. Bạn phân biệt thay đổi thực sự với nhiễu như thế nào?</li>
+<li>Bạn sẽ thay đổi gì trên website của tôi, và sẽ làm gì bên ngoài website?</li>
+<li>Những khẳng định nào của bạn đến từ nghiên cứu đã bình duyệt, và những khẳng định nào đến từ dữ liệu khách hàng của chính bạn?</li>
+</ul>
+
+<p>Câu trả lời tốt thì cụ thể và khiêm tốn. Kết luận của bản tổng quan là bằng chứng vẫn còn hạn hẹp, nên một nhà cung cấp thừa nhận sự không chắc chắn và đo lường cẩn thận đáng tin hơn một nhà cung cấp có case study đầy tự tin nhưng không có phương pháp.</p>
+== insight_quote ==
+Hãy mua công việc, đừng mua từ viết tắt. Ba cái nhãn không thể nhân ba bằng chứng.
+== insight ==
+Các nhà kinh tế học gọi đây là vấn đề "thị trường xe cũ" (lemons problem): khi người mua không thể đánh giá chất lượng trước khi mua, người bán cạnh tranh bằng nhãn mác và lời quảng cáo, còn nhà cung cấp tốt khó nổi bật. Cách khắc phục giống như ở mọi thị trường kiểu này: yêu cầu bằng chứng quan sát được, chẳng hạn một bộ prompt cố định được báo cáo hằng tháng, trước khi trả tiền.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot của ToucHigh thực hiện cả bốn việc trên dưới một cái tên, không tách thành các khoản phí AEO hay "AI SEO" riêng:
+== prop_items ==
+- kiểm tra thương hiệu của bạn đang được và chưa được nhắc tên ở đâu trên ChatGPT, Perplexity, Google AI và Gemini;
+- viết và triển khai các chỉnh sửa giúp bạn, bao gồm quyền truy cập cho crawler, trang sản phẩm và trang công ty dựa trên thông tin thực tế, và dữ liệu thực thể;
+- theo dõi hằng tháng một bộ prompt cố định, để bạn thấy tỷ lệ xuất hiện của mình trong câu trả lời AI thay vì những tính từ của nhà cung cấp.
+== prop_outro ==
+Đặt lịch một buổi tư vấn chiến lược 30 phút, chúng tôi sẽ kiểm tra trực tiếp mức độ hiển thị trên AI của thương hiệu bạn, dù bạn vẫn gọi nó bằng tên gì.
+== faq ==
+Q: GEO và AEO có giống nhau không?
+A: Chúng chồng lấn rất nhiều. Hướng dẫn GEO của Similarweb mô tả GEO là lĩnh vực rộng hơn bao gồm AEO, và một bài báo arXiv tháng 6 năm 2026 về mức độ hiển thị thương hiệu cũng xem AEO là một phần của GEO. Trên thực tế, công việc AEO tập trung vào việc trở thành câu trả lời trực tiếp duy nhất cho một câu hỏi.
+Q: "AI SEO" nghĩa là gì?
+A: Thuật ngữ này chưa có định nghĩa thống nhất. Similarweb liệt kê "AI search optimization" là một tên khác của GEO, nhưng một số nhà cung cấp dùng "AI SEO" với nghĩa là viết nội dung SEO bằng công cụ AI. Hãy hỏi rõ họ đang chào bán cái nào.
+Q: Ai đặt ra thuật ngữ generative engine optimization?
+A: Một bản tổng quan phản biện về lĩnh vực này công bố tháng 7 năm 2026 ghi nhận Aggarwal và cộng sự (2024) là những người đặt tên cho GEO và đưa ra quy trình thực nghiệm đầu tiên. Similarweb cho rằng bài báo đến từ các nhà nghiên cứu tại Princeton và IIT Delhi.
+Q: Có agency nào cam kết được thương hiệu của tôi xuất hiện trên ChatGPT không?
+A: Hãy hoài nghi với lời khẳng định đó. Bản tổng quan 45 nghiên cứu không tìm thấy kỹ thuật nào có tác động nhân quả ổn định, dài hạn, xuyên nền tảng đến khả năng được khám phá tự nhiên, nên nhà cung cấp trung thực sẽ đo lường và cải thiện thay vì cam kết.
+== note ==
+Chúng tôi viết bài này vì khách hàng mới thường đến với ba bản đề xuất mang ba cái tên cho cùng một công việc, và muốn biết cái nào là thật. Câu trả lời ngắn gọn là: công việc quan trọng hơn cái nhãn.

@@ -1,0 +1,124 @@
+== title ==
+llms.txt值得花時間嗎？2026年的數據告訴我們什麼
+== seo_title ==
+2026年的llms.txt：值得花力氣做嗎？ | ToucHigh
+== desc ==
+Ahrefs發現，2026年5月有97%的llms.txt檔案沒有收到任何請求，Google也表示你不需要它。什麼情況下llms.txt值得花30分鐘，以及應該先修正哪些地方。
+== dek ==
+llms.txt的搜尋量不少，話題熱度也很高。但2026年的數據說的是另一回事：有相當一部分網站發布了這個檔案，真正讀取它的AI系統卻非常少，而Google表示它並非必要。以下說明它值得你花多少時間。
+== section ==
+GEO / AI 搜尋
+== tags ==
+llms.txt | AI爬蟲 | 技術面GEO | AI SEO | 研究解讀
+== keywords ==
+llms.txt, llms.txt 是什麼, llms.txt 有用嗎, ChatGPT 會讀 llms.txt 嗎, AI SEO, AI 爬蟲, Shopify llms.txt
+== read ==
+4
+== q ==
+有家代理商跟我們說，每個網站都需要一個llms.txt檔案才能出現在ChatGPT裡。這是真的嗎？我們應該花多少時間在上面？
+== a ==
+不是，至少以目前的證據來看並非如此。Ahrefs研究了137,000個網站，發現在有llms.txt檔案的網站中，97%在2026年5月沒有收到任何對該檔案的請求；Google針對生成式AI功能的指南也表示，不需要llms.txt這類檔案。不過，以防AI代理未來開始依賴它，做一個基本檔案仍是成本很低的避險。先確認AI爬蟲能存取你的網站、關鍵頁面能回答買家的問題之後，再給llms.txt大約30分鐘就好。
+== takeaways ==
+- Jeremy Howard在2024年9月3日提出llms.txt，構想是在網站根目錄放一個markdown檔案，摘要介紹網站並連結到最有用的頁面。
+- 在Ahrefs針對137,210個網域的研究中，有llms.txt檔案的網站有97%在2026年5月沒有收到任何對該檔案的請求。
+- SEO稽核工具、身分不明的機器人和一般網路爬蟲，各自對llms.txt發出的請求都比任何單一AI機器人還多。
+- SEOmator在2026年9月13日的掃描中，於前100,000大網域中的8,598個發現了真正的llms.txt，.ai網域的採用率遠高於.com。
+- 根據Ahrefs，2026年5月下旬Google針對生成式AI功能的指南表示，不需要llms.txt這類機器可讀檔案。
+== alt ==
+一個黏土質感的小文字檔圖示站在網站大門前的迎賓地墊上，而黏土做的機器人爬蟲則從它身旁走過，朝主建築敞開的窗戶前進。
+== body ==
+<p>在GEO的各種話題中，很少有像llms.txt這樣，讓人們給出如此篤定的建議。我們在2026年12月查看Google Keyword Planner時，「llms txt」在美國的每月搜尋量介於1,000到10,000之間，代理商也把它當成必備項目來推銷。Google Trends則呈現另一番景象：與「AI SEO」這類廣泛查詢相比，全球對llms.txt的關注度很小。</p>
+
+<p>本文將檢視2026年的數據，看看是誰在發布這個檔案、誰在讀取它，以及Google怎麼說，最後給出一個直白的建議：它值得你花多少時間。</p>
+
+<h2>llms.txt是什麼？</h2>
+
+<p>它是一個提案中的標準，並非官方標準。Answer.AI共同創辦人Jeremy Howard於<a href="https://www.answer.ai/posts/2024-09-03-llmstxt">2024年9月3日提出llms.txt</a>。構想是在<code>yoursite.com/llms.txt</code>放一個markdown檔案，簡短概述網站內容，並連結到更詳細的markdown頁面，讓語言模型可以當作脈絡資訊使用。</p>
+
+<p>它不是robots.txt。robots.txt告訴爬蟲可以存取哪些內容；llms.txt只是建議哪些內容值得讀。它無法封鎖或允許任何東西，也沒有任何AI公司有義務使用它。</p>
+
+<p>有些網站還會發布<code>llms-full.txt</code>，這是一個較長的配套檔案，用來放更完整的內容。SEOmator統計有2,516個網域發布了這個檔案，約占有llms.txt網站的29%。</p>
+
+<h2>有多少網站發布了llms.txt？</h2>
+
+<p>有相當一部分，但比標題數字暗示的要少。<a href="https://seomator.com/blog/llms-txt-adoption">SEOmator的普查</a>在2026年9月13日檢查了Cloudflare Radar排行榜上的100,000個網域，在其中8,598個發現了真正的llms.txt，占有回應網域的11.4%。另外有10,775個網域在該網址回傳的是一般網頁，因此只檢查「200 OK」狀態碼的方法，會讓實際數字多算一倍以上。</p>
+
+<p>採用率跟著受眾走。在有回應的網域中，.ai網站有39.3%發布了這個檔案，.com網站則是13.4%。許多檔案是由平台自動產生，而不是手寫的：SEOmator在其中18.2%發現了Shopify的特徵。相比之下，根據SEOmator在2026年7月的另一次掃描，81.2%的熱門網域在robots.txt中設有AI爬蟲規則。</p>
+
+<p><a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs的研究</a>發現的比例高得多，在其137,210個網域的樣本中占28%，但作者稱這是上限值，因為Ahrefs的客戶偏向技術背景，也比較懂SEO。</p>
+
+<h2>ChatGPT和其他AI系統會讀取llms.txt嗎？</h2>
+
+<p>很少。Ahrefs檢視了2026年5月有流量的網站。在發布llms.txt的網站中，97%當月沒有收到任何對該檔案的請求。其餘3%、約1,100個網域，承接了Ahrefs測得的全部約22,000次請求。而且這些請求大多來自工具，而不是AI助理：</p>
+
+<div class="tw"><table>
+<thead><tr><th>誰在請求llms.txt檔案（Ahrefs，2026年5月）</th><th>請求占比</th></tr></thead>
+<tbody>
+<tr><td>SEO稽核工具</td><td>21.7%</td></tr>
+<tr><td>其他及身分不明的機器人</td><td>14.9%</td></tr>
+<tr><td>一般網路爬蟲</td><td>13.1%</td></tr>
+<tr><td>GPTBot，最多的單一AI機器人</td><td>4.51%</td></tr>
+<tr><td>ClaudeBot</td><td>0.8%</td></tr>
+<tr><td>OAI-SearchBot，最多的AI檢索機器人</td><td>0.74%</td></tr>
+</tbody>
+</table></div>
+
+<p>所有AI機器人加起來占請求的19.5%。Googlebot當月抓取llms.txt檔案約900次，作者認為這只是一般的爬取行為，並不代表對該檔案有興趣。他們的結論是，就AI搜尋能見度而言，llms.txt目前「大致上只是裝飾」。</p>
+
+<h2>Google怎麼看llms.txt？</h2>
+
+<p>Google表示，搜尋不需要它。根據Ahrefs，Google在2026年5月下旬發布的生成式AI功能最佳化指南中，有一節說明網站經營者不需要做的事，其中提到要出現在生成式AI搜尋中，不需要llms.txt這類機器可讀檔案。</p>
+
+<p>不過訊號並非完全單向。幾天後，Chrome在Lighthouse實驗性的Agentic Browsing稽核中加入了llms.txt檢查。這暗示這個檔案對代替使用者瀏覽網頁的AI代理，可能比對搜尋排名更重要。值得持續觀察，但不值得當成一個專案來做。</p>
+
+<h2>在llms.txt之前，該先修正什麼？</h2>
+
+<p>如果AI引擎從來沒有引用你的網店或工廠，原因幾乎可以肯定不是llms.txt。請先處理這些項目：</p>
+
+<ol>
+<li><strong>爬蟲存取權限。</strong>確認robots.txt、CDN和任何安全性外掛都允許AI搜尋爬蟲進入。我們的<a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">AI爬蟲robots.txt指南</a>說明了應該允許哪些機器人。</li>
+<li><strong>能回答買家問題的頁面。</strong>規格、最低訂購量（MOQ）、交期、認證和比較資訊，以純文字寫在可被爬取的頁面上。</li>
+<li><strong>結構化資料。</strong>與頁面內容一致的Organization和Product標記。請參考我們的<a href="/blog/en/factory-website-schema-markup/">工廠官網schema標記指南</a>。</li>
+<li><strong>成效衡量。</strong>追蹤AI答案是否提到你，而不只是有沒有帶來點擊。我們的<a href="/blog/zero-click-search-what-to-measure/">零點擊搜尋該衡量什麼</a>一文提供了一份簡單的計分卡。</li>
+</ol>
+
+<p>想了解這些環節如何搭配，可以從我們的<a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO、GEO與AEO</a>說明文章開始。</p>
+
+<h2>如何在30分鐘內設定好llms.txt？</h2>
+
+<p>基本功做好之後，一個簡單的檔案成本很低，日後也可能對AI代理有幫助。我們在touchigh.ai上發布<code>llms.txt</code>和<code>llms-full.txt</code>就是出於這個原因：當作低成本的避險，而不是提升排名的槓桿。控制在半小時內：</p>
+
+<ol>
+<li><strong>先確認你是否已經有了。</strong>打開<code>yoursite.com/llms.txt</code>。Shopify、Yoast等平台可能已經自動產生。</li>
+<li><strong>確認它是真正的文字檔。</strong>如果這個網址回傳的是你的一般網頁，那就是SEOmator在超過10,000個網域上發現的soft 404問題。</li>
+<li><strong>寫一個簡短的檔案：</strong>以公司名稱作為標題，用一段話摘要你賣什麼、賣給誰，再連結到你最有用的10到20個頁面，每個頁面附上一行說明。</li>
+<li><strong>像對待程式碼一樣對待它。</strong>Ahrefs建議仔細審查這個檔案，因為寫給AI系統看的文字可能帶來提示詞注入（prompt injection）風險。不要讓任何人加入你不會放在首頁上的指令。</li>
+<li><strong>一個月後檢查伺服器日誌</strong>，看看有沒有任何東西請求過它。然後就繼續做別的事。</li>
+</ol>
+
+<p>如果一個月後仍沒有任何請求，這很正常：根據Ahrefs的數據，大多數網站都是這種情況。把檔案留著，接下來的一小時就花在一個能回答真實買家問題的頁面上。</p>
+== insight_quote ==
+llms.txt是低成本的避險，不是提升排名的槓桿。
+== insight ==
+在金融領域，當成本小且有上限、而回報不確定時，選擇權就值得持有。花半小時做llms.txt，就是押注一個不確定會不會普及的標準的這種選擇權；花一整週在上面，則會讓低成本的避險變成一場昂貴的賭注。
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+ToucHigh的GEO Autopilot會依照證據支持的優先順序，安排你的GEO投入：
+== prop_items ==
+- 在做任何額外項目之前，先稽核你在ChatGPT、Perplexity、Google AI和Gemini上的爬蟲存取、關鍵頁面和實體資料；
+- 為你撰寫並上線修正內容，如果你需要，最後再加上一個基本的llms.txt作為收尾的小步驟；
+- 之後持續追蹤AI引用占比，讓你看清楚哪些改變真正產生了效果。
+== prop_outro ==
+預約30分鐘的策略諮詢，我們會和你一起檢查網站在AI能見度上的基本功。
+== faq ==
+Q: llms.txt能提升我的Google排名嗎？
+A: 沒有證據顯示可以。根據Ahrefs，Google在2026年5月下旬發布的生成式AI功能指南表示，要出現在生成式AI搜尋中，不需要llms.txt這類檔案。
+Q: ChatGPT會讀取llms.txt嗎？
+A: 根據Ahrefs 2026年5月的數據，很少。OpenAI的搜尋爬蟲OAI-SearchBot發出的請求占llms.txt請求的0.74%，OpenAI的訓練爬蟲GPTBot則占4.51%。SEO稽核工具發出的請求遠多於這兩者。
+Q: llms.txt和robots.txt一樣嗎？
+A: 不一樣。robots.txt告訴爬蟲可以存取網站的哪些部分。llms.txt是一個提案中的markdown摘要，用來把語言模型引導到有用的頁面；它不會允許或封鎖任何東西。
+Q: Shopify商店應該加上llms.txt嗎？
+A: 先確認是否已經有了。SEOmator在其統計的llms.txt檔案中，有18.2%發現了Shopify的特徵。如果你的檔案已經存在並列出了關鍵頁面，就維持原樣；如果沒有，手寫一個簡短的檔案大約只要30分鐘。
+== note ==
+我們寫這篇文章，是因為賣家一直被告知llms.txt是必備的，而我們更希望他們把時間花在證據支持的事情上：爬蟲存取和更好的頁面。

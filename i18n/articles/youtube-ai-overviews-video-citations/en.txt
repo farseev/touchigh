@@ -1,0 +1,123 @@
+== title ==
+Video SEO for AI Answers: Why Small YouTube Channels Get Cited by Google
+== seo_title ==
+Video SEO for AI Overviews: Small Channels Get Cited | ToucHigh
+== desc ==
+YouTube is the most-cited domain in Google AI Overviews and AI Mode, and most cited videos have under 10,000 views. A video SEO plan for small sellers.
+== dek ==
+Google's AI answers cite YouTube more than any other website, and the videos they pick are mostly small and recent. That changes the maths for a seller with no audience yet.
+== section ==
+GEO & AI search
+== tags ==
+Video SEO | YouTube | AI Overviews | AI Mode | GEO
+== keywords ==
+video seo, youtube ai overviews, youtube video seo for ai search, video marketing, youtube shorts marketing, get cited in google ai mode
+== read ==
+5
+== q ==
+We sell into the US but our YouTube channel has almost no subscribers. Is video SEO worth doing if we want to show up in Google's AI answers?
+== a ==
+Yes, if your buyers search on Google. Profound's analysis of US prompts from August to October 2026 ranked YouTube as the most-cited domain in both Google AI Overviews and AI Mode, and 69.3% of the long-form videos cited by Google's AI engines had fewer than 10,000 views. Recent videos dominate repeat citations. A small seller who answers real buying questions on video, with clear titles and a steady rhythm, can compete without a large channel.
+== takeaways ==
+- Profound ranked YouTube first among cited domains in Google AI Overviews (8.75% of citations) and AI Mode (7.68%), based on US English prompts from August to October 2026.
+- In the same data, 69.3% of long-form videos cited by AI Overviews, AI Mode and Gemini had under 10,000 views; on ChatGPT the figure was only 27.4%.
+- Videos published in 2025 or 2026 accounted for 74.8% of citations among videos cited repeatedly by both AI Overviews and AI Mode.
+- About 70% of the videos Gemini cited were also cited by both AI Overviews and AI Mode for the same prompt, so one good video can travel across Google's surfaces.
+- BrightEdge's 2025 data put YouTube at 29.5% of AI Overviews citations, against 12.5% for Mayo Clinic, and found Vimeo and TikTok at 0.1% each.
+== alt ==
+A small clay video camera on a tripod in front of a modest workshop, with a large glowing AI answer card above it that embeds a play-button thumbnail from that camera.
+== body ==
+<p>Most small brands treat YouTube as something to start once they have an audience. For Google's AI answers, recent citation data suggests that order is backwards. Google's AI features cite YouTube more than any other website, and most of the videos they cite are small.</p>
+
+<p>Below is what two datasets show, what they don't show, and a video SEO plan an owner can run with a phone and a product on the table.</p>
+
+<h2>Is YouTube really the most-cited source in Google's AI answers?</h2>
+
+<p>Yes, on two separate counts. <a href="https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode">Profound's November 2026 analysis</a> of US English prompts, with citations collected from August to October 2026, ranked YouTube first among all cited domains in both Google AI Overviews and AI Mode. In AI Overviews, YouTube took 8.75% of citations and appeared in 37.19% of the answers that listed at least one source. In AI Mode the figures were 7.68% and 27.42%.</p>
+
+<p>An earlier dataset points the same way. <a href="https://brightedge.com/resources/weekly-ai-search-insights/youtube-presence-ai-search">BrightEdge's September 2025 report</a>, covering May 2024 to September 2025, put YouTube's share of AI Overviews citations at 29.5%, against 12.5% for Mayo Clinic. It found Vimeo and TikTok at 0.1% each, which is the basis of its "200x" headline: a ratio of citation shares, not a count of citations.</p>
+
+<p>The two vendors measure differently, so don't line up their percentages. The direction is what counts. When Google's AI wants to show how something works, it often reaches for a YouTube video.</p>
+
+<h2>Does the AI engine you care about change the picture?</h2>
+
+<p>A great deal. The YouTube effect is mainly a Google effect. Here is where YouTube ranked among cited domains on each engine in Profound's data:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Engine</th><th>YouTube's rank among cited domains</th><th>YouTube's share of citations</th></tr></thead>
+<tbody>
+<tr><td>Google AI Overviews</td><td>1</td><td>8.75%</td></tr>
+<tr><td>Google AI Mode</td><td>1</td><td>7.68%</td></tr>
+<tr><td>Perplexity</td><td>3</td><td>0.94%</td></tr>
+<tr><td>Google Gemini</td><td>10</td><td>0.37%</td></tr>
+<tr><td>Claude</td><td>79</td><td>0.12%</td></tr>
+<tr><td>ChatGPT</td><td>361</td><td>0.03%</td></tr>
+</tbody>
+</table></div>
+
+<p>Gemini cites YouTube less often, but when it does, it mostly agrees with Google's other engines. Profound found that about 70% of the videos Gemini cited were also cited by both AI Overviews and AI Mode for the same prompt. So one useful video can surface in three Google products. If your buyers mainly ask ChatGPT, video is a weaker lever, and your own site and outside mentions matter more. Our guide to <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO and AEO</a> explains how the pieces fit.</p>
+
+<h2>Do you need a big channel for video SEO in AI answers?</h2>
+
+<p>No, and this is the finding that matters most for small sellers. Profound checked the view counts of cited long-form videos in mid-November 2026. Across AI Overviews, AI Mode and Gemini, 69.3% of cited videos had fewer than 10,000 views and 37.6% had fewer than 1,000. Only 8.8% had 100,000 views or more.</p>
+
+<p>ChatGPT looked different. Just 27.4% of the videos it cited had under 10,000 views, and 43.1% had 100,000 or more.</p>
+
+<p>Read this carefully. Profound states that the data does not show low-view videos are more likely to be cited; there are simply many more small videos in the world. The useful conclusion is narrower: on Google's engines, a small view count does not seem to keep a helpful video out of the answer.</p>
+
+<p>Who made the video matters less than you might think, too. On AI Overviews and AI Mode, individual creators accounted for over 42% of video citations and organizations' own channels for about a quarter. On Gemini, review channels took 38.7%.</p>
+
+<h2>Which product categories get the most video citations?</h2>
+
+<p>It varies widely, so check yours before investing. Profound measured how often answers cited YouTube by industry, across AI Overviews, AI Mode and Gemini combined. Consumer electronics was highest, with YouTube in 45.91% of answers. Auto parts (37.70%), automakers (34.70%) and beauty (33.54%) followed. Hotels (5.55%) and casual dining (3.02%) were at the bottom.</p>
+
+<p>That is good news for many cross-border sellers. Electronics, car accessories and beauty are exactly the categories where a Shopify store or Amazon seller can show a product being set up, compared or tested.</p>
+
+<h2>How recent and what format should the video be?</h2>
+
+<p>Recent, long enough to answer properly, and titled as the question. Among videos cited repeatedly by both AI Overviews and AI Mode, those published in 2025 or 2026 made up 60.8% of the videos and 74.8% of the citations, according to Profound. Pick-up was fast: the median time to a first observed citation was 7.8 days on AI Mode, 8.2 days on Gemini and 15.2 days on AI Overviews.</p>
+
+<p>The median cited video ran 8.7 minutes. Titles with a ranked list, a comparison ("A vs B"), a year, or a review or test appeared among cited videos more often than their baseline, while titles with none of those patterns were under-represented. Profound notes these are associations, so a new title alone won't rescue a weak video. BrightEdge saw the same split by query type: YouTube was cited for tutorials, product reviews, comparisons and current deals, and dropped away on abstract questions where seeing something adds little.</p>
+
+<p>Neither study reports on Shorts, so treat long-form as the proven format and Shorts as an experiment.</p>
+
+<h2>What does a video SEO plan for a small seller look like?</h2>
+
+<p>Five useful videos beat a polished brand film. Here is a routine a two-person team selling, say, camping stoves or phone accessories into the US can run:</p>
+
+<ol>
+<li><strong>List ten buyer questions.</strong> Pull them from customer emails, Amazon Q&amp;A and reviews. Favour questions where showing beats telling: setup, sizing, compatibility, "A vs B".</li>
+<li><strong>See what Google's AI shows today.</strong> Ask each question in AI Mode and note which videos it cites and their view counts. A cited video with a few thousand views means you can compete.</li>
+<li><strong>Film one question per video.</strong> Aim for 5 to 10 minutes, show the product doing the job, and say the answer in the first minute.</li>
+<li><strong>Title it as the question.</strong> For example: "Model A vs Model B: Which 4-Person Camping Stove? (2026 Test)".</li>
+<li><strong>Add chapters and an accurate description</strong> so each step is easy to find.</li>
+<li><strong>Publish on a steady rhythm</strong> and recheck each question in AI Mode about 30 days after posting. Profound found 84% of cited videos on AI Mode and Gemini were first cited within a month.</li>
+<li><strong>Seed products with reviewers.</strong> Creators and review channels earn most video citations, so their videos about your product count as much as your own.</li>
+</ol>
+
+<p>Both studies come from companies that sell AI-visibility tracking, and Profound's covers US English prompts only. Treat the numbers as strong signals rather than rules, and measure your own questions. When we checked Google Keyword Planner in December 2026, US searches for "video seo" sat in the hundreds a month: a niche topic, which is one more reason the space is still open.</p>
+== insight_quote ==
+Google's AI is looking for the answer on camera, not the audience.
+== insight ==
+Economists describe search costs: buyers stop looking once the expected gain from another search falls below its effort. An AI answer that embeds a short demo cuts that effort sharply, which helps explain why a useful video can matter more than a famous one.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+ToucHigh helps small sellers turn buyer questions into content that AI engines can cite, including video:
+== prop_items ==
+- GEO Autopilot tracks which questions in your category already cite videos in Google AI Overviews, AI Mode and Gemini, and whether yours appear;
+- we turn those questions into video briefs and matching pages on your site, so the video and the text answer the same thing;
+- Social Autopilot keeps publishing on a steady rhythm across YouTube and your other channels, so you don't lose momentum after the first few uploads.
+== prop_outro ==
+Book a 30-minute call and we'll check together which of your buyers' questions Google's AI answers with video today.
+== faq ==
+Q: Is YouTube the most-cited source in Google AI Overviews?
+A: In Profound's analysis of US English prompts from August to October 2026, YouTube ranked first among cited domains in both AI Overviews and AI Mode. BrightEdge's earlier 2025 data also put YouTube first in AI Overviews, at 29.5% of citations.
+Q: Do I need lots of views for Google's AI to cite my video?
+A: Not necessarily. Profound found 69.3% of long-form videos cited by AI Overviews, AI Mode and Gemini had under 10,000 views. It also notes this doesn't prove low-view videos are favoured, only that small videos are cited often.
+Q: Does video help with ChatGPT as well?
+A: Much less. In Profound's data YouTube ranked 361st among domains cited by ChatGPT, and the videos ChatGPT did cite skewed towards high view counts. For ChatGPT, focus on your site and third-party mentions.
+Q: Should we make YouTube Shorts or longer videos?
+A: The citation data covers long-form videos, with a median cited length of 8.7 minutes. Neither study reports on Shorts, so use long-form for answer-style videos and treat Shorts as a separate test.
+== note ==
+We wrote this because sellers often tell us they will "do YouTube later, once we have followers", and the citation data suggests Google's AI doesn't wait for that.

@@ -1,0 +1,115 @@
+== title ==
+Zero-Click Search: Two-Thirds of Google Searches End Without a Click
+== seo_title ==
+Zero-Click Search in 2026: What to Measure Instead | ToucHigh
+== desc ==
+SparkToro data shows 68% of US Google searches ended without a click in early 2026. Here is a five-metric scorecard to measure visibility when traffic falls.
+== dek ==
+Website visits used to be a decent stand-in for how visible you were in search. That link is breaking. Here are the 2026 numbers, what they can and can't tell you, and a simple scorecard a small team can keep every month.
+== section ==
+Measurement
+== tags ==
+Zero-click search | Measurement | AI search visibility | Branded search | KPIs
+== keywords ==
+zero click search, zero click searches 2026, ai search visibility, measure brand visibility without traffic, ai overviews seo, seo kpis 2026
+== read ==
+4
+== q ==
+Our organic traffic keeps falling, but sales haven't dropped as much. Are we becoming less visible, or are we just measuring the wrong thing?
+== a ==
+Probably the second. SparkToro's 2026 analysis of Similarweb panel data found 68% of US Google searches from January to April 2026 ended without a click, and only about 232 of every 1,000 searches sent a click to the open web. When most searches end on Google, falling traffic does not prove falling visibility. Track five things alongside sessions: branded search demand, AI citation share, assisted conversions, social engagement, and direct and returning visits.
+== takeaways ==
+- SparkToro found 68% of US Google searches in January to April 2026 ended without a click, up from about 60% in its 2024 study, which used a different data panel.
+- For every 1,000 US Google searches, about 232 clicks reached the open web, according to Search Engine Journal's summary of the data.
+- Only 0.34% of searches in the dataset moved into Google AI Mode, so AI Mode explains little of the zero-click rise so far.
+- Paid ads' share of clicks rose from 1% to 6%, but Rand Fishkin warns the 2024 figure was likely understated.
+- Ahrefs' tracker showed Google's share of traffic to the sites it tracks fell by 8 points between June 2025 and May 2026.
+== alt ==
+A clay dashboard where the old visits gauge is dimmed and grey, while new orange gauges for brand mentions, AI citations and engagement glow brightly.
+== body ==
+<p>For twenty years, small businesses could treat organic traffic as a rough score for search visibility. If more people found you on Google, more people visited your site. That assumption no longer holds. Most Google searches now end on Google, so a store can be seen by more buyers than last year and still receive fewer visits.</p>
+
+<p>This piece covers the latest zero-click numbers, their limits, and a replacement scorecard that a two-person team can update in an hour a month.</p>
+
+<h2>How common is zero-click search in 2026?</h2>
+
+<p>A "zero-click search" is a search that ends without the person clicking any result. In <a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/">SparkToro's 2026 study</a>, based on Similarweb's US desktop and mobile panel, 68% of Google searches from January to April 2026 ended without a click. <a href="https://www.techwyse.com/news/reports-data/google-zero-click-searches-68-percent-2026">TechWyse's report on the study</a> puts the precise figures at 68.01%, against 60.45% in SparkToro's 2024 study.</p>
+
+<p>The click count matters more than the percentage. As <a href="https://searchenginejournal.com/google-search-sends-23-of-queries-to-the-open-web/578724/">Search Engine Journal summarised it</a>, every 1,000 US Google searches produced about 232 clicks to the open web, meaning sites not owned by Google. The 2024 study, using a different panel, counted 360.</p>
+
+<p>The US is not the extreme case. SparkToro's country figures, reported by <a href="https://onlinemarketing.de/seo/deutschland-am-wenigsten-zero-click-searches">OnlineMarketing.de</a>, put the UK highest of six markets at 69.5% and Germany lowest at 62.1%.</p>
+
+<h2>Where do the remaining clicks go?</h2>
+
+<p>According to Search Engine Journal's breakdown, 39% of searches ended with no further action, 29% led to another Google search, and 32% produced a click. Of those clicks, 66% went to the open web, 27% went to Google's own properties such as YouTube and Maps, and 6% went to paid ads.</p>
+
+<p>For a seller, two points stand out. A large share of searches are refined rather than abandoned, so buyers are still researching; they just do more of it on Google. And Google's own properties take more than a quarter of clicks, which is one reason a YouTube video or a Google Business Profile can matter as much as a blog post.</p>
+
+<h2>Is Google AI Mode causing the zero-click rise?</h2>
+
+<p>Not much, yet. Only 0.34% of searches in SparkToro's dataset moved into AI Mode, and Fishkin believes it has played a minor role so far. Ahrefs data cited by Search Engine Journal puts AI Overviews on more than 20% of searches, with click-through rates nearly 60% lower when one appears, which is a bigger factor today.</p>
+
+<p>That could change quickly. Our summary of <a href="/blog/google-ai-mode-clicks-study/">a randomized experiment on AI Mode and clicks</a> shows how sharply clicks fall when people do search in AI Mode. The dataset also excludes searches made in the Google app, where Fishkin expects zero-click behaviour to be higher.</p>
+
+<h2>How much should you trust these numbers?</h2>
+
+<p>Trust the direction, and be careful with precise year-on-year comparisons. Each study used a different panel: Jumpshot for 2016 and 2019, Datos for 2024 and Similarweb for 2026. Fishkin himself calls the cross-year comparison "a bit of apples and oranges."</p>
+
+<p>The rise in paid clicks from 1% to 6% is a good example. Fishkin warns against over-reading it, because the 2024 panel had more ad-blocker users than average, so the true 2024 figure was likely higher. It's also fair to note that SparkToro sells audience research software and Fishkin is writing a book on zero-click marketing.</p>
+
+<p>Google disputes the overall picture. Liz Reid, Google's VP of Search, has said organic click volume is relatively stable. Search Engine Journal points out that she is describing total volume, while SparkToro measures clicks per search; both can be true if people search more. Separate data from Ahrefs' traffic tracker, also reported by Search Engine Journal, showed an 8-point drop in Google's share of traffic to tracked sites between June 2025 and May 2026.</p>
+
+<h2>What should a small team measure instead of traffic?</h2>
+
+<p>Keep tracking sessions, but stop treating them as the whole score. These five measures show whether buyers are meeting your brand even when they don't click:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Metric</th><th>What it tells you</th><th>Where to get it</th></tr></thead>
+<tbody>
+<tr><td>Branded search demand</td><td>Whether more people look for you by name</td><td>Search Console queries containing your brand; Google Trends for your brand name</td></tr>
+<tr><td>AI citation share</td><td>How often AI answers name or link you for your buyers' questions</td><td>A fixed list of 20 to 30 buying questions run monthly in ChatGPT, Perplexity and Google AI Mode</td></tr>
+<tr><td>Assisted conversions</td><td>Whether search, AI and social help before the final click</td><td>GA4 conversion paths, plus a "How did you hear about us?" question at checkout</td></tr>
+<tr><td>Social engagement</td><td>Whether people act on content that never sends a click</td><td>Saves, shares and comments per post</td></tr>
+<tr><td>Direct and returning visits</td><td>Whether people come back on their own after seeing you elsewhere</td><td>GA4 direct channel and returning users</td></tr>
+</tbody>
+</table></div>
+
+<p>Search Console impressions are a useful sixth line: they show that Google still displays your pages, even when nobody clicks.</p>
+
+<h2>How do you set up a zero-click scorecard?</h2>
+
+<ol>
+<li><strong>Pick a baseline month</strong> and record all five numbers, even if some are rough.</li>
+<li><strong>Write your 20 to 30 buying questions</strong> once, in the words a US buyer would use, and reuse the same list each month so the results are comparable.</li>
+<li><strong>Separate AI referrals in analytics.</strong> Our guide to <a href="/blog/en/ga4-ai-assistant-channel/">GA4's AI assistant channel</a> explains what it counts and what it misses.</li>
+<li><strong>Add a post-purchase survey.</strong> A single question catches buyers who found you through an AI answer or a social post and arrived later by typing your URL. See <a href="/blog/en/ai-attribution-post-purchase-survey/">our survey guide</a>.</li>
+<li><strong>Choose social metrics that reflect intent,</strong> such as saves and shares rather than follower counts. Our list of <a href="/blog/social-media-metrics-that-matter-smes/">social media metrics that matter</a> goes into detail.</li>
+<li><strong>Review monthly, judge quarterly.</strong> Monthly numbers are noisy; look for a three-month direction before you change strategy.</li>
+</ol>
+
+<p>Interest in the term itself is still modest. When we checked Google Keyword Planner in December 2026, "zero click search" drew between 100 and 1,000 US searches a month. Most owners are feeling the effect before they have a name for it.</p>
+== insight_quote ==
+Count where buyers meet you, not only where they land.
+== insight ==
+Psychologists call it the streetlight effect: people search where it is easiest to look, not where the answer is most likely to be. Sessions are the easiest number to pull, while brand demand and AI mentions take more effort, but that is increasingly where the evidence of visibility sits.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+ToucHigh is built to measure and grow the visibility that doesn't show up as a click:
+== prop_items ==
+- GEO Autopilot runs a fixed set of buyer questions across ChatGPT, Perplexity and Google AI features and tracks your AI-citation share over time;
+- it writes and ships the pages and answers that close the gaps it finds;
+- Social Autopilot publishes US-ready posts and reports saves, shares and comments, so social reach sits on the same scorecard.
+== prop_outro ==
+Book a 30-minute strategy call and we'll help you set up a baseline for your store or factory website.
+== faq ==
+Q: What is a zero-click search?
+A: A Google search that ends without the person clicking any result. They may get the answer from the results page or an AI summary, refine the search, or simply stop. SparkToro estimates 68% of US Google searches ended this way in January to April 2026.
+Q: Is SEO still worth doing if most searches don't click?
+A: Yes, but judge it differently. Search still sends about 232 open-web clicks per 1,000 US searches, and pages that rank or get cited also shape what AI answers and results pages say about you. Measure impressions, branded demand and citations, not only visits.
+Q: Is Google AI Mode the main cause of zero-click searches?
+A: Not yet, according to SparkToro's data: only 0.34% of searches moved into AI Mode from January to April 2026. AI Overviews, which appear on more than 20% of searches according to Ahrefs data, have a larger effect today.
+Q: How often should a small business review these metrics?
+A: Record them monthly and make decisions quarterly. Single months move around for reasons unrelated to your work, so look for a direction that holds over three months.
+== note ==
+We wrote this because owners keep judging their marketing by a traffic number that no longer reflects how buyers find them, and we wanted to give them a scorecard they can actually keep.

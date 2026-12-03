@@ -1,0 +1,108 @@
+== title ==
+Using an AI Video Generator? YouTube's "AI Slop" Rules for Brands
+== seo_title ==
+AI Video Generator Content: YouTube's AI Slop Rules | ToucHigh
+== desc ==
+YouTube clarified which AI-heavy videos can't earn ad revenue. What its AI slop rules and labels mean for brands using an AI video generator, plus a checklist.
+== dek ==
+YouTube didn't ban AI video in July 2026. It clarified which kinds of videos can't be monetized. Brand channels rarely live on ad revenue, but the three categories are a useful guide to what not to publish.
+== section ==
+Social media
+== tags ==
+YouTube | AI video generator | AI slop | YouTube Shorts marketing | AI labels
+== keywords ==
+ai video generator, youtube ai slop policy, youtube shorts marketing, video marketing, youtube ai label, youtube inauthentic content
+== read ==
+4
+== q ==
+We make product Shorts with an AI video generator. Will YouTube's new "AI slop" rules hurt our brand channel?
+== a ==
+Not if your videos are original and honest. In July 2026 YouTube clarified that three kinds of content can't be monetized in its Partner Program: generic, repetitive or template-based videos; content designed to distress or manipulate viewers; and AI personas discussing sensitive topics such as health, finance or legal issues. YouTube says AI itself is fine. Avoid those three patterns, disclose realistic AI content in YouTube Studio, and give every video something only your brand can show.
+== takeaways ==
+- YouTube's clarified YouTube Partner Program guidance on "inauthentic content" rolled out on 16 July 2026; YouTube presents it as a clearer reading of existing rules, not a new policy.
+- Three types of content can't be monetized: generic, repetitive or template-based videos; distressing or manipulative content such as animal rescue bait; and AI personas discussing topics like health, finance or legal issues.
+- According to TechCrunch, channels with too much of any of the three types can't monetize, and channels dedicated to off-putting content are removed from the Partner Program.
+- YouTube requires creators to disclose realistic AI-generated or altered content; script help, captions, thumbnails and beauty filters don't need disclosure.
+- YouTube says a disclosure label alone doesn't change how a video is recommended or whether it can earn money.
+== alt ==
+A clay conveyor belt pumps out identical grey video tiles that drop into a bin, while one distinct orange video tile is placed by hand onto a pedestal.
+== body ==
+<p>In July 2026 YouTube spelled out which AI-heavy videos can no longer earn ad revenue, and headlines called it a crackdown on "AI slop". For a brand that makes Shorts with an AI video generator, the real news is narrower. YouTube didn't ban AI video. It described three patterns it doesn't want to pay for, and those patterns make a good pre-publish checklist even if your channel never earns a cent from ads.</p>
+
+<p>AI video is now routine. When we checked Google Trends in December 2026, worldwide interest in "Sora" had fallen well below its launch highs, while searches for the generic "AI video generator" held steady. The novelty has worn off; the job remains. That makes the quality question more pressing, not less.</p>
+
+<h2>What did YouTube change about AI slop in July 2026?</h2>
+
+<p>It updated the monetization guidance for the YouTube Partner Program (YPP), the scheme that shares ad revenue with creators. <a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/">TechCrunch</a> reports that the changes rolled out on 16 July 2026, apply to all YPP members and build on a July 2025 move against mass-produced, repetitive videos. YouTube frames the update as a clearer explanation of its existing rules on "inauthentic content", not a new policy.</p>
+
+<p>Matt Halprin, YouTube's vice president of trust and safety, explained the thinking in a Creator Insider video. AI lets people make many videos, and some are genuinely good. What YouTube objects to is content farming, which he described as "the stuff that we don't want to have in YPP".</p>
+
+<h2>Which videos can't be monetized under YouTube's AI slop rules?</h2>
+
+<p>The guidance names three types. The right-hand column is our translation for a typical cross-border brand channel.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Category</th><th>What YouTube means</th><th>Brand example to avoid</th></tr></thead>
+<tbody>
+<tr><td>Generic, repetitive or template-based</td><td>Near-identical videos easily made with AI, CGI or templates; tutorials that repeat what is already common on YouTube</td><td>Thirty Shorts a week from one template, with only the product swapped</td></tr>
+<tr><td>Off-putting or distressing</td><td>Videos designed to upset or emotionally manipulate viewers for views, such as an animal in distress that is then rescued</td><td>A staged "rescue" or fake accident to show off a pet product or a car gadget</td></tr>
+<tr><td>AI personas on sensitive topics</td><td>AI personas, which TechCrunch describes as AI-made representations of real people, discussing finance, legal issues, healthcare or medical issues</td><td>An AI "doctor" recommending your massage gun or supplement</td></tr>
+</tbody>
+</table></div>
+
+<p>The consequences differ. According to TechCrunch, any channel with too much of any of the three types can't monetize, and channels dedicated to off-putting content are removed from YPP whether or not they use AI. <a href="https://techrepublic.com/article/news-youtube-ai-video-monetization-rules">TechRepublic</a> stresses that the main risk is losing monetization, not having videos taken down, and that creators who use AI for editing, scripting or production can still qualify if their videos offer unique value.</p>
+
+<h2>Do YouTube's monetization rules matter for brands that don't earn ad revenue?</h2>
+
+<p>Not directly. Most brand channels make money from sales, not from YPP. But we'd still treat the three categories as a quality bar, for two reasons.</p>
+
+<p>First, they describe what YouTube believes viewers dislike. Halprin said viewers find manipulative content off-putting and may not return to the channel, or even the platform. A brand channel needs those viewers to come back. Second, the categories match what makes brand content forgettable anywhere. We made a similar point about LinkedIn in <a href="/blog/en/ai-slop-brand-content-standout/">how brands avoid getting buried</a>: content with nothing to say struggles, whoever or whatever made it.</p>
+
+<h2>Do you have to label videos made with an AI video generator?</h2>
+
+<p>Only when the result looks real. YouTube's <a href="https://support.google.com/youtube/answer/14328491?hl=en">help page on disclosing AI content</a> asks creators to disclose realistic AI-generated or altered content: a real person appearing to say or do something they didn't, altered footage of a real event or place, or a realistic scene that never happened. You disclose in YouTube Studio during upload.</p>
+
+<p>Plenty of everyday AI help needs no label. The same page lists script and outline help, thumbnails, titles, captions, beauty and lighting filters, clearly unrealistic content and cloning your own voice for voice-overs. Creators who consistently fail to disclose can face penalties, including content removal or suspension from YPP.</p>
+
+<p>The label is also getting more visible. In a <a href="https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527">May 2026 update</a>, YouTube said the label for photorealistic AI content appears as an overlay on Shorts and below the player on long videos, and that it will apply labels automatically when its systems detect significant photorealistic AI use that a creator didn't declare. YouTube adds that the label alone doesn't change how a video is recommended or whether it can earn money.</p>
+
+<h2>What should a brand check before publishing AI video on YouTube?</h2>
+
+<ol>
+<li><strong>The swap test.</strong> If this video could go out under a competitor's logo after a product swap, it's template content. Add a real detail: a test, a measurement, a customer question.</li>
+<li><strong>The batch test.</strong> Lay this week's Shorts side by side. If they share a script, voice and structure, cut the batch and vary the angle.</li>
+<li><strong>The emotion test.</strong> Remove any staged distress, fake danger or "rescue" set-up, even if it's clearly acted.</li>
+<li><strong>The persona test.</strong> No AI presenter talks about health, money or legal matters. Use a real, named person or plain on-screen text.</li>
+<li><strong>The realism test.</strong> If any shot looks like real footage but isn't, tick the AI disclosure in YouTube Studio.</li>
+<li><strong>The product test.</strong> The product on screen must match what ships: colour, size, packaging.</li>
+<li><strong>The value test.</strong> Can you say in one sentence what a viewer learns or sees here that they couldn't elsewhere?</li>
+</ol>
+
+<h2>How should a small brand use an AI video generator for YouTube Shorts marketing?</h2>
+
+<p>As a production tool around real material, not as a factory. Film the product and the people yourself, even on a phone, and let AI handle cutting, captions, resizing and B-roll fill. Keep volume to what you can make distinct. Our piece on the <a href="/blog/hybrid-human-ai-video-workflow/">hybrid human and AI video workflow</a> sets out which steps to keep human. YouTube's own framing points the same way: AI is welcome when it helps make something original.</p>
+== insight_quote ==
+YouTube isn't against AI; it's against videos nobody needed.
+== insight ==
+Economists call it the tragedy of the commons: when a shared resource is free to use, each user has an incentive to over-use it, and everyone ends up worse off. Viewer attention on a platform works similarly, which is why platforms ration it against mass-produced content.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+ToucHigh's Social Autopilot helps small brands publish less sameness and more substance:
+== prop_items ==
+- posts and video scripts written in native US English around your real product facts, tests and customer questions;
+- a predicted engagement score on each post before it's scheduled (a reference, not a guarantee), so look-alike ideas can be reworked first;
+- approval of every item by you, or automatic publishing once you trust the output.
+== prop_outro ==
+Book a 30-minute call and we'll look at your last month of Shorts against the checklist above.
+== faq ==
+Q: Did YouTube ban AI-generated videos?
+A: No. In July 2026 YouTube clarified which content can't be monetized in its Partner Program. TechRepublic notes the changes don't ban AI-generated videos, and creators who use AI for editing, scripting or production can still qualify if their videos offer unique value.
+Q: What counts as AI slop under YouTube's rules?
+A: YouTube's guidance names three non-monetizable types: generic, repetitive or template-based content; content designed to distress or manipulate viewers, such as animal rescue bait; and AI personas discussing sensitive topics such as finance, legal issues, healthcare or medical issues.
+Q: Does an AI label reduce my video's reach on YouTube?
+A: YouTube says a disclosure label alone doesn't change how a video is recommended or whether it can earn money. Not disclosing realistic AI content when required can lead to penalties, including removal or suspension from the Partner Program.
+Q: Do I need to disclose AI if I only used it to write the script?
+A: No. YouTube's help page lists production help such as scripts, outlines, thumbnails and titles among uses that don't need disclosure. Disclosure is required when AI makes content look realistic, such as a real person saying something they didn't.
+== note ==
+We wrote this because sellers making Shorts with AI tools asked whether YouTube's July 2026 rules put their channels at risk, and the answer is more useful than the headlines suggested.

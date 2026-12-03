@@ -1,0 +1,120 @@
+== title ==
+Google AI Mode redujo los clics en una prueba con 1.100 personas. Qué deberían hacer los vendedores
+== seo_title ==
+Google AI Mode reduce los clics: así fue la prueba con 1.100 usuarios | ToucHigh
+== desc ==
+Un experimento aleatorizado encontró que Google AI Mode redujo los clics a sitios web en 18,8 puntos y no aumentó la satisfacción. Qué significa para las tiendas y qué cambiar.
+== dek ==
+Unos investigadores enviaron durante una semana las búsquedas en Google de 1.100 personas a distintas versiones de Google. El grupo de AI Mode hizo muchos menos clics y quedó menos satisfecho. Aquí tienes el estudio explicado en términos sencillos, la respuesta de Google y los cambios que vale la pena hacer.
+== section ==
+SEO
+== tags ==
+Google AI Mode | AI Overviews | Búsquedas sin clic | Tráfico orgánico | Investigación
+== keywords ==
+google ai mode, google ai mode estudio clics, ai mode tráfico web, ai overviews seo, búsquedas sin clic, modo ia de google tráfico
+== read ==
+5
+== q ==
+Todos dicen que Google AI Mode está acabando con los clics, pero ¿hay evidencia real? Y si es cierto, ¿qué debería cambiar concretamente una pequeña tienda online?
+== a ==
+Sí, ya hay evidencia experimental. En un experimento de campo prerregistrado con unos 1.100 usuarios de EE. UU., investigadores de la Universidad de Pensilvania y de la Universidad Northeastern encontraron que las personas que pasaron a usar Google AI Mode hicieron clic hacia sitios web externos con una tasa 18,8 puntos porcentuales menor que quienes usaban Google normal, y calificaron la búsqueda como menos satisfactoria. Google sostiene que sus funciones de IA complementan a los sitios web. Para una tienda, la respuesta práctica es medir la demanda de marca en lugar de las sesiones brutas, crear páginas que respondan preguntas de comparación concretas y dejar de depender de términos genéricos amplios para conseguir tráfico.
+== takeaways ==
+- En el experimento, Google AI Mode redujo la tasa de clics hacia sitios web externos en 18,8 puntos porcentuales en comparación con Google normal.
+- El grupo de AI Mode calificó a Google más bajo en satisfacción, utilidad y confianza, y dijo que era más probable que probara Bing.
+- Ocultar AI Overviews aumentó los clics en 2,7 puntos en el análisis principal, un resultado que el artículo no consideró estadísticamente significativo.
+- El artículo se publicó en arXiv el 18 de agosto de 2026, no ha pasado revisión por pares y todavía lleva una marca de agua de «Draft» (borrador).
+- Las cifras del Reuters Institute basadas en datos de Chartbeat muestran que el tráfico de búsqueda de Google hacia los medios cayó un 33% a nivel mundial y un 38% en EE. UU. en el año hasta noviembre de 2025.
+== alt ==
+Una barra de búsqueda de arcilla arriba con una gran tarjeta de respuesta luminosa debajo, mientras pequeñas fichas de sitios web quedan muy abajo, unidas por un fino camino punteado al que solo llegan unos pocos cursores diminutos.
+== body ==
+<p>Google AI Mode se ha convertido rápidamente en algo que la gente busca por su nombre. Cuando revisamos Google Keyword Planner en diciembre de 2026, las búsquedas en EE. UU. de «google ai mode» estaban en el rango de 100.000 a 1 millón al mes, unas diez veces más que un año antes. Los dueños de tiendas siguen preguntando lo mismo: cuando la gente busca así, ¿todavía hace clic para entrar a mi sitio?</p>
+
+<p>Hasta ahora, la mayor parte de la evidencia han sido gráficas de tráfico que caen mientras se extienden las funciones de IA. Eso muestra coincidencia en el tiempo, no causa. Un experimento de campo aleatorizado de investigadores de la Universidad de Pensilvania y de la Universidad Northeastern se acerca mucho más a una relación de causa y efecto. Esto es lo que hizo, lo que encontró, lo que dice Google y lo que debería cambiar una pequeña tienda.</p>
+
+<h2>¿Qué puso a prueba el estudio sobre Google AI Mode?</h2>
+
+<p>Los investigadores reclutaron participantes en EE. UU. en marzo de 2026 y les pidieron instalar una extensión del navegador. Tras tres días de búsquedas normales para fijar una línea base, cada persona fue asignada al azar a una de tres versiones de Google durante siete días, según <a href="https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/">la reseña detallada del artículo publicada por PPC Land</a>:</p>
+
+<ul>
+<li><strong>Búsqueda actual:</strong> Google normal, con AI Overviews incluidos. Este fue el grupo de control.</li>
+<li><strong>Búsqueda sin IA:</strong> Google con los AI Overviews ocultos.</li>
+<li><strong>Búsqueda en AI Mode:</strong> todas las búsquedas de Google enviadas directamente a AI Mode.</li>
+</ul>
+
+<p>De las 1.444 personas que se inscribieron, 1.100 generaron datos de navegación utilizables, repartidas de forma más o menos equitativa entre los grupos. Las hipótesis se prerregistraron en el Open Science Framework, así que el equipo se comprometió con lo que iba a probar antes de ver ningún resultado. La asignación aleatoria es lo que hace diferente a este estudio: los grupos eran iguales en todo, salvo en la versión de Google que usaban.</p>
+
+<h2>¿Cuánto redujo AI Mode los clics a sitios web?</h2>
+
+<p>Por un amplio margen. Las personas a las que se llevó a AI Mode hicieron clic hacia sitios web externos con una tasa 18,8 puntos porcentuales menor que el grupo de control. Cuando los investigadores contaron cada conversación de AI Mode como una sola búsqueda, un criterio más favorable para AI Mode, la diferencia seguía siendo de 14,9 puntos.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Indicador (AI Mode frente a Google normal)</th><th>Cambio informado en el artículo</th></tr></thead>
+<tbody>
+<tr><td>Tasa de clics hacia sitios web externos</td><td>18,8 puntos menos</td></tr>
+<tr><td>Clics externos por persona y día</td><td>2,27 menos</td></tr>
+<tr><td>Porcentaje de usuarios que hicieron clic en un anuncio</td><td>42,7 puntos menos (AI Mode no mostraba anuncios en ese momento)</td></tr>
+<tr><td>Porcentaje de usuarios que hicieron clic hacia Reddit</td><td>21,2 puntos menos</td></tr>
+<tr><td>Satisfacción (encuesta)</td><td>0,73 desviaciones estándar menos</td></tr>
+<tr><td>Intención de cambiarse a Bing (escala de 7 puntos)</td><td>1,25 puntos más</td></tr>
+</tbody>
+</table></div>
+
+<p>El resultado sobre la satisfacción es la sorpresa. El argumento habitual a favor de la búsqueda que pone la respuesta primero es que la gente obtiene antes lo que necesita, así que menos clics no importan. Aquí, el grupo de AI Mode calificó a Google más bajo en utilidad, satisfacción, confianza y sensación de control. En las respuestas abiertas, algunos dijeron que les costaba más llegar a los sitios web concretos que querían.</p>
+
+<h2>¿Ocultar AI Overviews recuperó clics?</h2>
+
+<p>Quizá un poco, pero esta parte de la evidencia es débil. La tasa de clics del grupo sin IA fue 2,7 puntos mayor que la del grupo de control, algo que el artículo no consideró estadísticamente significativo en su análisis principal. Un cambio en el código de la página de Google rompió el filtro de la extensión durante el estudio, así que solo se ocultó realmente cerca de la mitad de los AI Overviews.</p>
+
+<p>Ajustando por eso, los autores estiman un aumento de 8,8 puntos. PPC Land señala que este ajuste no estaba en el plan prerregistrado, algo que el propio artículo reconoce. La lectura justa: los AI Overviews quizá cuesten algunos clics, y AI Mode cuesta muchos más.</p>
+
+<h2>¿Qué dice Google sobre AI Mode y el tráfico web?</h2>
+
+<p>La postura de Google, tal como la describen el artículo y PPC Land, es que sus funciones de IA complementan la web abierta y mantienen estable el tráfico de referencia. En agosto de 2025, Liz Reid, directiva de Google Search, dijo que el volumen de clics orgánicos era relativamente estable de un año a otro y que salían algo más de clics de calidad. En mayo de 2026, Google dijo que AI Mode había superado los 1.000 millones de usuarios activos mensuales.</p>
+
+<p>Los totales estables y las tasas de clics en caída pueden coexistir si la gente busca con más frecuencia. Pero los datos externos apuntan en la otra dirección. El informe de tendencias 2026 del Reuters Institute, con datos de Chartbeat recogidos por <a href="https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/">Press Gazette</a>, encontró que el tráfico de búsqueda de Google hacia los medios cayó un 33% a nivel mundial y un 38% en EE. UU. en el año hasta noviembre de 2025. Un análisis del Pew Research Center citado en el artículo encontró que la gente hizo clic en un resultado tradicional en el 8% de las visitas que mostraban un resumen de IA, frente al 15% de las visitas sin él.</p>
+
+<h2>¿Cuánto peso debería darle un vendedor a un solo estudio?</h2>
+
+<p>Tómalo como evidencia sólida sobre la dirección, no como un pronóstico para tu tienda. El artículo se publicó en arXiv el 18 de agosto de 2026, no ha pasado revisión por pares y todas las páginas del PDF siguen llevando una marca de agua de «Draft» (borrador). Los participantes se reclutaron en línea y eran mayoritariamente jóvenes y con estudios universitarios.</p>
+
+<p>Además, el diseño era más extremo que la vida diaria. Antes de la asignación, solo el 0,6% de las búsquedas de los participantes usaba AI Mode, y luego el estudio las forzó todas a AI Mode. Midió clics hacia sitios de noticias, Reddit y la web en general, no recorridos de compra en particular. Aun así, es la prueba más limpia disponible y coincide con los datos de tráfico.</p>
+
+<h2>¿Qué debería cambiar una tienda a medida que crece Google AI Mode?</h2>
+
+<p>No puedes desactivar AI Mode para tus clientes. Lo que sí puedes controlar es qué páginas siguen ganándose un clic y cómo mides el éxito cuando llegan menos clics.</p>
+
+<ol>
+<li><strong>Mide la demanda de marca, no solo las sesiones.</strong> En Search Console, separa las consultas de marca (el nombre de tu tienda o producto) de las genéricas. Si las impresiones de marca se mantienen mientras caen los clics genéricos, las respuestas de IA se están encargando de la investigación inicial y los compradores te siguen encontrando después. Nuestra guía para <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">leer el tráfico de AI Overviews y AI Mode en Search Console</a> muestra dónde mirar.</li>
+<li><strong>Crea páginas que respondan preguntas de comparación.</strong> Las preguntas específicas, como qué tabla de cortar de bambú aguanta el lavavajillas o qué MOQ acepta una fábrica de moldes de silicona, son donde una respuesta de IA se apoya en páginas detalladas y donde un comprador todavía hace clic para comprobar. Usa tablas comparativas, especificaciones reales y ventajas y desventajas honestas.</li>
+<li><strong>Deja de apostar por los términos genéricos.</strong> Las consultas amplias de una o dos palabras son las más fáciles de resolver para una respuesta de IA sin necesidad de un clic. Posicionarse por ellas vale menos cada trimestre.</li>
+<li><strong>Ofrece lo que un resumen no puede.</strong> Herramientas de tallas, plazos de envío a cada estado de EE. UU., fotos reales de producto, un formulario para pedir muestras: razones para visitar tu sitio que una tarjeta de respuesta no puede reemplazar.</li>
+<li><strong>Vuelve a revisar la búsqueda pagada dentro de AI Mode.</strong> La caída de clics en anuncios del estudio ocurrió cuando AI Mode no mostraba anuncios. Google introdujo anuncios de shopping patrocinados en AI Mode en febrero de 2026, así que haz pruebas en lugar de suponer que tus campañas se comportan como antes.</li>
+<li><strong>Busca que te nombren en la respuesta.</strong> Cuando una respuesta de IA cita tu marca, sigues presente en la mente del comprador aunque no haya clic. Nuestro artículo sobre <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO y AEO</a> explica en qué se diferencia eso de posicionar, y nuestro análisis sobre <a href="/blog/en/ai-overviews-branded-queries-seo-traffic/">AI Overviews y las búsquedas de marca</a> muestra por qué también hay que vigilar los términos de marca.</li>
+</ol>
+
+<p>El estudio no significa que la búsqueda esté acabada como canal. Significa que los clics se están convirtiendo en el premio para las páginas que responden algo que un resumen de IA no puede, y que la visibilidad dentro de la propia respuesta se está convirtiendo en un objetivo en sí mismo. Nuestro <a href="/#geo">servicio de GEO</a> está construido en torno a ese segundo objetivo.</p>
+== insight_quote ==
+Cuando la respuesta llega primero, el clic se vuelve opcional.
+== insight ==
+Los economistas distinguen entre bienes complementarios, que aumentan la demanda unos de otros, y sustitutos, que se reemplazan entre sí. Google dice que las respuestas de IA complementan a los sitios web; este experimento es una de las primeras pruebas aleatorizadas de esa afirmación y, en el caso de AI Mode, sus resultados apuntan hacia la sustitución.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Anuncios
+== prop_intro ==
+GEO Autopilot de ToucHigh está pensado para un mundo de búsqueda en el que menos gente hace clic:
+== prop_items ==
+- una auditoría de dónde falta tu tienda en las respuestas de ChatGPT, Perplexity, Google AI Mode y AI Overviews;
+- páginas comparativas, respuestas y datos de producto redactados y publicados por nosotros, enfocados en las preguntas concretas que hacen los compradores;
+- la cuota de citas en IA medida junto a la búsqueda de marca, para que veas la visibilidad que nunca aparece como un clic.
+== prop_outro ==
+Reserva una llamada de estrategia de 30 minutos y revisaremos cómo aparece hoy tu tienda en las respuestas de IA.
+== faq ==
+Q: ¿Qué es Google AI Mode?
+A: Es el modo de búsqueda conversacional de Google, que responde con una respuesta redactada por IA y un pequeño conjunto de enlaces en lugar de una lista de resultados. Google dijo en mayo de 2026 que AI Mode había superado los 1.000 millones de usuarios activos mensuales.
+Q: ¿El estudio demostró que los AI Overviews reducen los clics?
+A: No de forma concluyente. Ocultar los AI Overviews aumentó los clics en 2,7 puntos en el análisis principal, lo cual no fue estadísticamente significativo, en parte porque un cambio en la página de Google impidió que el filtro funcionara durante buena parte del estudio. El resultado sólido es el de AI Mode.
+Q: ¿El estudio sobre AI Mode y los clics tiene revisión por pares?
+A: No. Se publicó en arXiv el 18 de agosto de 2026 como preprint y todavía lleva una marca de agua de «Draft» (borrador). Fue prerregistrado, lo que lo hace más creíble que la mayoría de los análisis de tráfico, pero sus conclusiones podrían cambiar durante la revisión.
+Q: ¿Cómo puedo saber si AI Mode está afectando el tráfico de mi tienda?
+A: Compara los clics y las impresiones de Search Console para consultas de marca y genéricas a lo largo de varios meses. Si los clics genéricos caen mientras las impresiones y la demanda de marca se mantienen estables, lo más probable es que las respuestas de IA estén absorbiendo la investigación inicial, no que los compradores hayan perdido interés en ti.
+== note ==
+Escribimos esto porque los dueños de tiendas nos siguen enviando gráficas de tráfico y preguntando si AI Mode tiene la culpa, y este es el primer estudio que responde con un experimento y no con una correlación.

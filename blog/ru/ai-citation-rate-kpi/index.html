@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPI видимости в ИИ-поиске: доля цитирования | ToucHigh</title>
+<meta name="description" content="Когда шорт-лист формируется прямо в ответе ИИ, отслеживание позиций перестаёт работать. Как измерять видимость в ИИ-поиске с помощью доли цитирования, панели промптов и данных о продажах.">
+<link rel="canonical" href="https://touchigh.ai/blog/ru/ai-citation-rate-kpi/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="видимость в ИИ-поиске, доля цитирования ИИ, как измерить видимость в ИИ, KPI AI SEO, метрики GEO, доля голоса в ответах ИИ, отслеживание упоминаний бренда в ChatGPT">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/ai-citation-rate-kpi/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/ru/ai-citation-rate-kpi/">
+<meta property="og:title" content="Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций">
+<meta property="og:description" content="Когда шорт-лист формируется прямо в ответе ИИ, отслеживание позиций перестаёт работать. Как измерять видимость в ИИ-поиске с помощью доли цитирования, панели промптов и данных о продажах.">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t102-ru.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="article:published_time" content="2027-06-28T10:00:00+08:00">
+<meta property="article:modified_time" content="2027-06-28T10:00:00+08:00">
+<meta property="article:section" content="Измерение">
+<meta property="article:tag" content="Видимость в ИИ-поиске">
+<meta property="article:tag" content="Доля цитирования">
+<meta property="article:tag" content="Измерение GEO">
+<meta property="article:tag" content="KPI">
+<meta property="article:tag" content="Отслеживание промптов">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций">
+<meta name="twitter:description" content="Когда шорт-лист формируется прямо в ответе ИИ, отслеживание позиций перестаёт работать. Как измерять видимость в ИИ-поиске с помощью доли цитирования, панели промптов и данных о продажах.">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t102-ru.jpg">
+<meta name="twitter:image:alt" content="Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/ru/ai-citation-rate-kpi/#article","url":"https://touchigh.ai/blog/ru/ai-citation-rate-kpi/","mainEntityOfPage":"https://touchigh.ai/blog/ru/ai-citation-rate-kpi/","headline":"Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций","alternativeHeadline":"KPI видимости в ИИ-поиске: доля цитирования","description":"Когда шорт-лист формируется прямо в ответе ИИ, отслеживание позиций перестаёт работать. Как измерять видимость в ИИ-поиске с помощью доли цитирования, панели промптов и данных о продажах.","abstract":"Измеряйте долю цитирования в ИИ — долю релевантных покупательских промптов в отслеживаемых вами ИИ-ассистентах, в ответах на которые упоминается ваш бренд. Это ближайший аналог позиции для видимости в ИИ-поиске, и в руководстве Similarweb по GEO используется похожая основная метрика — доля ответов ИИ на набор промптов, в которых присутствует бренд. Соберите фиксированную панель из 20–50 промптов без названия бренда, каждый месяц прогоняйте её в 4–5 ассистентах и фиксируйте также позицию, подачу и процитированные источники. Затем читайте этот показатель вместе с брендовыми запросами, переходами из ИИ и продажами: доля цитирования — опережающий индикатор, а не выручка.","image":["https://touchigh.ai/assets/blog/og/t102-ru.jpg","https://touchigh.ai/assets/blog/hero/t102.jpg"],"datePublished":"2027-06-28T10:00:00+08:00","dateModified":"2027-06-28T10:00:00+08:00","inLanguage":"ru","author":{"@type":"Organization","name":"Исследовательская команда ToucHigh","url":"https://touchigh.ai/blog/ru/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"Измерение","keywords":"видимость в ИИ-поиске, доля цитирования ИИ, как измерить видимость в ИИ, KPI AI SEO, метрики GEO, доля голоса в ответах ИИ, отслеживание упоминаний бренда в ChatGPT","wordCount":1394,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/ru/#blog","name":"Блог ToucHigh"},"about":[{"@type":"Thing","name":"Видимость в ИИ-поиске"},{"@type":"Thing","name":"Доля цитирования"},{"@type":"Thing","name":"Измерение GEO"},{"@type":"Thing","name":"KPI"},{"@type":"Thing","name":"Отслеживание промптов"}],"citation":[{"@type":"CreativeWork","name":"What Is Generative Engine Optimization (GEO): A Complete 2026 Guide","url":"https://aisearch.similarweb.com/blog/what-is-geo/","datePublished":"2026-03-23","publisher":{"@type":"Organization","name":"Similarweb"}},{"@type":"CreativeWork","name":"A Critical Survey of Generative Engine Optimization (2023-2026)","url":"https://www.alphaxiv.org/abs/2607.14035","datePublished":"2026-07-15","publisher":{"@type":"Organization","name":"Olivier Martinez (arXiv 2607.14035)"}},{"@type":"CreativeWork","name":"Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines","url":"https://arxiv.org/abs/2606.20065","datePublished":"2026-06-18","publisher":{"@type":"Organization","name":"Pratyush Kumar (arXiv 2606.20065)"}},{"@type":"CreativeWork","name":"GenOptima publishes first industry-wide AI Citation Rate Benchmark report for Q1 2026","url":"https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026","datePublished":"2026-04-01","publisher":{"@type":"Organization","name":"GenOptima via Barchart"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/ai-citation-rate-kpi/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Чем доля цитирования отличается от доли голоса?","acceptedAnswer":{"@type":"Answer","text":"Доля цитирования — это доля промптов, в ответах на которые вас называют. Доля голоса сравнивает ваши упоминания с упоминаниями конкурентов и показывает, какая часть разговора приходится на вас, когда бренды вообще упоминаются."}},{"@type":"Question","name":"Сколько промптов нам нужно?","acceptedAnswer":{"@type":"Answer","text":"Небольшому бренду, чтобы увидеть тренд, достаточно 20–50 покупательских промптов без названия бренда в 4–5 ассистентах. Не меняйте набор как минимум квартал и запускайте каждый промпт больше одного раза за цикл."}},{"@type":"Question","name":"Стоит ли включать промпты с названием нашего бренда?","acceptedAnswer":{"@type":"Answer","text":"Только несколько, и отчитывайтесь по ним отдельно. Исследование Кумара (июнь 2026 года) показало, что промпты с названием бренда распознают его в 94 % случаев или чаще в каждой системе, что завышает показатель."}},{"@type":"Question","name":"Означает ли более высокая доля цитирования рост продаж?","acceptedAnswer":{"@type":"Answer","text":"Сама по себе — нет. Similarweb считает цитирование в ответе ИИ новой точкой конверсии, но подтверждать это стоит брендовыми запросами, переходами из ИИ, ответами в опросах и продажами на протяжении двух-трёх месяцев."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/ru/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://touchigh.ai/blog/ru/"},{"@type":"ListItem","position":3,"name":"Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций","item":"https://touchigh.ai/blog/ru/ai-citation-rate-kpi/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">На этой странице</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/ru/">Главная</a>
+      <a href="/ru/#products">Продукты</a>
+      <a href="/ru/#faq">Вопросы и ответы</a>
+      <a href="/ru/pro/">ToucHigh PRO</a>
+      <a href="/blog/ru/" class="on">Блог</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="Язык: Русский"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">RU</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="Язык" hidden><li><a href="/blog/zh/ai-citation-rate-kpi/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/ai-citation-rate-kpi/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/ai-citation-rate-kpi/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/ai-citation-rate-kpi/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/blog/ko/ai-citation-rate-kpi/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/ai-citation-rate-kpi/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/ai-citation-rate-kpi/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/blog/id/ai-citation-rate-kpi/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/ai-citation-rate-kpi/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/ai-citation-rate-kpi/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/ai-citation-rate-kpi/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/ai-citation-rate-kpi/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/ai-citation-rate-kpi/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/ai-citation-rate-kpi/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/ai-citation-rate-kpi/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/ai-citation-rate-kpi/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/ai-citation-rate-kpi/" hreflang="ru" lang="ru" data-short="RU" aria-current="page">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">Войти</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">Записаться на звонок</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/ru/">Главная</a><span>/</span><a href="/blog/ru/">Блог</a><span>/</span><span>Измерение</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">Измерение</div>
+    <h1>Доля цитирования в ИИ: KPI видимости в ИИ-поиске, который приходит на смену отслеживанию позиций</h1>
+    <p class="dek">Вопрос «На какой мы позиции?» превращается в «В какой доле вопросов покупателей нас называют?». Рассказываем, как определить этот показатель, собрать небольшую панель промптов для его отслеживания и читать его вместе с брендовыми запросами и продажами.</p>
+    <div class="a-meta"><b>Исследовательская команда ToucHigh</b><span>Опубликовано <time datetime="2027-06-28T10:00:00+08:00">28.6.2027</time></span><span>5 мин чтения</span><span class="lang-badge">Русский</span></div>
+    <div class="a-langs">Также на<a href="/blog/zh/ai-citation-rate-kpi/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/ai-citation-rate-kpi/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/ai-citation-rate-kpi/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ja/ai-citation-rate-kpi/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('tl','ja')}catch(e){}">日本語</a><a href="/blog/ko/ai-citation-rate-kpi/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/ai-citation-rate-kpi/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/vi/ai-citation-rate-kpi/" hreflang="vi" lang="vi" onclick="try{localStorage.setItem('tl','vi')}catch(e){}">Tiếng Việt</a><a href="/blog/id/ai-citation-rate-kpi/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/ai-citation-rate-kpi/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/ai-citation-rate-kpi/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/ai-citation-rate-kpi/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/ai-citation-rate-kpi/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/ai-citation-rate-kpi/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/ai-citation-rate-kpi/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/ai-citation-rate-kpi/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/ai-citation-rate-kpi/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t102-768.webp 768w, /assets/blog/hero/t102-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t102.jpg" alt="Глиняная сетка из маленьких облачков чата, расставленных по промптам и системам; некоторые светятся оранжевым там, где упоминается бренд, а рядом стоит циферблат с процентами." width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="Вопрос, на который отвечает статья"><span class="qm">“</span><div><div class="eyebrow">Вопрос, на который отвечает статья</div><p class="q">Наш SEO-отчёт по-прежнему показывает позиции по ключевым словам, но покупатели теперь просят рекомендации у ChatGPT и Google AI Mode. Что нам измерять вместо этого?</p><p class="ans"><b>Коротко</b>Измеряйте долю цитирования в ИИ — долю релевантных покупательских промптов в отслеживаемых вами ИИ-ассистентах, в ответах на которые упоминается ваш бренд. Это ближайший аналог позиции для видимости в ИИ-поиске, и в руководстве Similarweb по GEO используется похожая основная метрика — доля ответов ИИ на набор промптов, в которых присутствует бренд. Соберите фиксированную панель из 20–50 промптов без названия бренда, каждый месяц прогоняйте её в 4–5 ассистентах и фиксируйте также позицию, подачу и процитированные источники. Затем читайте этот показатель вместе с брендовыми запросами, переходами из ИИ и продажами: доля цитирования — опережающий индикатор, а не выручка.</p></div></section>
+      <section class="kt takeaways"><h2>Главное</h2><ul><li>Similarweb сообщает, что 35 % потребителей в США используют ИИ на этапе поиска товаров, тогда как поисковиками пользуются 13,6 %, и считает цитирование в ответе ИИ новой точкой конверсии.</li><li>Основная GEO-метрика Similarweb, brand visibility score, — это доля ответов ИИ на набор промптов, в которых присутствует бренд.</li><li>Критический обзор исследований GEO, опубликованный в июле 2026 года, отмечает, что коммерческие аудиты показывают слабое пересечение источников и значительный разброс между запусками, поэтому разовые проверки вводят в заблуждение.</li><li>В исследовании Кумара (июнь 2026 года) 77,5 % сочетаний бренда, промпта и системы во всех запусках либо всегда, либо никогда не упоминались, тогда как тональность менялась примерно в 6,7 раза чаще, чем факт упоминания.</li><li>В том же исследовании видимость при первом замере составляла 73 % у широко известных брендов, 44 % у брендов среднего сегмента и 11 % у нишевых и небольших брендов.</li></ul></section>
+      <div class="prose"><p>Двадцать лет SEO-отчёт начинался с позиции: 3-е место по запросу «шоперы с логотипом», рост с 7-го. Эта цифра предполагала страницу из десяти синих ссылок. Когда покупатель просит ChatGPT или Google AI Mode предложить варианты и получает короткий текстовый ответ, позиций с 1-й по 10-ю для отслеживания просто нет. Остаётся один вопрос: назвали вас или нет?</p>
+
+<p>В этом руководстве мы определяем замещающую метрику — долю цитирования в ИИ — и показываем, как небольшая команда может отслеживать её за несколько часов в месяц.</p>
+
+<h2 id="s1">Почему отслеживание позиций перестаёт работать в ответах ИИ?</h2>
+
+<p>Потому что ответ и есть шорт-лист. Согласно Generative AI Brand Visibility Index 2026 от Similarweb, 35 % потребителей в США уже используют ИИ на этапе поиска товаров, тогда как поисковиками пользуются 13,6 %. <a href="https://aisearch.similarweb.com/blog/what-is-geo/">Руководство Similarweb по GEO</a> формулирует следствие прямо: «Цитирование в ответе теперь и есть событие конверсии».</p>
+
+<p>К тому же ответы ИИ меняются от запуска к запуску. <a href="https://www.alphaxiv.org/abs/2607.14035">Критический обзор исследований GEO</a> Оливье Мартинеса, опубликованный в июле 2026 года, сообщает, что коммерческие аудиты фиксируют слабое пересечение процитированных источников и значительный разброс между повторными запусками. Один скриншот одного ответа — это случай из практики, а не метрика.</p>
+
+<h2 id="s2">Что такое доля цитирования в ИИ?</h2>
+
+<p>Доля цитирования в ИИ — это доля релевантных промптов в отслеживаемых вами ассистентах, в ответах на которые упоминается ваш бренд. Если вы отслеживаете 30 промптов в 4 ассистентах, это 120 проверок. Если вас назвали в 18 из них, ваша доля цитирования — 15 %.</p>
+
+<p>Разные компании называют близкие версии этого показателя по-разному. Основная метрика Similarweb — brand visibility score: доля ответов ИИ на набор промптов, в которых присутствует бренд. Статья Пратьюша Кумара на arXiv, вышедшая в июне 2026 года и посвящённая <a href="https://arxiv.org/abs/2606.20065">измерению видимости брендов в пяти ИИ-системах</a>, называет его видимостью и определяет для каждой системы как долю промптов бренда, в ответах на которые он упоминается. В апреле 2026 года GEO-компания GenOptima объявила о том, что она назвала <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">первым общеотраслевым AI Citation Rate Benchmark</a> — стандартным способом отслеживать, как часто ИИ-поисковики цитируют бренды. Это заявление коммерческой компании, поэтому воспринимайте его как подход одной фирмы, а не как отраслевой стандарт.</p>
+
+<p>Два дополнительных показателя делают долю цитирования полезнее. Средняя позиция показывает, первая вы рекомендация или пятая. Доля голоса — это ваши упоминания, делённые на сумму ваших упоминаний и упоминаний конкурентов. Кумар приводит эти показатели отдельно, вместе с тональностью, а не сводит их в один балл, и эту привычку стоит перенять.</p>
+
+<h2 id="s3">Как собрать панель промптов для отслеживания видимости в ИИ-поиске?</h2>
+
+<ol>
+<li><strong>Выберите 20–50 промптов</strong>, которые ввёл бы реальный покупатель, в основном без названия вашего бренда: «лучший термоланчбокс для детей», «OEM-производитель бамбуковых разделочных досок с сертификацией FSC». Наш <a href="/blog/ru/chatgpt-supplier-shortlist-audit/">аудит шорт-листа на 30 промптов</a> показывает, как их составить.</li>
+<li><strong>Выберите 4–5 ассистентов</strong>, которыми пользуются ваши покупатели, например ChatGPT, Google AI Mode, Gemini, Perplexity и Claude.</li>
+<li><strong>Запускайте каждый промпт больше одного раза</strong> за цикл, в новой сессии, и считайте, в скольких запусках вас назвали.</li>
+<li><strong>Каждый раз фиксируйте одни и те же поля</strong> по таблице ниже.</li>
+<li><strong>Не меняйте панель как минимум квартал.</strong> Замена промптов на полпути ломает линию тренда.</li>
+<li><strong>Повторяйте замер ежемесячно</strong>, в одну и ту же неделю каждого месяца.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Поле</th><th>Что фиксировать</th><th>Почему это важно</th></tr></thead>
+<tbody>
+<tr><td>Упомянут?</td><td>Да или нет, для каждого запуска</td><td>Это и есть доля цитирования</td></tr>
+<tr><td>Позиция</td><td>1-я, 2-я, 3-я или ниже в ответе</td><td>Быть первой рекомендацией ценнее, чем упоминанием в конце</td></tr>
+<tr><td>Подача</td><td>Рекомендован, указан среди вариантов, упомянут вскользь или негативно</td><td>Отличает настоящую рекомендацию от сноски</td></tr>
+<tr><td>Процитированные источники</td><td>Каждый URL, на который ссылается ответ</td><td>Показывает, какие страницы исправить и к каким сторонним подборкам обратиться</td></tr>
+<tr><td>Упомянутые конкуренты</td><td>Каждый названный бренд</td><td>Даёт вам долю голоса</td></tr>
+</tbody>
+</table></div>
+
+<p>Колонка с процитированными источниками часто оказывается самой полезной. Если в ней раз за разом появляются одни и те же подборки обзоров, наше руководство о том, <a href="/blog/ru/best-of-listicles-ai-citations/">как попасть в подборки «лучших»</a>, подскажет, что делать дальше.</p>
+
+<h2 id="s4">Какая доля цитирования в ИИ считается хорошей?</h2>
+
+<p>Это зависит от известности бренда, поэтому сравнивайте себя со своими прошлыми результатами и с прямыми конкурентами. Данные Кумара дают представление о масштабе. При первом замере широко известные бренды появлялись в 73 % релевантных ответов ИИ, устоявшиеся бренды среднего сегмента — в 44 %, а нишевые и небольшие — в 11 %.</p>
+
+<p>В большинстве промптов не используйте название своего бренда. Кумар обнаружил, что промпты с названием бренда распознают его в 94 % случаев или чаще в каждой системе, поэтому панель, заполненная вашим собственным именем, будет вам льстить. Честная проверка — промпты без названия бренда.</p>
+
+<h2 id="s5">Насколько шумный этот показатель?</h2>
+
+<p>Упоминания стабильнее, чем можно ожидать, а вот тональность — нет. В данных Кумара 77,5 % сочетаний бренда, промпта и системы в повторных запусках либо всегда, либо никогда не упоминались. То, подавался ли бренд позитивно или негативно, менялось примерно в 6,7 раза чаще, чем сам факт упоминания. Сделайте долю упоминаний своим главным показателем, а тональность рассматривайте как повод для разбора, а не как балл для отчёта.</p>
+
+<p>Обзор Мартинеса рекомендует всем, кто изучает эффекты GEO, повторные замеры, перефразированные промпты и контрольные группы. Небольшому продавцу не нужен исследовательский протокол, но идея та же: несколько запусков на промпт, неизменные формулировки и сравнение с конкурентами.</p>
+
+<h2 id="s6">Как читать долю цитирования вместе с брендовыми запросами и продажами?</h2>
+
+<p>Доля цитирования — опережающий индикатор. Читайте её вместе с показателями, которые подтверждают, что покупатели действовали на основе увиденного:</p>
+
+<ul>
+<li><strong>Брендовые запросы</strong> в Google Search Console. Если ответы ИИ упоминают вас чаще, больше людей должны искать вас по названию.</li>
+<li><strong>Переходы из ИИ и прямые заходы</strong> в вашей аналитике — для сессий, пришедших из ИИ-ассистентов.</li>
+<li><strong>Ответы на вопрос «Как вы о нас узнали?»</strong> в формах оформления заказа или заявки. Наше <a href="/blog/ru/ai-attribution-post-purchase-survey/">руководство по опросам после покупки</a> показывает, как добавить ИИ-ассистентов в варианты ответа.</li>
+<li><strong>Продажи или заявки</strong> по товарам и категориям, которые охватывает ваша панель.</li>
+</ul>
+
+<p>Ищите движение в одном направлении на протяжении двух-трёх месяцев, а не совпадения от недели к неделе. Если доля цитирования растёт, а брендовые запросы и ответы в опросах стоят на месте, проверьте, какие промпты улучшились. Возможно, вы выигрываете вопросы, которые на самом деле задают немногие покупатели.</p></div>
+      <aside class="insight" aria-label="Инсайт"><div class="eyebrow">Инсайт</div><blockquote>В ИИ-поиске нет второй страницы. Вас либо называют, либо нет.</blockquote><p>Статистики отделяют сигнал от шума, многократно повторяя выборку и сохраняя неизменным метод. Доля цитирования, построенная так же — с фиксированными промптами, несколькими запусками и ежемесячной периодичностью, — превращает поток непредсказуемых ответов в тренд, которым можно управлять. Именно таким и должен быть любой рабочий KPI.</p></aside>
+      <section class="prop" aria-label="Как помогает ToucHigh">
+        <div class="ph"><div class="eyebrow">GEO Autopilot</div><h2>Как помогает ToucHigh</h2></div>
+        <div class="pb prose"><p>GEO Autopilot от ToucHigh построен вокруг этой метрики:</p><ul><li>фиксированная панель промптов для вашей категории, которую мы каждый месяц прогоняем в ChatGPT, Perplexity, Google AI и Gemini;</li><li>доля цитирования, позиция, подача и процитированные источники в одном отчёте рядом с показателями конкурентов;</li><li>исправления, которые мы готовим и внедряем для промптов, где вас нет, чтобы показателю было за счёт чего расти.</li></ul><p>Запишитесь на 30-минутную стратегическую консультацию: мы в режиме реального времени прогоним часть промптов ваших покупателей и покажем, где вас называют сегодня.</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T102')">Записаться на 30-минутную стратегическую сессию →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T102'})}catch(e){}">Войти в ToucHigh</a></div>
+      </section>
+      <section class="faq" aria-label="Вопросы и ответы"><h2>Вопросы и ответы</h2><details open><summary>Чем доля цитирования отличается от доли голоса?</summary><p>Доля цитирования — это доля промптов, в ответах на которые вас называют. Доля голоса сравнивает ваши упоминания с упоминаниями конкурентов и показывает, какая часть разговора приходится на вас, когда бренды вообще упоминаются.</p></details><details><summary>Сколько промптов нам нужно?</summary><p>Небольшому бренду, чтобы увидеть тренд, достаточно 20–50 покупательских промптов без названия бренда в 4–5 ассистентах. Не меняйте набор как минимум квартал и запускайте каждый промпт больше одного раза за цикл.</p></details><details><summary>Стоит ли включать промпты с названием нашего бренда?</summary><p>Только несколько, и отчитывайтесь по ним отдельно. Исследование Кумара (июнь 2026 года) показало, что промпты с названием бренда распознают его в 94 % случаев или чаще в каждой системе, что завышает показатель.</p></details><details><summary>Означает ли более высокая доля цитирования рост продаж?</summary><p>Сама по себе — нет. Similarweb считает цитирование в ответе ИИ новой точкой конверсии, но подтверждать это стоит брендовыми запросами, переходами из ИИ, ответами в опросах и продажами на протяжении двух-трёх месяцев.</p></details></section>
+      <section class="srcs"><h2>Источники</h2><ol><li><a href="https://aisearch.similarweb.com/blog/what-is-geo/" rel="noopener" target="_blank">What Is Generative Engine Optimization (GEO): A Complete 2026 Guide</a> — Similarweb, 2026-03-23</li><li><a href="https://www.alphaxiv.org/abs/2607.14035" rel="noopener" target="_blank">A Critical Survey of Generative Engine Optimization (2023-2026)</a> — Olivier Martinez (arXiv 2607.14035), 2026-07-15</li><li><a href="https://arxiv.org/abs/2606.20065" rel="noopener" target="_blank">Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines</a> — Pratyush Kumar (arXiv 2606.20065), 2026-06-18</li><li><a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026" rel="noopener" target="_blank">GenOptima publishes first industry-wide AI Citation Rate Benchmark report for Q1 2026</a> — GenOptima via Barchart, 2026-04-01</li></ol></section>
+      <p class="note"><b>Зачем мы это написали</b>Мы написали эту статью, потому что клиенты постоянно спрашивают, почему их позиции по ключевым словам выглядят хорошо, а покупатели говорят, что нашли конкурента через ChatGPT. Доля цитирования — это показатель, с помощью которого мы закрываем этот разрыв.</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="На этой странице"><h4>На этой странице</h4><a href="#s1">Почему отслеживание позиций перестаёт работать в ответах ИИ?</a><a href="#s2">Что такое доля цитирования в ИИ?</a><a href="#s3">Как собрать панель промптов для отслеживания видимости в ИИ-поиске?</a><a href="#s4">Какая доля цитирования в ИИ считается хорошей?</a><a href="#s5">Насколько шумный этот показатель?</a><a href="#s6">Как читать долю цитирования вместе с брендовыми запросами и продажами?</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>Узнайте, где вас не видно в ИИ-поиске США</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">Записаться на звонок</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">Войти</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>Похожие статьи</h2>
+  <div class="grid"><a class="card" href="/blog/ru/zero-click-search-what-to-measure/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t85-768.webp"><img src="/assets/blog/hero/t85.jpg" alt="Пластилиновая панель показателей, на которой старый датчик посещений потускнел и стал серым, а новые оранжевые датчики упоминаний бренда, ИИ-цитирований и вовлечённости ярко светятся." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ru"><div class="eyebrow">Измерение</div><h3>Поиск без кликов: две трети поисковых запросов в Google заканчиваются без клика</h3><p>Раньше посещения сайта неплохо показывали, насколько вы заметны в поиске. Эта связь разрушается. Разбираем цифры 2026 года, что они могут и чего не могут сказать, и простую карту показателей, которую небольшая команда сможет вести каждый месяц.</p><div class="meta"><span class="lg">Русский</span><span>4 мин чтения</span></div></div></a><a class="card" href="/blog/ru/ai-seo-vs-geo-vs-aeo/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t73-768.webp"><img src="/assets/blog/hero/t73.jpg" alt="Три полупрозрачных перекрывающихся глиняных диска с лупой, искоркой и облачком чата образуют диаграмму Венна на светло-сером полу; в месте их пересечения стоит маленький магазин." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ru"><div class="eyebrow">GEO и ИИ-поиск</div><h3>AI SEO, GEO и AEO: что означает каждый термин и за что стоит платить</h3><p>Три названия, одна задача: добиться, чтобы ИИ упоминал ваш бренд в своих ответах. Откуда взялся каждый ярлык, сколько за ним доказательств и как оценить предложение подрядчика, как бы оно ни называлось.</p><div class="meta"><span class="lg">Русский</span><span>5 мин чтения</span></div></div></a><a class="card" href="/blog/ru/youtube-ai-overviews-video-citations/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t74-768.webp"><img src="/assets/blog/hero/t74.jpg" alt="Маленькая пластилиновая видеокамера на штативе перед скромной мастерской, над ней большая светящаяся карточка ИИ-ответа со встроенной миниатюрой с кнопкой воспроизведения, снятой этой камерой." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ru"><div class="eyebrow">GEO и ИИ-поиск</div><h3>Видео-SEO для ИИ-ответов: почему Google цитирует небольшие YouTube-каналы</h3><p>ИИ-ответы Google цитируют YouTube чаще, чем любой другой сайт, и выбранные видео в основном небольшие и свежие. Это меняет расчёт для продавца, у которого пока нет аудитории.</p><div class="meta"><span class="lg">Русский</span><span>5 мин чтения</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/ru/">← Назад в блог</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>Узнайте, где вас не видно в ИИ-поиске США</h2>
+  <p>Запишитесь на бесплатный 30-минутный звонок, и мы вживую проведём аудит видимости вашего магазина в ИИ.</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">Записаться на 30-минутную стратегическую сессию →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">Войти в ToucHigh</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">Видимость в ИИ-поиске, соцсети и реклама на автопилоте для МСБ и кросс-бордер продавцов.</p></div>
+      <div><h4>ToucHigh</h4><a href="/ru/">Главная</a><a href="/ru/#geo">GEO Autopilot</a><a href="/ru/#social">Social Autopilot</a><a href="/ru/pro/">ToucHigh PRO</a></div>
+      <div><h4>Блог</h4><a href="/blog/ru/">Блог</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>Войти</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">Записаться на звонок</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

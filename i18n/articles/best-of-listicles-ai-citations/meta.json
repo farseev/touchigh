@@ -1,0 +1,26 @@
+{
+ "num": "t95",
+ "original": "en",
+ "cat": "geo-ai-search",
+ "hero": "t95",
+ "published": "2027-05-09T09:40:00+08:00",
+ "landing": "supplier",
+ "related": [
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations",
+  "llms-txt-worth-it"
+ ],
+ "sources": [
+  {
+   "name": "Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines",
+   "url": "https://arxiv.org/abs/2606.20065",
+   "publisher": "Pratyush Kumar (arXiv 2606.20065)",
+   "date": "2026-06-18"
+  },
+  {
+   "name": "Shopping with ChatGPT Search",
+   "url": "https://help.openai.com/en/articles/11128490",
+   "publisher": "OpenAI Help Center"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+== title ==
+Pencarian Tanpa Klik: Dua Pertiga Pencarian Google Berakhir Tanpa Klik
+== seo_title ==
+Zero-Click Search 2026: Apa yang Sebaiknya Diukur | ToucHigh
+== desc ==
+Data SparkToro menunjukkan 68% pencarian Google di AS berakhir tanpa klik pada awal 2026. Berikut kartu skor lima metrik untuk mengukur visibilitas saat trafik turun.
+== dek ==
+Kunjungan situs web dulu cukup bagus sebagai pengganti ukuran seberapa terlihat Anda di pencarian. Hubungan itu kini mulai putus. Berikut angka-angka 2026, apa yang bisa dan tidak bisa disampaikannya, dan kartu skor sederhana yang bisa diisi tim kecil setiap bulan.
+== section ==
+Pengukuran
+== tags ==
+Pencarian tanpa klik | Pengukuran | Visibilitas pencarian AI | Pencarian bermerek | KPI
+== keywords ==
+zero click search, pencarian tanpa klik 2026, visibilitas di pencarian AI, cara mengukur visibilitas merek tanpa trafik, seo ai overviews, kpi seo 2026
+== read ==
+4
+== q ==
+Trafik organik kami terus turun, tetapi penjualan tidak turun sebanyak itu. Apakah kami makin tidak terlihat, atau kami hanya mengukur hal yang salah?
+== a ==
+Kemungkinan besar yang kedua. Analisis SparkToro tahun 2026 atas data panel Similarweb menemukan 68% pencarian Google di AS dari Januari hingga April 2026 berakhir tanpa klik, dan hanya sekitar 232 dari setiap 1.000 pencarian yang menghasilkan klik ke web terbuka. Ketika sebagian besar pencarian berakhir di Google, trafik yang turun tidak membuktikan visibilitas yang turun. Pantau lima hal di samping sesi: permintaan pencarian bermerek, porsi kutipan AI, konversi berbantu, interaksi media sosial, serta kunjungan langsung dan kunjungan berulang.
+== takeaways ==
+- SparkToro menemukan 68% pencarian Google di AS pada Januari hingga April 2026 berakhir tanpa klik, naik dari sekitar 60% dalam studinya tahun 2024, yang memakai panel data berbeda.
+- Untuk setiap 1.000 pencarian Google di AS, sekitar 232 klik mencapai web terbuka, menurut ringkasan data dari Search Engine Journal.
+- Hanya 0,34% pencarian dalam dataset yang berpindah ke Google AI Mode, jadi sejauh ini AI Mode hanya menjelaskan sedikit dari kenaikan pencarian tanpa klik.
+- Porsi klik iklan berbayar naik dari 1% menjadi 6%, tetapi Rand Fishkin mengingatkan bahwa angka 2024 kemungkinan terlalu rendah.
+- Pelacak Ahrefs menunjukkan porsi Google atas trafik ke situs yang dilacaknya turun 8 poin antara Juni 2025 dan Mei 2026.
+== alt ==
+Dasbor dari tanah liat dengan pengukur kunjungan lama yang redup dan abu-abu, sementara pengukur oranye baru untuk sebutan merek, kutipan AI, dan interaksi menyala terang.
+== body ==
+<p>Selama dua puluh tahun, usaha kecil bisa menganggap trafik organik sebagai skor kasar untuk visibilitas di pencarian. Jika makin banyak orang menemukan Anda di Google, makin banyak pula yang mengunjungi situs Anda. Asumsi itu tidak berlaku lagi. Sebagian besar pencarian Google kini berakhir di Google, sehingga sebuah toko bisa dilihat lebih banyak pembeli daripada tahun lalu dan tetap menerima lebih sedikit kunjungan.</p>
+
+<p>Artikel ini membahas angka pencarian tanpa klik terbaru, keterbatasannya, dan kartu skor pengganti yang bisa diperbarui tim berisi dua orang dalam satu jam per bulan.</p>
+
+<h2>Seberapa umum pencarian tanpa klik pada 2026?</h2>
+
+<p>"Pencarian tanpa klik" (zero-click search) adalah pencarian yang berakhir tanpa orang tersebut mengklik hasil apa pun. Dalam <a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/">studi SparkToro tahun 2026</a>, yang didasarkan pada panel desktop dan seluler Similarweb di AS, 68% pencarian Google dari Januari hingga April 2026 berakhir tanpa klik. <a href="https://www.techwyse.com/news/reports-data/google-zero-click-searches-68-percent-2026">Laporan TechWyse tentang studi tersebut</a> menyebut angka persisnya 68,01%, dibandingkan 60,45% dalam studi SparkToro tahun 2024.</p>
+
+<p>Jumlah klik lebih penting daripada persentasenya. Seperti <a href="https://searchenginejournal.com/google-search-sends-23-of-queries-to-the-open-web/578724/">diringkas oleh Search Engine Journal</a>, setiap 1.000 pencarian Google di AS menghasilkan sekitar 232 klik ke web terbuka, yaitu situs yang bukan milik Google. Studi 2024, dengan panel berbeda, mencatat 360.</p>
+
+<p>AS bukan kasus paling ekstrem. Angka SparkToro per negara, yang dilaporkan oleh <a href="https://onlinemarketing.de/seo/deutschland-am-wenigsten-zero-click-searches">OnlineMarketing.de</a>, menempatkan Inggris tertinggi dari enam pasar dengan 69,5% dan Jerman terendah dengan 62,1%.</p>
+
+<h2>Ke mana perginya klik yang tersisa?</h2>
+
+<p>Menurut rincian Search Engine Journal, 39% pencarian berakhir tanpa tindakan lanjutan, 29% berlanjut ke pencarian Google lain, dan 32% menghasilkan klik. Dari klik tersebut, 66% menuju web terbuka, 27% ke properti milik Google sendiri seperti YouTube dan Maps, dan 6% ke iklan berbayar.</p>
+
+<p>Bagi penjual, ada dua hal yang menonjol. Sebagian besar pencarian diperhalus, bukan ditinggalkan, jadi pembeli masih melakukan riset; hanya saja lebih banyak dilakukan di Google. Dan properti milik Google sendiri mengambil lebih dari seperempat klik, salah satu alasan video YouTube atau Google Business Profile bisa sama pentingnya dengan artikel blog.</p>
+
+<h2>Apakah Google AI Mode penyebab naiknya pencarian tanpa klik?</h2>
+
+<p>Belum banyak. Hanya 0,34% pencarian dalam dataset SparkToro yang berpindah ke AI Mode, dan Fishkin meyakini perannya sejauh ini kecil. Data Ahrefs yang dikutip Search Engine Journal menunjukkan AI Overviews muncul di lebih dari 20% pencarian, dengan rasio klik hampir 60% lebih rendah ketika muncul, sehingga menjadi faktor yang lebih besar saat ini.</p>
+
+<p>Itu bisa berubah dengan cepat. Ringkasan kami tentang <a href="/blog/google-ai-mode-clicks-study/">eksperimen acak tentang AI Mode dan klik</a> menunjukkan betapa tajamnya klik turun ketika orang benar-benar mencari di AI Mode. Dataset ini juga tidak mencakup pencarian di aplikasi Google, tempat Fishkin memperkirakan perilaku tanpa klik lebih tinggi.</p>
+
+<h2>Seberapa jauh angka-angka ini bisa dipercaya?</h2>
+
+<p>Percayai arahnya, dan berhati-hatilah dengan perbandingan tahun ke tahun yang terlalu presisi. Setiap studi memakai panel berbeda: Jumpshot untuk 2016 dan 2019, Datos untuk 2024, dan Similarweb untuk 2026. Fishkin sendiri menyebut perbandingan lintas tahun itu "agak seperti membandingkan apel dan jeruk".</p>
+
+<p>Kenaikan klik berbayar dari 1% menjadi 6% adalah contoh yang baik. Fishkin mengingatkan agar tidak menafsirkannya berlebihan, karena panel 2024 berisi lebih banyak pengguna pemblokir iklan daripada rata-rata, sehingga angka 2024 yang sebenarnya kemungkinan lebih tinggi. Perlu juga dicatat bahwa SparkToro menjual perangkat lunak riset audiens dan Fishkin sedang menulis buku tentang pemasaran tanpa klik.</p>
+
+<p>Google membantah gambaran keseluruhannya. Liz Reid, VP of Search Google, mengatakan volume klik organik relatif stabil. Search Engine Journal mencatat bahwa ia berbicara tentang volume total, sedangkan SparkToro mengukur klik per pencarian; keduanya bisa sama-sama benar jika orang lebih sering mencari. Data terpisah dari pelacak trafik Ahrefs, yang juga dilaporkan Search Engine Journal, menunjukkan porsi Google atas trafik ke situs yang dilacak turun 8 poin antara Juni 2025 dan Mei 2026.</p>
+
+<h2>Apa yang sebaiknya diukur tim kecil selain trafik?</h2>
+
+<p>Tetap pantau sesi, tetapi berhentilah memperlakukannya sebagai skor keseluruhan. Lima ukuran berikut menunjukkan apakah pembeli bertemu merek Anda meskipun mereka tidak mengklik:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Metrik</th><th>Yang ditunjukkannya</th><th>Sumber datanya</th></tr></thead>
+<tbody>
+<tr><td>Permintaan pencarian bermerek</td><td>Apakah makin banyak orang mencari Anda dengan nama</td><td>Kueri Search Console yang memuat merek Anda; Google Trends untuk nama merek Anda</td></tr>
+<tr><td>Porsi kutipan AI</td><td>Seberapa sering jawaban AI menyebut atau menautkan Anda untuk pertanyaan pembeli Anda</td><td>Daftar tetap berisi 20 hingga 30 pertanyaan pembelian yang dijalankan setiap bulan di ChatGPT, Perplexity, dan Google AI Mode</td></tr>
+<tr><td>Konversi berbantu</td><td>Apakah pencarian, AI, dan media sosial membantu sebelum klik terakhir</td><td>Jalur konversi GA4, ditambah pertanyaan "Dari mana Anda mengetahui kami?" saat checkout</td></tr>
+<tr><td>Interaksi media sosial</td><td>Apakah orang bertindak atas konten yang tidak pernah menghasilkan klik</td><td>Jumlah simpan, bagikan, dan komentar per postingan</td></tr>
+<tr><td>Kunjungan langsung dan berulang</td><td>Apakah orang kembali dengan sendirinya setelah melihat Anda di tempat lain</td><td>Kanal direct dan pengguna kembali di GA4</td></tr>
+</tbody>
+</table></div>
+
+<p>Tayangan di Search Console berguna sebagai baris keenam: angka ini menunjukkan bahwa Google masih menampilkan halaman Anda, meskipun tidak ada yang mengklik.</p>
+
+<h2>Bagaimana cara menyiapkan kartu skor pencarian tanpa klik?</h2>
+
+<ol>
+<li><strong>Pilih satu bulan sebagai garis dasar</strong> dan catat kelima angkanya, meskipun sebagian masih kasar.</li>
+<li><strong>Tulis 20 hingga 30 pertanyaan pembelian Anda</strong> sekali saja, dengan kata-kata yang akan dipakai pembeli di AS, dan gunakan daftar yang sama setiap bulan agar hasilnya bisa dibandingkan.</li>
+<li><strong>Pisahkan rujukan AI di analitik.</strong> Panduan kami tentang <a href="/blog/en/ga4-ai-assistant-channel/">kanal AI assistant di GA4</a> menjelaskan apa yang dihitungnya dan apa yang terlewat.</li>
+<li><strong>Tambahkan survei pascapembelian.</strong> Satu pertanyaan saja bisa menangkap pembeli yang menemukan Anda lewat jawaban AI atau postingan media sosial lalu datang belakangan dengan mengetik URL Anda. Lihat <a href="/blog/en/ai-attribution-post-purchase-survey/">panduan survei kami</a>.</li>
+<li><strong>Pilih metrik media sosial yang mencerminkan niat,</strong> seperti simpan dan bagikan, bukan jumlah pengikut. Daftar kami tentang <a href="/blog/social-media-metrics-that-matter-smes/">metrik media sosial yang penting</a> membahasnya secara rinci.</li>
+<li><strong>Tinjau bulanan, nilai per kuartal.</strong> Angka bulanan penuh gangguan; carilah arah selama tiga bulan sebelum Anda mengubah strategi.</li>
+</ol>
+
+<p>Minat terhadap istilah ini sendiri masih sederhana. Saat kami memeriksa Google Keyword Planner pada Desember 2026, "zero click search" mendapat antara 100 dan 1.000 pencarian per bulan di AS. Sebagian besar pemilik usaha sudah merasakan dampaknya sebelum tahu namanya.</p>
+== insight_quote ==
+Hitung di mana pembeli bertemu Anda, bukan hanya di mana mereka mendarat.
+== insight ==
+Psikolog menyebutnya efek lampu jalan (streetlight effect): orang mencari di tempat yang paling mudah dilihat, bukan di tempat jawabannya paling mungkin berada. Sesi adalah angka yang paling mudah diambil, sedangkan permintaan merek dan sebutan di AI butuh usaha lebih, tetapi justru di sanalah bukti visibilitas semakin banyak berada.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Iklan
+== prop_intro ==
+ToucHigh dibangun untuk mengukur dan menumbuhkan visibilitas yang tidak muncul sebagai klik:
+== prop_items ==
+- GEO Autopilot menjalankan satu set tetap pertanyaan pembeli di ChatGPT, Perplexity, dan fitur AI Google, lalu memantau porsi kutipan AI Anda dari waktu ke waktu;
+- GEO Autopilot menulis dan menerbitkan halaman serta jawaban yang menutup celah yang ditemukannya;
+- Social Autopilot menerbitkan postingan yang siap untuk pasar AS dan melaporkan jumlah simpan, bagikan, dan komentar, sehingga jangkauan media sosial masuk ke kartu skor yang sama.
+== prop_outro ==
+Pesan sesi strategi 30 menit dan kami akan membantu Anda menyiapkan garis dasar untuk situs toko atau pabrik Anda.
+== faq ==
+Q: Apa itu pencarian tanpa klik?
+A: Pencarian Google yang berakhir tanpa orang tersebut mengklik hasil apa pun. Mereka mungkin mendapat jawaban dari halaman hasil atau ringkasan AI, memperhalus pencarian, atau sekadar berhenti. SparkToro memperkirakan 68% pencarian Google di AS berakhir seperti ini pada Januari hingga April 2026.
+Q: Apakah SEO masih layak dikerjakan jika sebagian besar pencarian tidak menghasilkan klik?
+A: Ya, tetapi nilailah dengan cara berbeda. Pencarian masih mengirim sekitar 232 klik ke web terbuka per 1.000 pencarian di AS, dan halaman yang meraih peringkat atau dikutip juga membentuk apa yang dikatakan jawaban AI dan halaman hasil tentang Anda. Ukur tayangan, permintaan merek, dan kutipan, bukan hanya kunjungan.
+Q: Apakah Google AI Mode penyebab utama pencarian tanpa klik?
+A: Belum, menurut data SparkToro: hanya 0,34% pencarian yang berpindah ke AI Mode dari Januari hingga April 2026. AI Overviews, yang muncul di lebih dari 20% pencarian menurut data Ahrefs, berdampak lebih besar saat ini.
+Q: Seberapa sering usaha kecil sebaiknya meninjau metrik ini?
+A: Catat setiap bulan dan ambil keputusan setiap kuartal. Angka satu bulan bisa bergerak karena alasan yang tidak ada kaitannya dengan pekerjaan Anda, jadi carilah arah yang bertahan selama tiga bulan.
+== note ==
+Kami menulis ini karena para pemilik usaha terus menilai pemasaran mereka dengan angka trafik yang tidak lagi mencerminkan cara pembeli menemukan mereka, dan kami ingin memberi mereka kartu skor yang benar-benar bisa mereka jalankan.

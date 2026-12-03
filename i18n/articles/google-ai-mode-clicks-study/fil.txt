@@ -1,0 +1,120 @@
+== title ==
+Binawasan ng Google AI Mode ang Clicks sa Test na May 1,100 Tao. Ano ang Dapat Gawin ng mga Seller
+== seo_title ==
+Binabawasan ng Google AI Mode ang Clicks: Sa Loob ng Test na May 1,100 User | ToucHigh
+== desc ==
+Natuklasan ng isang randomized experiment na binawasan ng Google AI Mode ang clicks papunta sa mga website nang 18.8 points at hindi nito pinataas ang satisfaction. Ano ang ibig sabihin nito para sa mga store at ano ang dapat baguhin.
+== dek ==
+Inilipat ng mga researcher ang Google searches ng 1,100 tao sa iba't ibang bersyon ng Google sa loob ng isang linggo. Mas kaunti nang husto ang clicks ng AI Mode group at mas hindi nila ito nagustuhan. Narito ang study sa simpleng paliwanag, ang sagot ng Google, at ang mga pagbabagong sulit gawin.
+== section ==
+SEO
+== tags ==
+Google AI Mode | AI Overviews | Zero-click search | Organic traffic | Research
+== keywords ==
+google ai mode, google ai mode clicks study, ai mode website traffic, ai overviews seo, zero click search, bakit bumababa ang organic traffic sa google
+== read ==
+5
+== q ==
+Sabi ng lahat, pinapatay ng Google AI Mode ang clicks, pero may totoong ebidensya ba? At kung totoo nga, ano talaga ang dapat baguhin ng isang maliit na online store?
+== a ==
+Oo, may experimental na ebidensya na ngayon. Sa isang preregistered field experiment na may humigit-kumulang 1,100 user sa US, natuklasan ng mga researcher mula sa University of Pennsylvania at Northeastern University na ang mga taong inilipat sa Google AI Mode ay nag-click papunta sa mga outside website sa rate na 18.8 percentage points na mas mababa kaysa sa mga gumagamit ng ordinaryong Google, at mas mababa ang rating nila sa satisfaction sa search. Sabi ng Google, kinukumpleto ng mga AI feature nito ang mga website. Para sa isang store, ang praktikal na tugon ay i-track ang branded demand sa halip na raw sessions, gumawa ng mga page na sumasagot sa mga specific na comparison question, at itigil ang pag-asa sa malalawak na head term para sa traffic.
+== takeaways ==
+- Sa experiment, ibinaba ng Google AI Mode ang click-through rate papunta sa mga outside website nang 18.8 percentage points kumpara sa normal na Google.
+- Mas mababa ang ibinigay na rating ng AI Mode group sa Google pagdating sa satisfaction, usefulness at tiwala, at sinabi nilang mas malamang na subukan nila ang Bing.
+- Ang pagtatago ng AI Overviews ay nagpataas ng clicks nang 2.7 points sa main analysis, isang resultang hindi itinuring ng paper na statistically significant.
+- In-post ang paper sa arXiv noong Agosto 18, 2026, hindi pa ito peer reviewed at may "Draft" watermark pa rin.
+- Ayon sa mga numero ng Reuters Institute batay sa data ng Chartbeat, bumaba ang Google search traffic papunta sa mga publisher nang 33% sa buong mundo at 38% sa US sa loob ng isang taon hanggang Nobyembre 2025.
+== alt ==
+Isang clay na search bar sa itaas na may malaking nagliliwanag na answer card sa ilalim nito, habang ang maliliit na website tile ay nasa malayong ibaba, konektado ng manipis na dotted path na iilang maliliit na cursor lang ang nakakarating.
+== body ==
+<p>Mabilis na naging bagay na hinahanap ng mga tao sa pangalan mismo ang Google AI Mode. Nang i-check namin ang Google Keyword Planner noong Disyembre 2026, nasa range na 100,000 hanggang 1 milyon kada buwan ang US searches para sa "google ai mode", mga sampung beses ng level nito isang taon bago nito. Iisa ang paulit-ulit na tanong ng mga store owner: kapag ganito na naghahanap ang mga tao, nagki-click pa rin ba sila papunta sa site ko?</p>
+
+<p>Ang karamihan ng ebidensya hanggang ngayon ay mga traffic chart na bumababa habang kumakalat ang mga AI feature. Timing ang ipinapakita niyan, hindi sanhi. Mas malapit sa cause and effect ang isang randomized field experiment ng mga researcher sa University of Pennsylvania at Northeastern University. Narito kung ano ang ginawa nito, ano ang natuklasan, ano ang sabi ng Google, at ano ang dapat baguhin ng isang maliit na store.</p>
+
+<h2>Ano ang tinest ng Google AI Mode study?</h2>
+
+<p>Nag-recruit ang mga researcher ng mga participant sa US noong Marso 2026 at pinag-install sila ng browser extension. Pagkatapos ng tatlong araw ng normal na pagse-search para magtakda ng baseline, random na in-assign ang bawat tao sa isa sa tatlong bersyon ng Google sa loob ng pitong araw, ayon sa <a href="https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/">detalyadong review ng PPC Land sa paper</a>:</p>
+
+<ul>
+<li><strong>Current Search:</strong> ordinaryong Google, kasama ang AI Overviews. Ito ang control group.</li>
+<li><strong>No AI Search:</strong> Google na nakatago ang AI Overviews.</li>
+<li><strong>AI Mode Search:</strong> bawat Google search ay diretsong ipinadala sa AI Mode.</li>
+</ul>
+
+<p>Sa 1,444 na taong nag-enroll, 1,100 ang nagbigay ng magagamit na browsing data, halos pantay ang hati sa mga grupo. Naka-preregister ang mga hypothesis sa Open Science Framework, kaya nag-commit ang team sa kung ano ang ite-test bago pa makita ang anumang resulta. Ang random assignment ang nagpapaiba sa study na ito: magkakapareho ang mga grupo sa lahat ng paraan maliban sa bersyon ng Google na ginamit nila.</p>
+
+<h2>Gaano kalaki ang ibinawas ng AI Mode sa clicks papunta sa mga website?</h2>
+
+<p>Malaki. Ang mga taong itinulak sa AI Mode ay nag-click papunta sa mga outside website sa rate na 18.8 percentage points na mas mababa kaysa sa control group. Nang bilangin ng mga researcher ang bawat AI Mode conversation bilang isang search lang, na mas pabor sa AI Mode, 14.9 points pa rin ang agwat.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Sukatan (AI Mode vs. ordinaryong Google)</th><th>Pagbabagong iniulat sa paper</th></tr></thead>
+<tbody>
+<tr><td>Click-through rate papunta sa mga outside website</td><td>18.8 points na mas mababa</td></tr>
+<tr><td>External clicks bawat tao kada araw</td><td>2.27 na mas kaunti</td></tr>
+<tr><td>Bahagi ng mga user na nag-click ng ad</td><td>42.7 points na mas mababa (walang ads ang AI Mode noon)</td></tr>
+<tr><td>Bahagi ng mga user na nag-click papunta sa Reddit</td><td>21.2 points na mas mababa</td></tr>
+<tr><td>Satisfaction (survey)</td><td>0.73 standard deviation na mas mababa</td></tr>
+<tr><td>Intensyong lumipat sa Bing (7-point scale)</td><td>1.25 points na mas mataas</td></tr>
+</tbody>
+</table></div>
+
+<p>Ang resulta sa satisfaction ang nakakagulat. Ang karaniwang argumento para sa answer-first na search ay mas mabilis makuha ng mga tao ang kailangan nila, kaya hindi mahalaga kung mas kaunti ang clicks. Pero dito, mas mababa ang rating ng AI Mode group sa Google pagdating sa usefulness, satisfaction, tiwala at pakiramdam ng kontrol. Sa mga open-ended na sagot, sinabi ng ilan na mas mahirap marating ang mga specific na website na gusto nila.</p>
+
+<h2>Naibalik ba ang clicks nang itago ang AI Overviews?</h2>
+
+<p>Baka kaunti, pero mahina ang bahaging ito ng ebidensya. Mas mataas nang 2.7 points ang click-through rate ng No AI group kaysa sa control group, na hindi itinuring ng paper na statistically significant sa main analysis nito. Nasira ang filter ng extension dahil sa isang pagbabago sa page code ng Google habang tumatakbo ang study, kaya mga kalahati lang ng AI Overviews ang talagang naitago.</p>
+
+<p>Kapag in-adjust para doon, tinatantya ng mga author na 8.8 points ang pagtaas. Itinuro ng PPC Land na wala ang adjustment na ito sa preregistered plan, na inaamin naman ng paper. Ang patas na pagbasa: maaaring may kaunting clicks na nawawala dahil sa AI Overviews, at mas marami pa ang nawawala dahil sa AI Mode.</p>
+
+<h2>Ano ang sabi ng Google tungkol sa AI Mode at website traffic?</h2>
+
+<p>Ang posisyon ng Google, ayon sa paglalarawan ng paper at ng PPC Land, ay kinukumpleto ng mga AI feature nito ang open web at pinapanatiling steady ang referral traffic. Noong Agosto 2025, sinabi ni Liz Reid, isang executive ng Google Search, na relatively stable ang organic click volume taon-taon at bahagyang mas maraming quality clicks ang lumalabas. Noong Mayo 2026, sinabi ng Google na lumampas na sa 1 bilyon ang monthly active users ng AI Mode.</p>
+
+<p>Puwedeng magsabay ang stable na kabuuan at bumababang click rate kung mas madalas nang mag-search ang mga tao. Pero iba ang direksyong itinuturo ng outside data. Natuklasan ng 2026 trends report ng Reuters Institute, gamit ang data ng Chartbeat na iniulat ng <a href="https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/">Press Gazette</a>, na bumaba ang Google search traffic papunta sa mga publisher nang 33% sa buong mundo at 38% sa US sa loob ng isang taon hanggang Nobyembre 2025. Natuklasan naman ng isang analysis ng Pew Research Center na binanggit sa paper na nag-click ang mga tao sa isang traditional na resulta sa 8% ng mga pagbisitang may AI summary, kumpara sa 15% ng mga pagbisitang wala nito.</p>
+
+<h2>Gaano kabigat ang dapat ibigay ng isang seller sa iisang study?</h2>
+
+<p>Ituring itong matibay na ebidensya tungkol sa direksyon, hindi forecast para sa store mo. In-post ang paper sa arXiv noong Agosto 18, 2026, hindi pa ito peer reviewed, at may "Draft" watermark pa rin ang bawat page ng PDF. Online na na-recruit ang mga participant at karamihan ay bata at may college education.</p>
+
+<p>Mas extreme din ang setup kaysa sa pang-araw-araw na buhay. Bago ang assignment, 0.6% lang ng mga search ng mga participant ang gumamit ng AI Mode, at pagkatapos ay pinilit ng study na dumaan lahat doon. Sinukat nito ang clicks papunta sa mga news site, Reddit at mas malawak na web, hindi partikular ang shopping journey. Gayunpaman, ito ang pinakamalinis na test na available, at tugma ito sa traffic data.</p>
+
+<h2>Ano ang dapat baguhin ng isang store habang lumalaki ang Google AI Mode?</h2>
+
+<p>Hindi mo kayang i-off ang AI Mode para sa mga customer mo. Ang kaya mong kontrolin ay kung aling mga page ang nakakakuha pa rin ng click at kung paano mo hinuhusgahan ang tagumpay kapag mas kaunti na ang dumarating na clicks.</p>
+
+<ol>
+<li><strong>I-track ang brand demand, hindi lang sessions.</strong> Sa Search Console, ihiwalay ang branded queries (pangalan ng store o produkto mo) sa generic queries. Kung steady ang branded impressions habang bumababa ang generic clicks, ang AI answers ang humahawak sa maagang research at nahahanap ka pa rin ng mga buyer sa bandang huli. Ipinapakita ng aming gabay sa <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">pagbasa ng AI Overviews at AI Mode traffic sa Search Console</a> kung saan titingin.</li>
+<li><strong>Gumawa ng mga page na sumasagot sa comparison questions.</strong> Ang mga specific na tanong, gaya ng kung aling bamboo cutting board ang kaya ang dishwasher o kung anong MOQ ang tinatanggap ng isang silicone mold factory, ang mga lugar kung saan umaasa ang AI answer sa detalyadong pages at kung saan nagki-click pa rin ang buyer para mag-check. Gumamit ng comparison tables, totoong specs at tapat na trade-offs.</li>
+<li><strong>Itigil ang pagtaya sa head terms.</strong> Ang malalawak na query na isa o dalawang salita ang pinakamadaling sagutin ng AI answer nang walang click. Pababa nang pababa ang halaga ng pag-rank sa mga ito bawat quarter.</li>
+<li><strong>Mag-alok ng hindi kayang ibigay ng summary.</strong> Sizing tools, shipping times papunta sa mga US state, totoong product photos, sample request form: mga dahilan para bumisita na hindi kayang palitan ng answer card.</li>
+<li><strong>I-recheck ang paid search sa loob ng AI Mode.</strong> Nangyari ang pagbaba ng ad clicks sa study noong walang ads pa ang AI Mode. Nagpakilala ang Google ng sponsored shopping ads sa AI Mode noong Pebrero 2026, kaya mag-test sa halip na ipagpalagay na pareho pa rin ang performance ng mga campaign mo.</li>
+<li><strong>Layuning mabanggit sa sagot.</strong> Kapag binanggit ng AI answer ang brand mo, nananatili ka sa isip ng buyer kahit walang click. Ipinapaliwanag ng aming explainer sa <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO at AEO</a> kung paano ito naiiba sa ranking, at ipinapakita ng aming article tungkol sa <a href="/blog/en/ai-overviews-branded-queries-seo-traffic/">AI Overviews at branded searches</a> kung bakit kailangan ding bantayan ang brand terms.</li>
+</ol>
+
+<p>Hindi ibig sabihin ng study na tapos na ang search bilang channel. Ang ibig sabihin nito, nagiging gantimpala ang clicks para sa mga page na sumasagot sa isang bagay na hindi kayang sagutin ng AI summary, at nagiging sariling layunin ang visibility sa loob mismo ng sagot. Ang aming <a href="/#geo">GEO service</a> ay binuo para sa pangalawang layuning iyon.</p>
+== insight_quote ==
+Kapag nauna ang sagot, nagiging opsyonal ang click.
+== insight ==
+Pinaghihiwalay ng mga ekonomista ang complements, mga produktong nagpapataas ng demand ng isa't isa, at ang substitutes, na pumapalit sa isa't isa. Sabi ng Google, kinukumpleto ng AI answers ang mga website; isa ang experiment na ito sa mga unang randomized test ng claim na iyon, at para sa AI Mode, papunta sa substitution ang itinuturo ng mga resulta nito.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+Ang GEO Autopilot ng ToucHigh ay ginawa para sa isang search world kung saan mas kaunti ang nagki-click:
+== prop_items ==
+- audit kung saan wala ang store mo sa mga sagot sa ChatGPT, Perplexity, Google AI Mode at AI Overviews;
+- comparison pages, sagot at product facts na isinusulat at ipinu-publish para sa iyo, nakatutok sa mga specific na tanong ng mga buyer;
+- AI-citation share na tina-track katabi ng branded search, para makita mo ang visibility na hindi kailanman lumalabas bilang click.
+== prop_outro ==
+Mag-book ng 30-minute strategy call at titingnan natin kung paano lumalabas ang store mo sa AI answers ngayon.
+== faq ==
+Q: Ano ang Google AI Mode?
+A: Ito ang conversational search mode ng Google, na sumasagot gamit ang AI-written na sagot at kaunting link sa halip na listahan ng mga resulta. Sinabi ng Google noong Mayo 2026 na lumampas na sa 1 bilyon ang monthly active users ng AI Mode.
+Q: Napatunayan ba ng study na binabawasan ng AI Overviews ang clicks?
+A: Hindi nang tiyak. Ang pagtatago ng AI Overviews ay nagpataas ng clicks nang 2.7 points sa main analysis, na hindi statistically significant, bahagya dahil pinahinto ng isang pagbabago sa page ng Google ang paggana ng filter sa malaking bahagi ng study. Ang malakas na resulta ay para sa AI Mode.
+Q: Peer reviewed ba ang AI Mode clicks study?
+A: Hindi. In-post ito sa arXiv noong Agosto 18, 2026 bilang preprint at may "Draft" watermark pa rin. Naka-preregister ito, kaya mas kapani-paniwala kaysa sa karamihan ng traffic analysis, pero puwedeng magbago ang findings nito sa review.
+Q: Paano ko malalaman kung sinasaktan ng AI Mode ang traffic ng store ko?
+A: Ikumpara ang Search Console clicks at impressions para sa branded at non-branded queries sa loob ng ilang buwan. Kung bumababa ang generic clicks pero steady ang impressions at steady ang branded demand, senyales ito na sinasalo ng AI answers ang maagang research, hindi na nawawalan ng interes sa iyo ang mga buyer.
+== note ==
+Isinulat namin ito dahil paulit-ulit kaming pinapadalhan ng mga store owner ng traffic charts at tinatanong kung AI Mode ang may kasalanan, at ito ang unang study na sumasagot gamit ang experiment sa halip na correlation.

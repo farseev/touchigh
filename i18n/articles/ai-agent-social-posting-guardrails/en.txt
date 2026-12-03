@@ -1,0 +1,113 @@
+== title ==
+Social Media Automation With AI Agents: 6 Guardrails Before They Publish
+== seo_title ==
+Social Media Automation: 6 Guardrails for AI Agents | ToucHigh
+== desc ==
+AI agents can now publish to your social accounts. Six guardrails for social media automation: scoped keys, approvals, validation, labels and a kill switch.
+== dek ==
+Agents have moved from writing captions to pressing publish. Before you connect one to your brand accounts, put these six checks in place, and use the features the new MCP publishers already offer.
+== section ==
+Social media
+== tags ==
+Social media automation | AI agents | MCP server | Approvals | Brand safety
+== keywords ==
+social media automation, ai social media manager, mcp server, ai agent social media guardrails, human in the loop social media, ai content disclosure
+== read ==
+5
+== q ==
+We want social media automation where an AI agent posts for us across our US accounts. What should we lock down before we let it publish anything?
+== a ==
+Six things: give the agent a key scoped to the right workspace, make drafts the default and require a human approval, validate every post against platform rules before scheduling, make the agent pick destinations from a list instead of typing IDs, set a rule for labelling AI-generated media, and keep an audit trail plus a fast way to revoke access. Tools such as Postly and Posterly already offer most of these controls, so the work is mainly switching them on and agreeing who approves what.
+== takeaways ==
+- Postly's docs let you limit an API key to selected workspaces, and tell agents to discover destinations with list tools rather than invent channel IDs.
+- When an MCP request in Postly has no publishing mode, the post is saved as a draft, and posts that require approval wait in Pending approval.
+- Postmately warns that publishing through shared logins or browser automation puts the account at risk; use servers that publish through official APIs.
+- TikTok requires creators to label AI-generated content that contains realistic images, audio or video.
+- Deleting a post in Postly does not confirm removal from the social platform, so your kill switch must include the platform itself.
+== alt ==
+A clay robot hand rests on a publish button under a transparent safety cover, while a human hand beside it holds up a green approval tick card.
+== body ==
+<p>Until recently, AI in social media meant help with captions. Now agents can schedule and publish through MCP servers, the connectors that let an assistant such as Claude or ChatGPT use outside tools. That is useful for a small team running US accounts from another time zone, and it raises a simple question: what stops the agent from posting the wrong thing to the wrong account?</p>
+
+<p>This guide sets out six guardrails and maps each to features that MCP publishers document today. For background on the tools themselves, read <a href="/blog/what-is-a-social-media-mcp-server/">what a social media MCP server is</a> and our look at <a href="/blog/postly-mcp-ai-agent-publishing/">how Postly lets an agent schedule posts</a>.</p>
+
+<h2>What changes when social media automation can publish?</h2>
+
+<p>The risk moves from bad drafts to bad posts. An AI tool that only suggests copy can't embarrass you in public; one that publishes can. <a href="https://mcpservers.org/servers/postmately-com-en-mcp-social-media">Postmately's guide to MCP for social media</a> points out that lists of social MCP servers mix two kinds: those that fetch trends and comments, and those that can actually publish. Only the second kind needs the controls below, so check which one you are connecting.</p>
+
+<p>The same guide says publishing should run through official platform APIs, warning that shared logins and browser automation put the account at risk. It adds that the agent should never see a social network password or a raw OAuth token. If a tool asks you to paste your password into a chat, stop there.</p>
+
+<h2>Which six guardrails should you set up?</h2>
+
+<div class="tw"><table>
+<thead><tr><th>Guardrail</th><th>What it prevents</th><th>What to look for in the tool</th></tr></thead>
+<tbody>
+<tr><td>1. Scoped keys per workspace</td><td>The agent reaching a brand or client it shouldn't</td><td>API keys limited to selected workspaces</td></tr>
+<tr><td>2. Destinations from a list</td><td>Posts sent to a made-up or wrong channel</td><td>List or resolve tools for connected accounts</td></tr>
+<tr><td>3. Draft first, human approves</td><td>Unreviewed posts going live</td><td>Draft as default, approval queue, named approvers</td></tr>
+<tr><td>4. Validate before scheduling</td><td>Rejected or truncated posts</td><td>A validation tool and clear error messages</td></tr>
+<tr><td>5. AI media disclosure rule</td><td>Unlabelled synthetic images or video</td><td>A field or step for each platform's AI label</td></tr>
+<tr><td>6. Audit trail and kill switch</td><td>Not knowing what happened, or not stopping it fast</td><td>Per-post status, activity logs, key revocation</td></tr>
+</tbody>
+</table></div>
+
+<h2>How do you limit what the agent can reach?</h2>
+
+<p><strong>Guardrail 1: scoped keys.</strong> <a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">Postly's MCP workflow docs</a> let you keep a key on all workspaces or limit it to selected ones. Their example is a key for one client that cannot reach another client's workspace, even if the agent supplies that workspace's ID. If you run two stores, or an agency handles several brands, create one narrow key per assistant connection.</p>
+
+<p><strong>Guardrail 2: destinations from a list.</strong> The same docs tell agents to discover authorized destinations with list tools and never to invent channel IDs. Make this a rule in your instructions too: the agent names the account it will post to, taken from the tool's own list, and you confirm it. Postmately adds a sensible test when choosing a tool: ask for the channels that work today, not the roadmap.</p>
+
+<h2>Should an AI agent ever publish without approval?</h2>
+
+<p><strong>Guardrail 3: draft first, human approves.</strong> For a brand account, the default answer is no. Postly saves an MCP request as a draft when no publishing mode is set, and when approval is required, the post waits in a Pending approval queue where an eligible Owner or Admin can approve, request changes or edit. An edited post still waits for any remaining approvals. <a href="https://www.poster.ly/agents">Posterly's agent page</a> puts the principle plainly: "Always keep a human in the loop when using AI agents to post."</p>
+
+<p><strong>Guardrail 4: validate before scheduling.</strong> Postly's validation tool checks text, settings and destinations before a post is created or scheduled, and Posterly's demo calls its validation tool before creating a post. Postmately asks for one more thing: when a platform rejects a post, the agent should receive a reason it can act on, not a silent success. Test this by sending a deliberately over-long caption and seeing what comes back.</p>
+
+<h2>Do you have to label AI-generated images and video?</h2>
+
+<p><strong>Guardrail 5: a disclosure rule.</strong> On some platforms, yes. <a href="https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content">TikTok's help page on AI-generated content</a> says creators must label AI-generated content that contains realistic images, audio or video, using a setting before posting. TikTok may apply a label automatically to content that carries C2PA Content Credentials, and it may remove content that breaks its rules, including unlabelled AI-generated content.</p>
+
+<p>Write a short rule your agent and your approver both follow: which kinds of media count as AI-generated, which platforms need a label, and where the label goes. Check each platform's current policy when you write it, because rules differ and change.</p>
+
+<h2>How do you stop an agent quickly if something goes wrong?</h2>
+
+<p><strong>Guardrail 6: an audit trail and a kill switch.</strong> You need to know what the agent did and be able to stop it within minutes. <a href="https://airbyte.com/agentic-data/mcp-for-marketing">Airbyte's guidance on MCP for marketing</a> recommends an audit log that records which agent used which server, which item it touched and what action it took. In Postly, save the post ID when scheduling; status comes back per channel, so you can see that LinkedIn published while Instagram failed.</p>
+
+<p>For the kill switch, know in advance how to revoke the agent's key; Postmately lists this among its checks before connecting an agent. Posterly documents revoking keys, and Postly lets you change a key's workspace access without replacing it. Remember the cleanup gap: Postly's docs say deleting a post through the API or MCP removes it only from Postly, so live posts must be removed on the platform or with the dashboard's delete-on-platforms option.</p>
+
+<h2>How do you roll this out without risk to the brand?</h2>
+
+<ol>
+<li>Connect one workspace with a scoped key, in draft-only mode.</li>
+<li>Test one post on one channel before scheduling a month of content, as Postmately suggests.</li>
+<li>Name one approver and one backup, and write the AI media label rule.</li>
+<li>Review the status report after every scheduled batch for the first month.</li>
+<li>Practise the kill switch once: revoke the key and confirm the agent can no longer act.</li>
+</ol>
+
+<p>Once that routine is steady, you can extend it to other tools. Our guide to <a href="/blog/mcp-marketing-stack-small-team/">an MCP marketing stack for a two-person team</a> applies the same permissions thinking to ads, email and analytics.</p>
+== insight_quote ==
+Speed is only useful if you can stop.
+== insight ==
+Safety researcher James Reason's "Swiss cheese" model describes defences as stacked layers, each with holes; harm gets through only when the holes line up. Scoped keys, validation, human approval and a kill switch work the same way: none is perfect alone, but together they make it unlikely that one mistake reaches your followers.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+ToucHigh's Social Autopilot keeps a person in charge of what goes out:
+== prop_items ==
+- native US-English posts drafted in your brand voice for each platform;
+- you approve, edit or reject each post before it goes live, or let approved content publish on your calendar;
+- a predicted engagement score before scheduling, so weaker drafts are filtered out first (a prediction, not a guarantee).
+== prop_outro ==
+Book a 30-minute call and we'll walk through how approvals would work on your accounts.
+== faq ==
+Q: Is it safe to let an AI agent post to our brand accounts?
+A: It can be, if the agent works through a publishing tool that holds your credentials, uses official platform APIs and requires human approval. Postmately warns that shared logins and browser automation put accounts at risk.
+Q: What is the single most important guardrail?
+A: Human approval before publishing. Postly saves MCP requests as drafts when no publishing mode is set, and Posterly tells users to always keep a human in the loop when agents post.
+Q: Do we need to label AI-generated product images?
+A: It depends on the platform and the content. TikTok requires a label on AI-generated content with realistic images, audio or video. Check each platform's current rules and write them into your approval checklist.
+Q: If the agent posts something wrong, can it delete it?
+A: Not fully in every tool. Postly's docs say deleting a post through the API or MCP removes it only from Postly, so you also need to remove it on the platform itself or with the dashboard's delete-on-platforms option.
+== note ==
+We wrote this because the question we now hear from sellers has changed from "can AI write our posts?" to "can we let it publish?", and the answer depends on a few controls that are easy to skip.

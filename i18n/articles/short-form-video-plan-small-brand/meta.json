@@ -1,0 +1,32 @@
+{
+ "num": "t86",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t86",
+ "published": "2027-03-06T10:50:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "Social media trends 2026",
+   "url": "https://sproutsocial.com/insights/social-media-trends-2026",
+   "publisher": "Sprout Social",
+   "date": "2026-04-30"
+  },
+  {
+   "name": "Social media statistics 2026",
+   "url": "https://sproutsocial.com/insights/social-media-statistics/",
+   "publisher": "Sprout Social",
+   "date": "2026-02-09"
+  },
+  {
+   "name": "Social media video marketing statistics",
+   "url": "https://sproutsocial.com/insights/video-marketing-statistics/",
+   "publisher": "Sprout Social",
+   "date": "2026-02-27"
+  }
+ ]
+}

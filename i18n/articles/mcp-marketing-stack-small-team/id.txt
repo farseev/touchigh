@@ -1,0 +1,125 @@
+== title ==
+Model Context Protocol untuk Pemasar: Stack MCP untuk Tim Dua Orang
+== seo_title ==
+Model Context Protocol: Stack Pemasaran MCP | ToucHigh
+== desc ==
+Alat pemasaran mana saja yang sudah punya server Model Context Protocol, bagaimana satu klien AI menjalankan laporan mingguan dan produksi konten, serta izin akses apa yang dibutuhkan tim kecil.
+== dek ==
+Alat analitik, iklan, CRM, dan media sosial Anda satu per satu mendapatkan server MCP. Begini cara tim dua orang menghubungkannya ke satu asisten AI tanpa membuang konteks atau menyerahkan akses yang terlalu luas.
+== section ==
+Iklan untuk UKM
+== tags ==
+Model Context Protocol | Server MCP | Agen AI pemasaran | Stack pemasaran | Izin akses
+== keywords ==
+model context protocol, mcp server, apa itu mcp ai, agen AI untuk marketing, mcp untuk pemasaran digital, google ads mcp server, ai marketing tools untuk UMKM
+== read ==
+5
+== q ==
+Kami berdua menjalankan pemasaran untuk toko lintas negara. Semua orang membicarakan Model Context Protocol. Alat mana yang benar-benar bisa kami hubungkan ke asisten AI, dan bagaimana agar tidak jadi berantakan?
+== a ==
+Model Context Protocol (MCP) adalah standar terbuka yang memungkinkan asisten AI memanggil alat-alat Anda yang lain. Menurut Airbyte, HubSpot, Klaviyo, Google Ads, dan Google Analytics sudah memiliki server MCP, dan Amazon Ads punya satu yang masih dalam open beta. Hubungkan satu klien AI ke beberapa server yang dibutuhkan setiap pekerjaan saja, mulai setiap koneksi dalam mode baca saja, dan tetap wajibkan persetujuan manusia untuk apa pun yang mengeluarkan uang, mengubah audiens, atau memublikasikan sesuatu. Setiap server yang terhubung juga menambah definisi tool ke konteks model, jadi sedikit koneksi yang dipilih dengan cermat bekerja lebih baik daripada banyak koneksi.
+== takeaways ==
+- Airbyte melaporkan bahwa HubSpot, Salesforce Marketing Cloud Engagement, Klaviyo, Google Ads, dan GA4 kini menyediakan server MCP, masing-masing hanya mencakup platformnya sendiri.
+- Amazon Ads telah memperkenalkan server MCP dalam tahap open beta, menurut artikel bersponsornya di Digiday.
+- MCP Registry resmi mencatat 47.267 server aktif pada 21 Oktober 2026, dibandingkan 1.204 yang pertama kali dipublikasikan hingga akhir 2025, menurut Digital Applied.
+- Klien AI memuat definisi tool ke dalam konteks model sebelum tool apa pun dipakai, dan definisi yang tidak terpakai tetap memakan ruang, jelas Airbyte.
+- Mulailah setiap server dalam mode baca saja dan pasang gerbang persetujuan untuk perubahan audiens, peluncuran kampanye, dan apa pun yang dikirim keluar, seperti yang disarankan Airbyte.
+== alt ==
+Meja dari tanah liat dengan dua figur kecil dan satu laptop di tengah, dengan kabel yang membentang dari laptop ke blok-blok aplikasi kecil berbentuk grafik, megafon, amplop, dan kalender yang tersusun rapi dalam setengah lingkaran.
+== body ==
+<p>Tim pemasaran dua orang menghabiskan porsi waktu mingguan yang mengejutkan hanya untuk memindahkan angka antar-tab. Belanja iklan dari Google Ads, sesi dari GA4, pesanan dari toko, hasil email dari Klaviyo, lalu satu slide untuk atasan. Model Context Protocol (MCP) menawarkan penyiapan yang berbeda: satu asisten AI yang bisa membaca langsung dari masing-masing alat itu, dan bertindak di sebagian di antaranya jika Anda mengizinkan.</p>
+
+<p>Artikel ini adalah rencana praktis untuk penyiapan tersebut. Isinya mencakup alat mana saja yang sudah mendukung MCP, bagaimana satu klien menyatukannya, berapa biaya koneksi itu dalam hal konteks, dan izin mana yang perlu diatur lebih dulu.</p>
+
+<h2>Apa itu Model Context Protocol, dan mengapa tim kecil perlu peduli sekarang?</h2>
+
+<p>MCP adalah standar terbuka untuk menghubungkan aplikasi AI dengan alat dan data. Vendor alat memublikasikan server MCP; klien AI Anda, seperti Claude atau ChatGPT, terhubung ke server itu lalu bisa memanggil fungsi-fungsi alat tersebut di dalam percakapan.</p>
+
+<p>Adopsinya bergerak cepat. <a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol">Statistik adopsi MCP dari Digital Applied</a> melaporkan bahwa MCP Registry resmi mencatat 47.267 server aktif pada 21 Oktober 2026. Dari server yang masih tercatat, 1.204 pertama kali dipublikasikan hingga akhir 2025. Halaman yang sama memperingatkan bahwa angka 9.400 server yang sering dikutip tidak memiliki sumber primer, dan bahwa jumlah di registry mencakup server buatan komunitas. Anggap setiap angka jumlah server sebagai potret pada tanggal tertentu.</p>
+
+<p>Minat pencarian menunjukkan arah yang sama. Saat kami memeriksa Google Keyword Planner pada Desember 2026, "model context protocol" berada di kisaran 10.000 hingga 100.000 pencarian bulanan di AS dan menunjukkan kenaikan tajam selama tiga bulan sebelumnya.</p>
+
+<h2>Alat pemasaran mana yang sudah menyediakan server MCP?</h2>
+
+<p>Lebih banyak dari dugaan kebanyakan tim. Menurut <a href="https://airbyte.com/agentic-data/mcp-for-marketing">panduan Airbyte tentang MCP untuk pemasaran</a>, HubSpot, Salesforce Marketing Cloud Engagement, Klaviyo, Google Ads, dan GA4 semuanya menyediakan server MCP. Airbyte mencatat bahwa server remote HubSpot sudah tersedia secara umum, dan Google merilis server Google Ads secara open source serta satu server eksperimental untuk Google Analytics. Bagi penjual di Amazon, Amazon Ads <a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows">menyatakan dalam artikel bersponsor di Digiday</a> bahwa mereka telah memperkenalkan server MCP dalam tahap open beta.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Pekerjaan</th><th>Alat dengan server MCP</th><th>Mulai dengan</th><th>Gerbang persetujuan manusia</th></tr></thead>
+<tbody>
+<tr><td>Trafik dan konversi mingguan</td><td>GA4 (server eksperimental Google)</td><td>Laporan baca saja</td><td>Tidak perlu untuk membaca</td></tr>
+<tr><td>Performa iklan pencarian</td><td>Google Ads (server open source Google)</td><td>Baca belanja iklan, klik, konversi</td><td>Setujui setiap perubahan anggaran atau bid</td></tr>
+<tr><td>Iklan marketplace</td><td>Amazon Ads (open beta)</td><td>Baca hasil kampanye</td><td>Setujui setiap kampanye baru</td></tr>
+<tr><td>CRM dan email</td><td>HubSpot atau Klaviyo</td><td>Baca kontak dan hasil kampanye</td><td>Setujui setiap pengiriman dan perubahan audiens</td></tr>
+<tr><td>Publikasi media sosial</td><td>Publisher MCP-first seperti Postly</td><td>Hanya draf</td><td>Setujui setiap postingan</td></tr>
+</tbody>
+</table></div>
+
+<p>Untuk baris media sosial, lihat panduan kami tentang <a href="/blog/postly-mcp-ai-agent-publishing/">membiarkan agen AI menjadwalkan postingan lewat Postly</a>. Untuk Amazon, artikel kami tentang <a href="/blog/en/amazon-ads-agent-sellers/">agen iklan AI dari Amazon</a> membahas apa yang sebaiknya diserahkan lebih dulu.</p>
+
+<h2>Bagaimana satu klien AI menyatukan semua alat itu?</h2>
+
+<p>Klien adalah pusatnya. Anda menghubungkan server-server ke satu asisten, lalu mengajukan pertanyaan yang mencakup semuanya. Ada dua rutinitas yang cocok untuk tim kecil.</p>
+
+<h3>Laporan hari Senin</h3>
+
+<ol>
+<li>Minta asisten menarik data belanja iklan dan konversi minggu lalu dari Google Ads, dan dari Amazon Ads jika Anda berjualan di sana.</li>
+<li>Tarik data sesi dan pembelian per channel dari GA4.</li>
+<li>Tarik pendapatan email dan pertumbuhan daftar kontak dari Klaviyo atau HubSpot.</li>
+<li>Minta asisten membandingkan setiap angka dengan minggu sebelumnya dan menandai apa pun yang bergerak lebih dari perkiraan Anda.</li>
+<li>Simpan prompt-nya dan gunakan ulang kata per kata, agar laporan setiap minggu disusun dengan cara yang sama.</li>
+</ol>
+
+<h3>Produksi konten</h3>
+
+<p>Tanyakan kepada asisten produk mana yang mendorong penjualan minggu lalu, minta ia menyusun draf postingan media sosial dan satu email seputar produk itu, lalu menyimpan postingan sebagai draf di publisher Anda dan email sebagai draf di alat email Anda. Seseorang meninjau keduanya sebelum apa pun dikirim.</p>
+
+<p>Airbyte menyoroti satu batasan yang perlu Anda ketahui. Setiap server hanya melihat platformnya sendiri, dan sistem-sistem ini tidak berbagi kunci pelanggan yang sama, sehingga agen harus mencocokkan data sendiri, dan hasil pencocokannya bisa berbeda dari satu kueri ke kueri berikutnya. Bagi tim kecil, solusinya sederhana: buat laporan di level channel, tetapkan definisi Anda di dalam prompt yang disimpan, dan jangan minta agen merangkai perjalanan pelanggan satu per satu.</p>
+
+<h2>Mengapa setiap alat yang terhubung menghabiskan konteks?</h2>
+
+<p>Karena model membaca deskripsi setiap tool sebelum melakukan apa pun. Airbyte menjelaskan bahwa klien memuat definisi tool ke dalam konteks model sebelum tool dipanggil, dan definisi yang tidak terpakai tetap menghabiskan ruang. Hubungkan cukup banyak server, maka sebagian besar konteks sudah habis sebelum Anda mengajukan pertanyaan pertama. Airbyte juga mengutip riset Anthropic yang menemukan bahwa penggunaan token saja menjelaskan 80% variasi performa agen.</p>
+
+<p>Server berukuran besar membuat hal ini nyata. Direktori <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">listing Glama untuk konektor MCP Postly</a> menampilkan 91 tool pada Desember 2026 dan memberi skor 1 dari 5 untuk jumlah tool, dengan peringatan soal risiko salah pilih dan konteks yang membengkak. Itu bukan alasan untuk menghindari server besar, tetapi alasan untuk hanya menghubungkan apa yang dibutuhkan setiap rutinitas. Jika klien AI Anda mendukung proyek atau profil terpisah, siapkan satu untuk pelaporan dan satu untuk konten, masing-masing dengan daftar server pendeknya sendiri.</p>
+
+<h2>Izin apa yang perlu diatur lebih dulu oleh tim dua orang?</h2>
+
+<p>Tentukan akses baca atau tulis untuk setiap server sebelum hal lain. Airbyte menunjukkan bahwa akses baca saja pun membuka semua yang bisa dilihat akun tersebut, sementara akses tulis ke CRM atau akun iklan bisa mengubah kampanye yang sedang berjalan. Sarannya: batasi setiap kredensial pada objek dan tindakan yang dibutuhkan alur kerja, wajibkan persetujuan manusia untuk perubahan audiens, peluncuran kampanye, dan pengiriman keluar, serta simpan log audit tentang agen mana yang memakai server mana dan apa yang dilakukannya.</p>
+
+<p>Deskripsi Amazon sendiri sesuai dengan pola ini: tool MCP mereka bisa mengubah satu prompt menjadi kampanye yang "siap untuk ditinjau dan disetujui", bukan kampanye yang langsung tayang dengan sendirinya. Pertahankan langkah peninjauan itu. Selain itu, pasang server hanya dari listing resmi vendor. Digital Applied menghitung 382 catatan kerentanan di US National Vulnerability Database yang menyebut MCP per 21 Oktober 2026, termasuk celah pada server pihak ketiga.</p>
+
+<h2>Stack awal yang bisa Anda siapkan bulan ini</h2>
+
+<ol>
+<li><strong>Minggu 1:</strong> hubungkan GA4 dan akun iklan utama Anda dalam mode baca saja, lalu jalankan laporan hari Senin secara manual berdampingan dengan versi AI untuk mengeceknya.</li>
+<li><strong>Minggu 2:</strong> tambahkan server email atau CRM Anda, baca saja, dan perluas laporannya.</li>
+<li><strong>Minggu 3:</strong> tambahkan publisher media sosial dalam mode hanya draf dan coba satu kali produksi konten.</li>
+<li><strong>Minggu 4:</strong> tuliskan siapa menyetujui apa, dan baru setelah itu pertimbangkan akses tulis terbatas, satu server dalam satu waktu.</li>
+</ol>
+
+<p>Jika Anda masih memilih alat-alat di bawahnya, <a href="/blog/lean-marketing-stack-smes-under-500/">stack pemasaran ramping di bawah $500 per bulan</a> kami cocok dipadukan dengan rencana ini.</p>
+== insight_quote ==
+Setiap alat yang Anda hubungkan adalah satu pilihan lagi yang harus ditimbang model.
+== insight ==
+Hukum Hick, dari eksperimen psikologi tahun 1950-an, menemukan bahwa orang butuh waktu lebih lama untuk memutuskan seiring bertambahnya jumlah pilihan. Agen AI bukan manusia, tetapi tinjauan Glama atas server dengan 91 tool menunjukkan kompromi serupa: makin banyak tool yang bisa dipilih, makin besar peluang memilih yang salah, itulah sebabnya koneksi yang kecil dan spesifik per pekerjaan cenderung bekerja lebih baik.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+Jika Anda tidak ingin merakit dan mengawasi seluruh stack sendiri, ToucHigh menangani bagian-bagian yang paling sulit bagi tim lintas negara yang kecil:
+== prop_items ==
+- Social Autopilot menulis postingan berbahasa Inggris AS yang natural dan memublikasikannya setelah Anda menyetujui satu per satu;
+- materi iklan mendapat skor prediksi performa sebelum diluncurkan (prediksi, bukan jaminan);
+- GEO Autopilot melacak pangsa sitasi AI Anda dan mengirimkan perbaikan di bagian yang terlewat oleh asisten AI.
+== prop_outro ==
+Pesan sesi 30 menit dan kami akan memetakan bagian mana dari pemasaran Anda yang sebaiknya disentuh klien AI, dan bagian mana yang bisa dijalankan ToucHigh untuk Anda.
+== faq ==
+Q: Apa itu Model Context Protocol dalam bahasa sederhana?
+A: Ini adalah standar terbuka yang memungkinkan asisten AI terhubung ke perangkat lunak lain melalui server yang disediakan vendor perangkat lunak tersebut. Setelah terhubung, asisten bisa membaca data dari alat itu dan, jika Anda izinkan, melakukan tindakan di sana.
+Q: Apakah kami butuh developer untuk menyiapkan server MCP?
+A: Tidak selalu. Banyak vendor kini menawarkan server yang di-hosting, dan Digital Applied melaporkan bahwa 66% server aktif di registry resmi mencantumkan endpoint remote. Sebagian server masih perlu dipasang secara lokal, jadi periksa panduan penyiapan dari setiap vendor.
+Q: Apakah aman memberi asisten AI akses tulis ke akun iklan kami?
+A: Mulailah dengan baca saja. Airbyte menyarankan kredensial dengan cakupan terbatas, persetujuan manusia untuk peluncuran kampanye dan perubahan audiens, serta log audit atas tindakan agen. Tambahkan akses tulis satu server demi satu server setelah Anda memercayai rutinitasnya.
+Q: Berapa banyak server MCP yang sebaiknya kami hubungkan sekaligus?
+A: Sesedikit yang dibutuhkan setiap rutinitas. Definisi tool dimuat ke dalam konteks model meskipun tidak dipakai, jadi penyiapan untuk pelaporan dan penyiapan untuk konten dengan daftar server pendek yang terpisah biasanya bekerja lebih baik daripada satu penyiapan dengan semua alat terhubung.
+== note ==
+Kami menulis ini karena tim-tim kecil terus bertanya kepada kami alat mana yang bisa mereka hubungkan ke asisten AI, dan jawaban jujurnya: lebih banyak dari yang mereka kira, dengan beberapa aturan yang menyertainya.

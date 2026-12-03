@@ -1,0 +1,31 @@
+{
+ "num": "t75",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t75",
+ "published": "2026-12-18T08:05:00+08:00",
+ "related": [
+  "ai-video-cheaper-test-more",
+  "ai-generated-ads-consumer-trust",
+  "mcp-marketing-stack-small-team"
+ ],
+ "sources": [
+  {
+   "name": "Can AI agents really cut video production costs by 99%? A realistic breakdown",
+   "url": "https://invideo.io/faq/can-ai-agents-really-cut-video-production-costs-by-99-a/",
+   "publisher": "invideo",
+   "date": "2026-07-27"
+  },
+  {
+   "name": "Cost of Video Production: What Affects Pricing in 2026",
+   "url": "https://www.designrush.com/agency/video-production/trends/cost-of-video-production",
+   "publisher": "DesignRush",
+   "date": "2026-04-13"
+  },
+  {
+   "name": "Video Marketing Statistics 2026",
+   "url": "https://wyzowl.com/video-marketing-statistics/",
+   "publisher": "Wyzowl"
+  }
+ ]
+}

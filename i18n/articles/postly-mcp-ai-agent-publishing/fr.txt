@@ -1,0 +1,113 @@
+== title ==
+Postly et les nouveaux outils de publication MCP : laisser un agent IA programmer vos posts
+== seo_title ==
+Postly MCP : un agent IA qui programme vos posts | ToucHigh
+== desc ==
+Comment Postly et d'autres outils de publication conçus pour MCP permettent à un agent IA de rédiger, valider et programmer des posts sans voir vos mots de passe, et ce qui exige encore un humain.
+== dek ==
+Un nouveau type d'outil de programmation pour les réseaux sociaux est conçu d'abord pour les agents IA. Voici comment fonctionne le serveur MCP de Postly, ce que cela change pour une petite équipe et à quel moment une personne doit encore donner son feu vert.
+== section ==
+Réseaux sociaux
+== tags ==
+Postly | Serveur MCP | Agents IA | Programmation des réseaux sociaux | Petites équipes
+== keywords ==
+postly, postly mcp, serveur mcp réseaux sociaux, outil de programmation réseaux sociaux, agent ia publication réseaux sociaux, programmer ses posts avec l'ia
+== read ==
+5
+== q ==
+Je rédige déjà mes légendes avec ChatGPT ou Claude. Puis-je maintenant laisser l'assistant les programmer via un outil comme Postly, et est-ce sûr de connecter les comptes de notre marque ?
+== a ==
+Oui, c'est précisément la raison d'être des outils de publication conçus pour MCP comme Postly. L'assistant passe par un ensemble limité d'outils, tandis que Postly conserve les connexions aux comptes sociaux : le modèle ne manipule donc jamais vos mots de passe ni vos jetons. Vous pouvez restreindre une clé d'API à certains espaces de travail, et Postly enregistre un brouillon quand aucun mode de publication n'est précisé. Une personne doit malgré tout approuver ce qui part, vérifier les comptes ciblés par le post et confirmer ensuite sa bonne diffusion.
+== takeaways ==
+- Postly se présente comme la couche d'exécution sécurisée entre le client IA et vos comptes connectés ; le modèle n'a pas besoin de vos identifiants de réseaux sociaux.
+- La documentation de Postly indique que les clés d'API peuvent être limitées à certains espaces de travail, et que les agents doivent découvrir les destinations avec les outils de listing au lieu d'inventer des identifiants de canal.
+- Si une requête MCP ne précise aucun mode de publication, Postly l'enregistre comme brouillon ; lorsque l'approbation est requise, les posts attendent toujours dans une file Pending approval (en attente d'approbation).
+- L'annuaire Glama recensait 91 outils Postly en décembre 2026 et notait le nombre d'outils 1 sur 5 : une large palette d'outils a un coût.
+- Posterly, un autre outil de programmation pensé d'abord pour les agents et couvrant 18 plateformes, conseille de garder un humain dans la boucle quand des agents publient.
+== alt ==
+Un petit robot en pâte à modeler, assis à un bureau, place des cartes de posts dans un calendrier, à côté d'une boîte à clés en pâte à modeler verrouillée, marquée d'un bouclier et reliée à des tuiles d'applications.
+== body ==
+<p>Pendant des années, les outils de programmation pour les réseaux sociaux ont été conçus pour des personnes qui cliquent sur des boutons. Une nouvelle génération est pensée d'abord pour les agents IA. Vous connectez vos comptes à l'outil une seule fois, puis un assistant comme ChatGPT ou Claude rédige, vérifie et programme les posts en appelant l'outil via MCP (Model Context Protocol), le standard ouvert qui permet aux applications d'IA d'utiliser des outils externes. Si vous avez besoin d'une introduction, commencez par notre article qui explique <a href="/blog/what-is-a-social-media-mcp-server/">ce qu'est un serveur MCP pour les réseaux sociaux</a>.</p>
+
+<p>Postly est un exemple représentatif de cette catégorie ; nous nous en servons donc pour montrer comment fonctionne la configuration. ToucHigh n'a aucun lien avec Postly ; tout ce qui suit provient des pages de Postly et de la fiche d'un annuaire indépendant.</p>
+
+<h2>Qu'est-ce que le serveur MCP de Postly, et que peut en faire un agent ?</h2>
+
+<p>C'est un ensemble d'outils qu'un assistant IA peut appeler pour exécuter des tâches de publication dans Postly. D'après la <a href="https://postly.ai/mcp">page MCP de Postly</a>, les outils actuels permettent de découvrir les espaces de travail et les canaux connectés, de valider du contenu, d'enregistrer des brouillons, de publier immédiatement, de programmer, de vérifier le statut des posts, d'importer des médias et de lire les statistiques. Postly cite ChatGPT, Claude et Gemini parmi les assistants pris en charge, avec OAuth ou des clés d'API selon le client.</p>
+
+<p>Un détail pratique compte pour tous ceux qui génèrent des images ou des vidéos avec l'IA. Selon Postly, un agent peut transmettre directement les médias générés à l'étape de création ou de mise à jour : personne n'a besoin d'héberger le fichier ailleurs au préalable. Postly prévient aussi que les références de fichiers temporaires peuvent expirer ; mieux vaut donc générer et publier dans la même requête.</p>
+
+<h2>Pourquoi l'IA n'a-t-elle pas besoin de vos mots de passe de réseaux sociaux ?</h2>
+
+<p>Parce que c'est l'outil de publication qui détient la connexion, pas le modèle. Postly se présente comme la couche d'exécution entre le client IA et vos comptes connectés, et affirme que les frontières entre espaces de travail, la validation et les contrôles de publication restent dans le produit plutôt que dans les instructions du prompt.</p>
+
+<p>Pour un vendeur, c'est le principal changement. Avant, « laisser l'IA publier » voulait généralement dire automatiser un navigateur ou coller des jetons dans des scripts. Désormais, l'agent demande à Postly d'agir, et Postly indique que les agents passent par le même circuit de publication et les mêmes règles de canal que vos utilisateurs humains. Vos identifiants Instagram n'entrent jamais dans la conversation.</p>
+
+<h2>À quoi ressemble le processus en pratique ?</h2>
+
+<p>Le <a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">guide des workflows d'agents MCP de Postly</a> propose un ordre qui mérite d'être repris, quel que soit l'outil choisi :</p>
+
+<ol>
+<li><strong>Connectez d'abord les canaux dans Postly.</strong> L'agent ne peut utiliser que les destinations que vous avez déjà autorisées.</li>
+<li><strong>Laissez l'agent découvrir les destinations.</strong> Il doit appeler les outils de listing des espaces de travail et des comptes sociaux. Le guide le dit clairement : les agents ne doivent jamais inventer d'identifiants de canal.</li>
+<li><strong>Validez avant de créer.</strong> Un outil de schéma renvoie les limites de chaque plateforme, et un outil de validation vérifie le texte, les paramètres et les destinations avant toute programmation.</li>
+<li><strong>Choisissez délibérément le mode de publication.</strong> Les requêtes peuvent être en <code>draft</code>, <code>publish_now</code> ou <code>schedule</code>. Si aucun mode n'est précisé, l'action de création MCP enregistre un brouillon.</li>
+<li><strong>Vérifiez la diffusion ensuite.</strong> Le statut est indiqué par canal : un post peut être en ligne sur LinkedIn alors qu'Instagram demande encore votre attention.</li>
+</ol>
+
+<p>Prenons une boutique Shopify qui vend aux États-Unis. Le lundi, la gérante demande à Claude cinq posts sur un nouveau produit, avec des images. L'assistant les valide selon les limites de chaque plateforme, les enregistre comme brouillons dans l'espace de travail de la marque et propose des horaires. La gérante les relit sur son téléphone, corrige une légende et approuve. Rien n'est visible du public avant cette approbation.</p>
+
+<h2>Que doit restreindre une petite équipe avant de connecter un agent ?</h2>
+
+<p>Commencez par le périmètre. La documentation de Postly indique qu'une clé d'API peut couvrir tous les espaces de travail ou seulement certains, avec l'exemple d'une clé qui accède à l'espace de travail d'un client mais pas à celui d'un autre, même si l'agent fournit l'identifiant de cet autre espace. Si vous gérez plusieurs boutiques distinctes, ou si une agence gère plusieurs marques, attribuez à chaque connexion d'assistant sa propre clé au périmètre restreint.</p>
+
+<p>Regardez ensuite ce que l'outil expose. L'annuaire indépendant <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">la fiche Postly de Glama</a> affichait 91 outils début décembre 2026, couvrant les posts, l'e-mail, les publicités, les campagnes, les espaces de travail, les médias et les canaux. L'évaluation qualité de Glama, datée du 1er décembre 2026, a noté les définitions d'outils 2,9 sur 5 et le nombre d'outils 1 sur 5, en expliquant que ce volume crée un risque de mauvais choix. Elle relève aussi que les campagnes semblent en lecture seule et que les publicités n'ont pas de moyen de suppression. Dans la liste des outils elle-même, les outils médias couvrent l'import et le listing, et nous n'avons trouvé aucun outil pour répondre aux commentaires. Prévoyez de gérer les réponses à votre communauté autrement.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Tâche</th><th>L'agent peut la faire via MCP</th><th>Exige encore une personne</th></tr></thead>
+<tbody>
+<tr><td>Rédiger les légendes et joindre les images générées</td><td>Oui, avec import des médias dans la même requête</td><td>Vérifier la voix de la marque et les affirmations</td></tr>
+<tr><td>Choisir le bon compte</td><td>Oui, en listant les destinations connectées</td><td>Confirmer que l'espace de travail est bien celui de la marque visée</td></tr>
+<tr><td>Respecter les limites de chaque plateforme</td><td>Oui, grâce aux outils de schéma et de validation</td><td>Juger si la version raccourcie se lit toujours bien</td></tr>
+<tr><td>Programmer ou publier</td><td>Oui</td><td>Approuver le post final et l'horaire</td></tr>
+<tr><td>Retirer un post en ligne</td><td>En partie : le supprimer dans Postly ne retire que l'enregistrement Postly</td><td>Le supprimer sur la plateforme elle-même</td></tr>
+<tr><td>Répondre aux commentaires</td><td>Absent des outils listés</td><td>À gérer dans l'application native ou avec un autre outil</td></tr>
+</tbody>
+</table></div>
+
+<h2>Existe-t-il d'autres outils de publication conçus pour MCP que Postly ?</h2>
+
+<p>Oui, et le schéma est similaire. La <a href="https://www.poster.ly/agents">page agents de Posterly</a> indique couvrir 18 plateformes et proposer un serveur MCP, une API REST, un outil en ligne de commande et des skills pour agents. Son parcours de démonstration consiste à rédiger, valider puis approuver, avec un outil de validation appelé avant la création du post. La page est aussi directe sur la supervision : « Gardez toujours un humain dans la boucle lorsque vous utilisez des agents IA pour publier. » Les suites plus anciennes ajoutent elles aussi un accès pour les agents ; nous en avons comparé quelques-unes dans <a href="/blog/hootsuite-alternatives-ai-agents/">notre tour d'horizon des alternatives à Hootsuite pour les agents IA</a>.</p>
+
+<p>L'intérêt reste naissant. Lorsque nous avons consulté Google Keyword Planner en décembre 2026, « postly » se situait dans la fourchette de 100 à 1 000 recherches mensuelles aux États-Unis et apparaissait à peine dans Google Trends au niveau mondial, tandis que « MCP server » progressait régulièrement jusqu'à un pic vers juillet 2026. Le protocole attire l'attention plus vite que n'importe quel outil de publication en particulier.</p>
+
+<h2>Qu'est-ce qui exige encore un humain une fois l'agent connecté ?</h2>
+
+<p>Trois choses : l'approbation, les destinations et le nettoyage. L'approbation, parce que l'agent peut écrire un texte fluide contenant une affirmation que votre produit ne peut pas tenir. Les destinations, parce qu'un post destiné au compte de votre boutique américaine ne doit jamais atterrir sur la page d'un client. Le nettoyage, parce que le guide de Postly avertit que supprimer un post dans Postly ne garantit pas qu'il a été retiré d'une plateforme.</p>
+
+<p>Gardez un rythme hebdomadaire simple : l'agent rédige et valide, une personne désignée approuve, et quelqu'un relit le rapport de statut une fois les posts publiés. Si vous voulez un système léger autour de ce rythme, notre <a href="/blog/social-media-system-for-busy-founders/">système réseaux sociaux en deux heures par semaine</a> s'accorde bien avec un agent chargé des brouillons.</p>
+== insight_quote ==
+Laissez l'agent préparer le post. Laissez une personne appuyer sur « publier ».
+== insight ==
+La comptabilité pratique depuis longtemps la séparation des tâches : la personne qui prépare un paiement n'est pas celle qui l'approuve, ce qui réduit le risque qu'une erreur ou une mauvaise décision passe inaperçue. Les outils de publication MCP rendent cette même séparation peu coûteuse pour les réseaux sociaux, car l'agent peut tout préparer pendant que l'approbation reste entre les mains d'une personne désignée.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+Social Autopilot de ToucHigh repose sur le même rythme « brouillon puis approbation » :
+== prop_items ==
+- des posts en anglais américain natif, rédigés pour chaque plateforme avec la voix de votre marque ;
+- votre équipe approuve, modifie ou rejette chaque post avant sa mise en ligne, ou laisse le contenu approuvé se publier selon le calendrier ;
+- un score d'engagement prévu pour chaque post avant sa programmation (un repère avant lancement, pas une garantie).
+== prop_outro ==
+Réservez un appel de 30 minutes et nous vous montrerons comment cela fonctionnerait sur vos canaux.
+== faq ==
+Q: Postly est-il lié à ToucHigh ?
+A: Non. ToucHigh n'a aucun partenariat avec Postly. Nous l'utilisons ici comme exemple d'outil de publication conçu pour MCP, sur la base de la documentation de Postly et de la fiche d'un annuaire indépendant.
+Q: L'assistant IA obtient-il mon mot de passe Instagram ou Facebook ?
+A: Pas avec cette configuration. Postly indique détenir les connexions à vos comptes et servir de couche d'exécution : le modèle n'a donc pas besoin de vos identifiants de réseaux sociaux.
+Q: L'agent va-t-il publier sans me demander ?
+A: Postly enregistre un brouillon quand une requête MCP ne précise aucun mode de publication, et les posts soumis à approbation attendent dans une file Pending approval (en attente d'approbation). La possibilité de publier immédiatement dépend de vos réglages de permissions : activez donc les approbations avant de connecter un agent.
+Q: Un agent peut-il supprimer un post publié par erreur ?
+A: En partie seulement. Le guide de Postly précise que supprimer un post via l'API ou MCP le retire de Postly, pas du réseau social. Vous devez encore retirer le post en ligne sur la plateforme ou via l'option du tableau de bord de Postly permettant de supprimer sur les plateformes.
+== note ==
+Nous avons écrit cet article parce que de plus en plus de vendeurs avec qui nous échangeons rédigent déjà leurs posts avec un assistant IA, et la question suivante est toujours la même : est-il sûr de laisser cet assistant les programmer aussi ?

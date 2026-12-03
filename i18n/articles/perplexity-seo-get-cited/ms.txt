@@ -1,0 +1,119 @@
+== title ==
+SEO Perplexity: Apa Kata Kajian tentang Halaman yang Dipetik
+== seo_title ==
+SEO Perplexity: Apa Kata Kajian tentang Halaman yang Dipetik | ToucHigh
+== desc ==
+SEO Perplexity secara mudah: dua kajian tentang sebab enjin jawapan memetik hanya sebahagian kecil halaman yang dibacanya, dan isyarat halaman yang dikaitkan dengan petikan, daripada tarikh hingga spesifikasi.
+== dek ==
+Enjin jawapan seperti Perplexity membaca banyak halaman tetapi memetik hanya sedikit. Dua kajian akademik menunjukkan ciri halaman yang cenderung memenangi langkah terakhir itu, dan ciri yang kurang penting berbanding yang sering dinasihatkan.
+== section ==
+GEO & carian AI
+== tags ==
+Perplexity | GEO | Petikan AI | Kajian | Laman web B2B
+== keywords ==
+seo perplexity, cara dipetik oleh perplexity, generative engine optimization, keterlihatan carian AI, faktor petikan AI, kajian GEO, optimumkan laman web untuk carian AI
+== read ==
+4
+== q ==
+Perplexity menemui halaman produk kami tetapi memetik pesaing atau direktori pula. Apa kata kajian tentang perkara yang membuatkan sesuatu halaman dipetik, dan apa yang patut kami ubah dahulu?
+== a ==
+Ditemui sahaja tidak mencukupi: enjin jawapan mengambil banyak halaman tetapi memetik hanya sedikit, jadi petikan ialah titik sempitnya. Satu kajian terkawal di SIGIR 2026 mendapati kerelevanan topik dan kedudukan paling berpengaruh, manakala harga yang dinyatakan dengan jelas dan cap masa terkini turut membantu secara konsisten, sedangkan suntingan format semata-mata tidak banyak memberi kesan. Satu kajian pemerhatian ke atas 1,702 petikan daripada Brave, Google AI Overviews dan Perplexity paling kuat mengaitkan petikan dengan metadata dan kesegaran, HTML semantik dan data berstruktur. Untuk SEO Perplexity, pastikan setiap halaman menjawab satu soalan dengan fakta yang khusus, paparkan tarikh yang jelas dan tambah markup yang kemas.
+== takeaways ==
+- Kajian SIGIR 2026 oleh Vishwakarma, Kumar dan Jamidar menganggap pemilihan petikan sebagai titik sempit keterlihatan, kerana enjin jawapan memetik hanya sedikit daripada halaman yang diambilnya.
+- Dalam 252,000 percubaan terkawal merentas enam model bahasa, kerelevanan topik dan kedudukan dalam senarai paling berpengaruh; harga yang jelas dan cap masa terkini juga membantu secara konsisten.
+- Kajian yang sama mendapati suntingan format semata-mata, seperti menukar teks padat kepada teks berstruktur tanpa kandungan baharu, hanya memberi kesan kecil.
+- Kajian GEO-16 mengumpul 1,702 petikan daripada Brave Summary, Google AI Overviews dan Perplexity merentas 70 prompt B2B berniat produk.
+- Dalam GEO-16, halaman yang dipetik oleh beberapa enjin mempunyai skor kualiti 71% lebih tinggi berbanding halaman yang dipetik oleh satu enjin, dan metadata serta kesegaran, HTML semantik dan data berstruktur paling berkait dengan petikan.
+== alt ==
+Dua kad dokumen daripada tanah liat bersebelahan di atas podium; satu dengan lencana jam kecil dan tajuk-tajuk kemas yang bercahaya oren sedang dipilih oleh penunjuk tanah liat berbentuk tangan, satu lagi kosong dan kelabu.
+== body ==
+<p>Laman B2B boleh menerima lawatan tetap daripada perangkak Perplexity tetapi masih tidak pernah muncul dalam jawapannya. Halaman itu dibaca; halaman lain yang dipetik. Jurang antara diambil dan dipetik itulah tempat SEO Perplexity yang sebenar berlaku.</p>
+
+<p>Dua kajian akademik meneliti jurang itu secara langsung. Kedua-duanya bukan resipi, tetapi bersama-sama ia memberikan laman web kilang atau jenama senarai keutamaan yang lebih baik daripada kebanyakan nasihat umum.</p>
+
+<h2>Apakah SEO Perplexity, dan mengapa petikan menjadi titik sempitnya?</h2>
+
+<p>SEO Perplexity bermaksud memastikan halaman anda dipetik dalam jawapan Perplexity, bukan sekadar diindeks. Ia satu bahagian daripada generative engine optimization; penerangan kami tentang <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO dan AEO</a> menghuraikan kaitan antara istilah-istilah ini.</p>
+
+<p>Idea titik sempit ini datang daripada kertas kerja yang dibentangkan di SIGIR 2026, persidangan tahunan ACM untuk penyelidikan capaian maklumat: <a href="https://arxiv.org/abs/2605.25517">"What Gets Cited"</a> (Apa yang Dipetik) oleh Rahul Vishwakarma, Shushant Kumar dan Ratnesh Jamidar dari Sprinklr. Kerangka mereka mudah. Enjin jawapan membina jawapan daripada halaman yang diambil tetapi memberi kredit kepada segelintir sahaja, jadi keterlihatan bergantung pada kejayaan mendapatkan petikan, bukan sekadar kedudukan dalam pengambilan.</p>
+
+<p>Minat carian meningkat seiring topik ini. Apabila kami menyemak Google Keyword Planner pada Disember 2026, carian "perplexity seo" di AS masih dalam lingkungan ratusan sebulan, tetapi meningkat dengan ketara berbanding tahun sebelumnya.</p>
+
+<h2>Apa yang didapati eksperimen SIGIR 2026 tentang halaman yang dipetik dahulu?</h2>
+
+<p>Para penyelidik menjalankan ujian bersemuka. Dalam setiap percubaan, sesebuah model menerima tepat dua halaman calon yang berbeza dari segi satu ciri, dan mereka merekodkan halaman mana yang mendapat petikan pertama. Mereka menggunakan 100 artikel ulasan produk merentas 50 kategori pengguna, menggantikan nama jenama dengan nama rekaan, menukar susunan halaman untuk meneutralkan kesan kedudukan, dan menjalankan 252,000 percubaan merentas enam model, termasuk versi Gemini, GPT-5, Claude dan Kimi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Ciri yang diuji</th><th>Dapatan kajian</th><th>Maksudnya untuk halaman anda</th></tr></thead>
+<tbody>
+<tr><td>Kerelevanan topik</td><td>Antara kesan paling kuat</td><td>Satu halaman bagi setiap soalan pembeli, yang menjawab tepat soalan itu</td></tr>
+<tr><td>Kedudukan dalam senarai sumber</td><td>Antara kesan paling kuat</td><td>Mungkin berkait dengan kedudukan anda dalam carian biasa</td></tr>
+<tr><td>Harga yang jelas</td><td>Membantu secara konsisten</td><td>Nyatakan harga atau julat harga, malah "dari $X FOB"</td></tr>
+<tr><td>Cap masa terkini</td><td>Membantu secara konsisten</td><td>Paparkan tarikh "dikemas kini" yang jelas dan jujur</td></tr>
+<tr><td>Spesifikasi, bukti, bukti sosial</td><td>Peningkatan lebih kecil tetapi nyata dalam banyak model</td><td>Tambah spesifikasi, data ujian dan nama pelanggan atau pensijilan</td></tr>
+<tr><td>Perubahan format semata-mata</td><td>Kesan kecil</td><td>Jangan harap titik peluru sahaja akan memenangi petikan</td></tr>
+</tbody>
+</table></div>
+
+<p>Cap masa lama hanya sedikit lebih baik daripada tiada cap masa langsung, jadi tarikhnya mesti terkini untuk memberi kesan. Para pengarang berterus terang tentang batasannya: enjin sebenar menimbang lima hingga sepuluh halaman atau lebih, bukan dua, dan menyembunyikan nama jenama menghapuskan kepercayaan yang dibawa oleh domain yang dikenali. Model-model itu diberikan hasil carian dalam persekitaran simulasi, jadi Perplexity sendiri tidak diuji.</p>
+
+<h2>Apa yang didapati kajian GEO-16 merentas Perplexity, Google dan Brave?</h2>
+
+<p>Kajian kedua meneliti enjin yang sedang beroperasi. Dalam <a href="https://arxiv.org/abs/2509.10762">kertas kerja GEO-16</a>, Arlen Kumar dan Leanid Palkhouski menjalankan 70 prompt berniat produk dalam perisian B2B, mengumpul 1,702 petikan daripada Brave Summary, Google AI Overviews dan Perplexity, dan mengaudit kira-kira 1,100 halaman unik yang dipetik berdasarkan 16 tonggak kualiti.</p>
+
+<p>Tiga dapatan penting untuk pasukan kecil:</p>
+
+<ul>
+<li><strong>Petikan merentas enjin jatuh kepada halaman yang lebih kukuh.</strong> Halaman yang dipetik oleh lebih daripada satu enjin mempunyai skor kualiti 71% lebih tinggi berbanding halaman yang dipetik oleh satu enjin sahaja.</li>
+<li><strong>Tiga tonggak menonjol.</strong> Metadata dan kesegaran, HTML semantik dan data berstruktur paling kuat dikaitkan dengan dipetik.</li>
+<li><strong>Ada ambang kasar.</strong> Halaman yang mendapat skor sekurang-kurangnya 0.70 dalam kerangka itu dengan 12 tonggak atau lebih dipenuhi dikaitkan dengan kadar petikan yang jauh lebih tinggi.</li>
+</ul>
+
+<p>Satu perincian khusus untuk Perplexity: dalam sampel ini, halaman yang dipetiknya mempunyai skor purata lebih rendah berbanding halaman yang dipetik oleh Brave atau Google. Skor kualiti yang tinggi bukan jaminan dipetik oleh Perplexity, tetapi ia laluan terbaik untuk dipetik oleh beberapa enjin sekali gus. Kajian ini bersifat pemerhatian, jadi dapatannya ialah perkaitan, bukan bukti sebab-akibat.</p>
+
+<h2>Adakah struktur halaman penting untuk petikan AI atau tidak?</h2>
+
+<p>Kedua-duanya, bergantung pada apa yang anda maksudkan dengan struktur. GEO-16 mendapati HTML semantik dan data berstruktur seiring dengan petikan. Eksperimen SIGIR mendapati memformat semula kandungan yang sama hampir tidak mengubah halaman mana yang dipetik.</p>
+
+<p>Kedua-dua dapatan ini saling melengkapi. Tajuk yang kemas, tarikh dalam markup dan schema membantu enjin membaca dan mempercayai sesebuah halaman; semua itu tidak menjadikan kandungan yang nipis layak dipetik. Struktur ialah pembungkus untuk fakta yang khusus, bukan penggantinya. Jika anda sedang menimbang fail tambahan seperti llms.txt, tinjauan kami tentang <a href="/blog/llms-txt-worth-it/">sama ada llms.txt berbaloi</a> menggunakan ujian yang sama.</p>
+
+<h2>Senarai semak SEO Perplexity untuk satu halaman</h2>
+
+<p>Pilih satu halaman yang sepatutnya dipetik, contohnya halaman produk untuk kelengkapan paip keluli tahan karat atau koleksi dapur perkhemahan di Shopify, dan laksanakan senarai ini:</p>
+
+<ol>
+<li><strong>Semak akses.</strong> Pastikan PerplexityBot tidak disekat oleh robots.txt atau tembok api anda; lihat <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">panduan robots.txt untuk perangkak AI</a> kami.</li>
+<li><strong>Padankan dengan satu soalan.</strong> Tulis semula bahagian pembuka supaya ia menjawab tepat soalan pembeli yang disasarkan oleh halaman itu.</li>
+<li><strong>Nyatakan harga.</strong> Harga senarai, julat harga atau julat berdasarkan MOQ.</li>
+<li><strong>Paparkan tarikh kemas kini yang sebenar</strong> pada halaman dan dalam markup, dan ubahnya hanya apabila kandungan berubah.</li>
+<li><strong>Tambah butiran khusus.</strong> Spesifikasi, keputusan ujian, pensijilan dan perbandingan dengan alternatif.</li>
+<li><strong>Gunakan HTML semantik dan schema.</strong> Satu h1, h2 yang logik, jadual untuk spesifikasi, dan schema Product atau Organization. <a href="/blog/en/factory-website-schema-markup/">Panduan schema untuk laman web kilang</a> kami merangkumi asasnya.</li>
+<li><strong>Uji semula setiap bulan.</strong> Tanya Perplexity soalan sasaran dan rekodkan sama ada anda dipetik dan siapa yang dipetik sebagai gantinya.</li>
+</ol>
+
+<p>Ubah beberapa perkara sahaja pada satu masa dan simpan catatan, supaya anda tahu suntingan mana yang membawa perbezaan. Jawapan berbeza dari satu cubaan ke cubaan lain, jadi nilailah trend dalam tempoh dua atau tiga bulan, bukan berdasarkan satu semakan.</p>
+== insight_quote ==
+Dibaca itu perkara biasa. Dipetik itulah yang jarang.
+== insight ==
+Dalam ekonomi, sumber yang terhad diagihkan kepada sesiapa yang menawarkan paling banyak untuknya. Enjin jawapan hanya ada ruang untuk beberapa petikan, jadi halaman bersaing pada perkara yang paling dihargai oleh enjin: kerelevanan, fakta khusus dan tanda-tanda kesegaran.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot ToucHigh menerapkan kajian ini pada halaman anda sendiri:
+== prop_items ==
+- panel prompt yang menjejak sama ada Perplexity, ChatGPT dan Google AI memetik halaman anda, dan halaman mana yang mereka petik sebagai gantinya;
+- pembaikan halaman yang ditulis dan diterbitkan untuk anda, merangkumi jawapan, harga, tarikh, spesifikasi dan schema;
+- ujian semula bulanan, supaya anda dapat melihat perubahan mana yang menggerakkan petikan dan mana yang tidak.
+== prop_outro ==
+Tempah panggilan 30 minit dan kita akan menguji salah satu halaman utama anda dalam Perplexity bersama-sama.
+== faq ==
+Q: Adakah Perplexity lebih menggemari kandungan yang segar?
+A: Kajian menunjukkan ke arah itu. Dalam eksperimen SIGIR 2026, cap masa terkini membantu secara konsisten, manakala cap masa lama hanya sedikit lebih baik daripada tiada langsung. GEO-16 juga mengaitkan metadata dan kesegaran dengan petikan merentas Brave, Google AI Overviews dan Perplexity.
+Q: Adakah memformat halaman dengan titik peluru membantu ia dipetik?
+A: Tidak dengan sendirinya. Kajian SIGIR 2026 mendapati suntingan format semata-mata hanya memberi kesan kecil apabila kandungannya kekal sama. Struktur membantu enjin membaca fakta khusus; ia tidak menggantikannya.
+Q: Adakah SEO Perplexity berbeza daripada SEO Google?
+A: Ia dibina atas asas yang sama, kerana kedudukan dalam kalangan sumber yang diambil berpengaruh dalam eksperimen SIGIR. Langkah tambahannya ialah memenangi petikan, yang bergantung pada kerelevanan, fakta khusus dan kesegaran.
+Q: Bagaimana saya tahu sama ada Perplexity memetik laman saya?
+A: Tanya Perplexity soalan pembeli anda dan semak sumber yang disenaraikannya. Simpan senarai prompt yang tetap, jalankan setiap bulan dan catat siapa yang dipetik apabila anda tidak dipetik.
+== note ==
+Kami menulis ini kerana pelanggan sering meminta "algoritma Perplexity", dan jawapan paling berguna yang kami temui datang daripada kajian terkawal, bukan khabar angin.

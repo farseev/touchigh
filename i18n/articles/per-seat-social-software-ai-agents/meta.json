@@ -1,0 +1,32 @@
+{
+ "num": "t83",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t83",
+ "published": "2027-02-13T10:30:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "The SaaSpocalypse: AI Agents Disrupting Software Industry",
+   "url": "https://digitalapplied.com/blog/saaspocalypse-ai-agents-software-industry-analysis",
+   "publisher": "Digital Applied",
+   "date": "2026-02-14"
+  },
+  {
+   "name": "AI Is Eating SaaS Alive - and Enterprise Software May Never Be the Same",
+   "url": "https://builtin.com/articles/ai-agents-enterprise-saas-disruption",
+   "publisher": "Built In",
+   "date": "2026-03-18"
+  },
+  {
+   "name": "10 Best Social Media MCP Servers in 2026 (Compared)",
+   "url": "https://www.socialpilot.co/insights/best-social-media-mcp-servers",
+   "publisher": "SocialPilot",
+   "date": "2026-11-25"
+  }
+ ]
+}

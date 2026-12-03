@@ -1,0 +1,113 @@
+== title ==
+Postly at ang Mga Bagong MCP Publisher: Hayaang ang AI Agent ang Mag-schedule ng Iyong Mga Post
+== seo_title ==
+Postly MCP: Hayaang ang AI Agent ang Mag-schedule ng Posts | ToucHigh
+== desc ==
+Paano hinahayaan ng Postly at ng iba pang MCP-first publisher ang isang AI agent na mag-draft, mag-validate at mag-schedule ng social posts nang hindi nakikita ang iyong mga password, at kung ano pa rin ang kailangan ng tao.
+== dek ==
+May bagong uri ng social media scheduling tool na ginawa muna para sa AI agents. Ganito gumagana ang MCP server ng Postly, ano ang ibig sabihin nito para sa maliit na team, at saan kailangan pa ring may taong mag-apruba.
+== section ==
+Social media
+== tags ==
+Postly | MCP server | AI agents | Social scheduling | Maliliit na team
+== keywords ==
+postly, postly mcp, mcp server social media, social media scheduling tool, paano mag-schedule ng post gamit ang AI, ai agent social media posting
+== read ==
+5
+== q ==
+Gumagamit na ako ng ChatGPT o Claude sa pagsulat ng captions. Puwede ko na bang hayaang ang assistant na rin ang mag-schedule ng mga ito gamit ang tool tulad ng Postly, at ligtas bang i-connect ang mga account ng brand namin?
+== a ==
+Oo, iyan mismo ang layunin ng mga MCP-first publisher tulad ng Postly. Gumagana ang assistant sa pamamagitan ng limitadong set ng tools, habang ang Postly ang may hawak ng mga koneksyon sa social accounts, kaya hindi kailanman nahahawakan ng model ang iyong mga password o token. Puwede mong limitahan ang API key sa piling workspaces lang, at nagse-save ang Postly ng draft kapag walang ibinigay na publishing mode. Pero dapat may tao pa ring mag-apruba kung ano ang lalabas, tumingin kung aling accounts ang target ng post, at kumpirmahin na naipadala ito pagkatapos.
+== takeaways ==
+- Inilalarawan ng Postly ang sarili nito bilang secure na execution layer sa pagitan ng AI client at ng iyong mga naka-connect na account; hindi kailangan ng model ang iyong social credentials.
+- Ayon sa docs ng Postly, puwedeng limitahan ang API keys sa piling workspaces, at dapat hanapin ng agents ang mga destinasyon gamit ang list tools sa halip na mag-imbento ng channel IDs.
+- Kapag walang publishing mode ang MCP request, sine-save ito ng Postly bilang draft; kung kailangan ng approval, naghihintay pa rin ito sa Pending approval queue.
+- Naglista ang directory ng Glama ng 91 Postly tools noong Disyembre 2026 at binigyan ang dami ng tools ng 1 sa 5, kaya may kapalit ang napakaraming tools.
+- Ang Posterly, isa pang agent-first scheduler na sumasaklaw sa 18 platform, ay nagpapaalala sa users na laging may taong kasali sa proseso kapag nagpo-post ang agents.
+== alt ==
+Isang maliit na clay robot sa mesa na naglalagay ng mga post card sa kalendaryo, katabi ang naka-lock na clay key box na may shield icon at naka-connect sa mga app tile.
+== body ==
+<p>Sa loob ng maraming taon, ang mga social media scheduling tool ay ginawa para sa mga taong nagki-click ng mga button. May mas bagong grupo ngayon na ginawa muna para sa AI agents. Iko-connect mo ang iyong mga account sa tool nang isang beses, tapos ang assistant tulad ng ChatGPT o Claude ang magda-draft, magche-check at magse-schedule ng posts sa pamamagitan ng pagtawag sa tool gamit ang MCP (Model Context Protocol), ang open standard na nagpapahintulot sa AI apps na gumamit ng external tools. Kung kailangan mo ng panimula, basahin muna ang aming explainer kung <a href="/blog/what-is-a-social-media-mcp-server/">ano ang social media MCP server</a>.</p>
+
+<p>Malinaw na halimbawa ng kategoryang ito ang Postly, kaya gagamitin namin ito para ipakita kung paano gumagana ang setup. Walang kaugnayan ang ToucHigh sa Postly; lahat ng nasa ibaba ay galing sa sariling pages ng Postly at sa isang independent directory listing.</p>
+
+<h2>Ano ang MCP server ng Postly, at ano ang magagawa ng agent dito?</h2>
+
+<p>Isa itong set ng tools na puwedeng tawagin ng AI assistant para gawin ang mga publishing task sa loob ng Postly. Ayon sa <a href="https://postly.ai/mcp">MCP page ng Postly</a>, saklaw ng kasalukuyang tools ang paghahanap ng workspaces at naka-connect na channels, pag-validate ng content, pag-save ng drafts, agarang pag-publish, pag-schedule, pag-check ng status ng post, pag-import ng media at pagbasa ng analytics. Kasama ang ChatGPT, Claude at Gemini sa mga supported na assistant na inilista ng Postly, gamit ang OAuth o API keys depende sa client.</p>
+
+<p>May isang praktikal na detalye na mahalaga para sa sinumang gumagawa ng images o video gamit ang AI. Sinasabi ng Postly na puwedeng ipasa ng agent ang na-generate na media diretso sa create o update step, kaya hindi na kailangang i-host muna ang file kung saan. Nagbababala rin ito na puwedeng mag-expire ang temporary file references, kaya pinakamainam na gawin ang pag-generate at pag-publish sa iisang request.</p>
+
+<h2>Bakit hindi kailangan ng AI ang iyong social media passwords?</h2>
+
+<p>Dahil ang publishing tool ang may hawak ng koneksyon, hindi ang model. Inilalarawan ng Postly ang sarili nito bilang execution layer sa pagitan ng AI client at ng iyong mga naka-connect na account, at sinasabi nitong nananatili sa loob ng produkto ang workspace boundaries, validation at publishing controls, hindi sa mga instruction sa prompt.</p>
+
+<p>Para sa isang seller, ito ang pinakamalaking pagbabago. Dati, ang "hayaang mag-post ang AI" ay kadalasang nangangahulugan ng browser automation o pag-paste ng tokens sa scripts. Ngayon, hinihiling ng agent sa Postly na kumilos, at sinasabi ng Postly na dumadaan ang agents sa parehong publishing pipeline at channel rules na ginagamit ng mga tao sa team mo. Hindi kailanman pumapasok sa chat ang iyong Instagram login.</p>
+
+<h2>Ano ang hitsura ng workflow sa totoong buhay?</h2>
+
+<p>Naglalatag ang <a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">MCP agent workflow guide</a> ng Postly ng pagkakasunod-sunod na sulit gayahin, anumang tool ang piliin mo:</p>
+
+<ol>
+<li><strong>I-connect muna ang channels sa Postly.</strong> Ang mga destinasyon lang na na-authorize mo na ang magagamit ng agent.</li>
+<li><strong>Hayaang ang agent ang maghanap ng mga destinasyon.</strong> Dapat nitong tawagin ang list tools para sa workspaces at social accounts. Malinaw na sinasabi ng guide na hindi dapat kailanman mag-imbento ng channel IDs ang agents.</li>
+<li><strong>Mag-validate bago gumawa.</strong> Ibinabalik ng isang schema tool ang limits ng bawat platform, at chine-check ng validation tool ang text, settings at destinasyon bago may ma-schedule.</li>
+<li><strong>Piliin nang sadya ang publishing mode.</strong> Puwedeng <code>draft</code>, <code>publish_now</code> o <code>schedule</code> ang requests. Kung walang ibinigay na mode, magse-save ng draft ang MCP create action.</li>
+<li><strong>I-check ang delivery pagkatapos.</strong> Naka-report ang status kada channel, kaya puwedeng live na ang post sa LinkedIn habang may kailangan pang ayusin sa Instagram.</li>
+</ol>
+
+<p>Isipin ang isang Shopify store na nagbebenta sa US. Noong Lunes, humiling ang may-ari kay Claude ng limang post tungkol sa bagong produkto, kasama ang images. Vina-validate ng assistant ang mga ito ayon sa limits ng bawat platform, sine-save bilang drafts sa workspace ng brand at inililista ang mga mungkahing oras. Binabasa ng may-ari ang mga ito sa phone, inaayos ang isang caption at inaaprubahan. Walang lumalabas sa publiko hangga't walang approval na iyon.</p>
+
+<h2>Ano ang dapat limitahan ng maliit na team bago mag-connect ng agent?</h2>
+
+<p>Magsimula sa scope. Sinasabi ng docs ng Postly na puwedeng saklawin ng isang API key ang lahat ng workspaces o piling workspaces lang, at nagbibigay ito ng halimbawa ng key na nakakapasok sa workspace ng isang client pero hindi sa workspace ng iba, kahit pa ibigay ng agent ang ID ng ibang workspace na iyon. Kung magkakahiwalay na store ang pinapatakbo mo, o kung ilang brand ang hawak ng isang agency, bigyan ang bawat assistant connection ng sarili nitong makitid na key.</p>
+
+<p>Pagkatapos, tingnan kung ano ang inilalantad ng tool. Ang independent directory na <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Postly listing ng Glama</a> ay nagpakita ng 91 tools noong unang bahagi ng Disyembre 2026, na sumasaklaw sa posts, email, ads, campaigns, workspaces, media at channels. Ang quality review ng Glama, na may petsang 1 Disyembre 2026, ay nagbigay ng 2.9 sa 5 sa tool definitions at 1 sa 5 sa dami ng tools, dahil daw lumilikha ng panganib sa pagpili ang ganoon karami. Napansin din nito na mukhang read-only ang campaigns at walang paraan para mag-delete ng ads. Sa mismong tool list, saklaw ng media tools ang pag-upload at paglista, at wala kaming nakitang tool para sumagot sa comments. Magplano ng ibang paraan para sa pagsagot sa community.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Gawain</th><th>Kaya ba ng agent sa MCP</th><th>Kailangan pa rin ng tao</th></tr></thead>
+<tbody>
+<tr><td>Mag-draft ng captions at mag-attach ng na-generate na images</td><td>Oo, may inline media import</td><td>Pag-check ng brand voice at mga claim</td></tr>
+<tr><td>Pumili ng tamang account</td><td>Oo, sa paglista ng mga naka-connect na destinasyon</td><td>Kumpirmahin na ang workspace ay para sa tamang brand</td></tr>
+<tr><td>Sumunod sa limits ng bawat platform</td><td>Oo, gamit ang schema at validation tools</td><td>Husgahan kung maayos pa ring basahin ang pinaikling bersyon</td></tr>
+<tr><td>Mag-schedule o mag-publish</td><td>Oo</td><td>Aprubahan ang final na post at oras</td></tr>
+<tr><td>Magtanggal ng live na post</td><td>Bahagya lang: ang pag-delete sa Postly ay nag-aalis lang ng record sa Postly</td><td>Tanggalin ito mismo sa platform</td></tr>
+<tr><td>Sumagot sa comments</td><td>Wala sa mga nakalistang tools</td><td>Asikasuhin sa native app o sa ibang tool</td></tr>
+</tbody>
+</table></div>
+
+<h2>May iba pa bang MCP-first publishers bukod sa Postly?</h2>
+
+<p>Oo, at magkahawig ang pattern. Sinasabi ng <a href="https://www.poster.ly/agents">agent page ng Posterly</a> na umaabot ito sa 18 platform at nag-aalok ng MCP server, REST API, command-line tool at agent skills. Ang demo flow nito ay draft, validate, tapos approve, kung saan tinatawag ang validation tool bago gawin ang post. Diretso rin ang page tungkol sa pagbabantay: "Laging panatilihing may tao sa proseso kapag gumagamit ng AI agents para mag-post." Nagdadagdag na rin ng agent access ang mas lumang suites; ikinumpara namin ang ilan sa mga ito sa <a href="/blog/hootsuite-alternatives-ai-agents/">aming pagsusuri ng Hootsuite alternatives para sa AI agents</a>.</p>
+
+<p>Maaga pa ang interes. Nang i-check namin ang Google Keyword Planner noong Disyembre 2026, nasa range na 100 hanggang 1,000 buwanang search sa US ang "postly", at halos hindi ito lumitaw sa worldwide Google Trends, habang ang "MCP server" ay tuloy-tuloy na umakyat hanggang umabot sa peak bandang Hulyo 2026. Mas mabilis nakakakuha ng atensyon ang protocol kaysa sa alinmang publisher.</p>
+
+<h2>Ano pa rin ang kailangan ng tao pagkatapos mong mag-connect ng agent?</h2>
+
+<p>Tatlong bagay: approval, destinasyon at cleanup. Approval, dahil kayang magsulat ng agent ng maayos na copy na may claim na hindi kayang patunayan ng produkto mo. Destinasyon, dahil ang post na para sa account ng US store mo ay hindi dapat mapunta sa page ng isang client. Cleanup, dahil nagbababala ang guide ng Postly na ang pag-delete ng post sa Postly ay hindi kumpirmasyon na natanggal na ito sa anumang platform.</p>
+
+<p>Panatilihin ang simpleng lingguhang ritmo: ang agent ang nagda-draft at nagva-validate, isang taong may pangalan ang nag-aapruba, at may isang tumitingin sa status report kapag lumabas na ang posts. Kung gusto mo ng magaan na sistema sa paligid nito, bagay na bagay ang aming <a href="/blog/social-media-system-for-busy-founders/">dalawang-oras-kada-linggo na social media system</a> sa agent na gumagawa ng drafts.</p>
+== insight_quote ==
+Hayaang ang agent ang maghanda ng post. Hayaang ang tao ang pumindot ng publish.
+== insight ==
+Matagal nang ginagamit sa accounting ang separation of duties: ang taong naghahanda ng bayad ay hindi ang taong nag-aapruba nito, kaya mas maliit ang tsansang may isang pagkakamali o maling desisyon na makalusot nang hindi napapansin. Pinapamura ng MCP publishers ang ganitong hatian para sa social media, dahil kayang ihanda ng agent ang lahat habang nananatili ang approval sa isang taong may pangalan.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+Ang Social Autopilot ng ToucHigh ay binuo sa parehong draft-then-approve na ritmo:
+== prop_items ==
+- natural na US-English posts na dina-draft para sa bawat platform sa boses ng iyong brand;
+- inaaprubahan, ine-edit o nirereject ng team mo ang bawat post bago ito mag-live, o hinahayaang ma-publish ayon sa schedule ang naaprubahang content;
+- predicted engagement score para sa bawat post bago ito ma-schedule (reference bago mag-launch, hindi garantiya).
+== prop_outro ==
+Mag-book ng 30-minutong call at ipapakita namin kung paano ito gagana para sa iyong mga channel.
+== faq ==
+Q: Konektado ba ang Postly sa ToucHigh?
+A: Hindi. Walang partnership ang ToucHigh sa Postly. Ginamit lang namin ito rito bilang halimbawa ng MCP-first publishing tools, batay sa sariling documentation ng Postly at sa isang independent directory listing.
+Q: Makukuha ba ng AI assistant ang password ko sa Instagram o Facebook?
+A: Hindi sa ganitong setup. Sinasabi ng Postly na sila ang may hawak ng mga koneksyon sa iyong accounts at kumikilos bilang execution layer, kaya hindi kailangan ng model ang iyong social credentials.
+Q: Magpa-publish ba ang agent nang hindi ako tinatanong?
+A: Nagse-save ang Postly ng draft kapag walang publishing mode ang MCP request, at naghihintay sa Pending approval queue ang mga post na nangangailangan ng approval. Kung puwedeng lumabas agad ang isang post ay depende sa kung paano mo inayos ang permissions, kaya i-on ang approvals bago mag-connect ng agent.
+Q: Kaya bang i-delete ng agent ang post na nailabas nang hindi sinasadya?
+A: Bahagya lang. Sinasabi ng guide ng Postly na ang pag-delete ng post sa API o MCP ay nag-aalis lang nito sa Postly, hindi sa social platform. Kailangan mo pa ring tanggalin ang live na post sa mismong platform o gamit ang option sa dashboard ng Postly para mag-delete sa platforms.
+== note ==
+Isinulat namin ito dahil parami nang parami sa mga seller na nakakausap namin ang gumagamit na ng AI assistant sa pag-draft ng posts, at palaging ang kasunod na tanong ay kung ligtas bang hayaan ang assistant na iyon na mag-schedule din ng mga ito.

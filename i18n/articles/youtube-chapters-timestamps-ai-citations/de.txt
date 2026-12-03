@@ -1,0 +1,115 @@
+== title ==
+Video-SEO für KI-Antworten: Wie Kapitel dafür sorgen, dass ein bestimmter Moment Ihres Videos zitiert wird
+== seo_title ==
+Video-SEO: Kapitel, Zeitstempel und KI-Zitate | ToucHigh
+== desc ==
+Video-SEO für die KI-Suche: Google AI Overviews verlinken auf Momente in YouTube-Videos, ChatGPT zitiert ganze Anleitungsvideos. Kapitel, Titel und Shorts für beide.
+== dek ==
+Googles AI Overviews schicken Nutzer oft zu einer bestimmten Sekunde eines YouTube-Videos. ChatGPT wählt das ganze Video, vor allem bei Anleitungsfragen. So richten Sie Kapitel, Titel und Shorts ein, damit beide Ihr Videomaterial nutzen können.
+== section ==
+SEO
+== tags ==
+Video-SEO | YouTube-Kapitel | AI Overviews | ChatGPT | YouTube Shorts
+== keywords ==
+video seo, youtube kapitel zeitstempel, youtube key moments google, in chatgpt ranken, youtube shorts für unternehmen, video seo ai overviews
+== read ==
+4
+== q ==
+Wir veröffentlichen Produkt- und Anleitungsvideos auf YouTube. Wie sorgen wir dafür, dass sie auftauchen, wenn Googles AI Overviews oder ChatGPT die Fragen unserer Käufer beantworten?
+== a ==
+Betrachten Sie Video-SEO als zwei getrennte Aufgaben. Das Tracking von BrightEdge über neun Branchen ergab, dass etwa die Hälfte der YouTube-Links, die Googles AI Overviews zitieren, auf eine bestimmte Sekunde im Video verweist, während ChatGPT das fast nie tut. Für Google sollten Sie also Kapitel mit Titeln in Frageform anlegen und jede Frage im ersten Satz des Kapitels beantworten. Für ChatGPT, das laut BrightEdge 60 % seiner YouTube-Zitate aus Anleitungs-Prompts bezieht, erstellen Sie vollständige Videos, die jeweils eine klar betitelte Aufgabe lösen.
+== takeaways ==
+- Laut BrightEdge verweist etwa die Hälfte der von Googles AI Overviews zitierten YouTube-URLs auf eine bestimmte Sekunde im Video; bei ChatGPT fast keine.
+- 60 % der YouTube-Zitate von ChatGPT stammen aus Anleitungs-Prompts, gegenüber 22 % bei Googles AI Overviews, so BrightEdge.
+- YouTube-Kapitel brauchen einen ersten Zeitstempel bei 00:00, mindestens drei Zeitstempel in aufsteigender Reihenfolge und Kapitel von mindestens 10 Sekunden.
+- Google gibt an, dass es Key Moments aus der Beschreibung eines YouTube-Videos erstellen kann und selbst gesetzten Zeitstempeln und Labels Vorrang gibt.
+- Für Videos auf Ihrer eigenen Website unterstützt Google Clip-Markup zum Kennzeichnen von Key Moments und nosnippet zum Ausschließen.
+== alt ==
+Eine Video-Zeitleiste aus Knete mit Kapitelmarkierungen; eine Markierung leuchtet orange und ist über eine dünne Linie mit einer KI-Antwortkarte verbunden.
+== body ==
+<p>Viele Händler haben bereits nützliche Videos: Installationsanleitungen, Produktdemos, Rundgänge durch die Fabrik. Das meiste davon liegt auf YouTube als eine lange Datei ohne Markierungen. Früher hat das wenig gekostet. Heute zitieren KI-Antwortmaschinen YouTube, und sie tun es nicht alle auf dieselbe Weise.</p>
+
+<p>Google verweist eher auf einen Moment im Video. ChatGPT wählt eher ein ganzes Video. Damit beide Ihr Material nutzen, reichen ein paar kleine Änderungen an der Art, wie Sie es hochladen.</p>
+
+<h2>Wie unterscheiden sich Googles AI Overviews und ChatGPT beim Zitieren von YouTube?</h2>
+
+<p>Google navigiert innerhalb von Videos; ChatGPT wählt zwischen ihnen. BrightEdge, ein Anbieter von KI-Such-Tracking, hat verglichen, wie die beiden Engines YouTube in neun Branchen zitieren. Sein <a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">Datenblatt</a> berichtet, dass bei Googles AI Overviews etwa die Hälfte der zitierten YouTube-URLs auf eine bestimmte Sekunde im Video verlinkt, bei ChatGPT dagegen fast keine.</p>
+
+<p>Auch die Fragetypen unterscheiden sich. Im <a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">Bericht zu YouTube-Zitaten</a> von BrightEdge stammten 60 % der YouTube-Zitate von ChatGPT aus Anleitungs-Prompts, gegenüber 22 % bei Googles AI Overviews. Googles YouTube-Zitate verteilten sich auf ein breiteres Spektrum an Suchabsichten und waren bei Bewertungs-, Vergleichs- und Kaufabwägungsanfragen am stärksten vertreten.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI Overviews</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>Verlinkt auf einen bestimmten Moment</td><td>Etwa die Hälfte der zitierten YouTube-URLs</td><td>Fast keine</td></tr>
+<tr><td>YouTube-Zitate aus Anleitungs-Prompts</td><td>22 %</td><td>60 %</td></tr>
+<tr><td>Weitere starke Anfragetypen</td><td>Bewertungen, Vergleiche, Kaufabwägung</td><td>Unterhaltung (19 %), allgemeine Informationen (9 %)</td></tr>
+<tr><td>Was Sie liefern sollten</td><td>Klar benannte Kapitel</td><td>Ein ganzes Video, das eine Aufgabe löst</td></tr>
+</tbody>
+</table></div>
+
+<p>Es handelt sich um Zahlen eines Anbieters, und die Dokumente nennen weder Stichprobengröße noch Zeitraum. Betrachten Sie sie daher als Richtung, nicht als Benchmark. Wie oft AI Overviews überhaupt Videos zitieren, lesen Sie in unserem ergänzenden Beitrag zu <a href="/blog/youtube-ai-overviews-video-citations/">YouTube-Zitaten in AI Overviews</a>.</p>
+
+<h2>Was bedeutet Video-SEO, wenn KI einzelne Momente zitiert?</h2>
+
+<p>Es bedeutet, jeden Abschnitt eines Videos für sich auffindbar und zitierbar zu machen, nicht nur das Video als Ganzes. Google nennt diese Abschnitte Key Moments (wichtige Momente). Laut der <a href="https://developers.google.com/search/docs/data-types/video">Dokumentation zu strukturierten Daten für Videos von Google</a> versucht Google, die Segmente eines Videos automatisch zu erkennen. Bei YouTube kann es auch die Zeitstempel und Labels nutzen, die Sie in die Beschreibung schreiben, und gibt selbst gesetzten Key Moments Vorrang.</p>
+
+<p>Genau darin liegt die Chance. Überlassen Sie es der Automatik, entscheidet Google, wo Ihre Abschnitte beginnen und wie sie heißen. Schreiben Sie die Kapitel selbst, wählen Sie die Labels und können sie als die Fragen formulieren, die Käufer stellen. Für einen grenzüberschreitend tätigen Händler kann das bedeuten, dass ein Käufer in Texas fragt, wie er Ihr Teil einbaut, und genau bei der Minute landet, in der Ihr Techniker es vormacht.</p>
+
+<h2>Wie fügt man einem YouTube-Video Kapitel hinzu?</h2>
+
+<p>Schreiben Sie sie in die Beschreibung. Die <a href="https://support.google.com/youtube/answer/9884579?hl=en">YouTube-Hilfeseite zu Kapiteln</a> legt die Regeln fest:</p>
+
+<ol>
+<li><strong>Beginnen Sie bei 00:00.</strong> Der erste Zeitstempel muss null sein.</li>
+<li><strong>Geben Sie mindestens drei Zeitstempel an</strong>, in aufsteigender Reihenfolge.</li>
+<li><strong>Jedes Kapitel muss mindestens 10 Sekunden lang sein.</strong></li>
+<li><strong>Speichern Sie in YouTube Studio.</strong> Selbst geschriebene Kapitel ersetzen automatische.</li>
+<li><strong>Prüfen Sie die Voraussetzungen.</strong> Kapitel sind nicht verfügbar, wenn der Kanal aktive Verwarnungen hat oder das Video für manche Zuschauer ungeeignet sein könnte.</li>
+</ol>
+
+<p>Das Installationsvideo eines Pumpenherstellers könnte so aussehen: <code>00:00 Welche Pumpengröße brauche ich?</code>, <code>00:45 Wie messe ich die Durchflussmenge?</code>, <code>01:40 Wo kommt das Rückschlagventil hin?</code>, <code>02:30 Warum verliert meine Pumpe Druck?</code>. Jedes Label ist eine Frage, die jemand eintippen oder einem Assistenten stellen würde.</p>
+
+<p>YouTube erstellt außerdem automatische Kapitel, die bei neuen Uploads standardmäßig aktiviert sind. Sie sind besser als nichts, aber YouTube weist darauf hin, dass nicht jedes Video sie erhält, und auf die Formulierung haben Sie keinen Einfluss.</p>
+
+<h2>Was sollte der erste Satz jedes Kapitels sagen?</h2>
+
+<p>Die Antwort. Wenn Google einen Zuschauer zu 01:40 schickt, landet er mitten im Video mit genau einer Frage im Kopf. Ein Kapitel, das mit „Also, bevor wir dazu kommen …“ beginnt, verschenkt den Klick. Beginnen Sie mit der direkten Antwort, etwa „Hier kommt das Rückschlagventil hin“, und zeigen Sie es sofort im Bild.</p>
+
+<p>Das hilft auch dem Transkript. Untertitel verwandeln Ihre Sprache in Text, sodass eine im ersten Satz gesprochene Antwort zu Text wird, der direkt unter einem klaren Label steht. Laden Sie Untertitel hoch oder korrigieren Sie sie, statt sich auf automatische zu verlassen, besonders bei Modellnummern und Fachbegriffen.</p>
+
+<h2>Wie wird ein Video in ChatGPT zitiert?</h2>
+
+<p>Machen Sie ein Video pro Aufgabe und sagen Sie das im Titel. Da Anleitungs-Prompts in den Daten von BrightEdge die meisten YouTube-Zitate von ChatGPT erzeugen, passen Titel wie „So tauschen Sie den Filter eines [Produkts] in 3 Minuten“ zu den Fragen, die Menschen stellen. Die Zahlen von BrightEdge zeigen, dass ChatGPT ganze Videos auswählt. Ein Video, das eine Aufgabe von Anfang bis Ende abdeckt, ist daher ein besserer Kandidat als ein 40-minütiges Webinar, in dessen Mitte die Antwort versteckt ist.</p>
+
+<p>Kein Titel garantiert ein Zitat. Aber ein klarer Titel, eine zutreffende Beschreibung, die die Schritte zusammenfasst, und Untertitel machen es jeder Engine leichter zu erkennen, welches Problem das Video löst.</p>
+
+<h2>Welche Rolle spielen YouTube Shorts?</h2>
+
+<p>Nutzen Sie Shorts für einzelne Antworten. Ein Short ist eine Frage, eine Antwort: „Wie hoch ist die maximale Belastung?“, „Funktioniert es mit 220 V?“. Verwenden Sie die Frage als Titel, antworten Sie in den ersten Sekunden und verweisen Sie für Details auf das vollständige Video. Unser <a href="/blog/short-form-video-plan-small-brand/">Kurzvideo-Plan</a> zeigt, wie Sie diese zusammen mit Reels und TikTok in einem Durchgang produzieren.</p>
+
+<p>Für Videos auf Ihrer eigenen Website gilt dieselbe Logik mit Markup. Googles Dokumentation beschreibt Clip-Markup, mit dem Sie Anfang, Ende und Label jedes Segments kennzeichnen, und weist darauf hin, dass ein <code>nosnippet</code>-Tag eine Seite vollständig von Key Moments ausschließt. Um danach zu sehen, ob KI-Funktionen Ihnen Traffic bringen, erklärt unser Leitfaden zum <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">Auswerten von AI-Overviews-Traffic in der Search Console</a>, worauf Sie achten sollten. Oder sehen Sie sich an, wie <a href="/#geo">GEO Autopilot</a> KI-Zitate verfolgt.</p>
+== insight_quote ==
+Google will die richtige Minute; ChatGPT will das richtige Video.
+== insight ==
+Bibliothekare wissen seit Langem, dass das Register eines Buches es auch für jene nützlich macht, die es nicht von vorne bis hinten lesen. Kapitel wirken wie ein Register für Videos: Sie erlauben einer Suchmaschine, jemanden genau zu der einen Seite zu schicken, die er braucht, und genau das versuchen Googles AI Overviews.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+GEO Autopilot von ToucHigh behandelt Video als Teil Ihrer Sichtbarkeit in der KI-Suche, nicht als separaten Kanal:
+== prop_items ==
+- es prüft, welche Fragen Ihrer Käufer Googles AI Overviews und ChatGPT mit YouTube beantworten und wessen Videos sie zitieren;
+- es entwirft Kapitel-Labels in Frageform, Titel und Beschreibungen für Ihre vorhandenen Videos, die ein Mensch prüft;
+- es verfolgt, ob Ihre Videos in den folgenden Wochen in KI-Antworten auftauchen.
+== prop_outro ==
+Buchen Sie ein 30-minütiges Gespräch, und wir sehen uns an, wie KI-Engines Ihre Videos heute behandeln.
+== faq ==
+Q: Helfen YouTube-Kapitel beim Video-SEO?
+A: Sie geben Google benannte Abschnitte, auf die es verlinken kann. Google gibt an, dass es Zeitstempel und Labels aus einer YouTube-Beschreibung für Key Moments nutzen kann und selbst gesetzte bevorzugt, und BrightEdge stellte fest, dass etwa die Hälfte der YouTube-Links in AI Overviews auf eine bestimmte Sekunde verweist.
+Q: Welche Regeln gelten für YouTube-Kapitel?
+A: Laut der YouTube-Hilfeseite muss der erste Zeitstempel 00:00 sein, Sie brauchen mindestens drei Zeitstempel in aufsteigender Reihenfolge, und jedes Kapitel muss mindestens 10 Sekunden lang sein. Selbst geschriebene Kapitel ersetzen automatische Kapitel.
+Q: Wie bringt man ein Video in ChatGPT nach vorne?
+A: Eine garantierte Methode gibt es nicht, aber BrightEdge stellte fest, dass 60 % der YouTube-Zitate von ChatGPT aus Anleitungs-Prompts stammen und dass ChatGPT ganze Videos zitiert. Eine Aufgabe pro Video, ein Anleitungstitel und eine zutreffende Beschreibung geben Ihnen die besten Chancen.
+Q: Können wir verhindern, dass Google Key Moments für unsere Videos anzeigt?
+A: Für Seiten auf Ihrer eigenen Website ja. Laut Googles Dokumentation schließt das Meta-Tag nosnippet eine Seite von Key Moments aus, einschließlich der automatischen Erkennung. Auf YouTube steuern Sie die Kapitel über die Beschreibung und die Einstellung für automatische Kapitel.
+== note ==
+Wir haben diesen Beitrag geschrieben, weil viele Händler, mit denen wir arbeiten, jahrelang gesammelte nützliche Videos auf YouTube haben, die KI-Engines kaum nutzen können, und ein paar Stunden Arbeit an den Kapiteln das ändern.

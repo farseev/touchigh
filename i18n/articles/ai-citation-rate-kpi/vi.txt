@@ -1,0 +1,120 @@
+== title ==
+Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng
+== seo_title ==
+KPI hiển thị trên tìm kiếm AI: Theo dõi tỷ lệ trích dẫn | ToucHigh
+== desc ==
+Khi danh sách lựa chọn được hình thành ngay trong câu trả lời của AI, việc theo dõi thứ hạng không còn tác dụng. Cách đo mức độ hiển thị trên tìm kiếm AI bằng tỷ lệ trích dẫn, một bộ prompt cố định và doanh số.
+== dek ==
+"Chúng ta xếp hạng thứ mấy?" đang chuyển thành "chúng ta được nhắc tên trong bao nhiêu phần trăm câu hỏi của người mua?". Dưới đây là cách định nghĩa con số đó, xây dựng một bộ prompt nhỏ để theo dõi nó, và đọc nó cùng với lượt tìm kiếm thương hiệu và doanh số.
+== section ==
+Đo lường
+== tags ==
+Mức độ hiển thị trên tìm kiếm AI | Tỷ lệ trích dẫn | Đo lường GEO | KPI | Theo dõi prompt
+== keywords ==
+mức độ hiển thị trên tìm kiếm ai, tỷ lệ trích dẫn ai, đo lường hiển thị ai, kpi ai seo, chỉ số đo lường geo, share of voice trong câu trả lời ai, theo dõi thương hiệu được chatgpt nhắc đến
+== read ==
+5
+== q ==
+Báo cáo SEO của chúng tôi vẫn hiển thị thứ hạng từ khóa, nhưng người mua giờ hỏi ChatGPT và Google AI Mode để xin gợi ý. Chúng tôi nên đo lường gì thay thế?
+== a ==
+Hãy đo tỷ lệ trích dẫn AI: tỷ lệ các prompt liên quan của người mua, trên các trợ lý AI mà bạn theo dõi, có nhắc tên thương hiệu của bạn. Đây là chỉ số gần nhất với thứ hạng khi nói đến mức độ hiển thị trên tìm kiếm AI, và hướng dẫn GEO của Similarweb cũng dùng một chỉ số chính tương tự: tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu. Hãy xây dựng một bộ cố định gồm 20 đến 50 prompt không chứa tên thương hiệu, chạy trên 4 hoặc 5 trợ lý mỗi tháng, đồng thời ghi lại vị trí, cách được nhắc đến và các nguồn được trích dẫn. Sau đó đọc nó cùng với lượt tìm kiếm thương hiệu, lượt truy cập từ AI và doanh số, vì tỷ lệ trích dẫn là chỉ số dẫn dắt, không phải doanh thu.
+== takeaways ==
+- Similarweb cho biết 35% người tiêu dùng Mỹ dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm, và xem việc được trích dẫn trong câu trả lời AI là điểm chuyển đổi mới.
+- Chỉ số GEO chính của Similarweb, điểm hiển thị thương hiệu, là tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu.
+- Một bản tổng quan phản biện về nghiên cứu GEO tháng 7 năm 2026 lưu ý rằng các đợt kiểm tra thương mại cho thấy mức trùng lặp nguồn thấp và độ biến động lớn giữa các lần chạy, nên kiểm tra một lần dễ gây hiểu sai.
+- Trong nghiên cứu tháng 6 năm 2026 của Kumar, 77,5% tổ hợp thương hiệu, prompt và công cụ AI hoặc luôn được nhắc đến hoặc không bao giờ được nhắc đến qua các lần chạy, trong khi sắc thái đảo chiều thường xuyên hơn khoảng 6,7 lần so với việc có được nhắc tên hay không.
+- Mức độ hiển thị ở lần chạy đầu trong cùng nghiên cứu dao động từ 73% với các thương hiệu quen thuộc, 44% với thương hiệu tầm trung, đến 11% với thương hiệu ngách và nhỏ.
+== alt ==
+Một lưới bằng đất sét gồm những bong bóng trò chuyện nhỏ xếp theo prompt và công cụ AI, một số ô sáng màu cam ở nơi thương hiệu được nhắc tên, đặt cạnh một mặt đồng hồ hiển thị phần trăm.
+== body ==
+<p>Suốt hai mươi năm, báo cáo SEO luôn mở đầu bằng thứ hạng: vị trí 3 cho từ khóa "túi tote in theo yêu cầu", tăng từ vị trí 7. Con số đó mặc định có một trang gồm mười đường link xanh. Khi người mua hỏi ChatGPT hay Google AI Mode để xin gợi ý và nhận về một câu trả lời ngắn bằng văn bản, sẽ không còn vị trí 1 đến 10 nào để theo dõi. Chỉ còn một câu hỏi: bạn có được nhắc tên hay không?</p>
+
+<p>Bài hướng dẫn này định nghĩa một chỉ số thay thế là tỷ lệ trích dẫn AI, và chỉ cách một nhóm nhỏ có thể theo dõi nó chỉ với vài giờ mỗi tháng.</p>
+
+<h2>Vì sao việc theo dõi thứ hạng không còn tác dụng với câu trả lời của AI?</h2>
+
+<p>Vì chính câu trả lời là danh sách lựa chọn. Theo Generative AI Brand Visibility Index 2026 của Similarweb, 35% người tiêu dùng Mỹ hiện dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm. <a href="https://aisearch.similarweb.com/blog/what-is-geo/">Hướng dẫn GEO của Similarweb</a> nói rõ hệ quả: "Được trích dẫn trong câu trả lời giờ đây chính là sự kiện chuyển đổi."</p>
+
+<p>Câu trả lời của AI cũng thay đổi giữa các lần chạy. <a href="https://www.alphaxiv.org/abs/2607.14035">Bản tổng quan phản biện về nghiên cứu GEO tháng 7 năm 2026</a> của Olivier Martinez cho biết các đợt kiểm tra thương mại phát hiện mức trùng lặp thấp giữa các nguồn được trích dẫn và độ chênh lệch đáng kể giữa các lần chạy lặp lại. Một ảnh chụp màn hình của một câu trả lời chỉ là một trường hợp riêng lẻ, không phải một chỉ số.</p>
+
+<h2>Tỷ lệ trích dẫn AI là gì?</h2>
+
+<p>Tỷ lệ trích dẫn AI là tỷ lệ các prompt liên quan, trên các trợ lý AI mà bạn theo dõi, có nhắc tên thương hiệu của bạn. Nếu bạn theo dõi 30 prompt trên 4 trợ lý, đó là 120 lượt kiểm tra. Nếu bạn được nhắc tên trong 18 lượt, tỷ lệ trích dẫn của bạn là 15%.</p>
+
+<p>Các nhà cung cấp dùng những cái tên khác nhau cho các phiên bản gần giống của con số này. Chỉ số chính của Similarweb là điểm hiển thị thương hiệu: tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu. Một bài báo arXiv tháng 6 năm 2026 của Pratyush Kumar, <a href="https://arxiv.org/abs/2606.20065">đo lường mức độ hiển thị thương hiệu trên năm công cụ AI</a>, gọi nó là mức độ hiển thị và định nghĩa theo từng công cụ là tỷ lệ các prompt về thương hiệu mà trong đó thương hiệu được nhắc đến. Vào tháng 4 năm 2026, công ty GEO GenOptima công bố cái mà họ gọi là <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">AI Citation Rate Benchmark (bộ chuẩn tỷ lệ trích dẫn AI) đầu tiên trên toàn ngành</a>, một cách chuẩn hóa để theo dõi tần suất các công cụ tìm kiếm AI trích dẫn thương hiệu. Đó là thông báo của một nhà cung cấp, nên hãy xem đây là cách nhìn của một công ty chứ không phải tiêu chuẩn ngành.</p>
+
+<p>Hai con số đi kèm giúp tỷ lệ này hữu ích hơn. Vị trí trung bình cho bạn biết mình là gợi ý đầu tiên hay thứ năm. Share of voice (thị phần thảo luận) lấy số lần bạn được nhắc chia cho tổng số lần bạn và đối thủ được nhắc. Kumar báo cáo các con số này riêng biệt, cùng với sắc thái, thay vì gộp chung thành một điểm số, và đó là một thói quen hợp lý nên học theo.</p>
+
+<h2>Làm sao xây dựng bộ prompt để đo mức độ hiển thị trên tìm kiếm AI?</h2>
+
+<ol>
+<li><strong>Chọn 20 đến 50 prompt</strong> mà một người mua thực sự sẽ gõ, phần lớn không có tên thương hiệu của bạn: "hộp cơm giữ nhiệt tốt nhất cho trẻ em", "nhà sản xuất thớt tre OEM có chứng nhận FSC". <a href="/blog/en/chatgpt-supplier-shortlist-audit/">Bài kiểm tra danh sách rút gọn với 30 prompt</a> của chúng tôi hướng dẫn từng bước cách viết chúng.</li>
+<li><strong>Chọn 4 hoặc 5 trợ lý AI</strong> mà người mua của bạn sử dụng, chẳng hạn ChatGPT, Google AI Mode, Gemini, Perplexity và Claude.</li>
+<li><strong>Chạy mỗi prompt nhiều hơn một lần</strong> trong mỗi chu kỳ, mỗi lần trong một phiên mới, và đếm xem có bao nhiêu lần chạy nhắc tên bạn.</li>
+<li><strong>Ghi lại cùng các trường thông tin mỗi lần</strong>, theo bảng bên dưới.</li>
+<li><strong>Giữ bộ prompt cố định ít nhất một quý.</strong> Thay prompt giữa chừng sẽ làm đứt đường xu hướng.</li>
+<li><strong>Chạy lại hằng tháng</strong>, vào cùng một tuần mỗi tháng.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Trường</th><th>Cần ghi lại gì</th><th>Vì sao quan trọng</th></tr></thead>
+<tbody>
+<tr><td>Có được nhắc tên?</td><td>Có hoặc không, cho mỗi lần chạy</td><td>Chính là tỷ lệ trích dẫn</td></tr>
+<tr><td>Vị trí</td><td>Thứ 1, thứ 2, thứ 3 hoặc muộn hơn trong câu trả lời</td><td>Là gợi ý đầu tiên có giá trị hơn được nhắc ở cuối</td></tr>
+<tr><td>Cách được nhắc đến</td><td>Được đề xuất, được liệt kê trong các lựa chọn, nhắc thoáng qua, hoặc tiêu cực</td><td>Phân biệt một lời đề xuất thực sự với một chú thích</td></tr>
+<tr><td>Nguồn được trích dẫn</td><td>Mọi URL mà câu trả lời dẫn link tới</td><td>Cho thấy trang nào cần sửa và danh sách bên thứ ba nào nên tiếp cận</td></tr>
+<tr><td>Đối thủ được nhắc tên</td><td>Từng thương hiệu được nhắc đến</td><td>Cho bạn chỉ số share of voice</td></tr>
+</tbody>
+</table></div>
+
+<p>Cột nguồn được trích dẫn thường hóa ra là hữu ích nhất. Nếu cùng những bài tổng hợp đánh giá cứ xuất hiện lại, hướng dẫn của chúng tôi về <a href="/blog/best-of-listicles-ai-citations/">cách có mặt trong các danh sách "tốt nhất"</a> sẽ chỉ bạn bước tiếp theo.</p>
+
+<h2>Tỷ lệ trích dẫn AI bao nhiêu là tốt?</h2>
+
+<p>Điều đó phụ thuộc vào mức độ nổi tiếng của bạn, nên hãy so sánh với chính bạn trước đây và với các đối thủ trực tiếp. Dữ liệu của Kumar cho bạn hình dung về quy mô. Ở lần theo dõi đầu tiên, các thương hiệu quen thuộc xuất hiện trong 73% số câu trả lời AI liên quan, các thương hiệu tầm trung đã có chỗ đứng là 44%, còn thương hiệu ngách và nhỏ là 11%.</p>
+
+<p>Đừng đưa tên thương hiệu vào phần lớn các prompt. Kumar nhận thấy các prompt có tên thương hiệu khiến mọi công cụ AI nhận ra thương hiệu đó từ 94% số lần trở lên, nên một bộ prompt toàn tên của bạn sẽ khiến con số đẹp hơn thực tế. Prompt không có tên thương hiệu mới là phép thử trung thực.</p>
+
+<h2>Con số này nhiễu đến mức nào?</h2>
+
+<p>Việc được nhắc tên ổn định hơn bạn nghĩ; sắc thái thì không. Trong dữ liệu của Kumar, 77,5% tổ hợp thương hiệu, prompt và công cụ AI hoặc luôn được nhắc đến hoặc không bao giờ được nhắc đến qua các lần chạy lặp lại. Việc thương hiệu được mô tả theo hướng tích cực hay tiêu cực đảo chiều thường xuyên hơn khoảng 6,7 lần so với việc nó có được nhắc đến hay không. Hãy lấy tỷ lệ được nhắc tên làm con số chính, và xem sắc thái là ghi chú cần tìm hiểu thêm, không phải điểm số để báo cáo.</p>
+
+<p>Bản tổng quan của Martinez khuyến nghị đo lặp lại, dùng prompt diễn đạt lại và có nhóm đối chứng cho bất kỳ ai nghiên cứu tác động của GEO. Người bán nhỏ không cần một quy trình nghiên cứu, nhưng ý tưởng tương tự vẫn áp dụng được: chạy vài lần cho mỗi prompt, giữ cách diễn đạt ổn định và so sánh với đối thủ.</p>
+
+<h2>Đọc tỷ lệ trích dẫn cùng lượt tìm kiếm thương hiệu và doanh số như thế nào?</h2>
+
+<p>Tỷ lệ trích dẫn là chỉ số dẫn dắt. Hãy đọc nó cùng những con số cho thấy người mua đã hành động dựa trên những gì họ thấy:</p>
+
+<ul>
+<li><strong>Lượt tìm kiếm thương hiệu</strong> trong Google Search Console. Nếu câu trả lời AI nhắc tên bạn thường xuyên hơn, sẽ có nhiều người tìm bạn theo tên hơn.</li>
+<li><strong>Lượt truy cập từ AI và lượt truy cập trực tiếp</strong> trong công cụ phân tích của bạn, với các phiên đến từ trợ lý AI.</li>
+<li><strong>Câu trả lời cho "Bạn biết đến chúng tôi qua đâu?"</strong> trên biểu mẫu thanh toán hoặc yêu cầu báo giá. <a href="/blog/en/ai-attribution-post-purchase-survey/">Hướng dẫn về khảo sát sau mua hàng</a> của chúng tôi chỉ cách thêm trợ lý AI vào làm một lựa chọn.</li>
+<li><strong>Doanh số hoặc yêu cầu báo giá</strong> cho các sản phẩm và ngành hàng mà bộ prompt của bạn bao quát.</li>
+</ul>
+
+<p>Hãy tìm sự biến động cùng chiều trong hai hoặc ba tháng thay vì khớp từng tuần. Nếu tỷ lệ trích dẫn tăng nhưng lượt tìm kiếm thương hiệu và câu trả lời khảo sát vẫn đi ngang, hãy kiểm tra xem prompt nào đã cải thiện. Có thể bạn đang thắng ở những câu hỏi mà rất ít người mua thực sự hỏi.</p>
+== insight_quote ==
+Trên tìm kiếm AI không có trang hai. Bạn được nhắc tên, hoặc không.
+== insight ==
+Các nhà thống kê tách tín hiệu khỏi nhiễu của một phép đo bằng cách lấy mẫu lặp lại và giữ nguyên phương pháp. Một tỷ lệ trích dẫn được xây dựng theo cách đó, với prompt cố định, nhiều lần chạy và thời điểm hằng tháng, biến một chuỗi câu trả lời khó đoán thành một xu hướng bạn có thể quản lý, và đó chính là điều mà bất kỳ KPI vận hành nào cũng cần có.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot của ToucHigh được xây dựng xoay quanh chỉ số này:
+== prop_items ==
+- một bộ prompt cố định cho ngành hàng của bạn, chạy hằng tháng trên ChatGPT, Perplexity, Google AI và Gemini;
+- tỷ lệ trích dẫn, vị trí, cách được nhắc đến và các nguồn được trích dẫn, báo cáo song song với đối thủ của bạn;
+- viết và triển khai các chỉnh sửa cho những prompt mà bạn chưa có mặt, để con số có thứ thúc đẩy nó thay đổi.
+== prop_outro ==
+Đặt lịch một buổi tư vấn chiến lược 30 phút, chúng tôi sẽ chạy trực tiếp một số prompt mẫu của người mua và cho bạn thấy hiện tại bạn đang được nhắc tên ở đâu.
+== faq ==
+Q: Tỷ lệ trích dẫn và share of voice khác nhau thế nào?
+A: Tỷ lệ trích dẫn là tỷ lệ các prompt có nhắc tên bạn. Share of voice so sánh số lần bạn được nhắc với đối thủ, nên nó cho biết bạn chiếm bao nhiêu phần trong cuộc thảo luận khi có thương hiệu được nhắc đến.
+Q: Chúng tôi cần bao nhiêu prompt?
+A: Với một thương hiệu nhỏ, 20 đến 50 prompt không chứa tên thương hiệu trên 4 hoặc 5 trợ lý AI là đủ để thấy xu hướng. Hãy giữ bộ prompt cố định ít nhất một quý và chạy mỗi prompt nhiều hơn một lần trong mỗi chu kỳ.
+Q: Có nên đưa các prompt chứa tên thương hiệu của chúng tôi vào không?
+A: Chỉ vài prompt, và báo cáo riêng. Nghiên cứu tháng 6 năm 2026 của Kumar cho thấy prompt có tên thương hiệu khiến mọi công cụ AI nhận ra thương hiệu đó từ 94% số lần trở lên, làm tỷ lệ bị đội lên.
+Q: Tỷ lệ trích dẫn cao hơn có nghĩa là doanh số nhiều hơn không?
+A: Tự nó thì không. Similarweb xem việc được trích dẫn trong câu trả lời AI là điểm chuyển đổi mới, nhưng bạn nên xác nhận điều đó bằng lượt tìm kiếm thương hiệu, lượt truy cập từ AI, câu trả lời khảo sát và doanh số trong hai hoặc ba tháng.
+== note ==
+Chúng tôi viết bài này vì khách hàng liên tục hỏi vì sao thứ hạng từ khóa của họ trông vẫn ổn trong khi người mua nói họ tìm thấy đối thủ qua ChatGPT. Tỷ lệ trích dẫn là con số chúng tôi dùng để lấp khoảng trống đó.

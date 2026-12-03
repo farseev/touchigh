@@ -1,0 +1,27 @@
+{
+ "num": "t74",
+ "original": "en",
+ "cat": "geo-ai-search",
+ "hero": "t74",
+ "published": "2026-12-11T09:50:00+08:00",
+ "landing": "supplier",
+ "related": [
+  "ai-seo-vs-geo-vs-aeo",
+  "llms-txt-worth-it",
+  "best-of-listicles-ai-citations"
+ ],
+ "sources": [
+  {
+   "name": "YouTube is the most cited domain in Google AI Overviews and AI Mode",
+   "url": "https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode",
+   "publisher": "Profound",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "AI Engines Choose YouTube 200x More Than Any Other Video Platform",
+   "url": "https://brightedge.com/resources/weekly-ai-search-insights/youtube-presence-ai-search",
+   "publisher": "BrightEdge",
+   "date": "2025-09-25"
+  }
+ ]
+}

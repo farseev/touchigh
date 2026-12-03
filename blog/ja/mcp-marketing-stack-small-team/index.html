@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Context Protocol：マーケティング向けMCPツール構成 | ToucHigh</title>
+<meta name="description" content="Model Context Protocolサーバーを提供しているマーケティングツール、1つのAIクライアントで週次レポートとコンテンツ制作を回す方法、小規模チームに必要な権限設定を解説します。">
+<link rel="canonical" href="https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="model context protocol, MCPサーバー, AIエージェント マーケティング, MCP マーケティング 活用, MCP ツール 連携, Google Ads MCP server, MCP 権限 設定">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/">
+<meta property="og:title" content="マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成">
+<meta property="og:description" content="Model Context Protocolサーバーを提供しているマーケティングツール、1つのAIクライアントで週次レポートとコンテンツ制作を回す方法、小規模チームに必要な権限設定を解説します。">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t90-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-04-04T08:00:00+08:00">
+<meta property="article:modified_time" content="2027-04-04T08:00:00+08:00">
+<meta property="article:section" content="中小企業の広告">
+<meta property="article:tag" content="Model Context Protocol">
+<meta property="article:tag" content="MCPサーバー">
+<meta property="article:tag" content="AIマーケティングエージェント">
+<meta property="article:tag" content="マーケティングツール構成">
+<meta property="article:tag" content="権限管理">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成">
+<meta name="twitter:description" content="Model Context Protocolサーバーを提供しているマーケティングツール、1つのAIクライアントで週次レポートとコンテンツ制作を回す方法、小規模チームに必要な権限設定を解説します。">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t90-ja.jpg">
+<meta name="twitter:image:alt" content="マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/#article","url":"https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/","mainEntityOfPage":"https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/","headline":"マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成","alternativeHeadline":"Model Context Protocol：マーケティング向けMCPツール構成","description":"Model Context Protocolサーバーを提供しているマーケティングツール、1つのAIクライアントで週次レポートとコンテンツ制作を回す方法、小規模チームに必要な権限設定を解説します。","abstract":"Model Context Protocol（MCP）は、AIアシスタントが他のツールを呼び出せるようにするオープン標準です。Airbyteによると、HubSpot、Klaviyo、Google Ads、Google AnalyticsにはすでにMCPサーバーがあり、Amazon Adsのサーバーはオープンベータで提供されています。1つのAIクライアントを、各業務に必要な少数のサーバーだけにつなぎ、すべての接続を読み取り専用から始め、費用が発生するもの、オーディエンスを変更するもの、外部に公開するものには必ず人の承認を挟みましょう。サーバーを1つつなぐたびにモデルのコンテキストにツール定義が追加されるため、数を絞って厳選した接続のほうが、多くをつなぐよりもうまく機能します。","image":["https://touchigh.ai/assets/blog/og/t90-ja.jpg","https://touchigh.ai/assets/blog/hero/t90.jpg"],"datePublished":"2027-04-04T08:00:00+08:00","dateModified":"2027-04-04T08:00:00+08:00","inLanguage":"ja","author":{"@type":"Organization","name":"ToucHigh リサーチチーム","url":"https://touchigh.ai/blog/ja/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"中小企業の広告","keywords":"model context protocol, MCPサーバー, AIエージェント マーケティング, MCP マーケティング 活用, MCP ツール 連携, Google Ads MCP server, MCP 権限 設定","wordCount":4233,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/ja/#blog","name":"ToucHighブログ"},"about":[{"@type":"Thing","name":"Model Context Protocol"},{"@type":"Thing","name":"MCPサーバー"},{"@type":"Thing","name":"AIマーケティングエージェント"},{"@type":"Thing","name":"マーケティングツール構成"},{"@type":"Thing","name":"権限管理"}],"citation":[{"@type":"CreativeWork","name":"MCP for marketing","url":"https://airbyte.com/agentic-data/mcp-for-marketing","publisher":{"@type":"Organization","name":"Airbyte"}},{"@type":"CreativeWork","name":"MCP Adoption Statistics 2026","url":"https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol","datePublished":"2026-04-20","publisher":{"@type":"Organization","name":"Digital Applied"}},{"@type":"CreativeWork","name":"How new infrastructure, like the Model Context Protocol, is reshaping marketing workflows","url":"https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows","publisher":{"@type":"Organization","name":"Digiday (sponsored)"}},{"@type":"CreativeWork","name":"Postly MCP connector","url":"https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp","publisher":{"@type":"Organization","name":"Glama"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/mcp-marketing-stack-small-team/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Model Context Protocolをわかりやすく言うと何ですか？","acceptedAnswer":{"@type":"Answer","text":"AIアシスタントが、ソフトウェアのベンダーが提供するサーバーを通じて他のソフトウェアに接続できるようにするオープン標準です。接続すると、アシスタントはそのツールのデータを読み取り、許可すればそこで操作を行うこともできます。"}},{"@type":"Question","name":"MCPサーバーの設定に開発者は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"必ずしも必要ではありません。現在は多くのベンダーがホスト型のサーバーを提供しており、Digital Appliedによると公式レジストリのアクティブなサーバーの66%がリモートのエンドポイントを掲載しています。ただし、ローカルへのインストールが必要なサーバーもまだあるため、各ベンダーのセットアップガイドを確認してください。"}},{"@type":"Question","name":"AIアシスタントに広告アカウントへの書き込み権限を与えても安全ですか？","acceptedAnswer":{"@type":"Answer","text":"まずは読み取り専用から始めてください。Airbyteは、範囲を限定した認証情報、キャンペーン開始とオーディエンス変更への人の承認、エージェントの操作の監査ログを推奨しています。ルーティンを信頼できるようになってから、サーバー1つずつ書き込み権限を追加しましょう。"}},{"@type":"Question","name":"MCPサーバーは一度にいくつ接続すべきですか？","acceptedAnswer":{"@type":"Answer","text":"各ルーティンに必要な最小限の数です。ツール定義は使われなくてもモデルのコンテキストに読み込まれるため、すべてをつないだ1つの構成よりも、レポート用とコンテンツ用に分けてそれぞれ短いサーバーリストを持たせるほうが、通常はうまく機能します。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/ja/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://touchigh.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成","item":"https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/ja/">ホーム</a>
+      <a href="/ja/#products">製品</a>
+      <a href="/ja/#faq">よくある質問</a>
+      <a href="/ja/pro/">ToucHigh PRO</a>
+      <a href="/blog/ja/" class="on">ブログ</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="言語: 日本語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">日本語</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="言語" hidden><li><a href="/blog/zh/mcp-marketing-stack-small-team/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/mcp-marketing-stack-small-team/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/mcp-marketing-stack-small-team/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/mcp-marketing-stack-small-team/" hreflang="ja" lang="ja" data-short="日本語" aria-current="page">日本語</a></li><li><a href="/blog/ko/mcp-marketing-stack-small-team/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/mcp-marketing-stack-small-team/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/mcp-marketing-stack-small-team/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/blog/id/mcp-marketing-stack-small-team/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/mcp-marketing-stack-small-team/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/mcp-marketing-stack-small-team/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/mcp-marketing-stack-small-team/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/mcp-marketing-stack-small-team/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/mcp-marketing-stack-small-team/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/mcp-marketing-stack-small-team/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/mcp-marketing-stack-small-team/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/mcp-marketing-stack-small-team/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/mcp-marketing-stack-small-team/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">ログイン</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">相談を予約</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span>/</span><a href="/blog/ja/">ブログ</a><span>/</span><span>中小企業の広告</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">中小企業の広告</div>
+    <h1>マーケター向けModel Context Protocol入門：2人チームのためのMCPツール構成</h1>
+    <p class="dek">アクセス解析、広告、CRM、SNSのツールが次々とMCPサーバーに対応しています。2人のチームが、コンテキストを無駄にせず、過剰なアクセス権も渡さずに、それらを1つのAIアシスタントにつなぐ方法を紹介します。</p>
+    <div class="a-meta"><b>ToucHigh リサーチチーム</b><span>公開日 <time datetime="2027-04-04T08:00:00+08:00">2027年4月4日</time></span><span>5分で読めます</span><span class="lang-badge">日本語</span></div>
+    <div class="a-langs">ほかの言語<a href="/blog/zh/mcp-marketing-stack-small-team/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/mcp-marketing-stack-small-team/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/mcp-marketing-stack-small-team/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ko/mcp-marketing-stack-small-team/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/mcp-marketing-stack-small-team/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/vi/mcp-marketing-stack-small-team/" hreflang="vi" lang="vi" onclick="try{localStorage.setItem('tl','vi')}catch(e){}">Tiếng Việt</a><a href="/blog/id/mcp-marketing-stack-small-team/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/mcp-marketing-stack-small-team/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/mcp-marketing-stack-small-team/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/mcp-marketing-stack-small-team/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/mcp-marketing-stack-small-team/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/mcp-marketing-stack-small-team/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/mcp-marketing-stack-small-team/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/mcp-marketing-stack-small-team/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/mcp-marketing-stack-small-team/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/mcp-marketing-stack-small-team/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t90-768.webp 768w, /assets/blog/hero/t90-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t90.jpg" alt="粘土の机の中央に小さな人形2体とノートパソコン1台があり、パソコンから伸びたケーブルが、グラフ、メガホン、封筒、カレンダーの形をした小さなアプリのブロックにつながり、きれいな半円に並んでいる。" width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="この記事が答える質問"><span class="qm">“</span><div><div class="eyebrow">この記事が答える質問</div><p class="q">私たちは2人で越境ECストアのマーケティングを担当しています。誰もがModel Context Protocolの話をしていますが、実際に私たちのツールのどれをAIアシスタントにつなげられるのでしょうか。また、収拾がつかなくなるのをどう防げばよいでしょうか。</p><p class="ans"><b>短い答え</b>Model Context Protocol（MCP）は、AIアシスタントが他のツールを呼び出せるようにするオープン標準です。Airbyteによると、HubSpot、Klaviyo、Google Ads、Google AnalyticsにはすでにMCPサーバーがあり、Amazon Adsのサーバーはオープンベータで提供されています。1つのAIクライアントを、各業務に必要な少数のサーバーだけにつなぎ、すべての接続を読み取り専用から始め、費用が発生するもの、オーディエンスを変更するもの、外部に公開するものには必ず人の承認を挟みましょう。サーバーを1つつなぐたびにモデルのコンテキストにツール定義が追加されるため、数を絞って厳選した接続のほうが、多くをつなぐよりもうまく機能します。</p></div></section>
+      <section class="kt takeaways"><h2>要点</h2><ul><li>Airbyteによると、HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads、GA4はすでにMCPサーバーを提供していますが、それぞれ自社のプラットフォームしかカバーしていません。</li><li>Digidayに掲載されたスポンサー記事によると、Amazon AdsはオープンベータのMCPサーバーを導入しました。</li><li>Digital Appliedによると、公式MCP Registryには2026年10月21日時点で47,267のアクティブなサーバーが登録されており、2025年末までに初公開されたものは1,204でした。</li><li>Airbyteの説明では、AIクライアントはツールを使う前からツール定義をモデルのコンテキストに読み込み、使われない定義も容量を占めます。</li><li>Airbyteの推奨どおり、各サーバーは読み取り専用から始め、オーディエンスの変更、キャンペーンの開始、外部への送信には承認のゲートを設けましょう。</li></ul></section>
+      <div class="prose"><p>2人のマーケティングチームは、週のうち驚くほど多くの時間をタブ間で数字を移すことに費やしています。Google Adsから広告費、GA4からセッション数、ストアから注文、Klaviyoからメールの成果を集め、最後に上司向けのスライドを作る。Model Context Protocol（MCP）は別のやり方を提供します。1つのAIアシスタントがこれらのツールから直接データを読み取り、許可した場合にはその一部で操作まで行えるのです。</p>
+
+<p>この記事は、その構成を実際に組むためのプランです。どのツールがすでにMCPに対応しているか、1つのクライアントでそれらをどう連携させるか、接続がコンテキストをどれだけ消費するか、最初にどんな権限を設定すべきかを取り上げます。</p>
+
+<h2 id="s1">Model Context Protocolとは何か、なぜ小規模チームが今注目すべきなのか</h2>
+
+<p>MCPは、AIアプリケーションをツールやデータにつなぐためのオープン標準です。ツールのベンダーがMCPサーバーを公開し、ClaudeやChatGPTなどのAIクライアントがそこに接続すると、会話の中でそのツールの機能を呼び出せるようになります。</p>
+
+<p>普及は急速に進んでいます。<a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol">Digital AppliedのMCP普及統計</a>によると、公式MCP Registryには2026年10月21日時点で47,267のアクティブなサーバーが登録されていました。現在も登録されているサーバーのうち、2025年末までに初公開されたものは1,204でした。同じページでは、広く引用されている「9,400サーバー」という数字には一次情報源がないこと、また登録数にはコミュニティが作ったサーバーも含まれることにも注意を促しています。サーバー数は、ある時点のスナップショットとして扱いましょう。</p>
+
+<p>検索での関心も同じ傾向を示しています。2026年12月にGoogleキーワードプランナーで確認したところ、「model context protocol」の米国での月間検索数は10,000〜100,000回の範囲で、直近3か月で急増していました。</p>
+
+<h2 id="s2">すでにMCPサーバーを提供しているマーケティングツールは？</h2>
+
+<p>多くのチームが思っているより多くあります。<a href="https://airbyte.com/agentic-data/mcp-for-marketing">AirbyteのマーケティングにおけるMCP活用ガイド</a>によると、HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads、GA4はいずれもMCPサーバーを提供しています。Airbyteによれば、HubSpotのリモートサーバーは一般提供されており、GoogleはGoogle Adsのサーバーと、Google Analytics向けの試験的なサーバーをオープンソースで公開しました。Amazonの販売事業者向けには、Amazon Adsが<a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows">Digidayのスポンサー記事で</a>、オープンベータのMCPサーバーを導入したと述べています。</p>
+
+<div class="tw"><table>
+<thead><tr><th>業務</th><th>MCPサーバーのあるツール</th><th>最初に行うこと</th><th>人による確認</th></tr></thead>
+<tbody>
+<tr><td>週次のトラフィックとコンバージョン</td><td>GA4（Googleの試験的なサーバー）</td><td>読み取り専用のレポート</td><td>読み取りだけなら不要</td></tr>
+<tr><td>検索広告の成果</td><td>Google Ads（Googleのオープンソースのサーバー）</td><td>広告費、クリック、コンバージョンの読み取り</td><td>予算や入札の変更はすべて承認</td></tr>
+<tr><td>マーケットプレイス広告</td><td>Amazon Ads（オープンベータ）</td><td>キャンペーン成果の読み取り</td><td>新規キャンペーンはすべて承認</td></tr>
+<tr><td>CRMとメール</td><td>HubSpotまたはKlaviyo</td><td>連絡先とキャンペーン成果の読み取り</td><td>すべての配信とオーディエンス変更を承認</td></tr>
+<tr><td>SNS投稿</td><td>PostlyなどのMCP前提の投稿ツール</td><td>下書きのみ</td><td>すべての投稿を承認</td></tr>
+</tbody>
+</table></div>
+
+<p>SNSの行については、<a href="/blog/ja/postly-mcp-ai-agent-publishing/">Postlyを使ってAIエージェントに投稿を予約させる方法</a>のガイドをご覧ください。Amazonについては、<a href="/blog/ja/amazon-ads-agent-sellers/">AmazonのAI広告エージェント</a>に関する記事で、最初に何を任せるべきかを解説しています。</p>
+
+<h2 id="s3">1つのAIクライアントでツールをどう連携させるのか</h2>
+
+<p>クライアントがハブになります。サーバーを1つのアシスタントにつなぎ、複数のツールにまたがる質問をします。小規模チームには次の2つのルーティンが向いています。</p>
+
+<h3>月曜レポート</h3>
+
+<ol>
+<li>アシスタントに、先週の広告費とコンバージョンをGoogle Adsから取得させます。Amazonで販売しているならAmazon Adsからも取得します。</li>
+<li>GA4からチャネル別のセッション数と購入数を取得します。</li>
+<li>KlaviyoまたはHubSpotからメール経由の売上とリストの増加数を取得します。</li>
+<li>それぞれの数値を前週と比較させ、想定以上に動いた項目にフラグを立てさせます。</li>
+<li>プロンプトを保存して毎週一字一句そのまま使い、毎週のレポートが同じ方法で作られるようにします。</li>
+</ol>
+
+<h3>コンテンツ制作</h3>
+
+<p>先週売上をけん引した商品をアシスタントに尋ね、それを軸にSNS投稿とメールを1本作成させ、投稿は投稿ツールに、メールはメールツールに、それぞれ下書きとして保存させます。何かが配信される前に、人が両方を確認します。</p>
+
+<p>Airbyteは、知っておくべき制約を1つ指摘しています。各サーバーは自社のプラットフォームしか見えず、これらのシステムには共通の顧客キーがないため、エージェントが自分でレコードを照合する必要があり、その照合結果はクエリごとに変わる可能性があります。小規模チームなら対策は簡単です。レポートはチャネル単位で作り、保存したプロンプトの中で定義を固定し、個々の顧客の行動をつなぎ合わせる作業はエージェントに頼まないことです。</p>
+
+<h2 id="s4">なぜツールを1つつなぐたびにコンテキストを消費するのか</h2>
+
+<p>モデルは何かをする前に、すべてのツールの説明を読むからです。Airbyteの説明では、クライアントはツールが呼び出される前にツール定義をモデルのコンテキストに読み込み、使われない定義も容量を消費します。サーバーを多くつなげば、最初の質問をする前にコンテキストの大部分がなくなってしまいます。Airbyteはまた、エージェントのパフォーマンスのばらつきの80%がトークン使用量だけで説明できたというAnthropicの研究も引用しています。</p>
+
+<p>大規模なサーバーを見ると、このことがよくわかります。<a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">GlamaのPostly MCPコネクター掲載ページ</a>には2026年12月時点で91個のツールが掲載され、ツール数の評価は5点中1点で、ツール選択のリスクとコンテキストの肥大化が指摘されていました。大きなサーバーを避ける理由にはなりませんが、各ルーティンに必要なものだけをつなぐべき理由にはなります。AIクライアントがプロジェクトやプロファイルの分割に対応しているなら、レポート用とコンテンツ用を1つずつ作り、それぞれに短いサーバーリストを設定しましょう。</p>
+
+<h2 id="s5">2人チームが最初に設定すべき権限は？</h2>
+
+<p>何よりも先に、サーバーごとに読み取りか書き込みかを決めます。Airbyteは、読み取り専用の権限でもそのアカウントが見られるものはすべて見えてしまう一方、CRMや広告アカウントへの書き込み権限は配信中のキャンペーンを変更できてしまうと指摘しています。同社の助言は、各認証情報をワークフローに必要なオブジェクトと操作に限定すること、オーディエンスの変更、キャンペーンの開始、外部への送信には人の承認を必須にすること、そしてどのエージェントがどのサーバーを使い何をしたかの監査ログを残すことです。</p>
+
+<p>Amazon自身の説明もこのパターンに合っています。同社のMCPツールは、1つのプロンプトを、勝手に配信が始まるキャンペーンではなく「レビューと承認の準備ができた」キャンペーンに変えられるとしています。このレビューの段階は残しておきましょう。また、サーバーはベンダーの公式掲載ページからのみインストールしてください。Digital Appliedによると、2026年10月21日時点で米国のNational Vulnerability Database（国家脆弱性データベース）にはMCPに言及した脆弱性の記録が382件あり、その中にはサードパーティ製サーバーの欠陥も含まれています。</p>
+
+<h2 id="s6">今月中に構築できるスターター構成</h2>
+
+<ol>
+<li><strong>第1週：</strong>GA4とメインの広告アカウントを読み取り専用で接続し、AI版と並行して月曜レポートを手作業でも作成して照合します。</li>
+<li><strong>第2週：</strong>メールまたはCRMのサーバーを読み取り専用で追加し、レポートを拡張します。</li>
+<li><strong>第3週：</strong>SNS投稿ツールを下書きのみのモードで追加し、コンテンツ制作を1回試します。</li>
+<li><strong>第4週：</strong>誰が何を承認するかを書き出し、そのうえで初めて、限定的な書き込み権限をサーバー1つずつ検討します。</li>
+</ol>
+
+<p>土台となるツールをまだ選んでいる段階なら、<a href="/blog/ja/lean-marketing-stack-smes-under-500/">月$500以下で組めるリーンなマーケティングツール構成</a>がこのプランとよく合います。</p></div>
+      <aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>ツールを1つつなぐたびに、モデルが比較検討すべき選択肢が1つ増えます。</blockquote><p>1950年代の心理学実験から生まれたヒックの法則（Hick&#x27;s law）は、選択肢が増えるほど人が判断に時間がかかることを示しました。AIエージェントは人間ではありませんが、91個のツールを持つサーバーに対するGlamaのレビューは、似たトレードオフを示しています。選べるツールが多いほど間違ったものを選ぶ可能性も高まるため、小さく業務に特化した接続のほうがうまく機能しやすいのです。</p></aside>
+      <section class="prop" aria-label="ToucHighにできること">
+        <div class="ph"><div class="eyebrow">GEO Autopilot · Social Autopilot · Ads</div><h2>ToucHighにできること</h2></div>
+        <div class="pb prose"><p>ツール全体を自分たちで組み立てて監督するのが大変なら、ToucHighが小規模な越境チームにとって最も難しい部分を担います。</p><ul><li>Social Autopilotがネイティブな米国英語の投稿を作成し、1本ずつ承認いただいてから公開します。</li><li>広告クリエイティブには配信前に予測パフォーマンススコアが付きます（予測であり、保証ではありません）。</li><li>GEO AutopilotがAIによる引用シェアを追跡し、AIアシスタントに見落とされている箇所の改善策を実行します。</li></ul><p>30分の通話をご予約いただければ、マーケティングのどの部分をAIクライアントに任せ、どの部分をToucHighが代行できるかを一緒に整理します。</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T90')">30分の戦略相談を予約 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T90'})}catch(e){}">ToucHighにログイン</a></div>
+      </section>
+      <section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>Model Context Protocolをわかりやすく言うと何ですか？</summary><p>AIアシスタントが、ソフトウェアのベンダーが提供するサーバーを通じて他のソフトウェアに接続できるようにするオープン標準です。接続すると、アシスタントはそのツールのデータを読み取り、許可すればそこで操作を行うこともできます。</p></details><details><summary>MCPサーバーの設定に開発者は必要ですか？</summary><p>必ずしも必要ではありません。現在は多くのベンダーがホスト型のサーバーを提供しており、Digital Appliedによると公式レジストリのアクティブなサーバーの66%がリモートのエンドポイントを掲載しています。ただし、ローカルへのインストールが必要なサーバーもまだあるため、各ベンダーのセットアップガイドを確認してください。</p></details><details><summary>AIアシスタントに広告アカウントへの書き込み権限を与えても安全ですか？</summary><p>まずは読み取り専用から始めてください。Airbyteは、範囲を限定した認証情報、キャンペーン開始とオーディエンス変更への人の承認、エージェントの操作の監査ログを推奨しています。ルーティンを信頼できるようになってから、サーバー1つずつ書き込み権限を追加しましょう。</p></details><details><summary>MCPサーバーは一度にいくつ接続すべきですか？</summary><p>各ルーティンに必要な最小限の数です。ツール定義は使われなくてもモデルのコンテキストに読み込まれるため、すべてをつないだ1つの構成よりも、レポート用とコンテンツ用に分けてそれぞれ短いサーバーリストを持たせるほうが、通常はうまく機能します。</p></details></section>
+      <section class="srcs"><h2>参考資料</h2><ol><li><a href="https://airbyte.com/agentic-data/mcp-for-marketing" rel="noopener" target="_blank">MCP for marketing</a> — Airbyte</li><li><a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol" rel="noopener" target="_blank">MCP Adoption Statistics 2026</a> — Digital Applied, 2026-04-20</li><li><a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows" rel="noopener" target="_blank">How new infrastructure, like the Model Context Protocol, is reshaping marketing workflows</a> — Digiday (sponsored)</li><li><a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp" rel="noopener" target="_blank">Postly MCP connector</a> — Glama</li></ol></section>
+      <p class="note"><b>この記事を書いた理由</b>この記事を書いたのは、小規模チームから「どのツールをAIアシスタントにつなげられるのか」とよく聞かれるからです。正直な答えは「思っているより多い。ただしいくつかのルールが付く」です。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#s1">Model Context Protocolとは何か、なぜ小規模チームが今注目すべきなのか</a><a href="#s2">すでにMCPサーバーを提供しているマーケティングツールは？</a><a href="#s3">1つのAIクライアントでツールをどう連携させるのか</a><a href="#s4">なぜツールを1つつなぐたびにコンテキストを消費するのか</a><a href="#s5">2人チームが最初に設定すべき権限は？</a><a href="#s6">今月中に構築できるスターター構成</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>米国のAI検索で、どこが見えていないかを確認</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">相談を予約</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">ログイン</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>関連記事</h2>
+  <div class="grid"><a class="card" href="/blog/ja/ai-video-production-cost-real-numbers/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t75-768.webp"><img src="/assets/blog/hero/t75.jpg" alt="粘土の天秤の片側に照明とカメラを載せた大きな撮影機材カート、もう片側にノートパソコンがあり、その横の小さなクリップの山は大半がグレーのバツ印で、数本だけがオレンジ色になっている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">中小企業の広告</div><h3>2026年のAI動画制作コスト：「99%安い」の裏にある本当の数字</h3><p>「99%削減」という主張は、ある限られたケースでは本当です。小規模な販売者にとっての正直な数字は、本来いくら払うはずだったか、そして生成したクリップのうちどれだけがゴミ箱行きになるかで決まります。</p><div class="meta"><span class="lg">日本語</span><span>6分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-video-cheaper-test-more/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t81-768.webp"><img src="/assets/blog/hero/t81.jpg" alt="粘土の豚の貯金箱から硬貨が流れ出し、小さなグラフが描かれたA/Bテストのカードの列へと向かい、そのうち1枚の上にオレンジ色のトロフィーが載っている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">中小企業の広告</div><h3>AI動画広告は安く作れる時代へ。浮いた費用は削減ではなくテストに</h3><p>広告の制作や配信が安くなるたびに、ブランドはより多くの広告を作ってきました。小規模な販売者もAI動画で同じようにすべきです。強力なメイン素材を1本残し、浮いた費用はバリエーションとテストに回しましょう。</p><div class="meta"><span class="lg">日本語</span><span>6分で読めます</span></div></div></a><a class="card" href="/blog/ja/ai-generated-ads-consumer-trust/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t87-768.webp"><img src="/assets/blog/hero/t87.jpg" alt="緑・黄・赤の粘土製の信号パネルが3枚並び、それぞれに小さなアイコンが載っている。下書き用の鉛筆、商品動画、合成の顔のマスク。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">中小企業の広告</div><h3>AI動画広告と消費者の信頼：2026年の調査が示す「許容ライン」</h3><p>米国の消費者はAI製の広告を見分けられると考えており、嫌う人も少なくありません。それでも2026年の調査は「AIを使うな」とは言っていません。はっきりした線を引いており、小規模な販売者でも十分に対応できます。</p><div class="meta"><span class="lg">日本語</span><span>5分で読めます</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/ja/">← ブログに戻る</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>米国のAI検索で、どこが見えていないかを確認</h2>
+  <p>30分の無料相談を予約していただければ、ストアのAI可視性をその場で診断します。</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">30分の戦略相談を予約 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">ToucHighにログイン</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">中小企業と越境EC事業者のための、AI検索可視性・SNS・広告のオートパイロット。</p></div>
+      <div><h4>ToucHigh</h4><a href="/ja/">ホーム</a><a href="/ja/#geo">GEO Autopilot</a><a href="/ja/#social">Social Autopilot</a><a href="/ja/pro/">ToucHigh PRO</a></div>
+      <div><h4>ブログ</h4><a href="/blog/ja/">ブログ</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>ログイン</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">相談を予約</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+ "num": "t87",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t87",
+ "published": "2027-03-13T10:00:00+08:00",
+ "related": [
+  "ai-video-production-cost-real-numbers",
+  "ai-video-cheaper-test-more",
+  "mcp-marketing-stack-small-team"
+ ],
+ "sources": [
+  {
+   "name": "Americans Aren't Sold on Businesses Using AI in Advertising",
+   "url": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+   "publisher": "Gallup / Bentley University",
+   "date": "2026-08-19"
+  },
+  {
+   "name": "Young consumers push back against AI-made ads",
+   "url": "https://www.emarketer.com/content/young-consumers-push-back-against-ai-made-ads",
+   "publisher": "eMarketer"
+  }
+ ]
+}

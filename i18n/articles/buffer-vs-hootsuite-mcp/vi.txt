@@ -1,0 +1,114 @@
+== title ==
+Buffer vs Hootsuite thời MCP: một connector miễn phí hay ba server?
+== seo_title ==
+Buffer vs Hootsuite: so sánh connector MCP | ToucHigh
+== desc ==
+Buffer vs Hootsuite khi dùng trợ lý AI: Buffer có một connector MCP trên mọi gói, Hootsuite tách server cho đăng bài, hộp thư và social listening. Bên nào hợp với bạn?
+== dek ==
+Cả hai công cụ giờ đều cho phép Claude hoặc ChatGPT làm việc với tài khoản mạng xã hội của bạn. Cách làm của chúng rất khác nhau, và lựa chọn đúng cho một người bán xuyên biên giới quy mô nhỏ chưa chắc đã đúng với đội thương hiệu lớn hơn.
+== section ==
+Mạng xã hội
+== tags ==
+Buffer | Hootsuite | MCP | So sánh công cụ | Đội nhỏ
+== keywords ==
+buffer vs hootsuite, thay thế hootsuite, buffer mcp, hootsuite mcp, mcp server, công cụ lên lịch đăng bài mạng xã hội
+== read ==
+4
+== q ==
+Chúng tôi đang phân vân giữa Buffer và Hootsuite, và muốn có trợ lý AI giúp vận hành việc đăng bài. Với một đội nhỏ, bên nào dùng với Claude hoặc ChatGPT tốt hơn?
+== a ==
+Với đa số người bán nhỏ, Buffer đơn giản và phù hợp hơn: Buffer cho biết họ có một connector MCP đi kèm mọi gói, kể cả gói Free, bao gồm soạn bài, lên lịch, hàng đợi và phân tích cơ bản. Hootsuite tách MCP thành các server riêng cho đăng bài (Perch), hộp thư (Nest) và social listening (Lumen), phù hợp với các đội lớn đã trả tiền cho những sản phẩm đó. Theo bài so sánh của SocialPilot, Hootsuite tính phí theo người dùng, còn Buffer tính theo kênh. Dù chọn bên nào, hãy kiểm tra cách mỗi công cụ xử lý việc phê duyệt trước khi đăng bất cứ thứ gì.
+== takeaways ==
+- Buffer cho biết quyền truy cập MCP có trên mọi gói, kể cả gói Free, và hoạt động với Claude, ChatGPT, Cursor, Perplexity, Notion, Zapier, n8n cùng nhiều công cụ khác.
+- API GraphQL mới của Buffer, bao gồm MCP server, mở bản beta công khai vào tháng 2 năm 2026 và ra mắt chính thức ngày 27 tháng 5 năm 2026.
+- MCP của Hootsuite được chia theo công việc: Perch cho nội dung và đăng bài, Nest cho hộp thư, Lumen cho social listening (Hootsuite, Planable).
+- SocialPilot cho biết server social listening và server employee advocacy của Hootsuite chỉ có ở gói Enterprise, còn quy trình phê duyệt bắt đầu từ gói Advanced.
+- Không công cụ nào loại bỏ nhu cầu có người duyệt: công cụ tạo bài của Buffer có thể đăng ngay, còn tính năng phê duyệt của Hootsuite tùy thuộc gói và workspace.
+== alt ==
+Hai ổ cắm bằng đất sét trên tường, một ổ đơn giản chỉ cắm một dây, ổ còn lại là ổ cắm kéo dài với ba phích cắm có biểu tượng lịch, hộp thư và chiếc tai, giữa hai ổ là một bong bóng chat.
+== body ==
+<p>"Buffer vs Hootsuite" từng là câu hỏi về lịch đăng bài và giá cả. Sang năm 2026, có thêm một câu hỏi mới: công cụ nào cho phép trợ lý AI làm việc với tài khoản của bạn tốt hơn? Cả hai giờ đều cung cấp connector MCP, chiếc phích cắm cho phép Claude, ChatGPT và các trợ lý khác soạn bài, lên lịch và báo cáo thông qua một công cụ mạng xã hội. Nếu thuật ngữ này còn mới với bạn, hãy bắt đầu với bài <a href="/blog/what-is-a-social-media-mcp-server/">MCP server cho mạng xã hội là gì</a>.</p>
+
+<p>Đây là bài so sánh trung lập dành cho đội nhỏ, chẳng hạn một cửa hàng Shopify bán sang Mỹ hoặc một nhà máy vận hành một trang LinkedIn và một tài khoản Instagram. ToucHigh không hợp tác với công ty nào trong hai bên.</p>
+
+<h2>Buffer vs Hootsuite: câu trả lời ngắn gọn là gì?</h2>
+
+<p>Buffer cho bạn một connector cho các việc đăng bài cốt lõi, dùng được ngay trên gói Free. Hootsuite cho bạn nhiều connector, mỗi sản phẩm một cái, được xây dựng quanh quy trình của một đội lớn gồm đăng bài, trả lời khách hàng và social listening. Người bán có hai ba kênh và một người phụ trách đăng bài thường thấy Buffer là đủ. Đội có hộp thư chung, ngân sách social listening và quy tắc duyệt bài sẽ khai thác được nhiều hơn từ Hootsuite.</p>
+
+<p>Cả hai thương hiệu đều có lượng tìm kiếm thực sự. Khi chúng tôi kiểm tra Google Trends vào tháng 12 năm 2026, "Hootsuite" dẫn trước "Buffer app" trên toàn cầu; cả hai cùng tăng đến giữa năm 2026 rồi giảm sau tháng 9, mức giảm cũng xuất hiện ở nhiều từ khóa không liên quan, nhiều khả năng phản ánh thay đổi trong cách lấy mẫu của Trends hơn là tình hình của công ty nào.</p>
+
+<h2>Connector MCP của Buffer hoạt động thế nào?</h2>
+
+<p><a href="https://buffer.com/mcp">Trang MCP của Buffer</a> cho biết quyền truy cập có trong mọi gói Buffer, kể cả gói Free. Trang này liệt kê các công cụ được hỗ trợ gồm Claude, ChatGPT, Cursor, Raycast, Perplexity, Notion, Zapier, n8n, Manus và Antigravity. Qua connector, trợ lý có thể soạn và lên lịch bài đăng, kiểm tra hàng đợi, lưu ý tưởng, xem các kênh đã kết nối và lấy số liệu về các bài đăng gần đây.</p>
+
+<p>Connector này chạy trên API mới của Buffer. <a href="https://joel.is/posts/1771967349/">Nhà sáng lập Buffer đã công bố bản beta công khai của API</a> vào tháng 2 năm 2026, và cho biết có thể dùng nó qua MCP. <a href="https://buffer.com/resources/buffer-api-is-here/">Bài ra mắt</a> ngày 27 tháng 5 năm 2026 của Buffer mô tả một API GraphQL bao gồm MCP server và có trên mọi gói.</p>
+
+<p>Vẫn có giới hạn. Theo <a href="https://www.socialpilot.co/insights/best-social-media-mcp-servers">bài so sánh tháng 11 năm 2026 của SocialPilot</a>, connector của Buffer không có tính năng quản lý hộp thư, và trên gói Free, khoảng thời gian lấy số liệu phải bắt đầu trong vòng 31 ngày gần nhất. SocialPilot liệt kê các gói trả phí của Buffer ở mức 6 USD mỗi kênh mỗi tháng (hoặc 5 USD nếu trả theo năm) cho Essentials và 12 USD (hoặc 10 USD) mỗi kênh cho Team, gói có thêm phê duyệt và phân cấp quyền truy cập.</p>
+
+<h2>Các MCP server của Hootsuite hoạt động thế nào?</h2>
+
+<p>Hootsuite xây một connector cho mỗi sản phẩm. <a href="https://blog.hootsuite.com/social-media-mcp/">Hướng dẫn MCP</a> của chính Hootsuite mô tả Perch để lập kế hoạch, soạn và đăng bài, Nest cho bình luận, tin nhắn riêng và lượt nhắc đến, Lumen cho social listening và phân tích cảm xúc, cùng một lớp quản trị tên Vigil để quản lý quyền và phê duyệt. SocialPilot còn liệt kê server thứ tư, Parliament, dành cho employee advocacy.</p>
+
+<p><a href="https://planable.io/blog/planable-vs-buffer-vs-hootsuite-mcp/">Bài so sánh tháng 8 năm 2026 của Planable</a> cho biết Claude và ChatGPT kết nối được mà không cần thiết lập kỹ thuật, trong khi Gemini và Microsoft Copilot cần quản trị viên IT, và Lumen chạy trên nền Talkwalker. Planable bán một công cụ cạnh tranh, nên hãy đọc bài so sánh của họ với điều đó trong đầu; bài viết cũng không rõ gói Hootsuite nào có connector nào, vì vậy hãy xác nhận với Hootsuite.</p>
+
+<p>Về giá, SocialPilot liệt kê Hootsuite theo người dùng mỗi tháng khi thanh toán theo năm: Standard 99 USD, Professional 199 USD, Advanced 399 USD, còn Enterprise theo báo giá. SocialPilot cũng cho biết Lumen và Parliament chỉ có ở gói Enterprise, và việc trả lời hộp thư qua Nest sử dụng các câu trả lời soạn sẵn.</p>
+
+<h2>Đặt cạnh nhau thì so sánh ra sao?</h2>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Buffer</th><th>Hootsuite</th></tr></thead>
+<tbody>
+<tr><td>Connector</td><td>Một</td><td>Mỗi sản phẩm một connector: Perch, Nest, Lumen (thêm Parliament, theo SocialPilot)</td></tr>
+<tr><td>Gói có MCP</td><td>Mọi gói, kể cả Free (Buffer)</td><td>Tùy bạn dùng những sản phẩm nào; hãy xác nhận với Hootsuite</td></tr>
+<tr><td>Cơ sở tính giá (SocialPilot)</td><td>Theo kênh</td><td>Theo người dùng</td></tr>
+<tr><td>Trợ lý hỗ trợ</td><td>Claude, ChatGPT, Cursor, Perplexity, Zapier, n8n và nhiều công cụ khác</td><td>Claude và ChatGPT kết nối trực tiếp; Gemini và Copilot qua quản trị viên IT</td></tr>
+<tr><td>Hộp thư</td><td>Không có quản lý hộp thư (SocialPilot)</td><td>Nest: phân loại, giao việc, trả lời bằng câu soạn sẵn</td></tr>
+<tr><td>Social listening</td><td>Không cung cấp</td><td>Lumen, chỉ có ở Enterprise (SocialPilot)</td></tr>
+<tr><td>Phê duyệt</td><td>Có ở gói Team; cần kiểm tra bài do AI tạo</td><td>Từ gói Advanced (SocialPilot)</td></tr>
+</tbody>
+</table></div>
+
+<h2>Công cụ nào có thể đăng bài mà không cần bạn duyệt?</h2>
+
+<p>Cả hai, nếu bạn cho phép. Trang MCP của Buffer nói bạn luôn là bước cuối cùng trước khi đăng. <a href="https://developers.buffer.com/guides/integrations/mcp.html">Tài liệu cho nhà phát triển</a> của Buffer cho thấy công cụ tạo bài có thể đưa bài vào hàng đợi, lưu nháp, lên lịch hoặc chia sẻ ngay lập tức, và ghi chú rằng hầu hết ứng dụng AI sẽ hỏi xin phép trước các thao tác ghi. SocialPilot đã chỉ ra khoảng vênh giữa hai trang này, còn Planable lưu ý rằng AI làm được gì phụ thuộc vào quyền của tài khoản mà nó kết nối.</p>
+
+<p>Hướng dẫn của Hootsuite khuyên luôn để con người kiểm soát những gì khó đảo ngược. SocialPilot nhận thấy trên gói Standard và Professional, cửa kiểm soát duy nhất trước khi bài được đăng là lời nhắc xác nhận của chính ứng dụng AI. Với công cụ nào cũng vậy, hãy bắt đầu chỉ với bản nháp và kết nối trợ lý qua một tài khoản không có quyền đăng cho đến khi bạn tin tưởng nó. Bài <a href="/blog/ai-agent-social-posting-guardrails/">hàng rào an toàn cho việc đăng bài bằng AI</a> của chúng tôi đi sâu hơn vào vấn đề này.</p>
+
+<h2>Người bán xuyên biên giới quy mô nhỏ nên chọn bên nào?</h2>
+
+<ol>
+<li><strong>Đếm số kênh và số người.</strong> Ít kênh và một người đăng bài thì hợp với cách tính theo kênh của Buffer. Nhiều người cần đăng nhập riêng thì chi phí tính theo người dùng sẽ tăng rất nhanh.</li>
+<li><strong>Xác định bạn có cần hộp thư và social listening không.</strong> Nếu khách hàng Mỹ nhắn tin cho bạn trên Instagram và bạn muốn trợ lý phân loại tin nhắn, Nest của Hootsuite làm được còn connector của Buffer thì không.</li>
+<li><strong>Kiểm tra bạn đang dùng trợ lý nào.</strong> Buffer hỗ trợ nhiều công cụ hơn, bao gồm các nền tảng tự động hóa như Zapier và n8n. Hootsuite kết nối Claude và ChatGPT mà không cần IT hỗ trợ.</li>
+<li><strong>Thử quy trình phê duyệt trước ngày đầu tiên.</strong> Chạy một tuần chỉ làm bản nháp và xem chính xác trợ lý có thể đăng những gì.</li>
+<li><strong>Bắt đầu với chi phí thấp.</strong> Gói Free của Buffer cho phép bạn thử quy trình MCP với rủi ro thấp trước khi cam kết bất cứ điều gì.</li>
+</ol>
+
+<p>Hai ví dụ nhanh. Một thương hiệu Shopify hai người đăng bài lên Instagram, TikTok và Pinterest có thể nhờ Claude vào thứ Hai biến ghi chú sản phẩm trong tuần thành bản nháp, duyệt chúng trong hàng đợi của Buffer vào thứ Ba, và yêu cầu một bản tóm tắt hiệu quả ngắn vào thứ Sáu. Một nhà máy có đội kinh doanh trả lời tin nhắn LinkedIn và Instagram từ người mua Mỹ, với một trưởng bộ phận marketing duyệt từng bài đăng, thì khớp hơn với cách Hootsuite tách riêng đăng bài, hộp thư và phê duyệt.</p>
+
+<p>Nếu bạn đang cân nhắc thêm các lựa chọn khác, bài hướng dẫn <a href="/blog/hootsuite-alternatives-ai-agents/">các lựa chọn thay thế Hootsuite năm 2026</a> của chúng tôi bao quát nhiều công cụ hơn.</p>
+== insight_quote ==
+Hãy chọn connector hợp với đội của bạn, không phải cái có nhiều phích cắm hơn.
+== insight ==
+Người làm vận hành hay nói về việc "định cỡ đúng" năng lực: mua theo khối lượng công việc bạn thực sự có, không phải theo mức đỉnh bạn có thể đạt tới. Người bán nhỏ mua bộ công cụ doanh nghiệp sẽ trả tiền cho server social listening và hộp thư mà họ không dùng, trong khi đội lớn chỉ dùng một connector cơ bản rốt cuộc phải dựng lại quy trình phê duyệt bằng tay.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+Nếu bạn không muốn tự chọn, kết nối và giám sát công cụ, Social Media Manager Autopilot của ToucHigh sẽ vận hành việc đăng bài thay bạn:
+== prop_items ==
+- bài đăng bằng tiếng Anh Mỹ tự nhiên, viết theo giọng thương hiệu của bạn và được lên kế hoạch trên lịch chung;
+- điểm tương tác dự đoán cho mỗi bài trước khi lên lịch, là ước tính trước khi đăng dựa trên các mẫu nội dung, không phải cam kết;
+- phê duyệt từng bài, hoặc tự động đăng các bài thường ngày, tùy bạn thiết lập.
+== prop_outro ==
+Đặt lịch một cuộc gọi 30 phút, chúng tôi sẽ xem các kênh của bạn và nói thẳng liệu công cụ hay dịch vụ sẽ phù hợp hơn.
+== faq ==
+Q: MCP của Buffer có thật sự miễn phí?
+A: Buffer cho biết quyền truy cập MCP có trong mọi gói, kể cả gói Free. SocialPilot lưu ý gói Free có giới hạn, như tối đa ba kênh và số liệu phân tích phải bắt đầu trong vòng 31 ngày gần nhất, nên nếu dùng nhiều thì cần gói trả phí.
+Q: MCP của Hootsuite có dùng được với ChatGPT không?
+A: Có. Cả Planable và SocialPilot đều cho biết Claude và ChatGPT có thể kết nối với các server của Hootsuite mà không cần IT hỗ trợ, còn Gemini và Microsoft Copilot cần quản trị viên IT thiết lập.
+Q: MCP của Buffer có trả lời được bình luận và tin nhắn riêng không?
+A: Theo SocialPilot thì không, vì họ liệt kê connector của Buffer không có quản lý hộp thư. Server Nest của Hootsuite xử lý bình luận, tin nhắn riêng và lượt nhắc đến, với câu trả lời lấy từ các mẫu soạn sẵn.
+Q: Đâu là lựa chọn thay thế Hootsuite tốt hơn cho người bán nhỏ dùng AI?
+A: Nếu chỉ để đăng bài, connector duy nhất và cách tính giá theo kênh của Buffer thường hợp với đội nhỏ hơn. Nếu bạn cần hộp thư chung, social listening hoặc quy trình phê duyệt chính thức, hãy so sánh các gói của Hootsuite với những nền tảng khác thay vì chuyển đổi chỉ vì giá.
+== note ==
+Chúng tôi viết bài này vì người bán liên tục hỏi nên chọn công cụ lên lịch nào "cho AI", trong khi câu trả lời phụ thuộc vào quy mô đội và cách phê duyệt nhiều hơn hẳn so với bản thân connector.

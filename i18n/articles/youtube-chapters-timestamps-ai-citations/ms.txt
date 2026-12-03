@@ -1,0 +1,115 @@
+== title ==
+Video SEO untuk Jawapan AI: Bagaimana Bab Membuatkan Satu Detik Video Anda Dipetik
+== seo_title ==
+Video SEO: Bab, Cap Masa dan Petikan AI | ToucHigh
+== desc ==
+Video SEO untuk carian AI: Google AI Overviews memaut ke detik dalam video YouTube, ChatGPT memetik video panduan secara keseluruhan. Bab, tajuk dan Shorts untuk kedua-duanya.
+== dek ==
+Google AI Overviews sering menghantar orang ke saat tertentu dalam video YouTube. ChatGPT memilih keseluruhan video, kebanyakannya untuk soalan panduan cara. Inilah cara menyediakan bab, tajuk dan Shorts supaya kedua-duanya boleh menggunakan rakaman anda.
+== section ==
+SEO
+== tags ==
+Video SEO | Bab YouTube | AI Overviews | ChatGPT | YouTube Shorts
+== keywords ==
+video seo, cara buat chapter youtube, timestamp youtube, key moments google, cara muncul dalam chatgpt, seo youtube untuk ai overviews, youtube shorts untuk perniagaan
+== read ==
+4
+== q ==
+Kami menyiarkan video produk dan panduan cara di YouTube. Bagaimana kami boleh membuatkannya muncul apabila Google AI Overviews atau ChatGPT menjawab soalan pembeli kami?
+== a ==
+Anggap video SEO sebagai dua tugasan. Penjejakan BrightEdge merentas sembilan industri mendapati kira-kira separuh pautan YouTube yang dipetik oleh Google AI Overviews menghala ke saat tertentu dalam video, manakala ChatGPT hampir tidak pernah berbuat demikian. Jadi untuk Google, tambah bab dengan tajuk berbentuk soalan dan jawab setiap soalan dalam ayat pertama bab tersebut. Untuk ChatGPT, yang mendapat 60% petikan YouTube daripada prompt panduan cara menurut BrightEdge, buat video penuh yang setiap satunya menyelesaikan satu tugasan bertajuk jelas.
+== takeaways ==
+- BrightEdge melaporkan bahawa kira-kira separuh URL YouTube yang dipetik oleh Google AI Overviews menghala ke saat tertentu dalam video; di ChatGPT hampir tiada.
+- 60% petikan YouTube oleh ChatGPT datang daripada prompt panduan cara, berbanding 22% bagi Google AI Overviews, menurut BrightEdge.
+- Bab YouTube memerlukan cap masa pertama 00:00, sekurang-kurangnya tiga cap masa dalam tertib menaik, dan setiap bab sekurang-kurangnya 10 saat.
+- Google menyatakan ia mungkin membina key moments daripada penerangan YouTube dan mengutamakan cap masa serta label yang anda tetapkan sendiri.
+- Bagi video yang dihoskan di laman anda sendiri, Google menyokong markup Clip untuk menandakan key moments, dan nosnippet untuk menarik diri.
+== alt ==
+Bar garis masa video tanah liat dengan penanda bab, satu penanda bercahaya oren dan garisan nipis yang menghubungkannya ke kad jawapan AI di atas.
+== body ==
+<p>Ramai penjual sudah mempunyai video yang berguna: panduan pemasangan, demo produk, lawatan kilang. Kebanyakannya tersimpan di YouTube sebagai satu fail panjang tanpa penanda. Dahulu itu tidak banyak ruginya. Kini enjin jawapan AI memetik YouTube, dan tidak semuanya memetik dengan cara yang sama.</p>
+
+<p>Google cenderung menunjuk ke satu detik dalam video. ChatGPT cenderung memilih satu video penuh. Untuk membuatkan kedua-duanya menggunakan rakaman anda, hanya beberapa perubahan kecil diperlukan pada cara anda memuat naiknya.</p>
+
+<h2>Apakah beza cara Google AI Overviews dan ChatGPT memetik YouTube?</h2>
+
+<p>Google menavigasi di dalam video; ChatGPT memilih antara video. BrightEdge, yang menjual penjejakan carian AI, membandingkan cara kedua-dua enjin memetik YouTube merentas sembilan industri. <a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">Helaian datanya</a> melaporkan bahawa di Google AI Overviews kira-kira separuh URL YouTube yang dipetik memaut ke saat tertentu dalam video, manakala di ChatGPT hampir tiada.</p>
+
+<p>Jenis soalan juga berbeza. Dalam <a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">laporan petikan YouTube</a> oleh BrightEdge, 60% petikan YouTube oleh ChatGPT datang daripada prompt panduan cara, berbanding 22% bagi Google AI Overviews. Petikan YouTube oleh Google tersebar merentas julat niat yang lebih luas dan paling banyak dalam pertanyaan ulasan, perbandingan dan pertimbangan.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI Overviews</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>Memaut ke detik tertentu</td><td>Kira-kira separuh URL YouTube yang dipetik</td><td>Hampir tiada</td></tr>
+<tr><td>Petikan YouTube daripada prompt panduan cara</td><td>22%</td><td>60%</td></tr>
+<tr><td>Jenis pertanyaan kuat lain</td><td>Ulasan, perbandingan, pertimbangan</td><td>Hiburan (19%), maklumat umum (9%)</td></tr>
+<tr><td>Apa yang perlu diberikan</td><td>Bab yang dilabel dengan jelas</td><td>Satu video penuh yang menyelesaikan satu tugasan</td></tr>
+</tbody>
+</table></div>
+
+<p>Ini angka yang dilaporkan oleh vendor, dan dokumen tersebut tidak menyatakan saiz sampel atau tempoh masa, jadi anggap ia sebagai hala tuju, bukan penanda aras. Untuk mengetahui lebih lanjut tentang kekerapan AI Overviews memetik video, lihat artikel saudara kami tentang <a href="/blog/youtube-ai-overviews-video-citations/">petikan YouTube dalam AI Overviews</a>.</p>
+
+<h2>Apakah maksud video SEO apabila AI memetik detik tertentu?</h2>
+
+<p>Ia bermaksud menjadikan setiap bahagian video boleh ditemui dan dipetik secara tersendiri, bukan hanya video secara keseluruhan. Google memanggil bahagian ini key moments. Menurut <a href="https://developers.google.com/search/docs/data-types/video">dokumentasi data berstruktur video Google</a>, Google cuba mengesan segmen video secara automatik. Bagi YouTube, ia juga boleh menggunakan cap masa dan label yang anda tulis dalam penerangan, dan ia mengutamakan key moments yang anda tetapkan sendiri.</p>
+
+<p>Perkara terakhir itulah peluangnya. Jika anda serahkan kepada automasi, Google yang menentukan di mana bahagian anda bermula dan apa namanya. Jika anda menulis bab sendiri, anda yang memilih label, dan anda boleh mengungkapkannya sebagai soalan yang ditanya oleh pembeli. Bagi penjual rentas sempadan, ini boleh bermakna pembeli di Texas yang bertanya cara memasang alat ganti anda tiba tepat pada minit juruteknik anda melakukannya.</p>
+
+<h2>Bagaimana menambah bab pada video YouTube?</h2>
+
+<p>Tulisnya dalam penerangan. <a href="https://support.google.com/youtube/answer/9884579?hl=en">Halaman bantuan YouTube tentang bab</a> menetapkan peraturannya:</p>
+
+<ol>
+<li><strong>Mula pada 00:00.</strong> Cap masa pertama mestilah sifar.</li>
+<li><strong>Senaraikan sekurang-kurangnya tiga cap masa</strong>, dalam tertib menaik.</li>
+<li><strong>Pastikan setiap bab sekurang-kurangnya 10 saat.</strong></li>
+<li><strong>Simpan dalam YouTube Studio.</strong> Bab yang anda tulis menggantikan bab automatik.</li>
+<li><strong>Semak kelayakan.</strong> Bab tidak tersedia jika saluran mempunyai amaran aktif atau video mungkin tidak sesuai untuk sesetengah penonton.</li>
+</ol>
+
+<p>Video pemasangan pengeluar pam boleh menggunakan: <code>00:00 Pam saiz apa yang saya perlukan?</code>, <code>00:45 Bagaimana saya mengukur kadar aliran?</code>, <code>01:40 Di mana injap sehala dipasang?</code>, <code>02:30 Mengapa tekanan pam saya menurun?</code>. Setiap label ialah soalan yang akan ditaip oleh seseorang atau ditanya kepada pembantu AI.</p>
+
+<p>YouTube juga menjana bab automatik, yang dihidupkan secara lalai untuk muat naik baharu. Ia lebih baik daripada tiada, tetapi YouTube menyatakan bahawa tidak semua video mendapatnya, dan anda tidak mengawal kata-katanya.</p>
+
+<h2>Apakah yang patut disebut dalam ayat pertama setiap bab?</h2>
+
+<p>Jawapannya. Jika Google menghantar penonton ke 01:40, mereka tiba di pertengahan video dengan satu soalan dalam fikiran. Bab yang dibuka dengan "Jadi, sebelum kita masuk ke situ..." membazirkan klik itu. Buka dengan jawapan terus, seperti "Di sinilah injap sehala dipasang", dan tunjukkannya di skrin dengan segera.</p>
+
+<p>Ini juga membantu transkrip. Kapsyen menukar pertuturan anda kepada teks, jadi jawapan yang disebut dalam ayat pertama menjadi teks yang terletak betul-betul di bawah label yang jelas. Muat naik atau betulkan kapsyen dan bukan bergantung pada kapsyen automatik, terutamanya untuk nombor model dan istilah teknikal.</p>
+
+<h2>Bagaimana mendapatkan video dipetik dalam ChatGPT?</h2>
+
+<p>Buat satu video bagi setiap tugasan dan nyatakannya dalam tajuk. Oleh sebab prompt panduan cara menghasilkan kebanyakan petikan YouTube oleh ChatGPT dalam data BrightEdge, tajuk seperti "Cara menukar penapis [produk] dalam 3 minit" sepadan dengan soalan yang ditanya orang. Angka BrightEdge menunjukkan ChatGPT memilih video penuh, jadi video yang meliputi satu tugasan dari mula hingga akhir ialah calon yang lebih baik berbanding webinar 40 minit dengan jawapan tersorok di tengah-tengah.</p>
+
+<p>Tiada tajuk yang menjamin petikan. Namun tajuk yang jelas, penerangan tepat yang meringkaskan langkah-langkahnya, dan kapsyen memudahkan mana-mana enjin memahami apa yang diselesaikan oleh video itu.</p>
+
+<h2>Di manakah tempat YouTube Shorts?</h2>
+
+<p>Gunakan Shorts untuk jawapan tunggal. Satu Short ialah satu soalan, satu jawapan: "Berapakah beban maksimum?", "Bolehkah ia digunakan dengan 220 V?". Jadikan soalan itu tajuknya, jawab dalam beberapa saat pertama, dan arahkan penonton ke video penuh untuk butiran. <a href="/blog/short-form-video-plan-small-brand/">Pelan video pendek</a> kami menunjukkan cara merakamnya secara pukal bersama Reels dan TikTok.</p>
+
+<p>Bagi video di laman web anda sendiri, logik yang sama terpakai melalui markup. Dokumentasi Google menerangkan markup Clip untuk menandakan permulaan, pengakhiran dan label setiap segmen, dan menyatakan bahawa tag <code>nosnippet</code> mengecualikan halaman daripada key moments sepenuhnya. Untuk melihat sama ada ciri AI menghantar trafik kepada anda selepas itu, panduan kami tentang <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">membaca trafik AI Overviews dalam Search Console</a> menerangkan apa yang perlu dicari. Atau lihat bagaimana <a href="/#geo">GEO Autopilot</a> menjejaki petikan AI.</p>
+== insight_quote ==
+Google mahukan minit yang betul; ChatGPT mahukan video yang betul.
+== insight ==
+Pustakawan sejak lama tahu bahawa indeks sesebuah buku menjadikannya berguna melangkaui mereka yang membacanya dari kulit ke kulit. Bab berfungsi sebagai indeks untuk video: ia membolehkan enjin carian menghantar seseorang ke satu halaman yang mereka perlukan, dan itulah yang cuba dilakukan oleh Google AI Overviews.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+GEO Autopilot daripada ToucHigh menganggap video sebagai sebahagian daripada keterlihatan carian AI anda, bukan saluran berasingan:
+== prop_items ==
+- ia menyemak soalan pembeli anda yang mana dijawab oleh Google AI Overviews dan ChatGPT dengan YouTube, dan video siapa yang mereka petik;
+- ia mendraf label bab berbentuk soalan, tajuk dan penerangan untuk video sedia ada anda, untuk disemak oleh seseorang;
+- ia menjejaki sama ada video anda mula muncul dalam jawapan AI pada minggu-minggu berikutnya.
+== prop_outro ==
+Tempah panggilan 30 minit dan kami akan melihat bagaimana enjin AI melayan video anda hari ini.
+== faq ==
+Q: Adakah bab YouTube membantu video SEO?
+A: Ia memberi Google bahagian berlabel untuk dipautkan. Google menyatakan ia boleh menggunakan cap masa dan label daripada penerangan YouTube untuk key moments dan mengutamakan yang anda tetapkan, dan BrightEdge mendapati kira-kira separuh pautan YouTube dalam AI Overviews menghala ke saat tertentu.
+Q: Apakah peraturan untuk bab YouTube?
+A: Menurut halaman bantuan YouTube, cap masa pertama mestilah 00:00, anda memerlukan sekurang-kurangnya tiga cap masa dalam tertib menaik, dan setiap bab mestilah sekurang-kurangnya 10 saat. Bab yang anda tulis mengatasi bab automatik.
+Q: Bagaimana membuatkan video muncul dalam ChatGPT?
+A: Tiada kaedah yang terjamin, tetapi BrightEdge mendapati 60% petikan YouTube oleh ChatGPT datang daripada prompt panduan cara dan bahawa ChatGPT memetik video penuh. Satu tugasan bagi setiap video, tajuk panduan cara dan penerangan yang tepat memberi anda peluang terbaik.
+Q: Bolehkah kami menghalang Google daripada memaparkan key moments untuk video kami?
+A: Bagi halaman di laman anda sendiri, boleh. Dokumentasi Google menyatakan meta tag nosnippet mengecualikan halaman daripada key moments, termasuk pengesanan automatik. Di YouTube, anda mengawal bab melalui penerangan dan tetapan bab automatik.
+== note ==
+Kami menulis ini kerana ramai penjual yang bekerjasama dengan kami mempunyai video berguna bertahun-tahun di YouTube yang hampir tidak dapat digunakan oleh enjin AI, dan beberapa jam kerja menyediakan bab boleh mengubahnya.

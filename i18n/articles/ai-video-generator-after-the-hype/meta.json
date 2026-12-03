@@ -1,0 +1,38 @@
+{
+ "num": "t99",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t99",
+ "published": "2027-06-07T08:25:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "Maximizing Your Marketing ROI: The 2026 AI Video Generator Guide",
+   "url": "https://dreamina.capcut.com/ai-video/marketing-ai-video-generator-guide",
+   "publisher": "Dreamina (CapCut)",
+   "date": "2026-06-26"
+  },
+  {
+   "name": "How much cheaper is AI video production compared to traditional filmmaking?",
+   "url": "https://invideo.io/faq/how-much-cheaper-is-ai-video-production-compared-to/",
+   "publisher": "invideo",
+   "date": "2026-07-10"
+  },
+  {
+   "name": "Americans Aren't Sold on Businesses Using AI in Advertising",
+   "url": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+   "publisher": "Gallup / Bentley University",
+   "date": "2026-08-19"
+  },
+  {
+   "name": "Social Media is Now the Top Source for Breaking News, New Sprout Social Research Finds",
+   "url": "https://sproutsocial.com/insights/press/social-media-is-now-the-top-source-for-breaking-news-new-sprout-social-research-finds/",
+   "publisher": "Sprout Social",
+   "date": "2026-03-25"
+  }
+ ]
+}

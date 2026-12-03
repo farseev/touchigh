@@ -1,0 +1,120 @@
+== title ==
+Google AI Mode senkte Klicks in einem Test mit 1.100 Personen. Was Händler jetzt tun sollten
+== seo_title ==
+Google AI Mode senkt Klicks: Ein Test mit 1.100 Nutzern | ToucHigh
+== desc ==
+Ein randomisiertes Experiment zeigt: Google AI Mode senkte die Klicks auf Websites um 18,8 Punkte und steigerte die Zufriedenheit nicht. Was das für Shops bedeutet und was Sie ändern sollten.
+== dek ==
+Forscher leiteten eine Woche lang die Google-Suchen von 1.100 Personen auf verschiedene Google-Versionen um. Die AI-Mode-Gruppe klickte deutlich seltener und war weniger zufrieden. Hier finden Sie die Studie verständlich erklärt, die Antwort von Google und die Änderungen, die sich lohnen.
+== section ==
+SEO
+== tags ==
+Google AI Mode | AI Overviews | Zero-Click-Suche | Organischer Traffic | Studien
+== keywords ==
+google ai mode, google ai mode studie klicks, ai mode website traffic, ai overviews seo, zero click suche, google ki modus traffic
+== read ==
+5
+== q ==
+Alle sagen, Google AI Mode zerstört die Klicks. Aber gibt es echte Belege? Und falls es stimmt: Was sollte ein kleiner Onlineshop konkret ändern?
+== a ==
+Ja, inzwischen gibt es experimentelle Belege. In einem präregistrierten Feldexperiment mit rund 1.100 US-Nutzern stellten Forscher der University of Pennsylvania und der Northeastern University fest, dass Personen, die in Google AI Mode umgeleitet wurden, mit einer um 18,8 Prozentpunkte niedrigeren Rate auf externe Websites klickten als Nutzer der normalen Google-Suche und die Suche als weniger zufriedenstellend bewerteten. Google argumentiert, seine KI-Funktionen ergänzten Websites. Für einen Shop besteht die praktische Antwort darin, die Markennachfrage statt der reinen Sitzungen zu verfolgen, Seiten zu erstellen, die konkrete Vergleichsfragen beantworten, und sich beim Traffic nicht mehr auf breite generische Suchbegriffe zu verlassen.
+== takeaways ==
+- Im Experiment senkte Google AI Mode die Klickrate auf externe Websites im Vergleich zur normalen Google-Suche um 18,8 Prozentpunkte.
+- Die AI-Mode-Gruppe bewertete Google bei Zufriedenheit, Nützlichkeit und Vertrauen schlechter und gab an, eher Bing ausprobieren zu wollen.
+- Das Ausblenden der AI Overviews erhöhte die Klicks in der Hauptanalyse um 2,7 Punkte, ein Ergebnis, das die Studie nicht als statistisch signifikant einstufte.
+- Die Studie wurde am 18. August 2026 auf arXiv veröffentlicht, ist nicht begutachtet (Peer Review) und trägt noch ein „Draft“-Wasserzeichen (Entwurf).
+- Zahlen des Reuters Institute auf Basis von Chartbeat-Daten zeigen, dass der Google-Such-Traffic zu Verlagen in den zwölf Monaten bis November 2025 weltweit um 33 % und in den USA um 38 % sank.
+== alt ==
+Oben eine Suchleiste aus Knetmasse mit einer großen, leuchtenden Antwortkarte darunter, während kleine Website-Kacheln weit unten liegen, verbunden durch einen dünnen gepunkteten Pfad, den nur wenige winzige Mauszeiger erreichen.
+== body ==
+<p>Google AI Mode ist schnell zu etwas geworden, wonach Menschen gezielt mit Namen suchen. Als wir im Dezember 2026 den Google Keyword Planner geprüft haben, lagen die US-Suchanfragen nach „google ai mode“ im Bereich von 100.000 bis 1 Million pro Monat, etwa zehnmal so hoch wie ein Jahr zuvor. Shopbetreiber stellen immer wieder dieselbe Frage: Wenn Menschen so suchen, klicken sie dann noch auf meine Website?</p>
+
+<p>Die meisten Belege bestanden bisher aus Traffic-Kurven, die fallen, während sich KI-Funktionen ausbreiten. Das zeigt einen zeitlichen Zusammenhang, keine Ursache. Ein randomisiertes Feldexperiment von Forschern der University of Pennsylvania und der Northeastern University kommt Ursache und Wirkung deutlich näher. Hier lesen Sie, was untersucht wurde, was herauskam, was Google sagt und was ein kleiner Shop ändern sollte.</p>
+
+<h2>Was hat die Studie zu Google AI Mode getestet?</h2>
+
+<p>Die Forscher rekrutierten im März 2026 Teilnehmer in den USA und baten sie, eine Browsererweiterung zu installieren. Nach drei Tagen normaler Suche als Ausgangswert wurde jede Person für sieben Tage zufällig einer von drei Google-Versionen zugeteilt, wie <a href="https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/">die ausführliche Besprechung der Studie bei PPC Land</a> berichtet:</p>
+
+<ul>
+<li><strong>Aktuelle Suche:</strong> normales Google, einschließlich AI Overviews. Das war die Kontrollgruppe.</li>
+<li><strong>Suche ohne KI:</strong> Google mit ausgeblendeten AI Overviews.</li>
+<li><strong>AI-Mode-Suche:</strong> jede Google-Suche direkt in AI Mode umgeleitet.</li>
+</ul>
+
+<p>Von 1.444 angemeldeten Personen lieferten 1.100 verwertbare Browserdaten, ungefähr gleichmäßig auf die Gruppen verteilt. Die Hypothesen wurden im Open Science Framework präregistriert, das Team legte also fest, was es testen würde, bevor es irgendwelche Ergebnisse sah. Die Zufallszuteilung unterscheidet diese Studie von anderen: Die Gruppen waren in jeder Hinsicht gleich, außer in der Google-Version, die sie nutzten.</p>
+
+<h2>Wie stark hat AI Mode die Klicks auf Websites gesenkt?</h2>
+
+<p>Sehr deutlich. Personen, die in AI Mode umgeleitet wurden, klickten mit einer um 18,8 Prozentpunkte niedrigeren Rate auf externe Websites als die Kontrollgruppe. Als die Forscher jede AI-Mode-Unterhaltung als eine einzige Suche zählten, was für AI Mode günstiger ist, betrug der Abstand immer noch 14,9 Punkte.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Messgröße (AI Mode vs. normales Google)</th><th>In der Studie berichtete Veränderung</th></tr></thead>
+<tbody>
+<tr><td>Klickrate auf externe Websites</td><td>18,8 Punkte niedriger</td></tr>
+<tr><td>Externe Klicks pro Person und Tag</td><td>2,27 weniger</td></tr>
+<tr><td>Anteil der Nutzer, die auf eine Anzeige klickten</td><td>42,7 Punkte niedriger (AI Mode zeigte damals keine Anzeigen)</td></tr>
+<tr><td>Anteil der Nutzer, die auf Reddit klickten</td><td>21,2 Punkte niedriger</td></tr>
+<tr><td>Zufriedenheit (Umfrage)</td><td>0,73 Standardabweichungen niedriger</td></tr>
+<tr><td>Absicht, zu Bing zu wechseln (7-Punkte-Skala)</td><td>1,25 Punkte höher</td></tr>
+</tbody>
+</table></div>
+
+<p>Das Ergebnis zur Zufriedenheit ist die Überraschung. Das übliche Argument für eine Suche, bei der die Antwort zuerst kommt, lautet: Die Menschen bekommen schneller, was sie brauchen, also spielen weniger Klicks keine Rolle. Hier bewertete die AI-Mode-Gruppe Google bei Nützlichkeit, Zufriedenheit, Vertrauen und dem Gefühl von Kontrolle schlechter. In offenen Antworten gaben einige an, es sei schwieriger gewesen, die konkreten Websites zu erreichen, die sie wollten.</p>
+
+<h2>Hat das Ausblenden der AI Overviews Klicks zurückgebracht?</h2>
+
+<p>Vielleicht ein wenig, aber dieser Teil der Belege ist schwach. Die Klickrate der Gruppe ohne KI lag 2,7 Punkte über der der Kontrollgruppe, was die Studie in ihrer Hauptanalyse nicht als statistisch signifikant einstufte. Eine Änderung am Seitencode von Google legte während der Studie den Filter der Erweiterung lahm, sodass nur etwa die Hälfte der AI Overviews tatsächlich ausgeblendet wurde.</p>
+
+<p>Bereinigt um diesen Effekt schätzen die Autoren einen Anstieg um 8,8 Punkte. PPC Land weist darauf hin, dass diese Anpassung nicht im präregistrierten Plan stand, was die Studie selbst einräumt. Die faire Lesart: AI Overviews kosten möglicherweise einige Klicks, AI Mode kostet deutlich mehr.</p>
+
+<h2>Was sagt Google zu AI Mode und Website-Traffic?</h2>
+
+<p>Googles Position ist, wie die Studie und PPC Land sie beschreiben, dass seine KI-Funktionen das offene Web ergänzen und den Referral-Traffic stabil halten. Im August 2025 sagte Liz Reid, Führungskraft bei Google Search, das organische Klickvolumen sei im Jahresvergleich relativ stabil und es gingen etwas mehr Qualitätsklicks hinaus. Im Mai 2026 gab Google bekannt, dass AI Mode die Marke von 1 Milliarde monatlich aktiven Nutzern überschritten habe.</p>
+
+<p>Stabile Gesamtzahlen und sinkende Klickraten können nebeneinander bestehen, wenn Menschen häufiger suchen. Externe Daten deuten jedoch in die andere Richtung. Der Trendbericht 2026 des Reuters Institute, der auf Chartbeat-Daten beruht und über den <a href="https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/">Press Gazette</a> berichtete, ergab, dass der Google-Such-Traffic zu Verlagen in den zwölf Monaten bis November 2025 weltweit um 33 % und in den USA um 38 % zurückging. Eine in der Studie zitierte Analyse des Pew Research Center ergab, dass Menschen bei 8 % der Besuche mit KI-Zusammenfassung auf ein klassisches Ergebnis klickten, gegenüber 15 % der Besuche ohne eine solche Zusammenfassung.</p>
+
+<h2>Wie viel Gewicht sollte ein Händler einer einzelnen Studie geben?</h2>
+
+<p>Betrachten Sie sie als starken Beleg für die Richtung, nicht als Prognose für Ihren Shop. Die Studie wurde am 18. August 2026 auf arXiv veröffentlicht, ist nicht begutachtet, und jede Seite des PDFs trägt noch ein „Draft“-Wasserzeichen (Entwurf). Die Teilnehmer wurden online rekrutiert und waren überwiegend jung und hatten einen Hochschulabschluss.</p>
+
+<p>Der Versuchsaufbau war zudem extremer als der Alltag. Vor der Zuteilung liefen nur 0,6 % der Suchen der Teilnehmer über AI Mode, und die Studie zwang dann alle Suchen dorthin. Gemessen wurden Klicks auf Nachrichtenseiten, Reddit und das breitere Web, nicht speziell Kaufprozesse. Trotzdem ist es der sauberste verfügbare Test, und er stimmt mit den Traffic-Daten überein.</p>
+
+<h2>Was sollte ein Shop ändern, während Google AI Mode wächst?</h2>
+
+<p>Sie können AI Mode für Ihre Kunden nicht abschalten. Was Sie steuern können: welche Seiten sich weiterhin einen Klick verdienen und wie Sie Erfolg bewerten, wenn weniger Klicks ankommen.</p>
+
+<ol>
+<li><strong>Verfolgen Sie die Markennachfrage, nicht nur Sitzungen.</strong> Trennen Sie in der Search Console Markensuchanfragen (Name Ihres Shops oder Produkts) von generischen Anfragen. Wenn die Marken-Impressionen stabil bleiben, während generische Klicks sinken, übernehmen KI-Antworten die frühe Recherche, und Käufer finden Sie später trotzdem. Unser Leitfaden zum <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">Auswerten von AI-Overviews- und AI-Mode-Traffic in der Search Console</a> zeigt, wo Sie nachsehen sollten.</li>
+<li><strong>Erstellen Sie Seiten, die Vergleichsfragen beantworten.</strong> Konkrete Fragen, etwa welches Bambus-Schneidebrett die Spülmaschine übersteht oder welche MOQ eine Fabrik für Silikonformen akzeptiert, sind genau die Stellen, an denen sich eine KI-Antwort auf detaillierte Seiten stützt und Käufer noch klicken, um nachzuprüfen. Nutzen Sie Vergleichstabellen, echte Spezifikationen und ehrliche Abwägungen.</li>
+<li><strong>Setzen Sie nicht mehr auf generische Suchbegriffe.</strong> Breite Suchanfragen mit ein oder zwei Wörtern kann eine KI-Antwort am leichtesten ohne Klick erledigen. Rankings dafür sind mit jedem Quartal weniger wert.</li>
+<li><strong>Bieten Sie, was eine Zusammenfassung nicht kann.</strong> Größenrechner, Lieferzeiten in die einzelnen US-Bundesstaaten, echte Produktfotos, ein Formular für Musteranfragen: Gründe für einen Besuch, die eine Antwortkarte nicht ersetzen kann.</li>
+<li><strong>Prüfen Sie bezahlte Suche in AI Mode neu.</strong> Der Rückgang der Anzeigenklicks in der Studie trat auf, als AI Mode keine Anzeigen enthielt. Google hat im Februar 2026 gesponserte Shopping-Anzeigen in AI Mode eingeführt, also testen Sie, statt anzunehmen, dass sich Ihre Kampagnen wie bisher verhalten.</li>
+<li><strong>Sorgen Sie dafür, in der Antwort genannt zu werden.</strong> Wenn eine KI-Antwort Ihre Marke zitiert, bleiben Sie Käufern auch ohne Klick im Gedächtnis. Unser Erklärartikel zu <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO und AEO</a> zeigt, wie sich das vom Ranking unterscheidet, und unser Beitrag zu <a href="/blog/en/ai-overviews-branded-queries-seo-traffic/">AI Overviews und Markensuchen</a> erklärt, warum auch Markenbegriffe beobachtet werden müssen.</li>
+</ol>
+
+<p>Die Studie bedeutet nicht, dass die Suche als Kanal am Ende ist. Sie bedeutet, dass Klicks zur Belohnung für Seiten werden, die etwas beantworten, was eine KI-Zusammenfassung nicht kann, und dass die Sichtbarkeit in der Antwort selbst zu einem eigenen Ziel wird. Unser <a href="/#geo">GEO-Service</a> ist auf dieses zweite Ziel ausgerichtet.</p>
+== insight_quote ==
+Wenn die Antwort zuerst kommt, wird der Klick optional.
+== insight ==
+Ökonomen unterscheiden Komplemente, also Güter, die die Nachfrage nach dem jeweils anderen steigern, von Substituten, die einander ersetzen. Google sagt, KI-Antworten ergänzen Websites; dieses Experiment ist einer der ersten randomisierten Tests dieser Behauptung, und für AI Mode deuten seine Ergebnisse auf Substitution hin.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Anzeigen
+== prop_intro ==
+GEO Autopilot von ToucHigh ist für eine Suchwelt gebaut, in der weniger Menschen klicken:
+== prop_items ==
+- ein Audit, wo Ihr Shop in den Antworten von ChatGPT, Perplexity, Google AI Mode und AI Overviews fehlt;
+- Vergleichsseiten, Antworten und Produktfakten, die wir für Sie schreiben und veröffentlichen, ausgerichtet auf die konkreten Fragen, die Käufer stellen;
+- der Anteil an KI-Zitierungen, gemessen neben der Markensuche, damit Sie Sichtbarkeit sehen, die nie als Klick auftaucht.
+== prop_outro ==
+Buchen Sie ein 30-minütiges Strategiegespräch, und wir sehen uns gemeinsam an, wie Ihr Shop heute in KI-Antworten erscheint.
+== faq ==
+Q: Was ist Google AI Mode?
+A: Es ist der dialogorientierte Suchmodus von Google, der statt einer Ergebnisliste eine KI-generierte Antwort und eine kleine Auswahl an Links liefert. Google gab im Mai 2026 bekannt, dass AI Mode die Marke von 1 Milliarde monatlich aktiven Nutzern überschritten habe.
+Q: Hat die Studie bewiesen, dass AI Overviews die Klicks senken?
+A: Nicht eindeutig. Das Ausblenden der AI Overviews erhöhte die Klicks in der Hauptanalyse um 2,7 Punkte, was statistisch nicht signifikant war, unter anderem weil eine Änderung an den Google-Seiten den Filter über weite Teile der Studie außer Kraft setzte. Das belastbare Ergebnis betrifft AI Mode.
+Q: Ist die Studie zu AI Mode und Klicks begutachtet?
+A: Nein. Sie wurde am 18. August 2026 als Preprint auf arXiv veröffentlicht und trägt noch ein „Draft“-Wasserzeichen (Entwurf). Sie war präregistriert, was sie glaubwürdiger macht als die meisten Traffic-Analysen, aber ihre Ergebnisse könnten sich im Begutachtungsverfahren noch ändern.
+Q: Woran erkenne ich, ob AI Mode dem Traffic meines Shops schadet?
+A: Vergleichen Sie über mehrere Monate die Klicks und Impressionen in der Search Console für Marken- und Nicht-Marken-Suchanfragen. Sinkende generische Klicks bei stabilen Impressionen und stabiler Markennachfrage deuten darauf hin, dass KI-Antworten die frühe Recherche übernehmen, und nicht darauf, dass Käufer das Interesse an Ihnen verlieren.
+== note ==
+Wir haben diesen Beitrag geschrieben, weil Shopbetreiber uns immer wieder Traffic-Kurven schicken und fragen, ob AI Mode schuld ist, und dies die erste Studie ist, die mit einem Experiment statt mit einer Korrelation antwortet.

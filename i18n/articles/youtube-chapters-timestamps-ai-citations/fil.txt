@@ -1,0 +1,115 @@
+== title ==
+Video SEO para sa AI Answers: Paano Nasisipi ang Isang Moment ng Video Mo Dahil sa Chapters
+== seo_title ==
+Video SEO: Chapters, Timestamps at AI Citations | ToucHigh
+== desc ==
+Video SEO para sa AI search: nagli-link ang Google AI Overviews sa mga moment sa loob ng YouTube videos, buong how-to video naman ang sinisipi ng ChatGPT. Chapters, titles at Shorts para sa dalawa.
+== dek ==
+Madalas ipadala ng AI Overviews ng Google ang mga tao sa isang partikular na segundo ng YouTube video. Buong video naman ang pinipili ng ChatGPT, kadalasan para sa how-to na tanong. Ganito i-set up ang chapters, titles at Shorts para magamit ng dalawa ang footage mo.
+== section ==
+SEO
+== tags ==
+Video SEO | YouTube chapters | AI Overviews | ChatGPT | YouTube Shorts
+== keywords ==
+video seo, paano maglagay ng chapters sa youtube, youtube timestamps, google key moments, paano lumabas sa chatgpt, youtube seo para sa ai overviews, youtube shorts para sa negosyo
+== read ==
+4
+== q ==
+Nagpo-post kami ng product at how-to videos sa YouTube. Paano namin sila mapapalabas kapag sinasagot ng AI Overviews ng Google o ng ChatGPT ang mga tanong ng mga buyer namin?
+== a ==
+Ituring ang video SEO bilang dalawang trabaho. Sa tracking ng BrightEdge sa siyam na industriya, mga kalahati ng YouTube links na sinisipi ng Google AI Overviews ay tumuturo sa isang partikular na segundo sa loob ng video, habang halos hindi ito ginagawa ng ChatGPT. Kaya para sa Google, maglagay ng chapters na may titles na hugis-tanong at sagutin ang bawat tanong sa unang pangungusap ng chapter. Para sa ChatGPT, na kumukuha ng 60% ng YouTube citations nito mula sa how-to prompts ayon sa BrightEdge, gumawa ng buong videos na bawat isa ay lumulutas ng isang malinaw na naka-title na task.
+== takeaways ==
+- Iniulat ng BrightEdge na mga kalahati ng YouTube URLs na sinisipi ng Google AI Overviews ay tumuturo sa isang partikular na segundo sa video; sa ChatGPT, halos wala.
+- 60% ng YouTube citations ng ChatGPT ay galing sa how-to prompts, kumpara sa 22% para sa Google AI Overviews, ayon sa BrightEdge.
+- Kailangan ng YouTube chapters ng unang timestamp na 00:00, hindi bababa sa tatlong timestamp na pataas ang pagkakasunod, at chapters na hindi bababa sa 10 segundo.
+- Sinasabi ng Google na puwede itong bumuo ng key moments mula sa YouTube description at inuuna nito ang timestamps at labels na ikaw mismo ang nag-set.
+- Para sa video na naka-host sa sarili mong site, sinusuportahan ng Google ang Clip markup para markahan ang key moments, at ang nosnippet para mag-opt out.
+== alt ==
+Isang clay na video timeline bar na may chapter markers, isang marker na kumikinang na orange at may manipis na linyang nagkokonekta rito pataas sa isang AI answer card.
+== body ==
+<p>Maraming seller ang may kapaki-pakinabang na video na: installation guides, product demos, factory walkthroughs. Karamihan dito ay nasa YouTube bilang isang mahabang file na walang marka. Dati, maliit lang ang epekto nito. Ngayon, sinisipi na ng mga AI answer engine ang YouTube, at hindi pare-pareho ang paraan nila.</p>
+
+<p>Ang Google ay may hilig tumuro sa isang moment sa loob ng video. Ang ChatGPT ay may hilig pumili ng isang buong video. Para magamit ng dalawa ang footage mo, kailangan lang ng ilang maliliit na pagbabago sa paraan ng pag-upload mo.</p>
+
+<h2>Paano magkaiba ang pagsipi ng Google AI Overviews at ChatGPT sa YouTube?</h2>
+
+<p>Nagna-navigate ang Google sa loob ng mga video; pumipili naman ang ChatGPT sa pagitan ng mga ito. Ikinumpara ng BrightEdge, na nagbebenta ng AI search tracking, kung paano sinisipi ng dalawang engine ang YouTube sa siyam na industriya. Ayon sa <a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">data sheet</a> nito, sa Google AI Overviews mga kalahati ng sinipiang YouTube URLs ang nagli-link sa isang partikular na segundo sa video, habang sa ChatGPT halos wala.</p>
+
+<p>Magkaiba rin ang uri ng mga tanong. Sa <a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">YouTube citation report</a> ng BrightEdge, 60% ng YouTube citations ng ChatGPT ay galing sa how-to prompts, kumpara sa 22% para sa Google AI Overviews. Mas kalat sa mas malawak na hanay ng intent ang YouTube citations ng Google, at pinakamalalim ang mga ito sa review, comparison at consideration queries.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI Overviews</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>Nagli-link sa partikular na moment</td><td>Mga kalahati ng sinipiang YouTube URLs</td><td>Halos wala</td></tr>
+<tr><td>YouTube citations mula sa how-to prompts</td><td>22%</td><td>60%</td></tr>
+<tr><td>Iba pang malakas na uri ng query</td><td>Reviews, comparisons, consideration</td><td>Entertainment (19%), general information (9%)</td></tr>
+<tr><td>Ano ang ibibigay mo</td><td>Malinaw na naka-label na chapters</td><td>Isang buong video na lumulutas ng isang task</td></tr>
+</tbody>
+</table></div>
+
+<p>Mga numerong iniulat ng vendor ang mga ito, at hindi sinasabi ng mga dokumento ang sample size o time period, kaya ituring ang mga ito bilang direksyon, hindi benchmark. Para malaman kung gaano kadalas sinisipi ng AI Overviews ang video, tingnan ang kapatid naming artikulo tungkol sa <a href="/blog/youtube-ai-overviews-video-citations/">YouTube citations sa AI Overviews</a>.</p>
+
+<h2>Ano ang ibig sabihin ng video SEO kapag mga moment ang sinisipi ng AI?</h2>
+
+<p>Ibig sabihin nito ay gawing nahahanap at nasisipi nang mag-isa ang bawat bahagi ng video, hindi lang ang video sa kabuuan. Tinatawag ng Google ang mga bahaging ito na key moments. Ayon sa <a href="https://developers.google.com/search/docs/data-types/video">video structured data documentation ng Google</a>, sinusubukan ng Google na awtomatikong tukuyin ang mga segment ng video. Para sa YouTube, puwede rin nitong gamitin ang timestamps at labels na isinulat mo sa description, at inuuna nito ang key moments na ikaw mismo ang nag-set.</p>
+
+<p>Iyang huling punto ang oportunidad. Kung ipapaubaya mo sa automation, ang Google ang magdedesisyon kung saan magsisimula ang mga section mo at ano ang tawag sa mga ito. Kung ikaw ang magsusulat ng chapters, ikaw ang pipili ng labels, at puwede mo itong isulat bilang mga tanong na itinatanong ng buyers. Para sa isang cross-border seller, puwedeng mangahulugan ito na ang isang buyer sa Texas na nagtatanong kung paano ikabit ang piyesa mo ay mapupunta mismo sa minutong ginagawa ito ng technician mo.</p>
+
+<h2>Paano maglagay ng chapters sa isang YouTube video?</h2>
+
+<p>Isulat ang mga ito sa description. Itinatakda ng <a href="https://support.google.com/youtube/answer/9884579?hl=en">help page ng YouTube tungkol sa chapters</a> ang mga patakaran:</p>
+
+<ol>
+<li><strong>Magsimula sa 00:00.</strong> Dapat zero ang unang timestamp.</li>
+<li><strong>Maglista ng hindi bababa sa tatlong timestamp</strong>, pataas ang pagkakasunod.</li>
+<li><strong>Panatilihing hindi bababa sa 10 segundo ang bawat chapter.</strong></li>
+<li><strong>I-save sa YouTube Studio.</strong> Pinapalitan ng chapters na isinulat mo ang automatic chapters.</li>
+<li><strong>I-check ang eligibility.</strong> Hindi available ang chapters kung may active strikes ang channel o kung maaaring hindi angkop ang video para sa ilang manonood.</li>
+</ol>
+
+<p>Puwedeng gamitin ng installation video ng isang pump manufacturer ang: <code>00:00 Anong laki ng pump ang kailangan ko?</code>, <code>00:45 Paano sukatin ang flow rate?</code>, <code>01:40 Saan ikinakabit ang check valve?</code>, <code>02:30 Bakit humihina ang pressure ng pump ko?</code>. Bawat label ay tanong na ita-type ng isang tao o itatanong sa isang assistant.</p>
+
+<p>Gumagawa rin ang YouTube ng automatic chapters, na naka-on bilang default para sa mga bagong upload. Mas mabuti ang mga ito kaysa wala, pero sinasabi ng YouTube na hindi lahat ng video ay nagkakaroon nito, at hindi mo kontrolado ang wording.</p>
+
+<h2>Ano ang dapat sabihin ng unang pangungusap ng bawat chapter?</h2>
+
+<p>Ang sagot. Kung ipinadala ng Google ang isang manonood sa 01:40, darating siya sa gitna ng video na may isang tanong sa isip. Nasasayang ang click kapag nagsisimula ang chapter sa "So, bago tayo pumunta diyan...". Magsimula sa direktang sagot, gaya ng "Dito ikinakabit ang check valve", at ipakita ito agad sa screen.</p>
+
+<p>Nakakatulong din ito sa transcript. Ginagawang text ng captions ang sinasabi mo, kaya ang sagot na binigkas sa unang pangungusap ay nagiging text na nasa ilalim mismo ng isang malinaw na label. Mag-upload o mag-correct ng captions sa halip na umasa sa automatic captions, lalo na para sa model numbers at technical terms.</p>
+
+<h2>Paano masisipi ng ChatGPT ang isang video?</h2>
+
+<p>Gumawa ng isang video kada task at sabihin ito sa title. Dahil how-to prompts ang pinagmumulan ng karamihan ng YouTube citations ng ChatGPT sa data ng BrightEdge, tumutugma sa mga itinatanong ng tao ang titles gaya ng "Paano palitan ang filter ng [produkto] sa loob ng 3 minuto". Ipinapakita ng mga numero ng BrightEdge na buong video ang pinipili ng ChatGPT, kaya mas magandang kandidato ang video na sumasaklaw sa isang task mula simula hanggang dulo kaysa sa isang 40-minutong webinar na nakabaon sa gitna ang sagot.</p>
+
+<p>Walang title na garantisadong masisipi. Pero ang malinaw na title, tumpak na description na nagbubuod ng mga hakbang, at captions ay nagpapadali para sa kahit anong engine na maintindihan kung ano ang nilulutas ng video.</p>
+
+<h2>Saan pumapasok ang YouTube Shorts?</h2>
+
+<p>Gamitin ang Shorts para sa mga iisang sagot. Ang isang Short ay isang tanong, isang sagot: "Ano ang max load?", "Gumagana ba ito sa 220 V?". Gawing title ang tanong, sumagot sa unang ilang segundo, at ituro ang mga manonood sa buong video para sa detalye. Ipinapakita ng aming <a href="/blog/short-form-video-plan-small-brand/">short-form video plan</a> kung paano i-batch ang mga ito kasabay ng Reels at TikTok.</p>
+
+<p>Para sa mga video sa sarili mong website, parehong lohika ang gumagana gamit ang markup. Inilalarawan ng documentation ng Google ang Clip markup para markahan ang simula, dulo at label ng bawat segment, at sinasabi nitong ang <code>nosnippet</code> tag ay tuluyang nag-o-opt out sa isang page mula sa key moments. Para makita kung nagpapadala ng traffic sa iyo ang AI features pagkatapos, ipinapaliwanag ng aming gabay sa <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">pagbasa ng AI Overviews traffic sa Search Console</a> kung ano ang dapat hanapin. O tingnan kung paano tina-track ng <a href="/#geo">GEO Autopilot</a> ang AI citations.</p>
+== insight_quote ==
+Tamang minuto ang gusto ng Google; tamang video ang gusto ng ChatGPT.
+== insight ==
+Matagal nang alam ng mga librarian na ginagawang kapaki-pakinabang ng index ang isang libro kahit sa mga hindi bumabasa nito mula umpisa hanggang dulo. Gumagana ang chapters bilang index para sa video: hinahayaan nito ang search engine na ipadala ang isang tao sa iisang pahinang kailangan niya, na eksaktong sinusubukang gawin ng AI Overviews ng Google.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+Itinuturing ng GEO Autopilot ng ToucHigh ang video bilang bahagi ng AI search visibility mo, hindi hiwalay na channel:
+== prop_items ==
+- tinitingnan nito kung alin sa mga tanong ng buyers mo ang sinasagot ng Google AI Overviews at ChatGPT gamit ang YouTube, at kaninong videos ang sinisipi nila;
+- nagda-draft ito ng hugis-tanong na chapter labels, titles at descriptions para sa mga existing video mo, para i-review ng isang tao;
+- tina-track nito kung nagsisimula nang lumabas ang videos mo sa AI answers sa mga susunod na linggo.
+== prop_outro ==
+Mag-book ng 30-minutong call at titingnan natin kung paano tinatrato ng AI engines ang videos mo ngayon.
+== faq ==
+Q: Nakakatulong ba ang YouTube chapters sa video SEO?
+A: Binibigyan nito ang Google ng mga naka-label na section na puwedeng i-link. Sinasabi ng Google na puwede nitong gamitin ang timestamps at labels mula sa YouTube description para sa key moments at inuuna ang mga ikaw ang nag-set, at natuklasan ng BrightEdge na mga kalahati ng YouTube links sa AI Overviews ay tumuturo sa isang partikular na segundo.
+Q: Ano ang mga patakaran para sa YouTube chapters?
+A: Ayon sa help page ng YouTube, dapat 00:00 ang unang timestamp, kailangan mo ng hindi bababa sa tatlong timestamp na pataas ang pagkakasunod, at dapat hindi bababa sa 10 segundo ang bawat chapter. Nangingibabaw ang chapters na isinulat mo sa automatic chapters.
+Q: Paano mapa-rank ang isang video sa ChatGPT?
+A: Walang garantisadong paraan, pero natuklasan ng BrightEdge na 60% ng YouTube citations ng ChatGPT ay galing sa how-to prompts at buong videos ang sinisipi ng ChatGPT. Isang task kada video, how-to na title at tumpak na description ang magbibigay sa iyo ng pinakamagandang tsansa.
+Q: Puwede ba naming pigilan ang Google na ipakita ang key moments para sa videos namin?
+A: Para sa mga page sa sarili mong site, oo. Sinasabi ng documentation ng Google na ang nosnippet meta tag ay nag-o-opt out sa isang page mula sa key moments, kasama ang automatic detection. Sa YouTube, kinokontrol mo ang chapters sa pamamagitan ng description at ng automatic chapters setting.
+== note ==
+Isinulat namin ito dahil marami sa mga seller na katrabaho namin ang may ilang taon nang kapaki-pakinabang na video sa YouTube na halos hindi magamit ng AI engines, at nababago iyan ng ilang oras na trabaho sa chapters.

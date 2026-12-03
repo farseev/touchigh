@@ -1,0 +1,34 @@
+{
+ "num": "t92",
+ "original": "en",
+ "cat": "seo",
+ "hero": "t92",
+ "published": "2027-04-18T09:30:00+08:00",
+ "related": [
+  "google-ai-mode-clicks-study",
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations"
+ ],
+ "sources": [
+  {
+   "name": "YouTube Citation Patterns in AI Search: Insights from Google AI Overviews and ChatGPT",
+   "url": "https://videos.brightedge.com/stagging-files/YouTube-AI.pdf",
+   "publisher": "BrightEdge"
+  },
+  {
+   "name": "YouTube citations in ChatGPT and Google AI Overviews across nine industries (data sheet)",
+   "url": "https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf",
+   "publisher": "BrightEdge"
+  },
+  {
+   "name": "Video chapters",
+   "url": "https://support.google.com/youtube/answer/9884579?hl=en",
+   "publisher": "YouTube Help"
+  },
+  {
+   "name": "Video (VideoObject, Clip, BroadcastEvent) structured data",
+   "url": "https://developers.google.com/search/docs/data-types/video",
+   "publisher": "Google Search Central"
+  }
+ ]
+}

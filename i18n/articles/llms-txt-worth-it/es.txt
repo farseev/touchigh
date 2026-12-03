@@ -1,0 +1,124 @@
+== title ==
+¿Vale la pena llms.txt? Lo que muestran realmente los datos de 2026
+== seo_title ==
+llms.txt en 2026: ¿vale la pena el esfuerzo? | ToucHigh
+== desc ==
+Ahrefs encontró que el 97% de los archivos llms.txt no recibió ninguna solicitud en mayo de 2026, y Google dice que no necesitas uno. Cuándo vale la pena dedicarle 30 minutos y qué arreglar primero.
+== dek ==
+llms.txt recibe muchas búsquedas y mucho bombo. Los datos de 2026 cuentan una historia más discreta: una minoría considerable de sitios publica uno, muy pocos sistemas de IA lo leen y Google dice que no hace falta. Aquí te contamos cuánto tiempo merece.
+== section ==
+GEO y búsqueda con IA
+== tags ==
+llms.txt | Rastreadores de IA | GEO técnico | AI SEO | Investigación
+== keywords ==
+llms txt, qué es llms.txt, vale la pena llms.txt, chatgpt lee llms.txt, llms.txt google, seo para ia, llms.txt shopify
+== read ==
+4
+== q ==
+Una agencia nos dijo que todo sitio web necesita un archivo llms.txt para aparecer en ChatGPT. ¿Es cierto, y cuánto tiempo deberíamos dedicarle?
+== a ==
+No, según la evidencia actual. Ahrefs estudió 137.000 sitios y encontró que el 97% de los que tenían un archivo llms.txt no recibió ninguna solicitud de ese archivo en mayo de 2026, y la guía de Google sobre sus funciones de IA generativa dice que archivos como llms.txt no son necesarios. Aun así, un archivo básico es una cobertura barata por si los agentes de IA empiezan a depender de él. Dedícale a llms.txt unos 30 minutos, después de asegurarte de que los rastreadores de IA pueden acceder a tu sitio y de que tus páginas clave responden las preguntas de los compradores.
+== takeaways ==
+- Jeremy Howard propuso llms.txt el 3 de septiembre de 2024 como un archivo markdown en la raíz de un sitio que resume el sitio y enlaza a sus páginas más útiles.
+- En el estudio de Ahrefs sobre 137.210 dominios, el 97% de los sitios con un archivo llms.txt no recibió ninguna solicitud de ese archivo en mayo de 2026.
+- Las herramientas de auditoría SEO, los bots no identificados y los rastreadores web generales hicieron, cada uno, más solicitudes de llms.txt que cualquier bot de IA individual.
+- El escaneo de SEOmator del 13 de septiembre de 2026 encontró un llms.txt real en 8.598 de los 100.000 dominios principales, con una adopción mucho mayor en dominios .ai que en .com.
+- A finales de mayo de 2026, la guía de Google sobre funciones de IA generativa decía que archivos legibles por máquinas como llms.txt no son necesarios, según Ahrefs.
+== alt ==
+Un pequeño ícono de archivo de texto de arcilla se queda en la puerta principal de un sitio web, sobre un felpudo de bienvenida, mientras unos robots rastreadores de arcilla pasan de largo hacia las ventanas abiertas del edificio principal.
+== body ==
+<p>Pocos temas de GEO generan tantos consejos tan seguros como llms.txt. Cuando revisamos Google Keyword Planner en diciembre de 2026, «llms txt» tenía entre 1.000 y 10.000 búsquedas mensuales en EE. UU., y las agencias lo venden como algo imprescindible. Google Trends cuenta otra historia: el interés mundial por llms.txt es pequeño comparado con consultas amplias como «AI SEO».</p>
+
+<p>Este artículo revisa lo que muestran los datos de 2026 sobre quién publica el archivo, quién lo lee y qué dice Google, y luego da una recomendación clara sobre cuánto tiempo merece.</p>
+
+<h2>¿Qué es llms.txt?</h2>
+
+<p>Es un estándar propuesto, no uno oficial. Jeremy Howard, cofundador de Answer.AI, <a href="https://www.answer.ai/posts/2024-09-03-llmstxt">propuso llms.txt el 3 de septiembre de 2024</a>. La idea es un archivo markdown en <code>yoursite.com/llms.txt</code> que ofrece un resumen breve del sitio y enlaza a páginas markdown más detalladas que un modelo de lenguaje puede usar como contexto.</p>
+
+<p>No es robots.txt. robots.txt indica a los rastreadores a qué pueden acceder; llms.txt solo sugiere qué vale la pena leer. No puede bloquear ni permitir nada, y ninguna empresa de IA está obligada a usarlo.</p>
+
+<p>Algunos sitios también publican <code>llms-full.txt</code>, un archivo complementario más largo pensado para contener el contenido más completo. SEOmator contó 2.516 dominios con uno, alrededor del 29% de los sitios que tenían un llms.txt.</p>
+
+<h2>¿Cuántos sitios web publican llms.txt?</h2>
+
+<p>Una minoría considerable, aunque menos de lo que sugieren los conteos de los titulares. <a href="https://seomator.com/blog/llms-txt-adoption">El censo de SEOmator</a> del 13 de septiembre de 2026 revisó los 100.000 dominios de la lista principal de Cloudflare Radar y encontró un llms.txt real en 8.598 de ellos, es decir, el 11,4% de los dominios que respondieron. Otros 10.775 dominios devolvían una página web normal en esa dirección, así que una comprobación que solo busca un estado «200 OK» infla el recuento real a más del doble.</p>
+
+<p>La adopción sigue a la audiencia. Entre los dominios que respondieron, el 39,3% de los sitios .ai publicaba uno, frente al 13,4% de los sitios .com. Muchos archivos los generan las plataformas en lugar de escribirse a mano: SEOmator encontró la firma de Shopify en el 18,2% de ellos. Como comparación, el 81,2% de los dominios principales tenía reglas para rastreadores de IA en robots.txt, según otro escaneo de SEOmator de julio de 2026.</p>
+
+<p><a href="https://ahrefs.com/blog/llmstxt-study/">El estudio de Ahrefs</a> encontró una proporción mucho mayor, el 28% de los 137.210 dominios de su muestra, pero los autores la consideran un límite superior porque los clientes de Ahrefs tienden a ser más técnicos y conscientes del SEO.</p>
+
+<h2>¿ChatGPT y otros sistemas de IA leen llms.txt?</h2>
+
+<p>Rara vez. Ahrefs analizó sitios que recibieron tráfico en mayo de 2026. De los que publicaban llms.txt, el 97% no recibió ninguna solicitud del archivo ese mes. El 3% restante, unos 1.100 dominios, recibió la totalidad de las aproximadamente 22.000 solicitudes que midió Ahrefs. Y la mayoría de esas solicitudes vinieron de herramientas, no de asistentes de IA:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Quién solicitó archivos llms.txt (Ahrefs, mayo de 2026)</th><th>Porcentaje de solicitudes</th></tr></thead>
+<tbody>
+<tr><td>Herramientas de auditoría SEO</td><td>21,7%</td></tr>
+<tr><td>Otros bots y bots no identificados</td><td>14,9%</td></tr>
+<tr><td>Rastreadores web generales</td><td>13,1%</td></tr>
+<tr><td>GPTBot, el principal bot de IA individual</td><td>4,51%</td></tr>
+<tr><td>ClaudeBot</td><td>0,8%</td></tr>
+<tr><td>OAI-SearchBot, el principal bot de recuperación de IA</td><td>0,74%</td></tr>
+</tbody>
+</table></div>
+
+<p>Todos los bots de IA juntos hicieron el 19,5% de las solicitudes. Googlebot pidió archivos llms.txt unas 900 veces en el mes, algo que los autores interpretan como rastreo normal y no como interés en el archivo. Su veredicto fue que, por ahora, llms.txt es «en gran medida decoración» para la visibilidad en la búsqueda con IA.</p>
+
+<h2>¿Qué dice Google sobre llms.txt?</h2>
+
+<p>Google dice que no lo necesitas para la búsqueda. Según Ahrefs, la guía de Google para optimizar para las funciones de IA generativa, publicada a finales de mayo de 2026, incluye una sección sobre lo que los propietarios de sitios no necesitan hacer, y dice que archivos legibles por máquinas como llms.txt no son necesarios para aparecer en la búsqueda con IA generativa.</p>
+
+<p>La señal no va del todo en un solo sentido. Días después, Chrome añadió una comprobación de llms.txt a las auditorías experimentales de Agentic Browsing en Lighthouse. Eso sugiere que el archivo podría importar más para los agentes de IA que navegan en nombre de un usuario que para los rankings de búsqueda. Vale la pena vigilarlo, no convertirlo en un proyecto.</p>
+
+<h2>¿Qué deberías arreglar antes que llms.txt?</h2>
+
+<p>Si un motor de IA nunca cita tu tienda o tu fábrica, es casi seguro que llms.txt no es la razón. Revisa primero estos puntos:</p>
+
+<ol>
+<li><strong>Acceso de los rastreadores.</strong> Asegúrate de que robots.txt, tu CDN y cualquier plugin de seguridad dejen entrar a los rastreadores de búsqueda con IA. Nuestra <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">guía de robots.txt para rastreadores de IA</a> explica qué bots permitir.</li>
+<li><strong>Páginas que respondan las preguntas de los compradores.</strong> Especificaciones, MOQ, plazos de entrega, certificaciones y comparativas, escritos como texto plano en páginas rastreables.</li>
+<li><strong>Datos estructurados.</strong> Marcado de Organization y Product que coincida con lo que dicen tus páginas. Consulta nuestra guía de <a href="/blog/en/factory-website-schema-markup/">marcado schema para sitios web de fábricas</a>.</li>
+<li><strong>Medición.</strong> Mide si las respuestas de IA te mencionan, no solo si envían clics. Nuestro artículo sobre <a href="/blog/zero-click-search-what-to-measure/">qué medir en las búsquedas sin clic</a> propone un tablero sencillo.</li>
+</ol>
+
+<p>Para entender cómo encajan estas piezas, nuestro artículo sobre <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO y AEO</a> es un buen punto de partida.</p>
+
+<h2>¿Cómo configurar llms.txt en 30 minutos?</h2>
+
+<p>Una vez resuelto lo básico, un archivo sencillo cuesta poco y podría ayudar a los agentes de IA más adelante. Por eso publicamos <code>llms.txt</code> y <code>llms-full.txt</code> en touchigh.ai: como una cobertura barata, no como una palanca de posicionamiento. Limítalo a media hora:</p>
+
+<ol>
+<li><strong>Comprueba si ya tienes uno.</strong> Abre <code>yoursite.com/llms.txt</code>. Shopify, Yoast y otras plataformas quizá ya lo generen.</li>
+<li><strong>Asegúrate de que sea un archivo de texto real.</strong> Si la dirección devuelve tu página web normal, ese es el problema de soft 404 que SEOmator encontró en más de 10.000 dominios.</li>
+<li><strong>Escribe un archivo corto:</strong> el nombre de tu empresa como encabezado, un párrafo que resuma qué vendes y a quién, y luego enlaces a tus 10 a 20 páginas más útiles con una línea sobre cada una.</li>
+<li><strong>Trátalo como código.</strong> Ahrefs recomienda revisar el archivo con cuidado, porque el texto dirigido a sistemas de IA puede suponer un riesgo de inyección de prompts. No dejes que nadie añada instrucciones que no publicarías en tu página de inicio.</li>
+<li><strong>Revisa los registros de tu servidor dentro de un mes</strong> para ver si algo lo solicita. Luego pasa a otra cosa.</li>
+</ol>
+
+<p>Si nada ha solicitado el archivo después de un mes, es normal: según las cifras de Ahrefs, la mayoría de los sitios están en la misma situación. Déjalo donde está y dedica la siguiente hora a una página que responda una pregunta real de un comprador.</p>
+== insight_quote ==
+llms.txt es una cobertura barata, no una palanca de posicionamiento.
+== insight ==
+En finanzas, vale la pena mantener una opción cuando el costo es pequeño y limitado mientras la ganancia es incierta. Un llms.txt de media hora es ese tipo de opción sobre un estándar que puede despegar o no; dedicarle una semana convierte una cobertura barata en una apuesta cara.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot de ToucHigh invierte tu esfuerzo en GEO en el orden que respalda la evidencia:
+== prop_items ==
+- una auditoría del acceso de los rastreadores, las páginas clave y los datos de entidad en ChatGPT, Perplexity, Google AI y Gemini, antes de cualquier extra;
+- correcciones redactadas y publicadas por nosotros, con un llms.txt básico añadido como pequeño paso final si lo quieres;
+- la cuota de citas en IA medida después, para que veas qué cambios tuvieron algún efecto.
+== prop_outro ==
+Reserva una llamada de estrategia de 30 minutos y revisaremos contigo los fundamentos de visibilidad en IA de tu sitio.
+== faq ==
+Q: ¿llms.txt mejora mi posicionamiento en Google?
+A: No hay evidencia de que lo haga. Según Ahrefs, la guía de Google sobre funciones de IA generativa de finales de mayo de 2026 dice que archivos como llms.txt no son necesarios para aparecer en la búsqueda con IA generativa.
+Q: ¿ChatGPT lee llms.txt?
+A: Rara vez, según los datos de Ahrefs de mayo de 2026. OAI-SearchBot, el rastreador de búsqueda de OpenAI, hizo el 0,74% de las solicitudes de llms.txt, y GPTBot, el rastreador de entrenamiento de OpenAI, hizo el 4,51%. Las herramientas de auditoría SEO hicieron muchas más solicitudes que cualquiera de los dos.
+Q: ¿llms.txt es lo mismo que robots.txt?
+A: No. robots.txt indica a los rastreadores a qué partes de un sitio pueden acceder. llms.txt es un resumen en markdown propuesto que señala páginas útiles a los modelos de lenguaje; no permite ni bloquea nada.
+Q: ¿Una tienda de Shopify debería añadir llms.txt?
+A: Primero comprueba si ya tiene uno. SEOmator encontró la firma de Shopify en el 18,2% de los archivos llms.txt que contó. Si el tuyo existe y enumera tus páginas clave, déjalo así; si no, un archivo corto escrito a mano lleva unos 30 minutos.
+== note ==
+Escribimos esto porque a los vendedores les siguen diciendo que llms.txt es imprescindible, y preferimos que dediquen ese tiempo al acceso de los rastreadores y a mejores páginas, que es lo que respalda la evidencia.

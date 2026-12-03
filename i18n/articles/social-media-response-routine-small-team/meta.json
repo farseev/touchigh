@@ -1,0 +1,30 @@
+{
+ "num": "t82",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t82",
+ "published": "2027-02-06T08:05:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "Social media statistics 2026",
+   "url": "https://sproutsocial.com/insights/social-media-statistics/",
+   "publisher": "Sprout Social"
+  },
+  {
+   "name": "AI agents for social media: How to use them right now",
+   "url": "https://blog.hubspot.com/marketing/ai-agents-for-social-media",
+   "publisher": "HubSpot"
+  },
+  {
+   "name": "Planable vs Buffer vs Hootsuite MCP",
+   "url": "https://planable.io/blog/planable-vs-buffer-vs-hootsuite-mcp/",
+   "publisher": "Planable",
+   "date": "2026-08-03"
+  }
+ ]
+}

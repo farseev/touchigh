@@ -1,0 +1,115 @@
+== title ==
+SEO de video para respuestas de IA: cómo los capítulos hacen que se cite un momento de tu video
+== seo_title ==
+SEO de video: capítulos, marcas de tiempo y citas de IA | ToucHigh
+== desc ==
+SEO de video para la búsqueda con IA: Google AI Overviews enlaza a momentos dentro de videos de YouTube y ChatGPT cita videos completos de tutoriales. Capítulos, títulos y Shorts para ambos.
+== dek ==
+Los AI Overviews de Google suelen llevar a la gente a un segundo concreto de un video de YouTube. ChatGPT elige el video completo, sobre todo para preguntas de tipo "cómo hacer". Así puedes configurar capítulos, títulos y Shorts para que ambos puedan usar tus videos.
+== section ==
+SEO
+== tags ==
+SEO de video | Capítulos de YouTube | AI Overviews | ChatGPT | YouTube Shorts
+== keywords ==
+seo de video, capítulos youtube marcas de tiempo, momentos clave youtube google, cómo aparecer en chatgpt, youtube shorts para negocios, seo de video para ai overviews
+== read ==
+4
+== q ==
+Publicamos videos de productos y tutoriales en YouTube. ¿Cómo hacemos para que aparezcan cuando los AI Overviews de Google o ChatGPT responden las preguntas de nuestros compradores?
+== a ==
+Trata el SEO de video como dos trabajos distintos. El seguimiento de BrightEdge en nueve sectores encontró que cerca de la mitad de los enlaces de YouTube que citan los AI Overviews de Google apuntan a un segundo concreto dentro del video, mientras que ChatGPT casi nunca lo hace. Así que, para Google, añade capítulos con títulos en forma de pregunta y responde cada pregunta en la primera frase del capítulo. Para ChatGPT, que según BrightEdge obtiene el 60% de sus citas de YouTube de prompts de tipo "cómo hacer", crea videos completos que resuelvan cada uno una tarea con un título claro.
+== takeaways ==
+- BrightEdge informa que cerca de la mitad de las URL de YouTube citadas por los AI Overviews de Google apuntan a un segundo concreto del video; en ChatGPT casi ninguna lo hace.
+- El 60% de las citas de YouTube de ChatGPT proviene de prompts de tipo "cómo hacer", frente al 22% en los AI Overviews de Google, según BrightEdge.
+- Los capítulos de YouTube necesitan una primera marca de tiempo en 00:00, al menos tres marcas de tiempo en orden ascendente y capítulos de al menos 10 segundos.
+- Google dice que puede crear momentos clave a partir de la descripción de un video de YouTube y que da prioridad a las marcas de tiempo y etiquetas que defines tú.
+- Para los videos alojados en tu propio sitio, Google admite el marcado Clip para señalar momentos clave, y nosnippet para excluirse.
+== alt ==
+Una barra de línea de tiempo de video hecha de arcilla con marcadores de capítulo, uno de ellos brillando en naranja y unido por una línea fina a una tarjeta de respuesta de IA.
+== body ==
+<p>Muchos vendedores ya tienen videos útiles: guías de instalación, demostraciones de producto, recorridos por la fábrica. La mayoría están en YouTube como un único archivo largo y sin marcas. Antes eso costaba poco. Ahora los motores de respuesta con IA citan YouTube, y no todos lo citan de la misma manera.</p>
+
+<p>Google tiende a enlazar a un momento dentro de un video. ChatGPT tiende a elegir un video completo. Lograr que ambos usen tus videos requiere unos pocos cambios pequeños en la forma de subirlos.</p>
+
+<h2>¿En qué se diferencian los AI Overviews de Google y ChatGPT al citar YouTube?</h2>
+
+<p>Google navega dentro de los videos; ChatGPT elige entre ellos. BrightEdge, que vende seguimiento de búsqueda con IA, comparó cómo citan YouTube ambos motores en nueve sectores. Su <a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">hoja de datos</a> indica que en los AI Overviews de Google cerca de la mitad de las URL de YouTube citadas enlazan a un segundo concreto del video, mientras que en ChatGPT casi ninguna lo hace.</p>
+
+<p>Los tipos de pregunta también difieren. En el <a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">informe de citas de YouTube</a> de BrightEdge, el 60% de las citas de YouTube de ChatGPT provino de prompts de tipo "cómo hacer", frente al 22% en los AI Overviews de Google. Las citas de YouTube de Google se repartían en una gama más amplia de intenciones y eran más numerosas en búsquedas de reseñas, comparaciones y consideración de compra.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI Overviews</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>Enlaza a un momento concreto</td><td>Cerca de la mitad de las URL de YouTube citadas</td><td>Casi ninguna</td></tr>
+<tr><td>Citas de YouTube que vienen de prompts de tipo "cómo hacer"</td><td>22%</td><td>60%</td></tr>
+<tr><td>Otros tipos de búsqueda fuertes</td><td>Reseñas, comparaciones, consideración de compra</td><td>Entretenimiento (19%), información general (9%)</td></tr>
+<tr><td>Qué darle</td><td>Capítulos con etiquetas claras</td><td>Un video completo que resuelva una tarea</td></tr>
+</tbody>
+</table></div>
+
+<p>Son cifras reportadas por un proveedor, y los documentos no indican el tamaño de la muestra ni el periodo, así que tómalas como una orientación y no como referencias de mercado. Para saber con qué frecuencia los AI Overviews citan video en general, consulta nuestro artículo complementario sobre las <a href="/blog/youtube-ai-overviews-video-citations/">citas de YouTube en los AI Overviews</a>.</p>
+
+<h2>¿Qué significa el SEO de video cuando la IA cita momentos?</h2>
+
+<p>Significa hacer que cada sección de un video se pueda encontrar y citar por sí sola, no solo el video en su conjunto. Google llama a estas secciones momentos clave. Según la <a href="https://developers.google.com/search/docs/data-types/video">documentación de datos estructurados de video de Google</a>, Google intenta detectar automáticamente los segmentos de un video. En YouTube, también puede usar las marcas de tiempo y etiquetas que escribes en la descripción, y da prioridad a los momentos clave que defines tú.</p>
+
+<p>Ese último punto es la oportunidad. Si lo dejas en manos de la automatización, Google decide dónde empiezan tus secciones y cómo se llaman. Si escribes los capítulos, eliges las etiquetas y puedes formularlas como las preguntas que hacen los compradores. Para un vendedor transfronterizo, eso podría significar que un comprador en Texas pregunte cómo instalar tu pieza y llegue al minuto exacto en que tu técnico lo hace.</p>
+
+<h2>¿Cómo se añaden capítulos a un video de YouTube?</h2>
+
+<p>Escríbelos en la descripción. La <a href="https://support.google.com/youtube/answer/9884579?hl=en">página de ayuda de YouTube sobre capítulos</a> fija las reglas:</p>
+
+<ol>
+<li><strong>Empieza en 00:00.</strong> La primera marca de tiempo debe ser cero.</li>
+<li><strong>Incluye al menos tres marcas de tiempo</strong>, en orden ascendente.</li>
+<li><strong>Haz que cada capítulo dure al menos 10 segundos.</strong></li>
+<li><strong>Guarda en YouTube Studio.</strong> Los capítulos que escribes reemplazan a los automáticos.</li>
+<li><strong>Comprueba que cumples los requisitos.</strong> Los capítulos no están disponibles si el canal tiene faltas activas o si el video puede no ser apropiado para algunos espectadores.</li>
+</ol>
+
+<p>El video de instalación de un fabricante de bombas podría usar: <code>00:00 ¿Qué tamaño de bomba necesito?</code>, <code>00:45 ¿Cómo mido el caudal?</code>, <code>01:40 ¿Dónde va la válvula de retención?</code>, <code>02:30 ¿Por qué mi bomba pierde presión?</code>. Cada etiqueta es una pregunta que alguien escribiría en un buscador o le haría a un asistente.</p>
+
+<p>YouTube también genera capítulos automáticos, activados por defecto en los videos nuevos. Son mejor que nada, pero YouTube advierte que no todos los videos los reciben, y tú no controlas cómo están redactados.</p>
+
+<h2>¿Qué debería decir la primera frase de cada capítulo?</h2>
+
+<p>La respuesta. Si Google envía a un espectador al 01:40, llega a mitad del video con una sola pregunta en mente. Un capítulo que empieza con "Bueno, antes de entrar en eso..." desperdicia el clic. Empieza con la respuesta directa, como "Aquí es donde va la válvula de retención", y muéstralo en pantalla de inmediato.</p>
+
+<p>Esto también ayuda a la transcripción. Los subtítulos convierten lo que dices en texto, así que una respuesta dicha en la primera frase se convierte en texto justo debajo de una etiqueta clara. Sube o corrige los subtítulos en lugar de depender de los automáticos, sobre todo para los números de modelo y los términos técnicos.</p>
+
+<h2>¿Cómo consigues que ChatGPT cite un video?</h2>
+
+<p>Haz un video por tarea y dilo en el título. Como en los datos de BrightEdge los prompts de tipo "cómo hacer" generan la mayoría de las citas de YouTube de ChatGPT, títulos como "Cómo cambiar el filtro de un [producto] en 3 minutos" coinciden con las preguntas que hace la gente. Las cifras de BrightEdge muestran que ChatGPT selecciona videos completos, así que un video que cubre una tarea de principio a fin es mejor candidato que un webinar de 40 minutos con la respuesta escondida a la mitad.</p>
+
+<p>Ningún título garantiza una cita. Pero un título claro, una descripción precisa que resuma los pasos y unos buenos subtítulos facilitan que cualquier motor entienda qué resuelve el video.</p>
+
+<h2>¿Dónde encajan los YouTube Shorts?</h2>
+
+<p>Usa los Shorts para respuestas puntuales. Un Short es una pregunta y una respuesta: "¿Cuál es la carga máxima?", "¿Funciona con 220 V?". Ponle como título la pregunta, responde en los primeros segundos y remite a los espectadores al video completo para más detalle. Nuestro <a href="/blog/short-form-video-plan-small-brand/">plan de video corto</a> muestra cómo grabarlos por lotes junto con Reels y TikTok.</p>
+
+<p>Para los videos de tu propio sitio web, la misma lógica se aplica con marcado. La documentación de Google describe el marcado Clip para indicar el inicio, el final y la etiqueta de cada segmento, y señala que una etiqueta <code>nosnippet</code> excluye por completo una página de los momentos clave. Para ver después si las funciones de IA te envían tráfico, nuestra guía para <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">leer el tráfico de AI Overviews en Search Console</a> explica qué buscar. O mira cómo <a href="/#geo">GEO Autopilot</a> hace seguimiento de las citas de IA.</p>
+== insight_quote ==
+Google quiere el minuto correcto; ChatGPT quiere el video correcto.
+== insight ==
+Los bibliotecarios saben desde hace mucho que el índice de un libro lo hace útil más allá de quienes lo leen de principio a fin. Los capítulos funcionan como un índice para el video: permiten que un buscador envíe a alguien a la única página que necesita, que es justo lo que intentan hacer los AI Overviews de Google.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+GEO Autopilot de ToucHigh trata el video como parte de tu visibilidad en la búsqueda con IA, no como un canal aparte:
+== prop_items ==
+- comprueba cuáles de las preguntas de tus compradores responden los AI Overviews de Google y ChatGPT con YouTube, y de quién son los videos que citan;
+- redacta etiquetas de capítulos en forma de pregunta, títulos y descripciones para tus videos existentes, para que una persona los revise;
+- hace seguimiento de si tus videos empiezan a aparecer en respuestas de IA en las semanas siguientes.
+== prop_outro ==
+Agenda una llamada de 30 minutos y veremos cómo tratan hoy los motores de IA tus videos.
+== faq ==
+Q: ¿Los capítulos de YouTube ayudan al SEO de video?
+A: Le dan a Google secciones etiquetadas a las que enlazar. Google dice que puede usar las marcas de tiempo y etiquetas de la descripción de YouTube para los momentos clave y que prioriza las que defines tú, y BrightEdge encontró que cerca de la mitad de los enlaces de YouTube en los AI Overviews apuntan a un segundo concreto.
+Q: ¿Cuáles son las reglas de los capítulos de YouTube?
+A: Según la página de ayuda de YouTube, la primera marca de tiempo debe ser 00:00, necesitas al menos tres marcas de tiempo en orden ascendente y cada capítulo debe durar al menos 10 segundos. Los capítulos que escribes reemplazan a los automáticos.
+Q: ¿Cómo se posiciona un video en ChatGPT?
+A: No hay un método garantizado, pero BrightEdge encontró que el 60% de las citas de YouTube de ChatGPT provienen de prompts de tipo "cómo hacer" y que ChatGPT cita videos completos. Una tarea por video, un título de tipo "cómo hacer" y una descripción precisa te dan la mejor oportunidad.
+Q: ¿Podemos impedir que Google muestre momentos clave de nuestros videos?
+A: Para las páginas de tu propio sitio, sí. La documentación de Google dice que la metaetiqueta nosnippet excluye una página de los momentos clave, incluida la detección automática. En YouTube, controlas los capítulos a través de la descripción y del ajuste de capítulos automáticos.
+== note ==
+Escribimos esto porque muchos de los vendedores con los que trabajamos tienen años de videos útiles en YouTube que los motores de IA apenas pueden aprovechar, y unas pocas horas de trabajo en los capítulos cambian eso.

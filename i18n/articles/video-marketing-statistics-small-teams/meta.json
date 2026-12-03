@@ -1,0 +1,30 @@
+{
+ "num": "t80",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t80",
+ "published": "2027-01-23T08:30:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "Video Marketing Statistics 2026 (State of Video Marketing)",
+   "url": "https://wyzowl.com/video-marketing-statistics/",
+   "publisher": "Wyzowl"
+  },
+  {
+   "name": "State of Video Marketing 2025",
+   "url": "https://wyzowl.com/sovm-results-2025/",
+   "publisher": "Wyzowl"
+  },
+  {
+   "name": "Social media video marketing statistics",
+   "url": "https://sproutsocial.com/insights/video-marketing-statistics/",
+   "publisher": "Sprout Social",
+   "date": "2026-02-27"
+  }
+ ]
+}

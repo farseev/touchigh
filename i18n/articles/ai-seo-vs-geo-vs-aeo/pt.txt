@@ -1,0 +1,122 @@
+== title ==
+AI SEO vs GEO vs AEO: o que cada termo significa e qual vale a pena contratar
+== seo_title ==
+AI SEO vs GEO vs AEO: qual contratar? | ToucHigh
+== desc ==
+AI SEO, GEO e AEO são nomes para trabalhos que se sobrepõem. O que cada termo significa, o que a pesquisa prova (e o que não prova) e uma regra simples para o pequeno vendedor decidir o que comprar.
+== dek ==
+Três nomes, um só trabalho: fazer sua marca aparecer nas respostas da IA. De onde veio cada rótulo, quanta evidência existe por trás dele e como avaliar uma proposta, seja qual for o nome.
+== section ==
+GEO e busca por IA
+== tags ==
+AI SEO | GEO | AEO | Visibilidade na busca por IA | Guia de compra
+== keywords ==
+o que é GEO, AI SEO vs GEO, otimização para motores generativos, AEO otimização para mecanismos de resposta, GEO vs AEO, visibilidade na busca por IA, como aparecer no ChatGPT
+== read ==
+5
+== q ==
+Uma agência nos oferece "AI SEO", outra "GEO" e uma terceira "AEO". São serviços diferentes? Qual deles uma loja pequena deveria realmente contratar?
+== a ==
+Na maior parte, são um só serviço com três nomes. GEO (generative engine optimization, otimização para motores generativos) é o termo guarda-chuva, cunhado em um artigo científico de 2024 de Aggarwal e colegas; AEO costuma ser descrito como a parte focada em ser a resposta direta; "AI SEO" não tem definição consensual. Pague pelo trabalho, não pelo rótulo: acesso dos rastreadores, fatos claros nas suas páginas, presença nas páginas de terceiros que a IA cita e acompanhamento mensal de quantas vezes sua marca é mencionada. Desconfie de quem garante posicionamento, porque uma revisão das pesquisas publicada em julho de 2026 não encontrou nenhuma técnica com efeito causal estável e de longo prazo sobre a descoberta.
+== takeaways ==
+- Uma revisão crítica de julho de 2026 atribui a Aggarwal et al. (2024) a criação do termo generative engine optimization e o primeiro protocolo experimental da área.
+- O guia de GEO da Similarweb chama GEO de disciplina mais ampla, que inclui o AEO, e lista "AI search optimization" como outro nome para GEO.
+- O Generative AI Brand Visibility Index 2026 da Similarweb informa que 35% dos consumidores dos EUA usam IA na etapa de descoberta de produtos, contra 13,6% que usam buscadores.
+- A revisão analisou 45 estudos e não encontrou nenhuma técnica com efeito causal estável, longitudinal e multiplataforma sobre a descoberta orgânica.
+- Quando consultamos o Google Trends em dezembro de 2026, "AI SEO" era muito mais buscado do que "generative engine optimization" ou "answer engine optimization".
+== alt ==
+Três discos de argila translúcidos e sobrepostos, marcados com uma lupa, um brilho e um balão de conversa, formam um diagrama de Venn sobre um piso cinza-claro, com uma pequena loja no ponto em que se cruzam.
+== body ==
+<p>Pergunte a três agências o que elas vendem e você pode ouvir três nomes: AI SEO, generative engine optimization (GEO) e answer engine optimization (AEO). Um lojista da Shopify ou o dono de uma fábrica poderia muito bem achar que são três serviços com três orçamentos. Na maioria das vezes, não são.</p>
+
+<p>Este guia explica de onde veio cada termo, o que a pesquisa por trás dele mostra e o que não mostra, e traz uma regra simples para decidir pelo que pagar.</p>
+
+<h2>Por que existem três nomes para o mesmo trabalho?</h2>
+
+<p>Porque o trabalho é novo e o vocabulário ainda não se firmou. Quando consultamos o Google Trends em dezembro de 2026 (mundo todo, últimos 12 meses), "AI SEO" era buscado com muito mais frequência do que "generative engine optimization" ou "answer engine optimization". O interesse por "AI SEO" atingiu o pico por volta de abril de 2026 e, desde então, caiu para bem menos da metade desse pico, enquanto os termos GEO e AEO continuaram pequenos, mas estáveis.</p>
+
+<p>O Google Keyword Planner, que consultamos na mesma semana para os EUA, coloca as três expressões na mesma faixa ampla, de cerca de 1.000 a 10.000 buscas por mês. Compradores escolhem o rótulo mais simples. Vendedores costumam escolher o que soa mais especializado.</p>
+
+<p>Os pesquisadores enfrentam o mesmo problema. A <a href="https://www.alphaxiv.org/abs/2607.14035">revisão crítica das pesquisas sobre GEO</a> de Olivier Martinez, publicada em julho de 2026, observa que termos, métricas e padrões de evidência ainda variam de um estudo para outro.</p>
+
+<h2>O que é AI SEO e como ele se diferencia de GEO e AEO?</h2>
+
+<p>Versão curta: GEO é o guarda-chuva, AEO é uma parte dele e "AI SEO" é um rótulo solto que pode significar qualquer um dos dois, ou algo totalmente diferente.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Termo</th><th>Como as fontes o descrevem</th><th>O que busca</th><th>O que perguntar ao fornecedor</th></tr></thead>
+<tbody>
+<tr><td>GEO (generative engine optimization)</td><td>Cunhado em um artigo de 2024 de Aggarwal et al.; a Similarweb o chama de disciplina mais ampla, que inclui o AEO</td><td>Ser recuperado, citado e recomendado dentro de respostas geradas por IA</td><td>Quais prompts e quais assistentes vocês vão monitorar?</td></tr>
+<tr><td>AEO (answer engine optimization)</td><td>A Similarweb o descreve como fazer de uma marca a resposta direta citada em espaços como AI Overviews, trechos em destaque e chats de IA</td><td>Ser a única resposta para uma pergunta específica</td><td>Quais perguntas, e quais páginas vão respondê-las?</td></tr>
+<tr><td>AI SEO</td><td>Sem definição consensual; a Similarweb lista "AI search optimization" como outro nome para GEO</td><td>Depende de quem está vendendo</td><td>Vocês se referem a otimizar para a busca por IA ou a usar ferramentas de IA para escrever conteúdo de SEO?</td></tr>
+</tbody>
+</table></div>
+
+<p>O <a href="https://aisearch.similarweb.com/blog/what-is-geo/">guia de GEO 2026 da Similarweb</a> atribui o termo a pesquisadores de Princeton e do IIT Delhi. A revisão de Martinez identifica o artigo como Aggarwal et al. (2024) e o credita por ter dado nome à área e estabelecido seu primeiro protocolo experimental. Um artigo do arXiv de junho de 2026, de Pratyush Kumar, que <a href="https://arxiv.org/abs/2606.20065">mede a visibilidade de marcas em diferentes motores de IA</a>, segue a mesma linha da Similarweb e trata AEO e visibilidade em IA como partes do GEO. Se quiser uma explicação mais longa, já mostramos <a href="/blog/en/seo-aeo-geo-explained-chinese-exporters/">como SEO, AEO e GEO se encaixam para exportadores</a>.</p>
+
+<h2>Por que um pequeno vendedor deveria se importar com isso?</h2>
+
+<p>Porque a descoberta de produtos está migrando para as respostas da IA. Segundo o Generative AI Brand Visibility Index 2026 da Similarweb, 35% dos consumidores dos EUA já usam IA na etapa de descoberta de produtos, contra 13,6% que usam buscadores. Trata-se de uma pesquisa de fornecedor, então leia os números exatos com cautela. A direção, ainda assim, importa: se a lista de opções do comprador se forma dentro de uma resposta de IA, a marca que não aparece ali nunca chega a ser comparada.</p>
+
+<p>Para um vendedor da Amazon ou uma fábrica com site B2B, a pergunta útil não é qual sigla adotar. É se a sua marca aparece quando um comprador dos EUA pergunta a um assistente sobre a sua categoria.</p>
+
+<h2>O que a pesquisa sobre GEO realmente prova?</h2>
+
+<p>Menos do que muitas apresentações comerciais sugerem. Martinez revisou 45 estudos publicados entre novembro de 2023 e julho de 2026 e classifica cada um como revisado por pares, aceito, artigo de workshop ou preprint, porque vários estudos de medição muito citados não passaram por revisão por pares. Suas principais conclusões, em termos simples:</p>
+
+<ul>
+<li>Os ganhos do artigo fundador, muitas vezes citados como "até 40%", foram medidos quando a página já estava no contexto de trabalho da IA. Eles não mostram que uma página fica mais fácil de descobrir nem que conquista tráfego duradouro.</li>
+<li>A relevância temática e a posição do conteúdo dentro desse contexto foram as alavancas mais reproduzíveis. Truques genéricos funcionaram mal ao passar de um cenário para outro.</li>
+<li>Nenhuma técnica analisada mostrou efeito causal estável, de longo prazo e multiplataforma sobre a descoberta orgânica.</li>
+</ul>
+
+<p>A Similarweb resume o mesmo experimento fundador de outro jeito: conteúdos com estatísticas e citações acrescentadas tiveram visibilidade de 30% a 40% maior nas respostas de IA, enquanto o excesso de palavras-chave teve desempenho pior que a linha de base. As duas leituras são úteis. Nenhuma é uma promessa de que um fornecedor pode colocar você no topo do ChatGPT.</p>
+
+<h2>Então, qual você deve contratar?</h2>
+
+<p>Pague por resultados, não por siglas. Seja qual for o nome da proposta, o trabalho útil para um pequeno vendedor é a mesma lista curta, mais ou menos nesta ordem:</p>
+
+<ol>
+<li><strong>Acesso.</strong> Garanta que os rastreadores de busca por IA consigam ler o seu site. Muitos sites de exportação os bloqueiam sem querer; nosso <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">guia de robots.txt para rastreadores de IA</a> mostra como verificar.</li>
+<li><strong>Fatos nas suas próprias páginas.</strong> Especificações, preços ou quantidades mínimas de pedido, certificações, prazos de entrega e pontos de comparação, apresentados com clareza no topo de cada página.</li>
+<li><strong>Presença onde a IA procura.</strong> Avaliações, artigos comparativos e listas de "melhores" da sua categoria, conquistados e não comprados.</li>
+<li><strong>Mensuração.</strong> Um conjunto fixo de prompts de compradores verificado todo mês nos principais assistentes, para você ver se algo mudou.</li>
+</ol>
+
+<p>A regra de decisão: se uma proposta cobre esses quatro pontos e informa todo mês a sua participação nas respostas, o nome que aparece na nota fiscal não importa. Se ela vende contratos mensais separados de GEO e AEO para as mesmas páginas, ou garante posição no ChatGPT, fuja. Martinez também descreve o GEO como uma cadeia que passa por busca, rastreamento e indexação antes de qualquer citação acontecer, e é por isso que os cuidados básicos de SEO continuam sendo a base dos três rótulos.</p>
+
+<h2>O que perguntar a um fornecedor antes de assinar?</h2>
+
+<ul>
+<li>Quais prompts vocês vão monitorar, em quais assistentes e com que frequência?</li>
+<li>As respostas da IA mudam de uma execução para outra. Como vocês separam uma mudança real do ruído?</li>
+<li>O que vocês vão mudar no meu site e o que vão fazer fora dele?</li>
+<li>Quais das suas afirmações vêm de pesquisas revisadas por pares e quais vêm de dados dos seus próprios clientes?</li>
+</ul>
+
+<p>Boas respostas são específicas e modestas. O veredito da revisão é que a evidência ainda é restrita, então um fornecedor que admite a incerteza e mede com cuidado é mais confiável do que outro com um estudo de caso cheio de certeza e nenhum método.</p>
+== insight_quote ==
+Compre o trabalho, não a sigla. Três rótulos não triplicam a evidência.
+== insight ==
+Os economistas chamam isso de "problema dos limões": quando os compradores não conseguem avaliar a qualidade antes da compra, os vendedores competem com rótulos e promessas, e os bons fornecedores têm dificuldade para se destacar. A solução é a mesma de qualquer mercado assim: exigir evidências observáveis, como um painel fixo de prompts reportado todo mês, antes de pagar.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+O GEO Autopilot da ToucHigh faz os quatro trabalhos acima com um só nome, sem itens separados de AEO ou "AI SEO":
+== prop_items ==
+- uma auditoria de onde sua marca aparece, e onde não aparece, no ChatGPT, Perplexity, Google AI e Gemini;
+- correções escritas e implementadas para você, incluindo acesso dos rastreadores, páginas de produto e de empresa baseadas em fatos, e dados de entidade;
+- um painel fixo de prompts acompanhado todo mês, para você ver sua participação nas respostas de IA, e não os adjetivos de um fornecedor.
+== prop_outro ==
+Agende uma conversa estratégica de 30 minutos e vamos verificar ao vivo a visibilidade da sua marca na IA, seja qual for o nome que você vem dando a isso.
+== faq ==
+Q: GEO é a mesma coisa que AEO?
+A: Eles se sobrepõem bastante. O guia de GEO da Similarweb descreve o GEO como a disciplina mais ampla, que inclui o AEO, e um artigo do arXiv de junho de 2026 sobre visibilidade de marcas trata o AEO como parte do GEO. Na prática, o trabalho de AEO se concentra em ser a única resposta direta para uma pergunta.
+Q: O que significa "AI SEO"?
+A: Não há definição consensual. A Similarweb lista "AI search optimization" como outro nome para GEO, mas alguns fornecedores usam "AI SEO" para falar de escrever conteúdo de SEO com ferramentas de IA. Pergunte qual dos dois está sendo oferecido.
+Q: Quem criou o termo generative engine optimization?
+A: Uma revisão crítica da área publicada em julho de 2026 atribui a Aggarwal et al. (2024) a criação do nome GEO e o primeiro protocolo experimental. A Similarweb atribui o artigo a pesquisadores de Princeton e do IIT Delhi.
+Q: Alguma agência pode garantir que minha marca apareça no ChatGPT?
+A: Desconfie dessa promessa. A revisão de 45 estudos não encontrou nenhuma técnica com efeito causal estável, de longo prazo e multiplataforma sobre a descoberta orgânica, então fornecedores honestos medem e melhoram em vez de garantir.
+== note ==
+Escrevemos este texto porque clientes novos muitas vezes chegam com três propostas que dão três nomes ao mesmo trabalho e querem saber qual é para valer. A resposta curta é que o trabalho importa mais que o rótulo.

@@ -5,8 +5,248 @@
 <link>https://touchigh.ai/blog/</link>
 <description>出海卖家、工厂与中小企业的 SEO、GEO/AEO、海外社媒与广告投放实战。</description>
 <language>zh-Hans</language>
-<lastBuildDate>Sun, 08 Nov 2026 12:40:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Jun 2027 10:00:00 +0800</lastBuildDate>
 <atom:link href="https://touchigh.ai/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AI引用率：取代关键词排名追踪的AI搜索可见度KPI</title>
+<link>https://touchigh.ai/blog/zh/ai-citation-rate-kpi/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-citation-rate-kpi/</guid>
+<description>当买家的候选名单在AI回答里形成，关键词排名追踪就失灵了。本文讲清如何用AI引用率、一组固定提示词和销售数据，持续衡量品牌在AI回答中的搜索可见度。</description>
+<category>效果衡量</category>
+<pubDate>Mon, 28 Jun 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>AI时代的视频营销：哪些交给AI，哪些必须留给真人</title>
+<link>https://touchigh.ai/blog/zh/hybrid-human-ai-video-workflow/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/hybrid-human-ai-video-workflow/</guid>
+<description>给跨境小团队的人机混合视频营销流程：脚本、多版本、空镜和字幕交给AI；真人出镜、声音、客户证言和最终拍板留给人。附2026年美国消费者调查数据。</description>
+<category>海外社媒</category>
+<pubDate>Mon, 21 Jun 2027 10:05:00 +0800</pubDate>
+</item>
+<item>
+<title>Perplexity SEO：研究告诉你什么样的页面会被引用</title>
+<link>https://touchigh.ai/blog/zh/perplexity-seo-get-cited/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/perplexity-seo-get-cited/</guid>
+<description>用大白话讲Perplexity SEO：两项研究说明，为什么答案引擎读了很多页面却只引用少数，以及哪些页面信号与被引用相关，从日期、价格到参数。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Mon, 14 Jun 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>热度退去之后：营销团队怎么选AI视频生成工具</title>
+<link>https://touchigh.ai/blog/zh/ai-video-generator-after-the-hype/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-video-generator-after-the-hype/</guid>
+<description>AI视频热度退去后，跨境卖家和营销团队选AI视频生成工具，别只看演示片：要看商用授权、镜头一致性、编辑控制、AI标注，以及每条可用素材的真实成本。</description>
+<category>海外社媒</category>
+<pubDate>Mon, 07 Jun 2027 08:25:00 +0800</pubDate>
+</item>
+<item>
+<title>答案引擎优化（AEO）：ChatGPT如何决定推荐哪些产品</title>
+<link>https://touchigh.ai/blog/zh/chatgpt-product-recommendations-aeo/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/chatgpt-product-recommendations-aeo/</guid>
+<description>ChatGPT在购物类提问中点名的品牌数量逐年减少。本文给面向美国市场的跨境店铺一份答案引擎优化（AEO）清单，从产品数据、评价到每月提示词监测。</description>
+<category>跨境出海</category>
+<pubDate>Sun, 30 May 2027 10:50:00 +0800</pubDate>
+</item>
+<item>
+<title>用AI视频生成器做内容？品牌必须了解的YouTube“AI垃圾内容”规则</title>
+<link>https://touchigh.ai/blog/zh/youtube-ai-slop-rules-brands/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/youtube-ai-slop-rules-brands/</guid>
+<description>YouTube明确了哪些重度依赖AI的视频不能赚广告收入。本文讲清这些AI垃圾内容规则和AI标签，对用AI视频生成器做内容的品牌意味着什么，并附发布前检查清单。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 23 May 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>Meta能把产品图变成AI视频广告了：怎么用才不会千篇一律</title>
+<link>https://touchigh.ai/blog/zh/meta-ai-video-from-product-photos/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/meta-ai-video-from-product-photos/</guid>
+<description>Meta现在可以把静态产品图直接生成AI视频广告。本文讲清每个工具能做什么、Meta公布的效果数据，以及中小卖家怎样避免广告做得和别人一模一样。</description>
+<category>广告投放</category>
+<pubDate>Sun, 16 May 2027 10:10:00 +0800</pubDate>
+</item>
+<item>
+<title>如何让ChatGPT推荐你的产品？“Best of”榜单为何最常被AI引用</title>
+<link>https://touchigh.ai/blog/zh/best-of-listicles-ai-citations/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/best-of-listicles-ai-citations/</guid>
+<description>带排名的“best of”榜单是AI回答中被引用最多的页面类型。本文讲清中小品牌如何找到ChatGPT已经在引用的榜单，并用样品、数据和对比凭实力争取被收录。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 09 May 2027 09:40:00 +0800</pubDate>
+</item>
+<item>
+<title>用AI智能体做社媒自动化：放手发布之前的6道护栏</title>
+<link>https://touchigh.ai/blog/zh/ai-agent-social-posting-guardrails/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-agent-social-posting-guardrails/</guid>
+<description>AI智能体已经可以直接往你的海外社媒账号发帖。做社媒自动化之前，先设好6道护栏：限定范围的密钥、人工审批、发布前校验、AI内容标注和一键停用。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 02 May 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>UGC广告还是AI数字人？付费社媒里两者各自赢在哪</title>
+<link>https://touchigh.ai/blog/zh/ai-avatars-vs-real-ugc-ads/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-avatars-vs-real-ugc-ads/</guid>
+<description>AI数字人每条视频只要几美分到几美元，在部分测试中胜出；真人创作者则承载信任。本文讲清UGC广告如何在数字人和真人之间分工，以及各平台的标注规则。</description>
+<category>广告投放</category>
+<pubDate>Sun, 25 Apr 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>AI时代的视频SEO：用章节让Google引用你视频里的某一刻</title>
+<link>https://touchigh.ai/blog/zh/youtube-chapters-timestamps-ai-citations/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/youtube-chapters-timestamps-ai-citations/</guid>
+<description>AI搜索时代的视频SEO：Google AI概览会链接到YouTube视频里的具体时刻，ChatGPT则引用整条教程视频。教你设置章节、标题和Shorts，两边都能用上你的视频。</description>
+<category>SEO</category>
+<pubDate>Sun, 18 Apr 2027 09:30:00 +0800</pubDate>
+</item>
+<item>
+<title>llms.txt值得花功夫吗？2026年的数据真实说明了什么</title>
+<link>https://touchigh.ai/blog/zh/llms-txt-worth-it/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/llms-txt-worth-it/</guid>
+<description>Ahrefs发现，2026年5月97%的llms.txt文件没有收到任何请求，Google也说不需要它。llms.txt值得花30分钟的场景，以及应该先修好的地方。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 11 Apr 2027 10:10:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol营销实战：两人团队的MCP工具栈怎么搭</title>
+<link>https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/</guid>
+<description>哪些营销工具已经提供Model Context Protocol服务器，如何用一个AI客户端跑周报和内容生产，以及两人小团队接入前该先设好哪些权限。</description>
+<category>广告投放</category>
+<pubDate>Sun, 04 Apr 2027 08:00:00 +0800</pubDate>
+</item>
+<item>
+<title>MCP时代的Buffer与Hootsuite：一个免费连接器，还是三台服务器？</title>
+<link>https://touchigh.ai/blog/zh/buffer-vs-hootsuite-mcp/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/buffer-vs-hootsuite-mcp/</guid>
+<description>Buffer和Hootsuite谁更适合配合AI助手？Buffer全套餐含一个MCP连接器，Hootsuite按发布、收件箱、舆情监听拆分服务器。小卖家该怎么选，一文看懂。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 28 Mar 2027 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>社媒AI智能体营销：2026年哪些已经能用，哪些还只是演示</title>
+<link>https://touchigh.ai/blog/zh/ai-agents-social-media-whats-real/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-agents-social-media-whats-real/</guid>
+<description>写给小团队的AI智能体营销说明：2026年市面上三类社媒“智能体”到底有什么区别，哪些社媒运营工作现在可以放心交给AI，以及该问厂商哪些问题。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 20 Mar 2027 10:45:00 +0800</pubDate>
+</item>
+<item>
+<title>AI视频广告与消费者信任：2026年调查划出的那条线</title>
+<link>https://touchigh.ai/blog/zh/ai-generated-ads-consumer-trust/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-generated-ads-consumer-trust/</guid>
+<description>79%的美国人近期看到过像是AI做的广告。2026年多份调查显示，AI视频广告哪些用法依然没问题，而合成的人物和声音会让品牌失去美国消费者的信任。</description>
+<category>广告投放</category>
+<pubDate>Sat, 13 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>短视频营销：两个人的团队也能坚持下去的每周计划</title>
+<link>https://touchigh.ai/blog/zh/short-form-video-plan-small-brand/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/short-form-video-plan-small-brand/</guid>
+<description>专为两人小团队设计的短视频营销计划：三种固定内容形式、每周一次集中拍摄、一条视频同时发Reels、Shorts和TikTok，以及每周该看哪几个数据。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 06 Mar 2027 10:50:00 +0800</pubDate>
+</item>
+<item>
+<title>零点击搜索：三分之二的Google搜索不再带来点击，卖家该看什么指标</title>
+<link>https://touchigh.ai/blog/zh/zero-click-search-what-to-measure/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/zero-click-search-what-to-measure/</guid>
+<description>SparkToro数据显示，2026年初美国68%的Google搜索没有产生任何点击。自然流量下滑时，用这张五项指标记分卡衡量品牌在搜索中的真实可见度。</description>
+<category>效果衡量</category>
+<pubDate>Sat, 27 Feb 2027 08:15:00 +0800</pubDate>
+</item>
+<item>
+<title>Postly与新一代MCP发布工具：让AI智能体替你排期发帖</title>
+<link>https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/</guid>
+<description>Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 20 Feb 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>按席位收费的社媒管理工具，正被AI智能体挤压</title>
+<link>https://touchigh.ai/blog/zh/per-seat-social-software-ai-agents/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/per-seat-social-software-ai-agents/</guid>
+<description>按席位收费的社媒管理工具默认“一人一个账号”，但AI智能体不需要席位。2026年初的软件股抛售，对小卖家买工具意味着什么？一文讲清怎么谈价、怎么选。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 13 Feb 2027 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>73%的人说不回复就换品牌：小团队的海外社媒管理回复流程</title>
+<link>https://touchigh.ai/blog/zh/social-media-response-routine-small-team/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/social-media-response-routine-small-team/</guid>
+<description>Sprout Social称，73%的消费者表示品牌不在社媒上回复就会转投竞品。本文给出一套社媒管理回复流程：每天两个回复时段、消息分拣规则和AI的使用边界。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 06 Feb 2027 08:05:00 +0800</pubDate>
+</item>
+<item>
+<title>AI视频广告做得更便宜了：省下的钱拿去做测试，别直接砍预算</title>
+<link>https://touchigh.ai/blog/zh/ai-video-cheaper-test-more/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-video-cheaper-test-more/</guid>
+<description>AI视频广告的制作成本降了，省下的钱该怎么花？历史经验说明品牌应该做更多版本、跑更多测试，而不是直接砍预算。文中附一张把省下的钱转投测试的预算分配表。</description>
+<category>广告投放</category>
+<pubDate>Sat, 30 Jan 2027 09:05:00 +0800</pubDate>
+</item>
+<item>
+<title>2026视频营销：小团队真正该看的8个数据</title>
+<link>https://touchigh.ai/blog/zh/video-marketing-statistics-small-teams/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/video-marketing-statistics-small-teams/</guid>
+<description>2026年做视频营销，小团队只需看8个调查数据：企业普及率、最有效时长、先发哪个平台、成本门槛与AI工具，以及每个数据对外贸卖家意味着该改变哪个决定。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 23 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>1,100人实验：Google AI Mode让网站点击大减，卖家该怎么应对</title>
+<link>https://touchigh.ai/blog/zh/google-ai-mode-clicks-study/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/google-ai-mode-clicks-study/</guid>
+<description>一项随机实验发现，Google AI Mode让网站点击率下降18.8个百分点，用户满意度也没有提高。本文解读研究结论，并给出独立站卖家该做的调整。</description>
+<category>SEO</category>
+<pubDate>Fri, 15 Jan 2027 08:00:00 +0800</pubDate>
+</item>
+<item>
+<title>社媒MCP服务器是什么？写给营销人的大白话指南</title>
+<link>https://touchigh.ai/blog/zh/what-is-a-social-media-mcp-server/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/what-is-a-social-media-mcp-server/</guid>
+<description>一文讲清社媒MCP服务器是什么：它能让ChatGPT、Claude替你的社媒账号做哪些事，两种接入架构有何区别，以及正式接入前必须做的8项安全检查。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 08 Jan 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年Hootsuite替代方案：小团队还需要社媒管理后台吗？</title>
+<link>https://touchigh.ai/blog/zh/hootsuite-alternatives-ai-agents/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/hootsuite-alternatives-ai-agents/</guid>
+<description>在找Hootsuite替代工具？先按要完成的工作来比，看清Hootsuite这两年发生了什么，再判断接入连接器的AI助手能不能取代社媒管理后台。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 01 Jan 2027 09:45:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年的社媒运营：这份工作现在长什么样</title>
+<link>https://touchigh.ai/blog/zh/social-media-management-2026/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/social-media-management-2026/</guid>
+<description>2026年的海外社媒运营，排期发帖的时间少了，回复客户、守住信任、审核AI草稿的时间多了。跨境小团队该怎样重新分配每周的时间，本文给出具体做法。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 25 Dec 2026 10:05:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年AI视频制作成本：“便宜99%”背后的真实数字</title>
+<link>https://touchigh.ai/blog/zh/ai-video-production-cost-real-numbers/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-video-production-cost-real-numbers/</guid>
+<description>2026年AI视频制作成本拆解：每分钟成片的真实价格、“便宜99%”需要怎样的对比基准、被丢弃的废片，以及一张卖家可以直接填写的成本模型表。</description>
+<category>广告投放</category>
+<pubDate>Fri, 18 Dec 2026 08:05:00 +0800</pubDate>
+</item>
+<item>
+<title>视频SEO新机会：小YouTube频道也能被Google AI答案引用</title>
+<link>https://touchigh.ai/blog/zh/youtube-ai-overviews-video-citations/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/youtube-ai-overviews-video-citations/</guid>
+<description>YouTube是Google AI概览和AI模式中被引用最多的域名，而被引用的视频大多播放不到1万。本文给小卖家一套可直接执行的视频SEO做法，没有大频道也能起步。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 11 Dec 2026 09:50:00 +0800</pubDate>
+</item>
+<item>
+<title>AI SEO、GEO、AEO有什么区别？三个概念讲清楚，钱该花在哪</title>
+<link>https://touchigh.ai/blog/zh/ai-seo-vs-geo-vs-aeo/</link>
+<guid isPermaLink="true">https://touchigh.ai/blog/zh/ai-seo-vs-geo-vs-aeo/</guid>
+<description>AI SEO、GEO和AEO说的其实是高度重叠的同一类工作。本文讲清三个词的来历、研究证明了什么、没证明什么，以及跨境中小卖家到底该为哪项服务付钱。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 04 Dec 2026 09:10:00 +0800</pubDate>
+</item>
 <item>
 <title>建立美国品牌实体：中国品牌如何被Google和AI正确识别</title>
 <link>https://touchigh.ai/blog/us-brand-entity-chinese-brands-google-ai/</link>

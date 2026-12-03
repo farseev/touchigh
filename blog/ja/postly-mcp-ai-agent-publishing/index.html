@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postly MCP：AIエージェントにSNS投稿を予約させる方法 | ToucHigh</title>
+<meta name="description" content="PostlyなどMCPを前提とした投稿ツールで、AIエージェントがパスワードを見ずにSNS投稿の作成・検証・予約を行う仕組みと、人の確認が必要な部分を解説します。">
+<link rel="canonical" href="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="postly, postly mcp, MCPサーバー SNS, SNS 予約投稿 ツール, AIエージェント SNS 投稿, SNS 自動投稿 AI, MCP 投稿ツール">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/">
+<meta property="og:title" content="Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる">
+<meta property="og:description" content="PostlyなどMCPを前提とした投稿ツールで、AIエージェントがパスワードを見ずにSNS投稿の作成・検証・予約を行う仕組みと、人の確認が必要な部分を解説します。">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t84-ja.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:modified_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:section" content="SNS">
+<meta property="article:tag" content="Postly">
+<meta property="article:tag" content="MCPサーバー">
+<meta property="article:tag" content="AIエージェント">
+<meta property="article:tag" content="SNS予約投稿">
+<meta property="article:tag" content="小規模チーム">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる">
+<meta name="twitter:description" content="PostlyなどMCPを前提とした投稿ツールで、AIエージェントがパスワードを見ずにSNS投稿の作成・検証・予約を行う仕組みと、人の確認が必要な部分を解説します。">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t84-ja.jpg">
+<meta name="twitter:image:alt" content="Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/#article","url":"https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/","mainEntityOfPage":"https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/","headline":"Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる","alternativeHeadline":"Postly MCP：AIエージェントにSNS投稿を予約させる方法","description":"PostlyなどMCPを前提とした投稿ツールで、AIエージェントがパスワードを見ずにSNS投稿の作成・検証・予約を行う仕組みと、人の確認が必要な部分を解説します。","abstract":"はい、PostlyのようなMCP前提の投稿ツールはまさにそのために作られています。アシスタントは限られたツールを通じてのみ操作し、SNSアカウントとの接続はPostly側が保持するため、モデルがパスワードやトークンに触れることはありません。APIキーを特定のワークスペースに限定でき、公開モードが指定されていない場合、Postlyは下書きとして保存します。それでも、何を公開するかの承認、投稿先アカウントの確認、公開後の配信確認は人が行うべきです。","image":["https://touchigh.ai/assets/blog/og/t84-ja.jpg","https://touchigh.ai/assets/blog/hero/t84.jpg"],"datePublished":"2027-02-20T08:45:00+08:00","dateModified":"2027-02-20T08:45:00+08:00","inLanguage":"ja","author":{"@type":"Organization","name":"ToucHigh リサーチチーム","url":"https://touchigh.ai/blog/ja/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"SNS","keywords":"postly, postly mcp, MCPサーバー SNS, SNS 予約投稿 ツール, AIエージェント SNS 投稿, SNS 自動投稿 AI, MCP 投稿ツール","wordCount":4157,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/ja/#blog","name":"ToucHighブログ"},"about":[{"@type":"Thing","name":"Postly"},{"@type":"Thing","name":"MCPサーバー"},{"@type":"Thing","name":"AIエージェント"},{"@type":"Thing","name":"SNS予約投稿"},{"@type":"Thing","name":"小規模チーム"}],"citation":[{"@type":"CreativeWork","name":"Postly MCP: Connect your agent to social publishing","url":"https://postly.ai/mcp","publisher":{"@type":"Organization","name":"Postly"}},{"@type":"CreativeWork","name":"MCP Agent Workflows","url":"https://postly.ai/docs/help-docs/mcp-agent-workflows","publisher":{"@type":"Organization","name":"Postly Docs"}},{"@type":"CreativeWork","name":"Postly MCP connector","url":"https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp","publisher":{"@type":"Organization","name":"Glama"}},{"@type":"CreativeWork","name":"Schedule posts from any AI agent","url":"https://www.poster.ly/agents","publisher":{"@type":"Organization","name":"Posterly"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"PostlyはToucHighと関係がありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。ToucHighはPostlyと提携していません。Postly自身のドキュメントと独立したディレクトリの掲載情報に基づき、MCP前提の投稿ツールの一例として取り上げています。"}},{"@type":"Question","name":"AIアシスタントにInstagramやFacebookのパスワードが渡りますか？","acceptedAnswer":{"@type":"Answer","text":"この構成では渡りません。Postlyはアカウントとの接続を自社で保持し、実行レイヤーとして動作するとしているため、モデルがSNSの認証情報を必要とすることはありません。"}},{"@type":"Question","name":"エージェントが私に確認せずに公開してしまうことはありますか？","acceptedAnswer":{"@type":"Answer","text":"MCPリクエストで公開モードが指定されていない場合、Postlyは下書きとして保存し、承認が必要な投稿は「Pending approval」キューで待機します。投稿がすぐに公開されるかどうかは権限の設定次第なので、エージェントを接続する前に承認機能をオンにしてください。"}},{"@type":"Question","name":"誤って公開された投稿をエージェントが削除できますか？","acceptedAnswer":{"@type":"Answer","text":"一部のみです。Postlyのガイドによると、APIやMCP経由で投稿を削除してもPostlyから消えるだけで、SNSプラットフォームからは削除されません。公開済みの投稿は、プラットフォーム上で削除するか、Postlyのダッシュボードにあるプラットフォーム上で削除するオプションを使う必要があります。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/ja/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://touchigh.ai/blog/ja/"},{"@type":"ListItem","position":3,"name":"Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる","item":"https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/ja/">ホーム</a>
+      <a href="/ja/#products">製品</a>
+      <a href="/ja/#faq">よくある質問</a>
+      <a href="/ja/pro/">ToucHigh PRO</a>
+      <a href="/blog/ja/" class="on">ブログ</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="言語: 日本語"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">日本語</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="言語" hidden><li><a href="/blog/zh/postly-mcp-ai-agent-publishing/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/postly-mcp-ai-agent-publishing/" hreflang="ja" lang="ja" data-short="日本語" aria-current="page">日本語</a></li><li><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/postly-mcp-ai-agent-publishing/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">ログイン</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">相談を予約</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span>/</span><a href="/blog/ja/">ブログ</a><span>/</span><span>SNS</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">SNS</div>
+    <h1>Postlyと新しいMCP対応投稿ツール：AIエージェントにSNS投稿の予約を任せる</h1>
+    <p class="dek">AIエージェントを第一に考えて作られた、新しいタイプのSNS予約投稿ツールが登場しています。PostlyのMCPサーバーの仕組み、小規模チームにとっての意味、そして人が承認すべきポイントを紹介します。</p>
+    <div class="a-meta"><b>ToucHigh リサーチチーム</b><span>公開日 <time datetime="2027-02-20T08:45:00+08:00">2027年2月20日</time></span><span>5分で読めます</span><span class="lang-badge">日本語</span></div>
+    <div class="a-langs">ほかの言語<a href="/blog/zh/postly-mcp-ai-agent-publishing/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/vi/postly-mcp-ai-agent-publishing/" hreflang="vi" lang="vi" onclick="try{localStorage.setItem('tl','vi')}catch(e){}">Tiếng Việt</a><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t84-768.webp 768w, /assets/blog/hero/t84-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t84.jpg" alt="机に向かう小さな粘土のロボットが投稿カードをカレンダーに並べている。その横には盾のアイコンが付いた施錠された粘土の鍵箱があり、アプリのタイルにつながっている。" width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="この記事が答える質問"><span class="qm">“</span><div><div class="eyebrow">この記事が答える質問</div><p class="q">すでにChatGPTやClaudeでキャプションを書いています。Postlyのようなツールを使って、アシスタントに予約投稿まで任せることはできますか？ ブランドのアカウントを接続しても安全でしょうか？</p><p class="ans"><b>短い答え</b>はい、PostlyのようなMCP前提の投稿ツールはまさにそのために作られています。アシスタントは限られたツールを通じてのみ操作し、SNSアカウントとの接続はPostly側が保持するため、モデルがパスワードやトークンに触れることはありません。APIキーを特定のワークスペースに限定でき、公開モードが指定されていない場合、Postlyは下書きとして保存します。それでも、何を公開するかの承認、投稿先アカウントの確認、公開後の配信確認は人が行うべきです。</p></div></section>
+      <section class="kt takeaways"><h2>要点</h2><ul><li>Postlyは自らを、AIクライアントと接続済みアカウントの間に立つ安全な実行レイヤーと位置づけており、モデルはSNSの認証情報を必要としません。</li><li>Postlyのドキュメントによると、APIキーは特定のワークスペースに限定でき、エージェントはチャネルIDを勝手に作らず、一覧ツールで投稿先を確認すべきとされています。</li><li>MCPリクエストで公開モードが指定されていない場合、Postlyは下書きとして保存します。承認が必要な投稿は、引き続き「Pending approval」（承認待ち）キューで待機します。</li><li>Glamaのディレクトリは2026年12月時点でPostlyのツールを91個掲載し、ツール数の評価を5点中1点としました。ツールが多すぎることにはコストがあります。</li><li>18のプラットフォームに対応するエージェント向け予約投稿ツールのPosterlyも、エージェントに投稿させる際は人の確認を挟むよう呼びかけています。</li></ul></section>
+      <div class="prose"><p>これまでSNSの予約投稿ツールは、人がボタンをクリックすることを前提に作られてきました。最近は、AIエージェントを第一に考えた新しいツールが登場しています。アカウントを一度ツールに接続すれば、あとはChatGPTやClaudeなどのアシスタントがMCP（Model Context Protocol：AIアプリが外部ツールを使うためのオープン標準）経由でツールを呼び出し、投稿の作成、確認、予約を行います。基本から知りたい方は、まず<a href="/blog/ja/what-is-a-social-media-mcp-server/">SNS向けMCPサーバーとは何か</a>の解説記事をご覧ください。</p>
+
+<p>Postlyはこのカテゴリーの代表的な例なので、ここではPostlyを使って仕組みを説明します。ToucHighはPostlyと一切関係がなく、以下の内容はすべてPostly自身のページと独立したディレクトリの掲載情報に基づいています。</p>
+
+<h2 id="s1">PostlyのMCPサーバーとは？ エージェントは何ができるのか</h2>
+
+<p>AIアシスタントがPostly内で投稿作業を実行するために呼び出せるツール群です。<a href="https://postly.ai/mcp">PostlyのMCPページ</a>によると、現在のツールはワークスペースと接続済みチャネルの確認、コンテンツの検証、下書きの保存、即時公開、予約、投稿ステータスの確認、メディアの取り込み、分析データの閲覧をカバーしています。対応アシスタントとしてChatGPT、Claude、Geminiが挙げられており、クライアントに応じてOAuthまたはAPIキーを使います。</p>
+
+<p>AIで画像や動画を生成する方にとって、重要な実務上のポイントがあります。Postlyによると、エージェントは生成したメディアを投稿の作成・更新ステップに直接渡せるため、事前にファイルをどこかにホスティングする必要がありません。一方で、一時的なファイル参照は期限切れになる可能性があるため、生成と公開は同じリクエスト内で行うのが最適だと注意しています。</p>
+
+<h2 id="s2">なぜAIにSNSのパスワードを渡さなくてよいのか</h2>
+
+<p>接続を保持しているのはモデルではなく投稿ツールだからです。Postlyは自らを、AIクライアントと接続済みアカウントの間に立つ実行レイヤーと説明しており、ワークスペースの境界、検証、公開の制御はプロンプトの指示ではなく製品の内部で管理されるとしています。</p>
+
+<p>販売事業者にとって、これが最大の変化です。以前は「AIに投稿させる」といえば、ブラウザの自動操作や、スクリプトにトークンを貼り付けることを意味するのが普通でした。今はエージェントがPostlyに操作を依頼し、Postlyによれば、エージェントも人間のユーザーと同じ公開パイプラインとチャネルのルールを通ります。Instagramのログイン情報がチャットに入ることはありません。</p>
+
+<h2 id="s3">実際のワークフローはどうなるのか</h2>
+
+<p>Postlyの<a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">MCPエージェントワークフローガイド</a>は、どのツールを選ぶ場合でも参考にしたい手順を示しています。</p>
+
+<ol>
+<li><strong>まずPostlyでチャネルを接続する。</strong>エージェントが使えるのは、すでに承認済みの投稿先だけです。</li>
+<li><strong>投稿先はエージェントに確認させる。</strong>ワークスペースとSNSアカウントの一覧ツールを呼び出させます。ガイドには、エージェントがチャネルIDを勝手に作ってはならないと明記されています。</li>
+<li><strong>作成の前に検証する。</strong>スキーマツールが各プラットフォームの制限を返し、検証ツールが予約前にテキスト、設定、投稿先をチェックします。</li>
+<li><strong>公開モードは意図して選ぶ。</strong>リクエストは<code>draft</code>、<code>publish_now</code>、<code>schedule</code>のいずれかにできます。モードが指定されていない場合、MCPの作成アクションは下書きとして保存します。</li>
+<li><strong>公開後に配信を確認する。</strong>ステータスはチャネルごとに報告されるため、LinkedInでは公開されたのにInstagramでは対応が必要、ということも起こります。</li>
+</ol>
+
+<p>米国向けに販売しているShopifyストアを例に考えてみましょう。月曜日、オーナーはClaudeに、新商品について画像付きの投稿を5本作るよう依頼します。アシスタントは各プラットフォームの制限に沿って投稿を検証し、ブランドのワークスペースに下書きとして保存し、投稿予定時刻の案を一覧で示します。オーナーはスマートフォンで内容を確認し、キャプションを1本直してから承認します。承認されるまで、何も一般には公開されません。</p>
+
+<h2 id="s4">エージェントを接続する前に、小規模チームが制限すべきこと</h2>
+
+<p>まずは範囲です。Postlyのドキュメントによると、APIキーはすべてのワークスペースを対象にすることも、特定のワークスペースだけに限定することもできます。例として、あるクライアントのワークスペースにはアクセスできても、エージェントが別のワークスペースIDを指定したとしても、別のクライアントのワークスペースにはアクセスできないキーが挙げられています。複数のストアを運営している場合や、代理店が複数ブランドを担当している場合は、アシスタントの接続ごとに範囲を絞った専用キーを用意しましょう。</p>
+
+<p>次に、ツールが何を公開しているかを確認します。独立したディレクトリである<a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">GlamaのPostly掲載ページ</a>には、2026年12月上旬の時点で、投稿、メール、広告、キャンペーン、ワークスペース、メディア、チャネルにわたる91個のツールが掲載されていました。2026年12月1日付のGlamaの品質レビューでは、ツール定義が5点中2.9点、ツール数が5点中1点と評価され、数の多さがツール選択のリスクを生むと指摘されています。また、キャンペーンは読み取り専用に見え、広告には削除の手段がないことも指摘されています。ツール一覧そのものを見ると、メディア関連ツールはアップロードと一覧表示に対応していますが、コメントに返信するツールは見当たりませんでした。コミュニティへの返信は別の方法で対応する計画を立てておきましょう。</p>
+
+<div class="tw"><table>
+<thead><tr><th>作業</th><th>エージェントがMCP経由でできるか</th><th>引き続き人が必要な部分</th></tr></thead>
+<tbody>
+<tr><td>キャプションの作成と生成画像の添付</td><td>可能（メディアを直接取り込める）</td><td>ブランドのトーンと表現内容のチェック</td></tr>
+<tr><td>正しいアカウントの選択</td><td>可能（接続済みの投稿先を一覧表示）</td><td>ワークスペースが意図したブランドかを確認</td></tr>
+<tr><td>各プラットフォームの制限への対応</td><td>可能（スキーマツールと検証ツールを使用）</td><td>短縮版が自然に読めるかを判断</td></tr>
+<tr><td>予約または公開</td><td>可能</td><td>最終的な投稿と時刻を承認</td></tr>
+<tr><td>公開済み投稿の削除</td><td>一部のみ：Postlyでの削除はPostly上の記録が消えるだけ</td><td>プラットフォーム上で削除する</td></tr>
+<tr><td>コメントへの返信</td><td>掲載ツールには含まれていない</td><td>公式アプリや別のツールで対応</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="s5">Postly以外にもMCP前提の投稿ツールはあるのか</h2>
+
+<p>あります。考え方も似ています。<a href="https://www.poster.ly/agents">Posterlyのエージェント向けページ</a>によると、同社は18のプラットフォームに対応し、MCPサーバー、REST API、コマンドラインツール、エージェントスキルを提供しています。デモの流れは「下書き、検証、承認」で、投稿を作成する前に検証ツールを呼び出します。ページでは監督についてもはっきりと「AIエージェントに投稿させる際は、常に人の確認を挟んでください」と述べています。従来型のSNS管理ツールもエージェント対応を進めており、その一部は<a href="/blog/ja/hootsuite-alternatives-ai-agents/">AIエージェント向けHootsuite代替ツールの比較記事</a>で取り上げています。</p>
+
+<p>関心はまだ初期段階です。2026年12月にGoogleキーワードプランナーで確認したところ、「postly」の米国での月間検索数は100〜1,000回の範囲で、全世界のGoogleトレンドではほとんど数値が出ませんでした。一方「MCP server」は着実に伸び、2026年7月ごろにピークを迎えています。個々の投稿ツールよりも、プロトコルそのものへの注目が速いペースで高まっているのです。</p>
+
+<h2 id="s6">エージェントを接続した後も、人がやるべきこと</h2>
+
+<p>承認、投稿先、後始末の3つです。承認が必要なのは、エージェントが流暢な文章で、商品が裏付けられない主張をしてしまうことがあるからです。投稿先の確認が必要なのは、米国ストアのアカウント向けの投稿が、クライアントのページに出てしまっては困るからです。後始末が必要なのは、Postlyのガイドが、Postlyで投稿を削除してもどのプラットフォームからも削除されたことにはならないと注意しているからです。</p>
+
+<p>シンプルな週次のリズムを保ちましょう。エージェントが下書きと検証を行い、指名された担当者が承認し、投稿が公開されたら誰かがステータスレポートを確認します。その周りに軽量な仕組みを作りたい場合は、<a href="/blog/ja/social-media-system-for-busy-founders/">週2時間で回すSNS運用システム</a>が、エージェントに下書きを任せる運用とよく合います。</p></div>
+      <aside class="insight" aria-label="インサイト"><div class="eyebrow">インサイト</div><blockquote>投稿の準備はエージェントに。公開ボタンを押すのは人に。</blockquote><p>会計の世界では昔から「職務分掌」が使われてきました。支払いを準備する人と承認する人を分けることで、一つのミスや誤った判断が気づかれないまま通ってしまう可能性を下げるのです。MCP対応の投稿ツールは、SNSでも同じ分担を低コストで実現します。エージェントがすべてを準備し、承認は指名された人の手に残るからです。</p></aside>
+      <section class="prop" aria-label="ToucHighにできること">
+        <div class="ph"><div class="eyebrow">Social Autopilot</div><h2>ToucHighにできること</h2></div>
+        <div class="pb prose"><p>ToucHighのSocial Autopilotも、同じ「下書きしてから承認する」リズムを軸に作られています。</p><ul><li>ブランドのトーンに合わせ、プラットフォームごとにネイティブな米国英語の投稿を作成します。</li><li>チームが各投稿を公開前に承認・編集・却下できるほか、承認済みのコンテンツを予約どおりに公開させることもできます。</li><li>予約前に各投稿の予測エンゲージメントスコアを表示します（公開前の参考値であり、保証ではありません）。</li></ul><p>30分の通話をご予約いただければ、御社のチャネルでどのように機能するかをご説明します。</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T84')">30分の戦略相談を予約 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T84'})}catch(e){}">ToucHighにログイン</a></div>
+      </section>
+      <section class="faq" aria-label="よくある質問"><h2>よくある質問</h2><details open><summary>PostlyはToucHighと関係がありますか？</summary><p>いいえ。ToucHighはPostlyと提携していません。Postly自身のドキュメントと独立したディレクトリの掲載情報に基づき、MCP前提の投稿ツールの一例として取り上げています。</p></details><details><summary>AIアシスタントにInstagramやFacebookのパスワードが渡りますか？</summary><p>この構成では渡りません。Postlyはアカウントとの接続を自社で保持し、実行レイヤーとして動作するとしているため、モデルがSNSの認証情報を必要とすることはありません。</p></details><details><summary>エージェントが私に確認せずに公開してしまうことはありますか？</summary><p>MCPリクエストで公開モードが指定されていない場合、Postlyは下書きとして保存し、承認が必要な投稿は「Pending approval」キューで待機します。投稿がすぐに公開されるかどうかは権限の設定次第なので、エージェントを接続する前に承認機能をオンにしてください。</p></details><details><summary>誤って公開された投稿をエージェントが削除できますか？</summary><p>一部のみです。Postlyのガイドによると、APIやMCP経由で投稿を削除してもPostlyから消えるだけで、SNSプラットフォームからは削除されません。公開済みの投稿は、プラットフォーム上で削除するか、Postlyのダッシュボードにあるプラットフォーム上で削除するオプションを使う必要があります。</p></details></section>
+      <section class="srcs"><h2>参考資料</h2><ol><li><a href="https://postly.ai/mcp" rel="noopener" target="_blank">Postly MCP: Connect your agent to social publishing</a> — Postly</li><li><a href="https://postly.ai/docs/help-docs/mcp-agent-workflows" rel="noopener" target="_blank">MCP Agent Workflows</a> — Postly Docs</li><li><a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp" rel="noopener" target="_blank">Postly MCP connector</a> — Glama</li><li><a href="https://www.poster.ly/agents" rel="noopener" target="_blank">Schedule posts from any AI agent</a> — Posterly</li></ol></section>
+      <p class="note"><b>この記事を書いた理由</b>この記事を書いたのは、私たちが話をする販売事業者の多くがすでにAIアシスタントで投稿の下書きを作っており、次に必ず「そのアシスタントに予約投稿まで任せても安全か」と聞かれるからです。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="このページの内容"><h4>このページの内容</h4><a href="#s1">PostlyのMCPサーバーとは？ エージェントは何ができるのか</a><a href="#s2">なぜAIにSNSのパスワードを渡さなくてよいのか</a><a href="#s3">実際のワークフローはどうなるのか</a><a href="#s4">エージェントを接続する前に、小規模チームが制限すべきこと</a><a href="#s5">Postly以外にもMCP前提の投稿ツールはあるのか</a><a href="#s6">エージェントを接続した後も、人がやるべきこと</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>米国のAI検索で、どこが見えていないかを確認</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">相談を予約</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">ログイン</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>関連記事</h2>
+  <div class="grid"><a class="card" href="/blog/ja/social-media-management-2026/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t76-768.webp"><img src="/assets/blog/hero/t76.jpg" alt="上から見た粘土の机。予定が少ししか書かれていないカレンダー、吹き出しがぎっしり詰まった大きな受信箱、そして小さなオレンジ色の承認スタンプが置かれています。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">SNS</div><h3>2026年のSNS運用：仕事の中身は今こう変わった</h3><p>「SNS管理ツール」を検索する人は減り、AIエージェントを検索する人が増えています。仕事がなくなったわけではありません。カレンダーから受信箱と承認待ちリストへ移ったのです。</p><div class="meta"><span class="lg">日本語</span><span>5分で読めます</span></div></div></a><a class="card" href="/blog/ja/hootsuite-alternatives-ai-agents/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t77-768.webp"><img src="/assets/blog/hero/t77.jpg" alt="多数のダイヤルが付いた、大きく重々しい粘土製の制御室のダッシュボード。左側は一部が暗くなっている。右側では、プラグのケーブルが付いた小さなチャットの吹き出しがオレンジ色に光りながら同じ仕事をしている。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">SNS</div><h3>2026年のHootsuite代替ツール：小規模チームにダッシュボードはまだ必要か</h3><p>この秋、各チームがソフトウェアの請求額を見直したことで、Hootsuiteの料金に関する検索が急増しました。ツールを乗り換える前に、どの業務をこなす必要があるのか、そしてダッシュボードが今もその最適な方法なのかを見極めましょう。</p><div class="meta"><span class="lg">日本語</span><span>5分で読めます</span></div></div></a><a class="card" href="/blog/ja/what-is-a-social-media-mcp-server/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t78-768.webp"><img src="/assets/blog/hero/t78.jpg" alt="中央にある粘土の万能変換プラグが、きれいに整えられたケーブルで、片側の吹き出しと反対側のいくつかの小さなSNSアプリのタイルをつないでいる。変換プラグにはオレンジのハイライト。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="ja"><div class="eyebrow">SNS</div><h3>SNS向けMCPサーバーとは？マーケター向けのやさしい解説</h3><p>「MCPサーバー」は2026年に最も検索されたマーケティング用語の1つになりました。Instagram、LinkedIn、TikTokに投稿する小さなチームにとって何を意味するのか、接続する前に何を確認すべきかを説明します。</p><div class="meta"><span class="lg">日本語</span><span>5分で読めます</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/ja/">← ブログに戻る</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>米国のAI検索で、どこが見えていないかを確認</h2>
+  <p>30分の無料相談を予約していただければ、ストアのAI可視性をその場で診断します。</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">30分の戦略相談を予約 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">ToucHighにログイン</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">中小企業と越境EC事業者のための、AI検索可視性・SNS・広告のオートパイロット。</p></div>
+      <div><h4>ToucHigh</h4><a href="/ja/">ホーム</a><a href="/ja/#geo">GEO Autopilot</a><a href="/ja/#social">Social Autopilot</a><a href="/ja/pro/">ToucHigh PRO</a></div>
+      <div><h4>ブログ</h4><a href="/blog/ja/">ブログ</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>ログイン</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">相談を予約</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

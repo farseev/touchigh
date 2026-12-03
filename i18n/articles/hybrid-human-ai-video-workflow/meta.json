@@ -1,0 +1,31 @@
+{
+ "num": "t101",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t101",
+ "published": "2027-06-21T10:05:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "Americans Aren't Sold on Businesses Using AI in Advertising",
+   "url": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+   "publisher": "Gallup / Bentley University",
+   "date": "2026-08-19"
+  },
+  {
+   "name": "Social media statistics 2026",
+   "url": "https://sproutsocial.com/insights/social-media-statistics/",
+   "publisher": "Sprout Social"
+  },
+  {
+   "name": "Maximizing Your Marketing ROI: The 2026 AI Video Generator Guide",
+   "url": "https://dreamina.capcut.com/ai-video/marketing-ai-video-generator-guide",
+   "publisher": "Dreamina (CapCut)",
+   "date": "2026-06-26"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "num": "t76",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t76",
+ "published": "2026-12-25T10:05:00+08:00",
+ "related": [
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server",
+  "video-marketing-statistics-small-teams"
+ ],
+ "sources": [
+  {
+   "name": "Social media statistics 2026",
+   "url": "https://sproutsocial.com/insights/social-media-statistics/",
+   "publisher": "Sprout Social"
+  },
+  {
+   "name": "Social Media is Now the Top Source for Breaking News, New Sprout Social Research Finds",
+   "url": "https://sproutsocial.com/insights/press/social-media-is-now-the-top-source-for-breaking-news-new-sprout-social-research-finds/",
+   "publisher": "Sprout Social",
+   "date": "2026-03-25"
+  }
+ ]
+}

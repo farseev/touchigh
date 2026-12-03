@@ -1,0 +1,42 @@
+{
+ "num": "t78",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t78",
+ "published": "2027-01-08T08:40:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "video-marketing-statistics-small-teams"
+ ],
+ "sources": [
+  {
+   "name": "10 Best Social Media MCP Servers in 2026 (Compared)",
+   "url": "https://www.socialpilot.co/insights/best-social-media-mcp-servers",
+   "publisher": "SocialPilot",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "What is a social media MCP? Everything marketers need to know",
+   "url": "https://blog.hootsuite.com/social-media-mcp/",
+   "publisher": "Hootsuite",
+   "date": "2026-09-03"
+  },
+  {
+   "name": "MCP for Marketing in 2026: What Model Context Protocol Means for Growth Teams",
+   "url": "https://www.rzlt.io/blog/mcp-for-marketing-2026-what-model-context-protocol-means-for-growth-teams",
+   "publisher": "RZLT",
+   "date": "2026-06-26"
+  },
+  {
+   "name": "MCP server (Buffer developer documentation)",
+   "url": "https://developers.buffer.com/guides/integrations/mcp.html",
+   "publisher": "Buffer"
+  },
+  {
+   "name": "Buffer MCP",
+   "url": "https://buffer.com/mcp",
+   "publisher": "Buffer"
+  }
+ ]
+}

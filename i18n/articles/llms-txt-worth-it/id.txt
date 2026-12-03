@@ -1,0 +1,124 @@
+== title ==
+Apakah llms.txt Sepadan dengan Usahanya? Apa yang Sebenarnya Ditunjukkan Data 2026
+== seo_title ==
+llms.txt di 2026: Apakah Layak Dikerjakan? | ToucHigh
+== desc ==
+Ahrefs menemukan 97% file llms.txt tidak menerima satu pun permintaan pada Mei 2026, dan Google menyatakan Anda tidak membutuhkannya. Kapan llms.txt layak diberi 30 menit, dan apa yang perlu dibenahi lebih dulu.
+== dek ==
+llms.txt banyak dicari dan banyak digembar-gemborkan. Data 2026 bercerita lebih tenang: sebagian kecil situs yang cukup besar menerbitkannya, sangat sedikit sistem AI yang membacanya, dan Google mengatakan file ini tidak diperlukan. Berikut seberapa banyak waktu yang layak Anda berikan.
+== section ==
+GEO & pencarian AI
+== tags ==
+llms.txt | Crawler AI | GEO teknis | AI SEO | Riset
+== keywords ==
+llms txt, apakah llms.txt perlu, apakah chatgpt membaca llms.txt, llms.txt google, ai seo, crawler ai, llms.txt shopify
+== read ==
+4
+== q ==
+Sebuah agensi bilang setiap situs web harus punya file llms.txt agar muncul di ChatGPT. Benarkah begitu, dan berapa banyak waktu yang sebaiknya kami habiskan untuk itu?
+== a ==
+Tidak, berdasarkan bukti saat ini. Ahrefs meneliti 137.000 situs dan menemukan bahwa 97% situs yang memiliki file llms.txt tidak menerima satu pun permintaan untuk file tersebut pada Mei 2026, dan panduan Google tentang fitur AI generatifnya menyatakan file seperti llms.txt tidak diperlukan. File dasar tetap merupakan lindung nilai murah seandainya agen AI mulai mengandalkannya. Berikan llms.txt sekitar 30 menit, setelah Anda memastikan crawler AI bisa menjangkau situs Anda dan halaman-halaman utama Anda menjawab pertanyaan pembeli.
+== takeaways ==
+- Jeremy Howard mengusulkan llms.txt pada 3 September 2024 sebagai file markdown di root situs yang merangkum isi situs dan menautkan ke halaman-halaman paling bergunanya.
+- Dalam studi Ahrefs terhadap 137.210 domain, 97% situs yang memiliki file llms.txt tidak menerima satu pun permintaan untuk file tersebut pada Mei 2026.
+- Alat audit SEO, bot tak teridentifikasi, dan crawler web umum masing-masing membuat lebih banyak permintaan llms.txt daripada bot AI mana pun secara tunggal.
+- Pemindaian SEOmator pada 13 September 2026 menemukan llms.txt asli di 8.598 dari 100.000 domain teratas, dengan adopsi jauh lebih tinggi di domain .ai daripada .com.
+- Pada akhir Mei 2026, panduan Google tentang fitur AI generatif menyatakan file yang dapat dibaca mesin seperti llms.txt tidak diperlukan, menurut Ahrefs.
+== alt ==
+Ikon file teks kecil dari tanah liat berdiri di depan pintu sebuah situs web di atas keset selamat datang, sementara robot crawler dari tanah liat berjalan melewatinya menuju jendela-jendela gedung utama yang terbuka.
+== body ==
+<p>Hanya sedikit topik GEO yang memancing nasihat sepercaya diri llms.txt. Saat kami memeriksa Google Keyword Planner pada Desember 2026, "llms txt" mendapat antara 1.000 dan 10.000 pencarian per bulan di AS, dan agensi menjualnya sebagai sesuatu yang wajib. Google Trends menunjukkan cerita yang berbeda: minat global terhadap llms.txt kecil dibandingkan kueri luas seperti "AI SEO".</p>
+
+<p>Artikel ini membahas apa yang ditunjukkan data 2026 tentang siapa yang menerbitkan file ini, siapa yang membacanya, dan apa kata Google, lalu memberikan rekomendasi lugas tentang berapa banyak waktu yang layak untuknya.</p>
+
+<h2>Apa itu llms.txt?</h2>
+
+<p>Ini adalah standar yang diusulkan, bukan standar resmi. Jeremy Howard, salah satu pendiri Answer.AI, <a href="https://www.answer.ai/posts/2024-09-03-llmstxt">mengusulkan llms.txt pada 3 September 2024</a>. Idenya adalah file markdown di <code>yoursite.com/llms.txt</code> yang memberi gambaran singkat tentang situs dan menautkan ke halaman markdown yang lebih rinci yang bisa dipakai model bahasa sebagai konteks.</p>
+
+<p>Ini bukan robots.txt. robots.txt memberi tahu crawler apa yang boleh mereka akses; llms.txt hanya menyarankan apa yang layak dibaca. File ini tidak bisa memblokir atau mengizinkan apa pun, dan tidak ada perusahaan AI yang wajib menggunakannya.</p>
+
+<p>Sebagian situs juga menerbitkan <code>llms-full.txt</code>, file pendamping yang lebih panjang untuk memuat konten yang lebih lengkap. SEOmator menghitung 2.516 domain yang memilikinya, sekitar 29% dari situs yang memiliki llms.txt.</p>
+
+<h2>Berapa banyak situs web yang menerbitkan llms.txt?</h2>
+
+<p>Sebagian kecil yang cukup besar, meski lebih sedikit daripada yang tersirat dari angka-angka utama. <a href="https://seomator.com/blog/llms-txt-adoption">Sensus SEOmator</a> pada 13 September 2026 memeriksa 100.000 domain dalam daftar teratas Cloudflare Radar dan menemukan llms.txt asli di 8.598 di antaranya, atau 11,4% dari domain yang merespons. Sebanyak 10.775 domain lainnya mengembalikan halaman web biasa di alamat tersebut, sehingga pemeriksaan yang hanya mencari status "200 OK" akan menghasilkan angka lebih dari dua kali lipat jumlah sebenarnya.</p>
+
+<p>Adopsi mengikuti audiensnya. Di antara domain yang merespons, 39,3% situs .ai menerbitkannya, dibandingkan 13,4% situs .com. Banyak file dibuat otomatis oleh platform, bukan ditulis manual: SEOmator menemukan tanda khas Shopify pada 18,2% di antaranya. Sebagai perbandingan, 81,2% domain teratas memiliki aturan untuk crawler AI di robots.txt, menurut pemindaian SEOmator terpisah pada Juli 2026.</p>
+
+<p><a href="https://ahrefs.com/blog/llmstxt-study/">Studi Ahrefs</a> menemukan porsi yang jauh lebih tinggi, 28% dari 137.210 domain dalam sampelnya, tetapi penulisnya menyebut angka itu sebagai batas atas karena pelanggan Ahrefs cenderung teknis dan paham SEO.</p>
+
+<h2>Apakah ChatGPT dan sistem AI lain membaca llms.txt?</h2>
+
+<p>Jarang. Ahrefs meneliti situs-situs yang menerima trafik pada Mei 2026. Dari situs yang menerbitkan llms.txt, 97% tidak menerima satu pun permintaan untuk file itu pada bulan tersebut. Sisanya yang 3%, sekitar 1.100 domain, menerima seluruh sekitar 22.000 permintaan yang diukur Ahrefs. Dan sebagian besar permintaan itu berasal dari alat, bukan asisten AI:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Siapa yang meminta file llms.txt (Ahrefs, Mei 2026)</th><th>Porsi permintaan</th></tr></thead>
+<tbody>
+<tr><td>Alat audit SEO</td><td>21,7%</td></tr>
+<tr><td>Bot lain dan tak teridentifikasi</td><td>14,9%</td></tr>
+<tr><td>Crawler web umum</td><td>13,1%</td></tr>
+<tr><td>GPTBot, bot AI tunggal teratas</td><td>4,51%</td></tr>
+<tr><td>ClaudeBot</td><td>0,8%</td></tr>
+<tr><td>OAI-SearchBot, bot pengambilan AI teratas</td><td>0,74%</td></tr>
+</tbody>
+</table></div>
+
+<p>Gabungan semua bot AI membuat 19,5% permintaan. Googlebot mengambil file llms.txt sekitar 900 kali dalam sebulan itu, yang oleh penulis dibaca sebagai crawling biasa, bukan minat terhadap file tersebut. Kesimpulan mereka: llms.txt saat ini "sebagian besar hanya hiasan" untuk visibilitas di pencarian AI.</p>
+
+<h2>Apa kata Google tentang llms.txt?</h2>
+
+<p>Google mengatakan Anda tidak membutuhkannya untuk pencarian. Menurut Ahrefs, panduan Google tentang optimasi untuk fitur AI generatif, yang diterbitkan pada akhir Mei 2026, memuat bagian tentang hal-hal yang tidak perlu dilakukan pemilik situs, dan menyatakan file yang dapat dibaca mesin seperti llms.txt tidak diperlukan agar muncul di pencarian AI generatif.</p>
+
+<p>Sinyalnya tidak sepenuhnya satu arah. Beberapa hari kemudian, Chrome menambahkan pemeriksaan llms.txt ke audit eksperimental Agentic Browsing di Lighthouse. Itu mengisyaratkan bahwa file ini mungkin lebih penting bagi agen AI yang menjelajah atas nama pengguna daripada bagi peringkat pencarian. Layak dipantau, tetapi tidak layak dijadikan proyek.</p>
+
+<h2>Apa yang perlu dibenahi sebelum llms.txt?</h2>
+
+<p>Jika mesin AI tidak pernah mengutip toko atau pabrik Anda, hampir pasti penyebabnya bukan llms.txt. Kerjakan ini lebih dulu:</p>
+
+<ol>
+<li><strong>Akses crawler.</strong> Pastikan robots.txt, CDN, dan plugin keamanan apa pun mengizinkan crawler pencarian AI masuk. <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">Panduan robots.txt kami untuk crawler AI</a> membahas bot mana yang perlu diizinkan.</li>
+<li><strong>Halaman yang menjawab pertanyaan pembeli.</strong> Spesifikasi, MOQ, waktu tunggu produksi, sertifikasi, dan perbandingan, ditulis sebagai teks biasa di halaman yang bisa di-crawl.</li>
+<li><strong>Data terstruktur.</strong> Markup Organization dan Product yang sesuai dengan isi halaman Anda. Lihat panduan kami tentang <a href="/blog/en/factory-website-schema-markup/">schema markup untuk situs web pabrik</a>.</li>
+<li><strong>Pengukuran.</strong> Pantau apakah jawaban AI menyebut Anda, bukan hanya apakah jawaban itu mengirim klik. Artikel kami tentang <a href="/blog/zero-click-search-what-to-measure/">apa yang perlu diukur di era pencarian tanpa klik</a> memaparkan kartu skor sederhana.</li>
+</ol>
+
+<p>Untuk memahami bagaimana bagian-bagian ini saling terhubung, penjelasan kami tentang <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO, dan AEO</a> adalah titik awal yang baik.</p>
+
+<h2>Bagaimana menyiapkan llms.txt dalam 30 menit?</h2>
+
+<p>Setelah dasar-dasarnya beres, file sederhana hanya butuh sedikit biaya dan mungkin membantu agen AI di kemudian hari. Kami menerbitkan <code>llms.txt</code> dan <code>llms-full.txt</code> di touchigh.ai karena alasan itu: sebagai lindung nilai murah, bukan pengungkit peringkat. Batasi waktunya setengah jam:</p>
+
+<ol>
+<li><strong>Periksa apakah Anda sudah memilikinya.</strong> Buka <code>yoursite.com/llms.txt</code>. Shopify, Yoast, dan platform lain mungkin sudah membuatnya secara otomatis.</li>
+<li><strong>Pastikan itu benar-benar file teks.</strong> Jika alamat tersebut menampilkan halaman web biasa Anda, itulah masalah soft-404 yang ditemukan SEOmator di lebih dari 10.000 domain.</li>
+<li><strong>Tulis file yang singkat:</strong> nama perusahaan Anda sebagai judul, ringkasan satu paragraf tentang apa yang Anda jual dan kepada siapa, lalu tautan ke 10 hingga 20 halaman paling berguna dengan satu baris keterangan untuk masing-masing.</li>
+<li><strong>Perlakukan seperti kode.</strong> Ahrefs menyarankan untuk meninjau file ini dengan cermat karena teks yang ditujukan untuk sistem AI bisa menjadi risiko prompt injection. Jangan biarkan siapa pun menambahkan instruksi yang tidak akan Anda terbitkan di beranda Anda.</li>
+<li><strong>Periksa log server Anda sebulan kemudian</strong> untuk melihat apakah ada yang memintanya. Setelah itu, lanjutkan ke hal lain.</li>
+</ol>
+
+<p>Jika setelah sebulan tidak ada yang meminta file tersebut, itu normal: menurut angka Ahrefs, sebagian besar situs berada di posisi yang sama. Biarkan file itu tetap ada dan gunakan satu jam berikutnya untuk halaman yang menjawab pertanyaan nyata dari pembeli.</p>
+== insight_quote ==
+llms.txt adalah lindung nilai murah, bukan pengungkit peringkat.
+== insight ==
+Dalam keuangan, sebuah opsi layak dipegang ketika biayanya kecil dan terbatas sementara hasilnya belum pasti. llms.txt yang dikerjakan setengah jam adalah opsi semacam itu atas sebuah standar yang mungkin berkembang atau mungkin tidak; menghabiskan seminggu untuknya mengubah lindung nilai murah menjadi taruhan mahal.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot dari ToucHigh mengalokasikan upaya GEO Anda sesuai urutan yang didukung bukti:
+== prop_items ==
+- audit akses crawler, halaman utama, dan data entitas di ChatGPT, Perplexity, Google AI, dan Gemini, sebelum hal-hal tambahan;
+- perbaikan yang ditulis dan diterbitkan untuk Anda, dengan llms.txt dasar ditambahkan sebagai langkah akhir kecil jika Anda menginginkannya;
+- porsi kutipan AI dipantau setelahnya, sehingga Anda bisa melihat perubahan mana yang benar-benar berdampak.
+== prop_outro ==
+Pesan sesi strategi 30 menit dan kami akan memeriksa dasar-dasar visibilitas AI situs Anda bersama Anda.
+== faq ==
+Q: Apakah llms.txt meningkatkan peringkat Google saya?
+A: Tidak ada bukti bahwa begitu. Menurut Ahrefs, panduan Google tentang fitur AI generatif dari akhir Mei 2026 menyatakan file seperti llms.txt tidak diperlukan agar muncul di pencarian AI generatif.
+Q: Apakah ChatGPT membaca llms.txt?
+A: Jarang, berdasarkan data Ahrefs Mei 2026. OAI-SearchBot, crawler pencarian OpenAI, membuat 0,74% permintaan llms.txt, dan GPTBot, crawler pelatihan OpenAI, membuat 4,51%. Alat audit SEO membuat jauh lebih banyak permintaan daripada keduanya.
+Q: Apakah llms.txt sama dengan robots.txt?
+A: Tidak. robots.txt memberi tahu crawler bagian mana dari situs yang boleh mereka akses. llms.txt adalah ringkasan markdown yang diusulkan untuk mengarahkan model bahasa ke halaman yang berguna; file ini tidak mengizinkan atau memblokir apa pun.
+Q: Apakah toko Shopify perlu menambahkan llms.txt?
+A: Periksa dulu apakah toko Anda sudah memilikinya. SEOmator menemukan tanda khas Shopify pada 18,2% file llms.txt yang dihitungnya. Jika file Anda sudah ada dan mencantumkan halaman-halaman utama Anda, biarkan saja; jika belum, file singkat yang ditulis manual membutuhkan sekitar 30 menit.
+== note ==
+Kami menulis ini karena para penjual terus diberi tahu bahwa llms.txt itu wajib, dan kami lebih suka mereka menggunakan waktunya untuk akses crawler dan halaman yang lebih baik, yang memang didukung bukti.

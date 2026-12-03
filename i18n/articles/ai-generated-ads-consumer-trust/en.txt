@@ -1,0 +1,126 @@
+== title ==
+AI Video Ads and Consumer Trust: Where 2026 Surveys Draw the Line
+== seo_title ==
+AI Video Ads: What US Consumers Accept in 2026 | ToucHigh
+== desc ==
+79% of Americans recently saw ads that looked AI-made. 2026 surveys show where AI video ads are still fine and where synthetic people and voices cost trust.
+== dek ==
+American shoppers say they can spot AI-made ads, and many dislike them. Yet the 2026 surveys don't say "never use AI". They draw a clear line, and a small seller can work with it.
+== section ==
+Ads for SMEs
+== tags ==
+AI video ads | Consumer trust | AI disclosure | Gen Z | Creative review
+== keywords ==
+ai video ads, ai generated ads consumer trust, ai avatar video, ugc ads, ai in advertising survey, disclose ai in ads
+== read ==
+5
+== q ==
+We've started making AI video ads for our Shopify store. Are US shoppers turned off by them, and where should we draw the line?
+== a ==
+Partly. In the 2026 Bentley University-Gallup survey, 79% of US adults said they had recently seen ads that looked AI-made, and 49% view businesses' use of AI in ads negatively. But 75% accept AI for brainstorming or early drafts when it is clearly disclosed. The line is synthetic people and voices: 62% call them unacceptable even with disclosure. Use AI behind the scenes and keep real people and real voices on screen.
+== takeaways ==
+- In the 2026 Bentley University-Gallup survey of 3,270 US adults, 79% said they had seen ads in the past 30 days that looked AI-made.
+- 75% of Americans accept AI for brainstorming or early drafts of ads when it is clearly disclosed; only 53% accept it for the final text, images or video.
+- 62% say using AI to create people or voices in ads is unacceptable even when disclosed, rising to 73% among 18 to 29 year olds.
+- A July 2026 Rival Technologies survey of 901 North Americans aged 18 to 29 found 72% had taken action against a brand over AI-made marketing, according to eMarketer.
+- A practical rule: green for AI as a helper, amber for fully AI-made scenes, red for synthetic people and voices.
+== alt ==
+Three clay traffic-light panels side by side, green, amber and red, each holding a small icon: a pencil draft, a product video and a synthetic face mask.
+== body ==
+<p>Most American shoppers now believe they can spot an AI-made ad, and many don't like what they see. The 2026 <a href="https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx">Bentley University-Gallup Business in Society survey</a> found that 79% of US adults had seen ads in the previous 30 days that looked AI-made to them. Yet the same survey shows people are not rejecting AI outright. They draw a line, and it runs between AI as a helper and AI as a fake person.</p>
+
+<p>For a small seller weighing AI video ads, that line is more useful than a simple yes or no. Below is what the 2026 surveys found, turned into a red, amber and green list you can use in your next creative review.</p>
+
+<h2>Do consumers notice AI video ads?</h2>
+
+<p>Yes, or at least they think they do. Gallup surveyed 3,270 US adults on its probability-based panel between 4 and 11 May 2026. Besides the 79% who recalled ads that looked AI-made, 49% said they view businesses' use of AI in advertising negatively, 19% positively and 32% neither way.</p>
+
+<p>Note what the 79% measures: ads people <em>believed</em> were AI-made. Some weren't, and some AI-assisted ads surely went unnoticed. The lesson holds either way. If a viewer decides a face or a voice is synthetic, they judge your brand on that impression, whatever your production notes say.</p>
+
+<h2>Where do Americans draw the line on AI in ads?</h2>
+
+<p>The survey asked about three uses of AI. Acceptance falls sharply as AI moves from behind the scenes to on screen.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Use of AI in an ad</th><th>Acceptable</th><th>Unacceptable</th></tr></thead>
+<tbody>
+<tr><td>Brainstorming or early drafts, clearly disclosed</td><td>75%</td><td>25%</td></tr>
+<tr><td>Producing the final text, images or video</td><td>53%</td><td>46%</td></tr>
+<tr><td>Creating people or voices, even when disclosed</td><td>38%</td><td>62%</td></tr>
+</tbody>
+</table></div>
+
+<p>The middle row is the honest grey zone, a near even split. The bottom row is where the risk sits. Disclosure wins acceptance for drafting, but it doesn't rescue synthetic people: six in ten Americans object to them even when the brand is open about it.</p>
+
+<h2>Are younger buyers more critical of AI-made ads?</h2>
+
+<p>Yes, which matters if you sell through TikTok or Instagram. In the Gallup data, 66% of 18 to 29 year olds view AI in ads negatively, against 38% of 45 to 59 year olds. In the youngest group, 73% call AI-created people or voices unacceptable, and only 40% accept AI for final ad content.</p>
+
+<p>A note from <a href="https://www.emarketer.com/content/young-consumers-push-back-against-ai-made-ads">eMarketer</a> adds a second survey. Rival Technologies polled 901 consumers aged 18 to 29 in the US and Canada in July 2026, and 72% said they had taken action against a brand because of its AI-made marketing. The write-up doesn't say what those actions were, so treat it as a direction, not a measure of lost sales. eMarketer also cites Talker Research, working for Auros, finding that 44% of US adults go out of their way to shop with brands that don't use AI in their marketing. No sample size or date is given for that figure.</p>
+
+<h2>Which uses of AI in ads are safe, risky or off-limits?</h2>
+
+<p>Here is how we turn the survey lines into rules for a small team. The colours are our judgement, built on the numbers above, not a platform rule.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Light</th><th>Use</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Green</td><td>AI for ideas, hooks, scripts and first drafts that a person edits</td><td>75% accept it when disclosed</td></tr>
+<tr><td>Green</td><td>AI editing of real footage: cutting, resizing, captions, subtitle drafts</td><td>The product and the people are real; AI does the craft work</td></tr>
+<tr><td>Amber</td><td>Fully AI-generated scenes, product shots or B-roll in the final ad</td><td>Near even split: 53% acceptable, 46% not</td></tr>
+<tr><td>Red</td><td>Synthetic presenters posing as customers, reviewers or staff</td><td>62% object even with disclosure; 73% among 18 to 29s</td></tr>
+<tr><td>Red</td><td>Synthetic or cloned voices, including AI narration</td><td>The survey groups voices with people; a real recorded voice is cheap</td></tr>
+</tbody>
+</table></div>
+
+<p>Amber means "allowed with care": the product must look exactly as it ships, and you test the AI version against real footage before scaling it. Red doesn't mean avatars have no place in your account; we look at where they can earn one in <a href="/blog/ai-avatars-vs-real-ugc-ads/">AI avatars vs real UGC creators</a>. It means the trust cost is real, and it lands hardest when a synthetic person implies a personal experience nobody had.</p>
+
+<h2>How should a small seller disclose AI use in ads?</h2>
+
+<p>Gallup's 75% figure for drafting was measured on the condition that the AI use is clearly disclosed. Two habits follow from that.</p>
+
+<ul>
+<li><strong>Don't hide it.</strong> If a platform adds an AI label to your ad, leave it. Where AI is a helper, the survey suggests disclosure costs you little, while an ad that viewers decide was hiding something can cost a lot more.</li>
+<li><strong>Say what is real.</strong> A short line such as "scene created with AI; product shown as it ships" tells a buyer what they can rely on.</li>
+</ul>
+
+<p>The same question comes up in organic feeds, where generic AI posts struggle to stand out; we covered that side in <a href="/blog/en/ai-slop-brand-content-standout/">how brands avoid getting buried</a>. In ads the stakes are higher, because you pay for every impression a weak creative gets.</p>
+
+<h2>What should you check before scaling AI video ads?</h2>
+
+<ol>
+<li><strong>Colour-code at script stage.</strong> Run each concept through the list above before anything is rendered, when changes are cheap.</li>
+<li><strong>Match the product exactly.</strong> Colour, size and packaging must match what arrives at the door. A flattering AI scene invites returns and angry reviews.</li>
+<li><strong>Test against real footage.</strong> Give an AI version and a real-footage version equal budget before switching the account over. We explain why in <a href="/blog/ai-video-cheaper-test-more/">spend AI savings on more tests</a>.</li>
+<li><strong>Read the comments early.</strong> Words like "AI" or "fake" under your first ads are a warning that arrives faster than a drop in conversion rate.</li>
+<li><strong>Keep a human format live for young audiences.</strong> If 18 to 29 year olds are your buyers, they are the group most likely to object.</li>
+</ol>
+
+<h2>Does this mean you should stop using AI video ads?</h2>
+
+<p>No. The surveys describe where AI saves money without costing trust: ideas, drafts, edits and versions of real footage. Spend part of those savings on the things buyers still want from people, such as a real customer, a real voice and a product that looks the way it will arrive. That split keeps AI video ads cheap to make and believable to watch.</p>
+== insight_quote ==
+Let AI do the work buyers never see, and keep people where they look.
+== insight ==
+Signalling theory in economics holds that a message persuades when it is costly or hard to fake. A real customer on camera is a costly signal; a synthetic one costs almost nothing, and the surveys suggest viewers discount it accordingly.
+== prop_eyebrow ==
+Social Autopilot · Ads
+== prop_intro ==
+ToucHigh helps small sellers use AI where it saves money and check creatives before they spend:
+== prop_items ==
+- pre-launch scoring of your ad creatives, so an AI-made version and a real-footage version can be compared before spend (a prediction, not a guarantee);
+- ad copy and social posts drafted in native US English from your real product facts, approved by you before anything goes out;
+- a review of your current ads against the green, amber and red list in this article.
+== prop_outro ==
+Book a 30-minute call and bring two or three of your current ads; we'll go through them together.
+== faq ==
+Q: What share of Americans have noticed AI-made ads?
+A: In the 2026 Bentley University-Gallup Business in Society survey of 3,270 US adults, 79% said they had seen ads in the past 30 days that looked AI-made. That measures perception, so it includes ads people believed were AI-made.
+Q: Is it acceptable to use AI to write ad scripts?
+A: Most Americans think so if you are open about it. Gallup found 75% consider AI for brainstorming or early drafts acceptable when clearly disclosed. Have a person edit the draft and check every product claim.
+Q: Are AI avatars in ads a problem for consumer trust?
+A: For many viewers, yes. 62% of US adults say using AI to create people or voices in ads is unacceptable even when disclosed, and 73% of 18 to 29 year olds say so. If you use avatars, avoid any role that implies personal use, such as a customer testimonial.
+Q: Do young shoppers avoid brands that use AI in marketing?
+A: Some say they do. eMarketer reports a July 2026 Rival Technologies survey in which 72% of North Americans aged 18 to 29 had taken action against a brand over AI-made marketing. The survey summary doesn't say what those actions were.
+== note ==
+We wrote this because sellers keep asking us whether AI video ads will hurt their brand, and the 2026 surveys give a clearer answer than either the enthusiasts or the critics.

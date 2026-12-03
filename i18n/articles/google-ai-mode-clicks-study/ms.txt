@@ -1,0 +1,120 @@
+== title ==
+Google AI Mode Mengurangkan Klik dalam Ujian Melibatkan 1,100 Orang. Apa Patut Dilakukan Penjual
+== seo_title ==
+Google AI Mode Mengurangkan Klik: Di Sebalik Ujian 1,100 Pengguna | ToucHigh
+== desc ==
+Eksperimen rawak mendapati Google AI Mode mengurangkan klik ke laman web sebanyak 18.8 mata dan tidak meningkatkan kepuasan. Maksudnya bagi kedai dan perkara yang perlu diubah.
+== dek ==
+Penyelidik mengalihkan carian Google 1,100 orang ke versi Google yang berbeza selama seminggu. Kumpulan AI Mode jauh kurang mengklik dan kurang menyukainya. Berikut kajian itu dalam bahasa mudah, jawapan Google, dan perubahan yang berbaloi dibuat.
+== section ==
+SEO
+== tags ==
+Google AI Mode | AI Overviews | Carian tanpa klik | Trafik organik | Penyelidikan
+== keywords ==
+google ai mode, kajian klik google ai mode, trafik laman web ai mode, seo ai overviews, zero click search, trafik organik google menurun
+== read ==
+5
+== q ==
+Semua orang kata Google AI Mode sedang membunuh klik, tetapi adakah bukti sebenar? Dan jika benar, apa yang sepatutnya diubah oleh kedai dalam talian yang kecil?
+== a ==
+Ya, kini ada bukti eksperimen. Dalam eksperimen lapangan yang dipradaftar melibatkan kira-kira 1,100 pengguna di AS, penyelidik dari University of Pennsylvania dan Northeastern University mendapati orang yang dipindahkan ke Google AI Mode mengklik ke laman web luar pada kadar 18.8 mata peratusan lebih rendah berbanding pengguna Google biasa, dan menilai carian kurang memuaskan. Google berhujah ciri AInya melengkapi laman web. Bagi kedai, tindak balas praktikalnya ialah menjejak permintaan jenama dan bukan sesi mentah, membina halaman yang menjawab soalan perbandingan yang khusus, dan berhenti bergantung pada kata kunci umum yang luas untuk trafik.
+== takeaways ==
+- Dalam eksperimen itu, Google AI Mode menurunkan kadar klik ke laman web luar sebanyak 18.8 mata peratusan berbanding Google biasa.
+- Kumpulan AI Mode memberi Google penilaian lebih rendah bagi kepuasan, kebergunaan dan kepercayaan, dan berkata mereka lebih cenderung mencuba Bing.
+- Menyembunyikan AI Overviews menaikkan klik sebanyak 2.7 mata dalam analisis utama, keputusan yang menurut kertas kajian itu tidak signifikan secara statistik.
+- Kertas kajian itu dimuat naik ke arXiv pada 18 Ogos 2026, belum disemak rakan setara dan masih membawa tera air "Draft".
+- Angka Reuters Institute berdasarkan data Chartbeat menunjukkan trafik carian Google kepada penerbit jatuh 33% di peringkat global dan 38% di AS dalam tempoh setahun hingga November 2025.
+== alt ==
+Bar carian daripada tanah liat di bahagian atas dengan kad jawapan besar yang bercahaya di bawahnya, manakala jubin laman web kecil berada jauh di bawah, dihubungkan oleh laluan bertitik halus yang hanya dicapai oleh segelintir kursor kecil.
+== body ==
+<p>Google AI Mode dengan pantas menjadi sesuatu yang dicari orang dengan namanya sendiri. Apabila kami menyemak Google Keyword Planner pada Disember 2026, carian "google ai mode" di AS berada dalam julat 100,000 hingga 1 juta sebulan, kira-kira sepuluh kali ganda berbanding setahun sebelumnya. Pemilik kedai terus bertanya perkara yang sama: apabila orang mencari dengan cara ini, adakah mereka masih mengklik ke laman saya?</p>
+
+<p>Kebanyakan bukti setakat ini ialah carta trafik yang menurun ketika ciri AI semakin meluas. Itu menunjukkan masa, bukan punca. Satu eksperimen lapangan rawak oleh penyelidik di University of Pennsylvania dan Northeastern University jauh lebih hampir kepada sebab dan akibat. Berikut apa yang dilakukannya, apa yang ditemuinya, apa kata Google, dan apa yang patut diubah oleh kedai kecil.</p>
+
+<h2>Apakah yang diuji dalam kajian Google AI Mode ini?</h2>
+
+<p>Penyelidik merekrut peserta di AS pada Mac 2026 dan meminta mereka memasang sambungan pelayar. Selepas tiga hari carian biasa untuk menetapkan garis dasar, setiap orang ditetapkan secara rawak kepada salah satu daripada tiga versi Google selama tujuh hari, menurut <a href="https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/">ulasan terperinci PPC Land tentang kertas kajian itu</a>:</p>
+
+<ul>
+<li><strong>Current Search:</strong> Google biasa, termasuk AI Overviews. Ini kumpulan kawalan.</li>
+<li><strong>No AI Search:</strong> Google dengan AI Overviews disembunyikan.</li>
+<li><strong>AI Mode Search:</strong> setiap carian Google dihantar terus ke AI Mode.</li>
+</ul>
+
+<p>Daripada 1,444 orang yang mendaftar, 1,100 menghasilkan data pelayaran yang boleh digunakan, dibahagikan lebih kurang sama rata antara kumpulan. Hipotesis kajian dipradaftar di Open Science Framework, jadi pasukan itu sudah komited dengan apa yang akan diuji sebelum melihat sebarang keputusan. Penetapan rawak inilah yang membezakan kajian ini: kumpulan-kumpulannya serupa dalam segala hal kecuali versi Google yang mereka gunakan.</p>
+
+<h2>Sejauh mana AI Mode mengurangkan klik ke laman web?</h2>
+
+<p>Dengan jurang yang besar. Orang yang ditolak ke AI Mode mengklik ke laman web luar pada kadar 18.8 mata peratusan lebih rendah berbanding kumpulan kawalan. Apabila penyelidik mengira setiap perbualan AI Mode sebagai satu carian, kaedah yang lebih memihak kepada AI Mode, jurangnya masih 14.9 mata.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Ukuran (AI Mode lwn. Google biasa)</th><th>Perubahan yang dilaporkan dalam kertas kajian</th></tr></thead>
+<tbody>
+<tr><td>Kadar klik ke laman web luar</td><td>18.8 mata lebih rendah</td></tr>
+<tr><td>Klik luar setiap orang sehari</td><td>2.27 kurang</td></tr>
+<tr><td>Bahagian pengguna yang mengklik iklan</td><td>42.7 mata lebih rendah (AI Mode tidak memaparkan iklan pada masa itu)</td></tr>
+<tr><td>Bahagian pengguna yang mengklik ke Reddit</td><td>21.2 mata lebih rendah</td></tr>
+<tr><td>Kepuasan (tinjauan)</td><td>0.73 sisihan piawai lebih rendah</td></tr>
+<tr><td>Niat beralih ke Bing (skala 7 mata)</td><td>1.25 mata lebih tinggi</td></tr>
+</tbody>
+</table></div>
+
+<p>Keputusan kepuasan itulah yang mengejutkan. Hujah biasa untuk carian yang mendahulukan jawapan ialah orang mendapat apa yang mereka perlukan dengan lebih cepat, jadi klik yang berkurangan tidak menjadi masalah. Di sini, kumpulan AI Mode memberi Google penilaian lebih rendah bagi kebergunaan, kepuasan, kepercayaan dan rasa kawalan mereka. Dalam jawapan terbuka, ada yang berkata lebih sukar untuk sampai ke laman web khusus yang mereka mahukan.</p>
+
+<h2>Adakah menyembunyikan AI Overviews mengembalikan klik?</h2>
+
+<p>Mungkin sedikit, tetapi bukti bahagian ini lemah. Kadar klik kumpulan No AI adalah 2.7 mata lebih tinggi berbanding kumpulan kawalan, yang menurut kertas kajian itu tidak signifikan secara statistik dalam analisis utamanya. Perubahan pada kod halaman Google telah merosakkan penapis sambungan itu semasa kajian, jadi hanya kira-kira separuh AI Overviews yang benar-benar disembunyikan.</p>
+
+<p>Selepas mengambil kira perkara itu, penulis menganggarkan peningkatan 8.8 mata. PPC Land menegaskan bahawa pelarasan ini tiada dalam pelan yang dipradaftar, dan kertas kajian itu mengakuinya. Bacaan yang adil: AI Overviews mungkin menyebabkan sedikit kehilangan klik, manakala AI Mode menyebabkan kehilangan yang jauh lebih banyak.</p>
+
+<h2>Apa kata Google tentang AI Mode dan trafik laman web?</h2>
+
+<p>Pendirian Google, seperti yang diterangkan oleh kertas kajian itu dan PPC Land, ialah ciri AInya melengkapi web terbuka dan mengekalkan trafik rujukan yang stabil. Pada Ogos 2025, eksekutif Google Search Liz Reid berkata jumlah klik organik agak stabil dari tahun ke tahun dan klik berkualiti yang keluar sedikit lebih banyak. Pada Mei 2026, Google berkata AI Mode telah melepasi 1 bilion pengguna aktif bulanan.</p>
+
+<p>Jumlah yang stabil dan kadar klik yang menurun boleh berlaku serentak jika orang lebih kerap membuat carian. Tetapi data luar menunjuk ke arah sebaliknya. Laporan trend 2026 Reuters Institute, menggunakan data Chartbeat yang dilaporkan oleh <a href="https://pressgazette.co.uk/publishers/digital-journalism/google-traffic-down-2025-trends-report-2026/">Press Gazette</a>, mendapati trafik carian Google kepada penerbit jatuh 33% di peringkat global dan 38% di AS dalam tempoh setahun hingga November 2025. Analisis Pew Research Center yang dipetik dalam kertas kajian itu mendapati orang mengklik hasil tradisional pada 8% lawatan yang memaparkan ringkasan AI, berbanding 15% lawatan tanpanya.</p>
+
+<h2>Berapa banyak pemberat yang patut diberi penjual kepada satu kajian?</h2>
+
+<p>Anggap ia bukti kukuh tentang hala tuju, bukan ramalan untuk kedai anda. Kertas kajian itu dimuat naik ke arXiv pada 18 Ogos 2026, belum disemak rakan setara, dan setiap halaman PDFnya masih membawa tera air "Draft". Peserta direkrut dalam talian dan kebanyakannya muda serta berpendidikan universiti.</p>
+
+<p>Persediaannya juga lebih ekstrem daripada kehidupan seharian. Sebelum penetapan, hanya 0.6% carian peserta menggunakan AI Mode, dan kajian itu kemudian memaksa kesemuanya ke dalam AI Mode. Ia mengukur klik ke laman berita, Reddit dan web yang lebih luas, bukan perjalanan membeli-belah secara khusus. Walaupun begitu, ini ujian paling bersih yang ada, dan ia selari dengan data trafik.</p>
+
+<h2>Apa yang patut diubah oleh kedai apabila Google AI Mode berkembang?</h2>
+
+<p>Anda tidak boleh mematikan AI Mode untuk pelanggan anda. Apa yang boleh anda kawal ialah halaman mana yang masih meraih klik dan cara anda menilai kejayaan apabila klik yang tiba semakin sedikit.</p>
+
+<ol>
+<li><strong>Jejak permintaan jenama, bukan sesi sahaja.</strong> Dalam Search Console, asingkan pertanyaan berjenama (nama kedai atau produk anda) daripada pertanyaan umum. Jika tera pertanyaan berjenama kekal sementara klik pertanyaan umum jatuh, jawapan AI sedang mengendalikan penyelidikan awal dan pembeli masih menemui anda kemudian. Panduan kami tentang <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">membaca trafik AI Overviews dan AI Mode dalam Search Console</a> menunjukkan tempat untuk dilihat.</li>
+<li><strong>Bina halaman yang menjawab soalan perbandingan.</strong> Soalan khusus, seperti papan pemotong buluh mana yang tahan mesin basuh pinggan atau berapa MOQ yang diterima kilang acuan silikon, ialah tempat jawapan AI bergantung pada halaman terperinci dan tempat pembeli masih mengklik untuk menyemak. Gunakan jadual perbandingan, spesifikasi sebenar dan pertukaran baik buruk yang jujur.</li>
+<li><strong>Berhenti bertaruh pada kata kunci utama yang umum.</strong> Pertanyaan luas satu dan dua perkataan paling mudah diselesaikan oleh jawapan AI tanpa klik. Kedudukan untuk pertanyaan itu semakin kurang bernilai setiap suku tahun.</li>
+<li><strong>Tawarkan apa yang tidak dapat diberikan ringkasan.</strong> Alat saiz, tempoh penghantaran ke negeri-negeri di AS, foto produk sebenar, borang permintaan sampel: sebab untuk berkunjung yang tidak dapat digantikan oleh kad jawapan.</li>
+<li><strong>Semak semula iklan carian di dalam AI Mode.</strong> Penurunan klik iklan dalam kajian itu berlaku ketika AI Mode tidak membawa iklan. Google memperkenalkan iklan beli-belah bertaja dalam AI Mode pada Februari 2026, jadi uji kempen anda dan jangan menganggap ia berprestasi seperti dahulu.</li>
+<li><strong>Sasarkan untuk disebut dalam jawapan.</strong> Apabila jawapan AI memetik jenama anda, anda kekal dalam ingatan pembeli walaupun tanpa klik. Penjelasan kami tentang <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO dan AEO</a> menerangkan bezanya dengan kedudukan, dan artikel kami tentang <a href="/blog/en/ai-overviews-branded-queries-seo-traffic/">AI Overviews dan carian berjenama</a> menunjukkan mengapa istilah jenama juga perlu dipantau.</li>
+</ol>
+
+<p>Kajian ini tidak bermakna carian sudah berakhir sebagai saluran. Maksudnya, klik semakin menjadi ganjaran bagi halaman yang menjawab sesuatu yang tidak dapat dijawab oleh ringkasan AI, dan keterlihatan di dalam jawapan itu sendiri menjadi matlamat tersendiri. <a href="/#geo">Perkhidmatan GEO</a> kami dibina sekitar matlamat kedua itu.</p>
+== insight_quote ==
+Apabila jawapan muncul dahulu, klik menjadi pilihan.
+== insight ==
+Ahli ekonomi membezakan barang pelengkap, yang saling meningkatkan permintaan, daripada barang pengganti, yang saling menggantikan. Google berkata jawapan AI melengkapi laman web; eksperimen ini antara ujian rawak pertama terhadap dakwaan itu, dan bagi AI Mode keputusannya menghala ke arah penggantian.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Iklan
+== prop_intro ==
+GEO Autopilot ToucHigh dibina untuk dunia carian di mana semakin sedikit orang mengklik:
+== prop_items ==
+- audit tentang di mana kedai anda tiada dalam jawapan ChatGPT, Perplexity, Google AI Mode dan AI Overviews;
+- halaman perbandingan, jawapan dan fakta produk yang ditulis dan diterbitkan untuk anda, menyasarkan soalan khusus yang ditanya pembeli;
+- bahagian petikan AI dijejak bersama carian berjenama, supaya anda dapat melihat keterlihatan yang tidak pernah muncul sebagai klik.
+== prop_outro ==
+Tempah panggilan strategi 30 minit dan kami akan melihat bagaimana kedai anda muncul dalam jawapan AI hari ini.
+== faq ==
+Q: Apakah Google AI Mode?
+A: Ia mod carian perbualan Google, yang membalas dengan jawapan yang ditulis AI dan sebilangan kecil pautan dan bukan senarai hasil. Google berkata pada Mei 2026 bahawa AI Mode telah melepasi 1 bilion pengguna aktif bulanan.
+Q: Adakah kajian ini membuktikan bahawa AI Overviews mengurangkan klik?
+A: Tidak secara muktamad. Menyembunyikan AI Overviews menaikkan klik sebanyak 2.7 mata dalam analisis utama, yang tidak signifikan secara statistik, sebahagiannya kerana perubahan halaman Google menyebabkan penapis tidak berfungsi bagi sebahagian besar tempoh kajian. Keputusan yang kukuh adalah untuk AI Mode.
+Q: Adakah kajian klik AI Mode ini telah disemak rakan setara?
+A: Belum. Ia dimuat naik ke arXiv pada 18 Ogos 2026 sebagai pracetak dan masih membawa tera air "Draft". Ia dipradaftar, yang menjadikannya lebih boleh dipercayai berbanding kebanyakan analisis trafik, tetapi penemuannya boleh berubah semasa semakan.
+Q: Bagaimana saya tahu sama ada AI Mode menjejaskan trafik kedai saya?
+A: Bandingkan klik dan tera Search Console bagi pertanyaan berjenama dan tidak berjenama sepanjang beberapa bulan. Klik pertanyaan umum yang jatuh dengan tera yang stabil dan permintaan jenama yang stabil menunjukkan jawapan AI sedang menyerap penyelidikan awal, bukan pembeli yang hilang minat terhadap anda.
+== note ==
+Kami menulis ini kerana pemilik kedai terus menghantar carta trafik kepada kami dan bertanya sama ada AI Mode puncanya, dan ini kajian pertama yang menjawab dengan eksperimen, bukan korelasi.

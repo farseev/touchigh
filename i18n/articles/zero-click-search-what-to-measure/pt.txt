@@ -1,0 +1,115 @@
+== title ==
+Busca zero clique: dois terços das buscas no Google terminam sem um clique
+== seo_title ==
+Busca zero clique em 2026: o que medir no lugar do tráfego | ToucHigh
+== desc ==
+Dados da SparkToro mostram que 68% das buscas no Google nos EUA terminaram sem clique no início de 2026. Veja um painel de cinco métricas para medir a visibilidade quando o tráfego cai.
+== dek ==
+As visitas ao site costumavam ser um bom indicador de quão visível você era na busca. Essa relação está se quebrando. Veja os números de 2026, o que eles podem e não podem dizer, e um painel simples que uma equipe pequena consegue atualizar todo mês.
+== section ==
+Mensuração
+== tags ==
+Busca zero clique | Mensuração | Visibilidade na busca por IA | Busca de marca | KPIs
+== keywords ==
+busca zero clique, zero click search, pesquisas sem clique 2026, visibilidade na busca por ia, medir visibilidade da marca sem tráfego, ai overviews seo, kpis de seo 2026
+== read ==
+4
+== q ==
+Nosso tráfego orgânico não para de cair, mas as vendas não caíram tanto. Estamos ficando menos visíveis ou só estamos medindo a coisa errada?
+== a ==
+Provavelmente a segunda opção. A análise de 2026 da SparkToro sobre dados do painel da Similarweb mostrou que 68% das buscas no Google nos EUA de janeiro a abril de 2026 terminaram sem clique, e só cerca de 232 a cada 1.000 buscas enviaram um clique para a web aberta. Quando a maioria das buscas termina no próprio Google, queda de tráfego não prova queda de visibilidade. Acompanhe cinco coisas além das sessões: demanda de busca pela marca, participação em citações de IA, conversões assistidas, engajamento nas redes sociais e visitas diretas e recorrentes.
+== takeaways ==
+- A SparkToro constatou que 68% das buscas no Google nos EUA de janeiro a abril de 2026 terminaram sem clique, ante cerca de 60% em seu estudo de 2024, que usou um painel de dados diferente.
+- A cada 1.000 buscas no Google nos EUA, cerca de 232 cliques chegaram à web aberta, segundo o resumo dos dados feito pelo Search Engine Journal.
+- Só 0,34% das buscas do conjunto de dados passaram para o Google AI Mode, então por enquanto o AI Mode explica pouco do aumento das buscas zero clique.
+- A participação dos anúncios pagos nos cliques subiu de 1% para 6%, mas Rand Fishkin alerta que o número de 2024 provavelmente estava subestimado.
+- O rastreador da Ahrefs mostrou que a participação do Google no tráfego dos sites monitorados caiu 8 pontos entre junho de 2025 e maio de 2026.
+== alt ==
+Um painel de massinha em que o antigo medidor de visitas aparece apagado e cinza, enquanto novos medidores laranja de menções à marca, citações de IA e engajamento brilham com força.
+== body ==
+<p>Por vinte anos, pequenas empresas puderam tratar o tráfego orgânico como uma nota aproximada da sua visibilidade na busca. Se mais gente encontrava você no Google, mais gente visitava o seu site. Essa premissa não vale mais. A maioria das buscas no Google agora termina no próprio Google, então uma loja pode ser vista por mais compradores que no ano passado e ainda assim receber menos visitas.</p>
+
+<p>Este texto traz os números mais recentes sobre busca zero clique, seus limites e um painel substituto que uma equipe de duas pessoas consegue atualizar em uma hora por mês.</p>
+
+<h2>Quão comum é a busca zero clique em 2026?</h2>
+
+<p>Uma "busca zero clique" é uma busca que termina sem que a pessoa clique em nenhum resultado. No <a href="https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/">estudo de 2026 da SparkToro</a>, baseado no painel desktop e mobile da Similarweb nos EUA, 68% das buscas no Google de janeiro a abril de 2026 terminaram sem clique. <a href="https://www.techwyse.com/news/reports-data/google-zero-click-searches-68-percent-2026">A reportagem da TechWyse sobre o estudo</a> traz os números exatos: 68,01%, contra 60,45% no estudo de 2024 da SparkToro.</p>
+
+<p>O número de cliques importa mais que a porcentagem. Como <a href="https://searchenginejournal.com/google-search-sends-23-of-queries-to-the-open-web/578724/">resumiu o Search Engine Journal</a>, cada 1.000 buscas no Google nos EUA geraram cerca de 232 cliques para a web aberta, ou seja, sites que não pertencem ao Google. O estudo de 2024, com outro painel, contou 360.</p>
+
+<p>Os EUA não são o caso extremo. Os números por país da SparkToro, divulgados pelo <a href="https://onlinemarketing.de/seo/deutschland-am-wenigsten-zero-click-searches">OnlineMarketing.de</a>, colocam o Reino Unido no topo entre seis mercados, com 69,5%, e a Alemanha na última posição, com 62,1%.</p>
+
+<h2>Para onde vão os cliques que sobram?</h2>
+
+<p>Segundo o detalhamento do Search Engine Journal, 39% das buscas terminaram sem nenhuma outra ação, 29% levaram a outra busca no Google e 32% geraram um clique. Desses cliques, 66% foram para a web aberta, 27% para propriedades do próprio Google, como YouTube e Maps, e 6% para anúncios pagos.</p>
+
+<p>Para um vendedor, dois pontos se destacam. Uma grande parte das buscas é refinada, e não abandonada, então os compradores continuam pesquisando; só fazem mais isso dentro do Google. E as propriedades do Google ficam com mais de um quarto dos cliques, um dos motivos pelos quais um vídeo no YouTube ou um Perfil da Empresa no Google pode importar tanto quanto um post de blog.</p>
+
+<h2>O Google AI Mode está causando o aumento da busca zero clique?</h2>
+
+<p>Ainda não muito. Só 0,34% das buscas do conjunto de dados da SparkToro passaram para o AI Mode, e Fishkin acredita que ele teve um papel pequeno até agora. Dados da Ahrefs citados pelo Search Engine Journal mostram AI Overviews em mais de 20% das buscas, com taxas de cliques quase 60% menores quando aparecem, e esse é um fator maior hoje.</p>
+
+<p>Isso pode mudar rápido. Nosso resumo de <a href="/blog/google-ai-mode-clicks-study/">um experimento randomizado sobre o AI Mode e os cliques</a> mostra o quanto os cliques caem quando as pessoas de fato buscam no AI Mode. O conjunto de dados também exclui buscas feitas no app do Google, onde Fishkin espera que o comportamento zero clique seja maior.</p>
+
+<h2>Quanto você deve confiar nesses números?</h2>
+
+<p>Confie na direção e tenha cuidado com comparações precisas de um ano para o outro. Cada estudo usou um painel diferente: Jumpshot em 2016 e 2019, Datos em 2024 e Similarweb em 2026. O próprio Fishkin diz que a comparação entre anos é "um pouco como comparar laranjas com maçãs".</p>
+
+<p>O aumento dos cliques pagos de 1% para 6% é um bom exemplo. Fishkin alerta para não interpretar demais esse dado, porque o painel de 2024 tinha mais usuários de bloqueadores de anúncios que a média, então o número real de 2024 provavelmente era maior. Também é justo lembrar que a SparkToro vende software de pesquisa de público e que Fishkin está escrevendo um livro sobre marketing zero clique.</p>
+
+<p>O Google contesta o quadro geral. Liz Reid, VP de Search do Google, disse que o volume de cliques orgânicos está relativamente estável. O Search Engine Journal observa que ela está descrevendo o volume total, enquanto a SparkToro mede cliques por busca; as duas coisas podem ser verdade se as pessoas buscarem mais. Outros dados do rastreador de tráfego da Ahrefs, também divulgados pelo Search Engine Journal, mostraram uma queda de 8 pontos na participação do Google no tráfego dos sites monitorados entre junho de 2025 e maio de 2026.</p>
+
+<h2>O que uma equipe pequena deve medir em vez do tráfego?</h2>
+
+<p>Continue acompanhando as sessões, mas pare de tratá-las como a nota completa. Estas cinco métricas mostram se os compradores estão encontrando a sua marca mesmo quando não clicam:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Métrica</th><th>O que ela mostra</th><th>Onde obter</th></tr></thead>
+<tbody>
+<tr><td>Demanda de busca pela marca</td><td>Se mais gente está procurando você pelo nome</td><td>Consultas do Search Console que contêm a sua marca; Google Trends para o nome da sua marca</td></tr>
+<tr><td>Participação em citações de IA</td><td>Com que frequência as respostas de IA citam ou linkam você nas perguntas dos seus compradores</td><td>Uma lista fixa de 20 a 30 perguntas de compra feita todo mês no ChatGPT, Perplexity e Google AI Mode</td></tr>
+<tr><td>Conversões assistidas</td><td>Se busca, IA e redes sociais ajudam antes do último clique</td><td>Caminhos de conversão do GA4, mais uma pergunta "Como você nos conheceu?" no checkout</td></tr>
+<tr><td>Engajamento nas redes sociais</td><td>Se as pessoas agem em conteúdos que nunca geram clique</td><td>Salvamentos, compartilhamentos e comentários por post</td></tr>
+<tr><td>Visitas diretas e recorrentes</td><td>Se as pessoas voltam por conta própria depois de ver você em outro lugar</td><td>Canal direto e usuários recorrentes no GA4</td></tr>
+</tbody>
+</table></div>
+
+<p>As impressões do Search Console são uma sexta linha útil: mostram que o Google continua exibindo as suas páginas, mesmo quando ninguém clica.</p>
+
+<h2>Como montar um painel de busca zero clique?</h2>
+
+<ol>
+<li><strong>Escolha um mês de referência</strong> e registre os cinco números, mesmo que alguns sejam aproximados.</li>
+<li><strong>Escreva suas 20 a 30 perguntas de compra</strong> uma única vez, com as palavras que um comprador dos EUA usaria, e reutilize a mesma lista todo mês para que os resultados sejam comparáveis.</li>
+<li><strong>Separe as visitas vindas de IA no analytics.</strong> Nosso guia sobre <a href="/blog/en/ga4-ai-assistant-channel/">o canal de assistentes de IA do GA4</a> explica o que ele conta e o que deixa escapar.</li>
+<li><strong>Inclua uma pesquisa pós-compra.</strong> Uma única pergunta identifica compradores que encontraram você por uma resposta de IA ou um post nas redes e chegaram depois digitando a sua URL. Veja <a href="/blog/en/ai-attribution-post-purchase-survey/">nosso guia de pesquisas</a>.</li>
+<li><strong>Escolha métricas sociais que reflitam intenção,</strong> como salvamentos e compartilhamentos, em vez de número de seguidores. Nossa lista de <a href="/blog/social-media-metrics-that-matter-smes/">métricas de redes sociais que importam</a> entra nos detalhes.</li>
+<li><strong>Revise todo mês, avalie a cada trimestre.</strong> Os números mensais oscilam muito; procure uma tendência de três meses antes de mudar de estratégia.</li>
+</ol>
+
+<p>O interesse pelo termo em si ainda é modesto. Quando consultamos o Google Keyword Planner em dezembro de 2026, "zero click search" tinha entre 100 e 1.000 buscas mensais nos EUA. A maioria dos donos de negócio sente o efeito antes de ter um nome para ele.</p>
+== insight_quote ==
+Conte onde os compradores encontram você, não só onde eles chegam.
+== insight ==
+Psicólogos chamam isso de efeito do poste de luz: as pessoas procuram onde é mais fácil olhar, não onde a resposta tem mais chance de estar. Sessões são o número mais fácil de puxar, enquanto demanda de marca e menções em IA dão mais trabalho, mas é cada vez mais ali que está a evidência de visibilidade.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Anúncios
+== prop_intro ==
+A ToucHigh foi feita para medir e aumentar a visibilidade que não aparece como clique:
+== prop_items ==
+- o GEO Autopilot roda um conjunto fixo de perguntas de compradores no ChatGPT, Perplexity e nos recursos de IA do Google e acompanha sua participação em citações de IA ao longo do tempo;
+- ele escreve e publica as páginas e respostas que fecham as lacunas encontradas;
+- o Social Autopilot publica posts prontos para o mercado dos EUA e reporta salvamentos, compartilhamentos e comentários, para que o alcance social fique no mesmo painel.
+== prop_outro ==
+Agende uma conversa estratégica de 30 minutos e ajudaremos você a definir uma linha de base para o site da sua loja ou fábrica.
+== faq ==
+Q: O que é uma busca zero clique?
+A: Uma busca no Google que termina sem que a pessoa clique em nenhum resultado. Ela pode obter a resposta na própria página de resultados ou em um resumo de IA, refinar a busca ou simplesmente parar. A SparkToro estima que 68% das buscas no Google nos EUA terminaram assim de janeiro a abril de 2026.
+Q: Ainda vale a pena fazer SEO se a maioria das buscas não gera clique?
+A: Sim, mas avalie de outro jeito. A busca ainda envia cerca de 232 cliques para a web aberta a cada 1.000 buscas nos EUA, e as páginas que ranqueiam ou são citadas também influenciam o que as respostas de IA e as páginas de resultados dizem sobre você. Meça impressões, demanda de marca e citações, não só visitas.
+Q: O Google AI Mode é a principal causa das buscas zero clique?
+A: Ainda não, segundo os dados da SparkToro: só 0,34% das buscas passaram para o AI Mode de janeiro a abril de 2026. Os AI Overviews, que aparecem em mais de 20% das buscas segundo dados da Ahrefs, têm um efeito maior hoje.
+Q: Com que frequência uma pequena empresa deve revisar essas métricas?
+A: Registre todo mês e tome decisões a cada trimestre. Meses isolados oscilam por motivos que não têm a ver com o seu trabalho, então procure uma direção que se mantenha por três meses.
+== note ==
+Escrevemos este texto porque donos de negócio continuam julgando seu marketing por um número de tráfego que já não reflete como os compradores os encontram, e queríamos oferecer um painel que eles realmente consigam manter.

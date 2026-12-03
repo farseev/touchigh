@@ -1,0 +1,108 @@
+== title ==
+Vous utilisez un générateur de vidéos IA ? Les règles de YouTube contre l'« AI slop » pour les marques
+== seo_title ==
+Générateur de vidéos IA : les règles de YouTube sur l'AI slop | ToucHigh
+== desc ==
+YouTube a précisé quelles vidéos fortement générées par IA ne peuvent pas toucher de revenus publicitaires. Ce que ses règles sur l'AI slop et ses mentions IA signifient pour les marques qui utilisent un générateur de vidéos IA, avec une checklist.
+== dek ==
+YouTube n'a pas interdit la vidéo IA en juillet 2026. La plateforme a précisé quels types de vidéos ne peuvent pas être monétisés. Les chaînes de marque vivent rarement des revenus publicitaires, mais ces trois catégories sont un bon repère de ce qu'il ne faut pas publier.
+== section ==
+Réseaux sociaux
+== tags ==
+YouTube | Générateur de vidéos IA | AI slop | Marketing YouTube Shorts | Mentions IA
+== keywords ==
+générateur de vidéo IA, politique YouTube AI slop, marketing YouTube Shorts, vidéo marketing, mention IA YouTube, contenu non authentique YouTube, monétisation YouTube vidéo IA
+== read ==
+4
+== q ==
+Nous réalisons des Shorts produits avec un générateur de vidéos IA. Les nouvelles règles de YouTube sur l'« AI slop » vont-elles pénaliser la chaîne de notre marque ?
+== a ==
+Pas si vos vidéos sont originales et honnêtes. En juillet 2026, YouTube a précisé que trois types de contenus ne peuvent pas être monétisés dans son Programme Partenaire : les vidéos génériques, répétitives ou basées sur des modèles ; les contenus conçus pour choquer ou manipuler les spectateurs ; et les personnages IA qui abordent des sujets sensibles comme la santé, la finance ou les questions juridiques. YouTube affirme que l'IA en elle-même ne pose pas problème. Évitez ces trois schémas, déclarez les contenus IA réalistes dans YouTube Studio et donnez à chaque vidéo quelque chose que seule votre marque peut montrer.
+== takeaways ==
+- Les consignes clarifiées du Programme Partenaire YouTube sur le « contenu non authentique » sont entrées en vigueur le 16 juillet 2026 ; YouTube les présente comme une lecture plus claire des règles existantes, et non comme une nouvelle politique.
+- Trois types de contenus ne peuvent pas être monétisés : les vidéos génériques, répétitives ou basées sur des modèles ; les contenus choquants ou manipulateurs, comme les faux sauvetages d'animaux destinés à appâter ; et les personnages IA qui abordent la santé, la finance ou les questions juridiques.
+- Selon TechCrunch, les chaînes qui comptent trop de contenus de l'un de ces trois types ne peuvent pas monétiser, et les chaînes consacrées à des contenus rebutants sont exclues du Programme Partenaire.
+- YouTube impose aux créateurs de déclarer les contenus réalistes générés ou modifiés par IA ; l'aide à l'écriture de scripts, les sous-titres, les miniatures et les filtres beauté n'ont pas à être déclarés.
+- YouTube affirme qu'une mention de déclaration ne change pas, à elle seule, la façon dont une vidéo est recommandée ni sa capacité à générer des revenus.
+== alt ==
+Un tapis roulant en pâte à modeler produit des vignettes vidéo grises identiques qui tombent dans une poubelle, tandis qu'une main pose sur un piédestal une seule vignette vidéo orange, différente des autres.
+== body ==
+<p>En juillet 2026, YouTube a détaillé quelles vidéos fortement générées par IA ne peuvent plus toucher de revenus publicitaires, et les gros titres ont parlé d'une offensive contre l'« AI slop » (contenu IA bas de gamme produit en masse). Pour une marque qui réalise des Shorts avec un générateur de vidéos IA, la vraie nouvelle est plus limitée. YouTube n'a pas interdit la vidéo IA. La plateforme a décrit trois schémas qu'elle ne veut pas rémunérer, et ces schémas forment une bonne checklist avant publication, même si votre chaîne ne gagne jamais un centime grâce aux publicités.</p>
+
+<p>La vidéo IA est désormais courante. Lorsque nous avons consulté Google Trends en décembre 2026, l'intérêt mondial pour « Sora » était tombé bien en dessous de ses pics du lancement, tandis que les recherches sur le terme générique « AI video generator » restaient stables. L'effet de nouveauté est passé ; le travail reste. La question de la qualité n'en devient que plus pressante.</p>
+
+<h2>Qu'est-ce que YouTube a changé concernant l'AI slop en juillet 2026 ?</h2>
+
+<p>La plateforme a mis à jour les consignes de monétisation du Programme Partenaire YouTube (YPP), le dispositif qui partage les revenus publicitaires avec les créateurs. <a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/">TechCrunch</a> rapporte que les changements sont entrés en vigueur le 16 juillet 2026, s'appliquent à tous les membres du YPP et prolongent une mesure de juillet 2025 contre les vidéos répétitives produites en masse. YouTube présente cette mise à jour comme une explication plus claire de ses règles existantes sur le « contenu non authentique », et non comme une nouvelle politique.</p>
+
+<p>Matt Halprin, vice-président de YouTube chargé de la confiance et de la sécurité, a expliqué le raisonnement dans une vidéo de Creator Insider. L'IA permet de produire beaucoup de vidéos, et certaines sont vraiment bonnes. Ce que YouTube rejette, c'est la production industrielle de contenus, qu'il a décrite comme « ce que nous ne voulons pas avoir dans le YPP ».</p>
+
+<h2>Quelles vidéos ne peuvent pas être monétisées selon les règles de YouTube sur l'AI slop ?</h2>
+
+<p>Les consignes citent trois types. La colonne de droite est notre traduction pour une chaîne typique de marque transfrontalière.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Catégorie</th><th>Ce que YouTube entend par là</th><th>Exemple de marque à éviter</th></tr></thead>
+<tbody>
+<tr><td>Générique, répétitif ou basé sur des modèles</td><td>Des vidéos presque identiques, faciles à produire avec l'IA, des images de synthèse ou des modèles ; des tutoriels qui répètent ce qui est déjà courant sur YouTube</td><td>Trente Shorts par semaine à partir d'un seul modèle, où seul le produit change</td></tr>
+<tr><td>Rebutant ou choquant</td><td>Des vidéos conçues pour bouleverser ou manipuler émotionnellement les spectateurs afin de faire des vues, comme un animal en détresse qui est ensuite sauvé</td><td>Un « sauvetage » mis en scène ou un faux accident pour mettre en valeur un produit pour animaux ou un accessoire auto</td></tr>
+<tr><td>Personnages IA sur des sujets sensibles</td><td>Des personnages IA, que TechCrunch décrit comme des représentations de personnes réelles créées par IA, qui parlent de finance, de questions juridiques, de santé ou de médecine</td><td>Un « médecin » IA qui recommande votre pistolet de massage ou votre complément alimentaire</td></tr>
+</tbody>
+</table></div>
+
+<p>Les conséquences diffèrent. Selon TechCrunch, toute chaîne qui compte trop de contenus de l'un de ces trois types ne peut pas monétiser, et les chaînes consacrées à des contenus rebutants sont exclues du YPP, qu'elles utilisent l'IA ou non. <a href="https://techrepublic.com/article/news-youtube-ai-video-monetization-rules">TechRepublic</a> souligne que le principal risque est de perdre la monétisation, pas de voir ses vidéos supprimées, et que les créateurs qui utilisent l'IA pour le montage, l'écriture ou la production peuvent toujours être éligibles si leurs vidéos apportent une valeur unique.</p>
+
+<h2>Les règles de monétisation de YouTube concernent-elles les marques qui ne touchent pas de revenus publicitaires ?</h2>
+
+<p>Pas directement. La plupart des chaînes de marque gagnent de l'argent grâce aux ventes, pas grâce au YPP. Nous traiterions pourtant ces trois catégories comme un seuil de qualité, pour deux raisons.</p>
+
+<p>D'abord, elles décrivent ce que YouTube pense que les spectateurs n'aiment pas. Selon Halprin, les spectateurs trouvent les contenus manipulateurs rebutants et risquent de ne pas revenir sur la chaîne, voire sur la plateforme. Une chaîne de marque a besoin que ces spectateurs reviennent. Ensuite, ces catégories correspondent à ce qui rend un contenu de marque oubliable partout. Nous avons fait une remarque similaire à propos de LinkedIn dans <a href="/blog/en/ai-slop-brand-content-standout/">comment les marques évitent d'être noyées</a> : un contenu qui n'a rien à dire peine à exister, quelle que soit la personne ou l'outil qui l'a produit.</p>
+
+<h2>Faut-il signaler les vidéos réalisées avec un générateur de vidéos IA ?</h2>
+
+<p>Seulement lorsque le résultat semble réel. La <a href="https://support.google.com/youtube/answer/14328491?hl=en">page d'aide de YouTube sur la déclaration des contenus IA</a> demande aux créateurs de déclarer les contenus réalistes générés ou modifiés par IA : une personne réelle qui semble dire ou faire quelque chose qu'elle n'a pas dit ou fait, des images modifiées d'un événement ou d'un lieu réel, ou une scène réaliste qui n'a jamais eu lieu. La déclaration se fait dans YouTube Studio lors de la mise en ligne.</p>
+
+<p>Beaucoup d'usages courants de l'IA ne nécessitent aucune mention. La même page cite l'aide à l'écriture de scripts et de plans, les miniatures, les titres, les sous-titres, les filtres beauté et d'éclairage, les contenus manifestement irréalistes et le clonage de votre propre voix pour une voix off. Les créateurs qui omettent systématiquement de déclarer s'exposent à des sanctions, comme la suppression de contenus ou la suspension du YPP.</p>
+
+<p>La mention devient aussi plus visible. Dans une <a href="https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527">mise à jour de mai 2026</a>, YouTube a indiqué que la mention des contenus IA photoréalistes s'affiche en surimpression sur les Shorts et sous le lecteur pour les vidéos longues, et qu'elle sera ajoutée automatiquement lorsque ses systèmes détecteront un usage important d'IA photoréaliste non déclaré par le créateur. YouTube ajoute que la mention seule ne change pas la façon dont une vidéo est recommandée ni sa capacité à générer des revenus.</p>
+
+<h2>Que doit vérifier une marque avant de publier une vidéo IA sur YouTube ?</h2>
+
+<ol>
+<li><strong>Le test de l'échange.</strong> Si cette vidéo pourrait être publiée sous le logo d'un concurrent en changeant simplement le produit, c'est du contenu basé sur un modèle. Ajoutez un détail réel : un test, une mesure, une question de client.</li>
+<li><strong>Le test du lot.</strong> Mettez les Shorts de la semaine côte à côte. S'ils partagent le même script, la même voix et la même structure, réduisez le lot et variez l'angle.</li>
+<li><strong>Le test de l'émotion.</strong> Supprimez toute détresse mise en scène, tout faux danger ou tout scénario de « sauvetage », même s'il est clairement joué.</li>
+<li><strong>Le test du personnage.</strong> Aucun présentateur IA ne parle de santé, d'argent ou de questions juridiques. Faites appel à une vraie personne, nommée, ou à un simple texte à l'écran.</li>
+<li><strong>Le test du réalisme.</strong> Si un plan ressemble à des images réelles sans en être, cochez la déclaration IA dans YouTube Studio.</li>
+<li><strong>Le test du produit.</strong> Le produit à l'écran doit correspondre à ce qui est expédié : couleur, taille, emballage.</li>
+<li><strong>Le test de la valeur.</strong> Pouvez-vous dire en une phrase ce que le spectateur apprend ou voit ici qu'il ne trouverait pas ailleurs ?</li>
+</ol>
+
+<h2>Comment une petite marque doit-elle utiliser un générateur de vidéos IA pour son marketing sur YouTube Shorts ?</h2>
+
+<p>Comme un outil de production autour de contenus réels, pas comme une usine. Filmez vous-même le produit et les personnes, même avec un téléphone, et laissez l'IA s'occuper du montage, des sous-titres, du recadrage et des plans de coupe. Limitez le volume à ce que vous pouvez rendre distinct. Notre article sur le <a href="/blog/hybrid-human-ai-video-workflow/">processus vidéo hybride humain et IA</a> détaille les étapes à garder entre des mains humaines. La position de YouTube va dans le même sens : l'IA est la bienvenue lorsqu'elle aide à créer quelque chose d'original.</p>
+== insight_quote ==
+YouTube n'est pas contre l'IA ; la plateforme est contre les vidéos dont personne n'avait besoin.
+== insight ==
+Les économistes parlent de tragédie des biens communs : lorsqu'une ressource partagée est en libre accès, chaque utilisateur a intérêt à la surexploiter, et tout le monde finit par y perdre. L'attention des spectateurs sur une plateforme fonctionne de la même manière, et c'est pourquoi les plateformes la rationnent face aux contenus produits en masse.
+== prop_eyebrow ==
+Social Autopilot
+== prop_intro ==
+Social Autopilot de ToucHigh aide les petites marques à publier moins de contenus interchangeables et plus de fond :
+== prop_items ==
+- des publications et des scripts vidéo rédigés en anglais américain natif à partir des vraies caractéristiques de vos produits, de vos tests et des questions de vos clients ;
+- un score d'engagement prévisionnel pour chaque publication avant sa programmation (un repère, pas une garantie), afin de retravailler d'abord les idées trop ressemblantes ;
+- la validation de chaque contenu par vous, ou la publication automatique une fois que vous faites confiance au résultat.
+== prop_outro ==
+Réservez un appel de 30 minutes et nous passerons en revue vos Shorts du mois dernier à l'aide de la checklist ci-dessus.
+== faq ==
+Q: YouTube a-t-il interdit les vidéos générées par IA ?
+A: Non. En juillet 2026, YouTube a précisé quels contenus ne peuvent pas être monétisés dans son Programme Partenaire. TechRepublic note que ces changements n'interdisent pas les vidéos générées par IA, et que les créateurs qui utilisent l'IA pour le montage, l'écriture ou la production peuvent toujours être éligibles si leurs vidéos apportent une valeur unique.
+Q: Qu'est-ce qui est considéré comme de l'AI slop selon les règles de YouTube ?
+A: Les consignes de YouTube citent trois types non monétisables : les contenus génériques, répétitifs ou basés sur des modèles ; les contenus conçus pour choquer ou manipuler les spectateurs, comme les faux sauvetages d'animaux destinés à appâter ; et les personnages IA qui abordent des sujets sensibles comme la finance, les questions juridiques, la santé ou la médecine.
+Q: Une mention IA réduit-elle la portée de ma vidéo sur YouTube ?
+A: YouTube affirme qu'une mention de déclaration ne change pas, à elle seule, la façon dont une vidéo est recommandée ni sa capacité à générer des revenus. Ne pas déclarer un contenu IA réaliste lorsque c'est obligatoire peut entraîner des sanctions, comme la suppression du contenu ou la suspension du Programme Partenaire.
+Q: Dois-je déclarer l'IA si je ne l'ai utilisée que pour écrire le script ?
+A: Non. La page d'aide de YouTube range l'aide à la production, comme les scripts, les plans, les miniatures et les titres, parmi les usages qui n'ont pas à être déclarés. La déclaration est obligatoire lorsque l'IA rend un contenu réaliste, par exemple une personne réelle qui dit quelque chose qu'elle n'a pas dit.
+== note ==
+Nous avons écrit cet article parce que des vendeurs qui réalisent des Shorts avec des outils IA nous ont demandé si les règles de YouTube de juillet 2026 mettaient leur chaîne en danger, et la réponse est plus utile que ce que laissaient entendre les gros titres.

@@ -1,0 +1,119 @@
+== title ==
+SEO para Perplexity: o que as pesquisas dizem sobre as páginas citadas
+== seo_title ==
+SEO para Perplexity: o que faz uma página ser citada | ToucHigh
+== desc ==
+SEO para Perplexity sem complicação: dois estudos sobre por que os mecanismos de resposta citam poucas das páginas que leem e quais sinais da página estão ligados à citação, das datas às especificações.
+== dek ==
+Mecanismos de resposta como o Perplexity leem muitas páginas, mas citam só algumas. Dois estudos acadêmicos mostram quais características de uma página costumam vencer essa última etapa e quais importam menos do que os conselhos sugerem.
+== section ==
+GEO e busca por IA
+== tags ==
+Perplexity | GEO | Citações em IA | Pesquisa | Sites B2B
+== keywords ==
+SEO para Perplexity, como ser citado pelo Perplexity, generative engine optimization, GEO SEO, visibilidade em buscas com IA, fatores de citação em IA, aparecer em respostas de IA
+== read ==
+4
+== q ==
+O Perplexity encontra nossas páginas de produto, mas cita um concorrente ou um diretório no lugar. O que as pesquisas dizem sobre o que faz uma página ser citada, e o que devemos mudar primeiro?
+== a ==
+Ser encontrado não basta: os mecanismos de resposta recuperam muitas páginas, mas citam só algumas, então a citação é o gargalo. Um estudo controlado apresentado na SIGIR 2026 concluiu que a relevância temática e a posição foram o que mais pesou, que um preço explícito e uma data recente também ajudaram de forma consistente e que mudanças apenas de formatação fizeram pouca diferença. Um estudo observacional com 1.702 citações do Brave, do Google AI Overviews e do Perplexity associou a citação principalmente a metadados e atualidade, HTML semântico e dados estruturados. Para o SEO no Perplexity, faça cada página responder a uma pergunta com fatos específicos, mostre uma data clara e adicione uma marcação bem-feita.
+== takeaways ==
+- O estudo da SIGIR 2026 de Vishwakarma, Kumar e Jamidar trata a seleção de citações como o gargalo da visibilidade, porque os mecanismos de resposta citam só algumas das páginas que recuperam.
+- Em 252.000 testes controlados com seis modelos de linguagem, a relevância temática e a posição na lista foram o que mais pesou; um preço explícito e uma data recente também ajudaram de forma consistente.
+- O mesmo estudo concluiu que mudanças apenas de formatação, como transformar um texto denso em texto estruturado sem conteúdo novo, tiveram pouco efeito.
+- O estudo GEO-16 coletou 1.702 citações do Brave Summary, do Google AI Overviews e do Perplexity em 70 prompts B2B com intenção de compra de produto.
+- No GEO-16, páginas citadas por vários mecanismos tinham notas de qualidade 71% mais altas do que as citadas por um só, e metadados e atualidade, HTML semântico e dados estruturados foram os fatores mais associados à citação.
+== alt ==
+Dois cartões de documento de massinha lado a lado em um pódio: um, com um pequeno selo de relógio e títulos organizados, brilha em laranja enquanto um ponteiro de massinha em forma de mão o escolhe; o outro é simples e cinza.
+== body ==
+<p>Um site B2B pode receber visitas regulares do rastreador do Perplexity e mesmo assim nunca aparecer nas respostas dele. A página foi lida; outra foi citada. É nessa distância entre ser recuperado e ser citado que o SEO para Perplexity realmente acontece.</p>
+
+<p>Dois estudos acadêmicos analisam essa distância diretamente. Nenhum deles é uma receita, mas juntos dão ao site de uma fábrica ou de uma marca uma lista de prioridades melhor do que a maioria dos conselhos genéricos.</p>
+
+<h2>O que é SEO para Perplexity e por que a citação é o gargalo?</h2>
+
+<p>SEO para Perplexity significa fazer suas páginas serem citadas nas respostas do Perplexity, e não apenas indexadas. É uma parte da generative engine optimization; nosso explicativo sobre <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO e AEO</a> mostra como os termos se relacionam.</p>
+
+<p>A ideia do gargalo vem de um artigo apresentado na SIGIR 2026, a conferência anual da ACM sobre pesquisa em recuperação de informação: <a href="https://arxiv.org/abs/2605.25517">"What Gets Cited"</a> ("O que é citado"), de Rahul Vishwakarma, Shushant Kumar e Ratnesh Jamidar, da Sprinklr. O raciocínio é simples. Os mecanismos de resposta montam uma resposta a partir das páginas recuperadas, mas dão crédito a apenas um punhado delas, então a visibilidade depende de ganhar a citação, e não só de ficar bem posicionado na recuperação.</p>
+
+<p>O interesse de busca cresce junto com o tema. Quando verificamos o Google Keyword Planner em dezembro de 2026, as buscas nos EUA por "perplexity seo" ainda estavam na casa das centenas por mês, mas com forte alta em relação ao ano anterior.</p>
+
+<h2>O que o experimento da SIGIR 2026 descobriu sobre o que faz uma página ser citada primeiro?</h2>
+
+<p>Os pesquisadores fizeram um teste direto, lado a lado. Em cada rodada, um modelo recebia exatamente duas páginas candidatas que diferiam em uma única característica, e eles registravam qual página recebia a primeira citação. Usaram 100 artigos de review de produtos em 50 categorias de consumo, trocaram os nomes de marca por nomes fictícios, inverteram a ordem das páginas para anular efeitos de posição e rodaram 252.000 testes com seis modelos, incluindo versões do Gemini, GPT-5, Claude e Kimi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Característica testada</th><th>O que o estudo encontrou</th><th>O que isso significa para sua página</th></tr></thead>
+<tbody>
+<tr><td>Relevância temática</td><td>Entre os efeitos mais fortes</td><td>Uma página por pergunta do comprador, respondendo exatamente a essa pergunta</td></tr>
+<tr><td>Posição na lista de fontes</td><td>Entre os efeitos mais fortes</td><td>Provavelmente ligada ao seu posicionamento na busca comum</td></tr>
+<tr><td>Preço explícito</td><td>Ajudou de forma consistente</td><td>Informe um preço ou uma faixa de preço, mesmo que seja "a partir de US$ X FOB"</td></tr>
+<tr><td>Data recente</td><td>Ajudou de forma consistente</td><td>Mostre uma data de "atualizado em" visível e honesta</td></tr>
+<tr><td>Especificações, evidências, prova social</td><td>Ganhos menores, mas reais, em muitos modelos</td><td>Adicione especificações, dados de testes e clientes ou certificações com nome</td></tr>
+<tr><td>Mudanças apenas de formatação</td><td>Pouco efeito</td><td>Não espere que só os bullet points rendam citações</td></tr>
+</tbody>
+</table></div>
+
+<p>Uma data antiga se saiu só um pouco melhor do que nenhuma data, então a data precisa ser recente para fazer diferença. Os autores são transparentes sobre os limites: os mecanismos reais avaliam de cinco a dez páginas ou mais, não duas, e esconder os nomes de marca elimina a confiança que um domínio conhecido traz. Os modelos receberam resultados de busca em um ambiente simulado, então o Perplexity em si não foi testado.</p>
+
+<h2>O que o estudo GEO-16 descobriu no Perplexity, no Google e no Brave?</h2>
+
+<p>O segundo estudo analisou mecanismos em funcionamento. No <a href="https://arxiv.org/abs/2509.10762">artigo do GEO-16</a>, Arlen Kumar e Leanid Palkhouski rodaram 70 prompts com intenção de compra de produto em software B2B, coletaram 1.702 citações do Brave Summary, do Google AI Overviews e do Perplexity e auditaram cerca de 1.100 páginas citadas únicas com base em 16 pilares de qualidade.</p>
+
+<p>Três descobertas importam para uma equipe pequena:</p>
+
+<ul>
+<li><strong>Citações em vários mecanismos vão para páginas mais fortes.</strong> Páginas citadas por mais de um mecanismo tinham notas de qualidade 71% mais altas do que as citadas por apenas um.</li>
+<li><strong>Três pilares se destacaram.</strong> Metadados e atualidade, HTML semântico e dados estruturados foram os mais fortemente associados a ser citado.</li>
+<li><strong>Existe um limite aproximado.</strong> Páginas com nota de pelo menos 0,70 no framework e 12 ou mais pilares atendidos foram associadas a taxas de citação substancialmente maiores.</li>
+</ul>
+
+<p>Um detalhe é específico do Perplexity: nesta amostra, as páginas que ele citou tiveram, em média, notas mais baixas do que as citadas pelo Brave ou pelo Google. Uma nota de qualidade alta não garante uma citação no Perplexity, mas é o melhor caminho para ser citado por vários mecanismos ao mesmo tempo. O estudo é observacional, então são associações, não provas de causa.</p>
+
+<h2>A estrutura da página importa para as citações de IA ou não?</h2>
+
+<p>As duas coisas, dependendo do que você entende por estrutura. O GEO-16 descobriu que HTML semântico e dados estruturados andavam junto com a citação. O experimento da SIGIR descobriu que reformatar o mesmo conteúdo quase não mudava qual página era citada.</p>
+
+<p>Os dois resultados se encaixam. Títulos limpos, datas na marcação e schema ajudam os mecanismos a ler uma página e confiar nela; não fazem um conteúdo raso merecer citação. A estrutura é a embalagem dos fatos específicos, não um substituto para eles. Se você está avaliando arquivos extras como o llms.txt, nossa análise sobre <a href="/blog/llms-txt-worth-it/">se o llms.txt vale a pena</a> aplica o mesmo teste.</p>
+
+<h2>Um checklist de SEO para Perplexity para uma página</h2>
+
+<p>Escolha uma página que deveria ser citada, como a página de produto de uma conexão de aço inox ou uma coleção da Shopify de fogareiros de camping, e siga esta lista:</p>
+
+<ol>
+<li><strong>Verifique o acesso.</strong> Garanta que o PerplexityBot não esteja bloqueado pelo robots.txt ou pelo seu firewall; veja nosso <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">guia de robots.txt para rastreadores de IA</a>.</li>
+<li><strong>Responda a uma única pergunta.</strong> Reescreva a abertura para responder exatamente à pergunta do comprador que a página mira.</li>
+<li><strong>Informe o preço.</strong> Um preço de tabela, uma faixa de preço ou uma faixa baseada no MOQ.</li>
+<li><strong>Mostre uma data de atualização real</strong> na página e na marcação, e só altere quando o conteúdo mudar.</li>
+<li><strong>Adicione detalhes específicos.</strong> Especificações, resultados de testes, certificações e comparações com alternativas.</li>
+<li><strong>Use HTML semântico e schema.</strong> Um único h1, h2 lógicos, tabelas para especificações e schema de Product ou Organization. Nosso <a href="/blog/en/factory-website-schema-markup/">guia de schema para sites de fábricas</a> traz o básico.</li>
+<li><strong>Teste de novo todo mês.</strong> Faça ao Perplexity a pergunta-alvo e registre se você é citado e quem é citado no seu lugar.</li>
+</ol>
+
+<p>Mude poucas coisas de cada vez e faça anotações, para saber qual alteração fez a diferença. As respostas variam entre execuções, então avalie a tendência ao longo de dois ou três meses em vez de uma única verificação.</p>
+== insight_quote ==
+Ser lido é comum. Ser citado é o que é escasso.
+== insight ==
+Na economia, um recurso escasso vai para quem oferece mais por ele. Um mecanismo de resposta tem espaço para poucas citações, então as páginas competem naquilo que o mecanismo mais valoriza: relevância, fatos específicos e sinais de atualidade.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+O GEO Autopilot da ToucHigh aplica esta pesquisa às suas próprias páginas:
+== prop_items ==
+- um painel de prompts que acompanha se o Perplexity, o ChatGPT e a IA do Google citam suas páginas, e quais páginas eles citam no lugar;
+- correções de página escritas e publicadas para você, cobrindo respostas, preços, datas, especificações e schema;
+- novos testes todo mês, para você ver quais mudanças moveram as citações e quais não.
+== prop_outro ==
+Agende uma conversa de 30 minutos e vamos testar juntos uma das suas páginas principais no Perplexity.
+== faq ==
+Q: O Perplexity prefere conteúdo recente?
+A: As pesquisas apontam nessa direção. No experimento da SIGIR 2026, uma data recente ajudou de forma consistente, enquanto uma antiga se saiu só um pouco melhor do que nenhuma. O GEO-16 também associou metadados e atualidade à citação no Brave, no Google AI Overviews e no Perplexity.
+Q: Formatar minha página com bullet points ajuda a ser citado?
+A: Sozinho, não. O estudo da SIGIR 2026 concluiu que mudanças apenas de formatação tiveram pouco efeito quando o conteúdo continuava o mesmo. A estrutura ajuda os mecanismos a ler fatos específicos; não os substitui.
+Q: SEO para Perplexity é diferente de SEO para Google?
+A: Ele parte da mesma base, já que a posição entre as fontes recuperadas fez diferença no experimento da SIGIR. A etapa extra é ganhar a citação, o que depende de relevância, fatos específicos e atualidade.
+Q: Como sei se o Perplexity cita meu site?
+A: Faça ao Perplexity as perguntas dos seus compradores e confira as fontes que ele lista. Mantenha uma lista fixa de prompts, rode-a todo mês e anote quem é citado quando você não é.
+== note ==
+Escrevemos este texto porque os clientes muitas vezes pedem "o algoritmo do Perplexity", e a resposta mais útil que encontramos vem de pesquisas controladas, não de boatos.

@@ -1,0 +1,44 @@
+{
+ "num": "t77",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t77",
+ "published": "2027-01-01T09:45:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "what-is-a-social-media-mcp-server",
+  "video-marketing-statistics-small-teams"
+ ],
+ "sources": [
+  {
+   "name": "Vancouver's Hootsuite lays off 20% of staff",
+   "url": "https://thelogic.co/briefing/vancouvers-hootsuite-lays-off-20-of-staff/",
+   "publisher": "The Logic",
+   "date": "2025-10-28"
+  },
+  {
+   "name": "Hootsuite lays off 20 percent of its global workforce",
+   "url": "https://betakit.com/hootsuite-lays-off-20-percent-of-its-global-workforce/",
+   "publisher": "BetaKit",
+   "date": "2025-10-29"
+  },
+  {
+   "name": "Hootsuite founder Ryan Holmes is back as interim CEO, replacing Irina Novoselsky",
+   "url": "https://www.ctvnews.ca/business/article/hootsuite-founder-ryan-holmes-is-back-as-interim-ceo-replacing-irina-novoselsky/",
+   "publisher": "CTV News",
+   "date": "2026-04-13"
+  },
+  {
+   "name": "Hootsuite founder Ryan Holmes is back as interim CEO, replacing Irina Novoselsky",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/04/13/hootsuite-founder-ryan-holmes-is-back-as-interim-ceo-replacing-irina-novoselsky/",
+   "publisher": "BNN Bloomberg (The Canadian Press)",
+   "date": "2026-04-13"
+  },
+  {
+   "name": "Planable vs Buffer vs Hootsuite MCP",
+   "url": "https://planable.io/blog/planable-vs-buffer-vs-hootsuite-mcp/",
+   "publisher": "Planable",
+   "date": "2026-08-03"
+  }
+ ]
+}

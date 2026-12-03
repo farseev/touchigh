@@ -1,0 +1,119 @@
+== title ==
+Perplexity SEO: Was die Forschung darüber sagt, welche Seiten zitiert werden
+== seo_title ==
+Perplexity SEO: Was Seiten laut Forschung zitierfähig macht | ToucHigh
+== desc ==
+Perplexity SEO verständlich erklärt: zwei Studien dazu, warum Antwortmaschinen nur wenige der gelesenen Seiten zitieren, und welche Seitensignale mit Zitierungen zusammenhängen, von Datumsangaben bis zu Spezifikationen.
+== dek ==
+Antwortmaschinen wie Perplexity lesen viele Seiten, zitieren aber nur wenige. Zwei wissenschaftliche Studien zeigen, welche Seitenmerkmale diesen letzten Schritt meist gewinnen und welche weniger zählen, als gängige Ratschläge vermuten lassen.
+== section ==
+GEO & KI-Suche
+== tags ==
+Perplexity | GEO | KI-Zitierungen | Forschung | B2B-Websites
+== keywords ==
+Perplexity SEO, in Perplexity zitiert werden, Generative Engine Optimization, KI-Suche Sichtbarkeit, GEO SEO, KI Zitierfaktoren, Sichtbarkeit in KI-Antworten
+== read ==
+4
+== q ==
+Perplexity findet unsere Produktseiten, zitiert aber stattdessen einen Wettbewerber oder ein Verzeichnis. Was sagt die Forschung darüber, wodurch eine Seite zitiert wird, und was sollten wir zuerst ändern?
+== a ==
+Gefunden zu werden reicht nicht: Antwortmaschinen rufen viele Seiten ab, zitieren aber nur wenige, die Zitierung ist also der Engpass. Eine kontrollierte Studie, vorgestellt auf der SIGIR 2026, ergab, dass thematische Relevanz und Position am meisten zählten, dass ein ausdrücklicher Preis und ein aktueller Zeitstempel ebenfalls durchgängig halfen und dass reine Formatierungsänderungen wenig brachten. Eine Beobachtungsstudie mit 1.702 Zitierungen aus Brave, Google AI Overviews und Perplexity brachte Zitierungen am stärksten mit Metadaten und Aktualität, semantischem HTML und strukturierten Daten in Verbindung. Für Perplexity SEO heißt das: Jede Seite beantwortet eine Frage mit konkreten Fakten, zeigt ein klares Datum und hat sauberes Markup.
+== takeaways ==
+- Die SIGIR-2026-Studie von Vishwakarma, Kumar und Jamidar betrachtet die Auswahl der Zitate als Engpass für Sichtbarkeit, weil Antwortmaschinen nur wenige der abgerufenen Seiten zitieren.
+- In 252.000 kontrollierten Durchläufen mit sechs Sprachmodellen zählten thematische Relevanz und Listenposition am meisten; ein ausdrücklicher Preis und ein aktueller Zeitstempel halfen ebenfalls durchgängig.
+- Dieselbe Studie fand, dass reine Formatierungsänderungen, etwa die Umwandlung von dichtem Fließtext in strukturierten Text ohne neue Inhalte, kaum Wirkung hatten.
+- Die GEO-16-Studie erfasste 1.702 Zitierungen aus Brave Summary, Google AI Overviews und Perplexity über 70 B2B-Prompts mit Produktkaufabsicht.
+- In GEO-16 hatten Seiten, die von mehreren Maschinen zitiert wurden, um 71 % höhere Qualitätswerte als Seiten, die nur von einer zitiert wurden; Metadaten und Aktualität, semantisches HTML und strukturierte Daten hingen am stärksten mit Zitierungen zusammen.
+== alt ==
+Zwei Dokumentkarten aus Knete nebeneinander auf einem Podest: Eine mit kleinem Uhr-Abzeichen und ordentlichen Überschriften leuchtet orange, während ein handförmiger Zeiger aus Knete sie auswählt; die andere ist schlicht und grau.
+== body ==
+<p>Eine B2B-Website kann regelmäßig Besuch vom Crawler von Perplexity bekommen und trotzdem nie in dessen Antworten auftauchen. Die Seite wurde gelesen, zitiert wurde eine andere. In dieser Lücke zwischen abgerufen und zitiert werden spielt sich Perplexity SEO tatsächlich ab.</p>
+
+<p>Zwei wissenschaftliche Studien untersuchen genau diese Lücke. Keine davon ist ein Rezept, aber zusammen geben sie der Website einer Fabrik oder Marke eine bessere Prioritätenliste als die meisten allgemeinen Ratschläge.</p>
+
+<h2>Was ist Perplexity SEO, und warum ist die Zitierung der Engpass?</h2>
+
+<p>Perplexity SEO bedeutet, dass Ihre Seiten in den Antworten von Perplexity zitiert werden, nicht nur indexiert. Es ist ein Teilbereich der Generative Engine Optimization; unser Überblick zu <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO und AEO</a> erklärt, wie die Begriffe zusammenhängen.</p>
+
+<p>Die Idee vom Engpass stammt aus einem Paper, das auf der SIGIR 2026 vorgestellt wurde, der jährlichen ACM-Konferenz für Information-Retrieval-Forschung: <a href="https://arxiv.org/abs/2605.25517">„What Gets Cited“</a> („Was zitiert wird“) von Rahul Vishwakarma, Shushant Kumar und Ratnesh Jamidar von Sprinklr. Ihr Ansatz ist einfach. Antwortmaschinen bauen eine Antwort aus abgerufenen Seiten, nennen aber nur eine Handvoll davon als Quelle; Sichtbarkeit hängt also davon ab, die Zitierung zu gewinnen, nicht nur davon, beim Abruf gut zu ranken.</p>
+
+<p>Das Suchinteresse wächst mit dem Thema. Als wir im Dezember 2026 den Google Keyword Planner geprüft haben, lagen die US-Suchanfragen nach „perplexity seo“ noch im dreistelligen Bereich pro Monat, aber im Jahresvergleich deutlich höher.</p>
+
+<h2>Was ergab das SIGIR-2026-Experiment dazu, welche Seite zuerst zitiert wird?</h2>
+
+<p>Die Forscher führten einen direkten Vergleich durch. In jedem Durchlauf erhielt ein Modell genau zwei Kandidatenseiten, die sich in einem einzigen Merkmal unterschieden, und es wurde festgehalten, welche Seite die erste Zitierung bekam. Verwendet wurden 100 Produkttest-Artikel aus 50 Konsumkategorien; Markennamen wurden durch fiktive ersetzt, die Reihenfolge der Seiten wurde vertauscht, um Positionseffekte auszugleichen, und insgesamt liefen 252.000 Durchläufe mit sechs Modellen, darunter Versionen von Gemini, GPT-5, Claude und Kimi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Getestetes Merkmal</th><th>Was die Studie fand</th><th>Was das für Ihre Seite bedeutet</th></tr></thead>
+<tbody>
+<tr><td>Thematische Relevanz</td><td>Unter den stärksten Effekten</td><td>Eine Seite pro Käuferfrage, die genau diese Frage beantwortet</td></tr>
+<tr><td>Position in der Quellenliste</td><td>Unter den stärksten Effekten</td><td>Hängt vermutlich davon ab, wie gut Sie in der normalen Suche ranken</td></tr>
+<tr><td>Ausdrücklicher Preis</td><td>Half durchgängig</td><td>Nennen Sie einen Preis oder eine Preisspanne, auch „ab X $ FOB“</td></tr>
+<tr><td>Aktueller Zeitstempel</td><td>Half durchgängig</td><td>Zeigen Sie ein sichtbares, ehrliches „Aktualisiert am“-Datum</td></tr>
+<tr><td>Spezifikationen, Belege, Social Proof</td><td>Kleinere, aber echte Zugewinne bei vielen Modellen</td><td>Ergänzen Sie technische Daten, Testergebnisse und namentlich genannte Kunden oder Zertifizierungen</td></tr>
+<tr><td>Reine Formatierungsänderungen</td><td>Kaum Wirkung</td><td>Erwarten Sie nicht, dass Aufzählungspunkte allein Zitierungen bringen</td></tr>
+</tbody>
+</table></div>
+
+<p>Ein alter Zeitstempel schnitt nur geringfügig besser ab als gar keiner, das Datum muss also aktuell sein, um etwas zu bewirken. Die Autoren benennen die Grenzen offen: Echte Maschinen wägen fünf bis zehn oder mehr Seiten ab, nicht zwei, und das Ausblenden von Markennamen entfernt das Vertrauen, das eine bekannte Domain mitbringt. Die Modelle erhielten Suchergebnisse in einer simulierten Umgebung, Perplexity selbst wurde also nicht getestet.</p>
+
+<h2>Was ergab die GEO-16-Studie für Perplexity, Google und Brave?</h2>
+
+<p>Die zweite Studie untersuchte Maschinen im Live-Betrieb. Im <a href="https://arxiv.org/abs/2509.10762">GEO-16-Paper</a> ließen Arlen Kumar und Leanid Palkhouski 70 Prompts mit Produktkaufabsicht im Bereich B2B-Software laufen, erfassten 1.702 Zitierungen aus Brave Summary, Google AI Overviews und Perplexity und prüften rund 1.100 einzelne zitierte Seiten anhand von 16 Qualitätssäulen.</p>
+
+<p>Drei Ergebnisse sind für ein kleines Team wichtig:</p>
+
+<ul>
+<li><strong>Zitierungen über mehrere Maschinen hinweg gehen an stärkere Seiten.</strong> Seiten, die von mehr als einer Maschine zitiert wurden, hatten um 71 % höhere Qualitätswerte als Seiten, die nur von einer zitiert wurden.</li>
+<li><strong>Drei Säulen stachen heraus.</strong> Metadaten und Aktualität, semantisches HTML und strukturierte Daten hingen am stärksten damit zusammen, zitiert zu werden.</li>
+<li><strong>Es gibt eine grobe Schwelle.</strong> Seiten mit einem Wert von mindestens 0,70 im Framework und mindestens 12 erfüllten Säulen gingen mit deutlich höheren Zitierraten einher.</li>
+</ul>
+
+<p>Ein Detail betrifft speziell Perplexity: In dieser Stichprobe hatten die von Perplexity zitierten Seiten im Schnitt niedrigere Werte als die von Brave oder Google zitierten. Ein hoher Qualitätswert garantiert keine Zitierung durch Perplexity, ist aber der beste Weg, von mehreren Maschinen gleichzeitig zitiert zu werden. Die Studie ist eine Beobachtungsstudie, es handelt sich also um Zusammenhänge, nicht um Kausalbeweise.</p>
+
+<h2>Spielt die Seitenstruktur für KI-Zitierungen eine Rolle oder nicht?</h2>
+
+<p>Beides, je nachdem, was man unter Struktur versteht. GEO-16 fand, dass semantisches HTML und strukturierte Daten mit Zitierungen einhergingen. Das SIGIR-Experiment fand, dass eine Umformatierung desselben Inhalts kaum etwas daran änderte, welche Seite zitiert wurde.</p>
+
+<p>Beide Ergebnisse passen zusammen. Saubere Überschriften, Datumsangaben im Markup und Schema helfen Maschinen, eine Seite zu lesen und ihr zu vertrauen; sie machen dünne Inhalte aber nicht zitierwürdig. Struktur ist die Verpackung für konkrete Fakten, kein Ersatz dafür. Wenn Sie zusätzliche Dateien wie llms.txt in Erwägung ziehen, wendet unser Beitrag dazu, <a href="/blog/llms-txt-worth-it/">ob sich llms.txt lohnt</a>, denselben Test an.</p>
+
+<h2>Eine Perplexity-SEO-Checkliste für eine Seite</h2>
+
+<p>Wählen Sie eine Seite, die zitiert werden sollte, etwa die Produktseite für ein Edelstahl-Fitting oder eine Shopify-Kollektion mit Campingkochern, und arbeiten Sie diese Liste ab:</p>
+
+<ol>
+<li><strong>Zugriff prüfen.</strong> Stellen Sie sicher, dass PerplexityBot nicht durch robots.txt oder Ihre Firewall blockiert wird; siehe unseren <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">robots.txt-Leitfaden für KI-Crawler</a>.</li>
+<li><strong>Eine Frage beantworten.</strong> Schreiben Sie den Einstieg so um, dass er genau die Käuferfrage beantwortet, auf die die Seite zielt.</li>
+<li><strong>Den Preis nennen.</strong> Ein Listenpreis, eine Preisspanne oder eine MOQ-abhängige Spanne.</li>
+<li><strong>Ein echtes Aktualisierungsdatum zeigen</strong>, auf der Seite und im Markup, und es nur ändern, wenn sich der Inhalt ändert.</li>
+<li><strong>Konkretes ergänzen.</strong> Spezifikationen, Testergebnisse, Zertifizierungen und Vergleiche mit Alternativen.</li>
+<li><strong>Semantisches HTML und Schema nutzen.</strong> Ein h1, logisch gegliederte h2, Tabellen für Spezifikationen und Product- oder Organization-Schema. Unser <a href="/blog/en/factory-website-schema-markup/">Schema-Leitfaden für Fabrik-Websites</a> erklärt die Grundlagen.</li>
+<li><strong>Monatlich erneut testen.</strong> Stellen Sie Perplexity die Zielfrage und notieren Sie, ob Sie zitiert werden und wer stattdessen zitiert wird.</li>
+</ol>
+
+<p>Ändern Sie nur wenige Dinge gleichzeitig und führen Sie Notizen, damit Sie erkennen, welche Änderung den Unterschied gemacht hat. Antworten schwanken zwischen Durchläufen, bewerten Sie also den Trend über zwei bis drei Monate statt einer einzelnen Prüfung.</p>
+== insight_quote ==
+Gelesen zu werden ist üblich. Zitiert zu werden ist das knappe Gut.
+== insight ==
+In der Ökonomie geht eine knappe Ressource an denjenigen, der am meisten dafür bietet. Eine Antwortmaschine hat nur Platz für wenige Zitierungen, also konkurrieren Seiten um das, was die Maschine am höchsten bewertet: Relevanz, konkrete Fakten und Zeichen von Aktualität.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot von ToucHigh wendet diese Forschung auf Ihre eigenen Seiten an:
+== prop_items ==
+- ein Prompt-Panel, das verfolgt, ob Perplexity, ChatGPT und Googles KI Ihre Seiten zitieren und welche Seiten sie stattdessen zitieren;
+- Seitenkorrekturen, für Sie geschrieben und veröffentlicht, zu Antworten, Preisen, Datumsangaben, Spezifikationen und Schema;
+- monatliche Nachtests, damit Sie sehen, welche Änderungen Zitierungen bewegt haben und welche nicht.
+== prop_outro ==
+Buchen Sie ein 30-minütiges Gespräch, und wir testen gemeinsam eine Ihrer wichtigsten Seiten in Perplexity.
+== faq ==
+Q: Bevorzugt Perplexity aktuelle Inhalte?
+A: Die Forschung deutet darauf hin. Im SIGIR-2026-Experiment half ein aktueller Zeitstempel durchgängig, während ein alter kaum besser abschnitt als gar keiner. GEO-16 brachte Metadaten und Aktualität ebenfalls mit Zitierungen in Brave, Google AI Overviews und Perplexity in Verbindung.
+Q: Hilft es, meine Seite mit Aufzählungspunkten zu formatieren, damit sie zitiert wird?
+A: Für sich allein nicht. Die SIGIR-2026-Studie fand, dass reine Formatierungsänderungen kaum Wirkung hatten, wenn der Inhalt gleich blieb. Struktur hilft Maschinen, konkrete Fakten zu lesen; sie ersetzt sie nicht.
+Q: Unterscheidet sich Perplexity SEO von Google SEO?
+A: Es baut auf derselben Grundlage auf, denn die Position unter den abgerufenen Quellen spielte im SIGIR-Experiment eine Rolle. Der zusätzliche Schritt ist, die Zitierung zu gewinnen, und das hängt von Relevanz, konkreten Fakten und Aktualität ab.
+Q: Woher weiß ich, ob Perplexity meine Website zitiert?
+A: Stellen Sie Perplexity die Fragen Ihrer Käufer und prüfen Sie die angezeigten Quellen. Führen Sie eine feste Prompt-Liste, lassen Sie sie monatlich laufen und notieren Sie, wer zitiert wird, wenn Sie es nicht sind.
+== note ==
+Wir haben diesen Beitrag geschrieben, weil Kunden oft nach „dem Perplexity-Algorithmus“ fragen und die nützlichste Antwort, die wir gefunden haben, aus kontrollierter Forschung stammt und nicht aus Gerüchten.

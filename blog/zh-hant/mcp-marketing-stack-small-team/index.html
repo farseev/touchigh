@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Context Protocol：打造 MCP 行銷工具組合 | ToucHigh</title>
+<meta name="description" content="哪些行銷工具已推出 Model Context Protocol 伺服器、如何用一個 AI 用戶端跑每週報表與內容產出，以及小團隊需要設定的權限。">
+<link rel="canonical" href="https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="model context protocol, MCP 伺服器, AI 行銷代理, MCP 行銷應用, MCP 行銷工具, Google Ads MCP server, MCP 權限設定">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/mcp-marketing-stack-small-team/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/">
+<meta property="og:title" content="寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合">
+<meta property="og:description" content="哪些行銷工具已推出 Model Context Protocol 伺服器、如何用一個 AI 用戶端跑每週報表與內容產出，以及小團隊需要設定的權限。">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t90-zh-hant.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-04-04T08:00:00+08:00">
+<meta property="article:modified_time" content="2027-04-04T08:00:00+08:00">
+<meta property="article:section" content="廣告投放">
+<meta property="article:tag" content="Model Context Protocol">
+<meta property="article:tag" content="MCP 伺服器">
+<meta property="article:tag" content="AI 行銷代理">
+<meta property="article:tag" content="行銷工具組合">
+<meta property="article:tag" content="權限管理">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合">
+<meta name="twitter:description" content="哪些行銷工具已推出 Model Context Protocol 伺服器、如何用一個 AI 用戶端跑每週報表與內容產出，以及小團隊需要設定的權限。">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t90-zh-hant.jpg">
+<meta name="twitter:image:alt" content="寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/#article","url":"https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/","mainEntityOfPage":"https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/","headline":"寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合","alternativeHeadline":"Model Context Protocol：打造 MCP 行銷工具組合","description":"哪些行銷工具已推出 Model Context Protocol 伺服器、如何用一個 AI 用戶端跑每週報表與內容產出，以及小團隊需要設定的權限。","abstract":"Model Context Protocol（MCP）是讓 AI 助理呼叫其他工具的開放標準。根據 Airbyte 的說法，HubSpot、Klaviyo、Google Ads 和 Google Analytics 都已經有 MCP 伺服器，Amazon Ads 的伺服器則處於公開測試階段。讓一個 AI 用戶端只連接每項工作需要的少數伺服器，每個連線一開始都設為唯讀，凡是會花錢、變更受眾或對外發布的動作，都保留人工核准。每接上一個伺服器，也會在模型的上下文中加入更多工具定義，所以少量、精挑細選的連線，效果比接一大堆更好。","image":["https://touchigh.ai/assets/blog/og/t90-zh-hant.jpg","https://touchigh.ai/assets/blog/hero/t90.jpg"],"datePublished":"2027-04-04T08:00:00+08:00","dateModified":"2027-04-04T08:00:00+08:00","inLanguage":"zh-Hant","author":{"@type":"Organization","name":"ToucHigh 研究團隊","url":"https://touchigh.ai/blog/zh-hant/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"廣告投放","keywords":"model context protocol, MCP 伺服器, AI 行銷代理, MCP 行銷應用, MCP 行銷工具, Google Ads MCP server, MCP 權限設定","wordCount":2776,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/zh-hant/#blog","name":"ToucHigh 部落格"},"about":[{"@type":"Thing","name":"Model Context Protocol"},{"@type":"Thing","name":"MCP 伺服器"},{"@type":"Thing","name":"AI 行銷代理"},{"@type":"Thing","name":"行銷工具組合"},{"@type":"Thing","name":"權限管理"}],"citation":[{"@type":"CreativeWork","name":"MCP for marketing","url":"https://airbyte.com/agentic-data/mcp-for-marketing","publisher":{"@type":"Organization","name":"Airbyte"}},{"@type":"CreativeWork","name":"MCP Adoption Statistics 2026","url":"https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol","datePublished":"2026-04-20","publisher":{"@type":"Organization","name":"Digital Applied"}},{"@type":"CreativeWork","name":"How new infrastructure, like the Model Context Protocol, is reshaping marketing workflows","url":"https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows","publisher":{"@type":"Organization","name":"Digiday (sponsored)"}},{"@type":"CreativeWork","name":"Postly MCP connector","url":"https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp","publisher":{"@type":"Organization","name":"Glama"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/mcp-marketing-stack-small-team/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"用白話來說，Model Context Protocol 是什麼？","acceptedAnswer":{"@type":"Answer","text":"它是一套開放標準，讓 AI 助理能透過軟體供應商提供的伺服器連接到其他軟體。連上之後，助理就能讀取該工具的資料，並在你允許時於其中執行動作。"}},{"@type":"Question","name":"設定 MCP 伺服器需要工程師嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。現在許多供應商都提供代管的伺服器，Digital Applied 也指出，官方登錄中 66% 的活躍伺服器都列有遠端端點。不過有些伺服器仍需在本機安裝，請查看各供應商的設定指南。"}},{"@type":"Question","name":"讓 AI 助理擁有廣告帳戶的寫入權限安全嗎？","acceptedAnswer":{"@type":"Answer","text":"先從唯讀開始。Airbyte 建議使用限定範圍的憑證、廣告活動上線與受眾變更需經人工核准，並保留代理操作的稽核紀錄。等你信任這套流程後，再一次一個伺服器地開放寫入權限。"}},{"@type":"Question","name":"一次應該連接多少個 MCP 伺服器？","acceptedAnswer":{"@type":"Answer","text":"每套流程需要多少就接多少，越少越好。工具定義即使沒用到也會被載入模型的上下文，所以把報表與內容分成兩套、各自搭配簡短的伺服器清單，通常比全部接在同一套設定裡效果更好。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/zh-hant/"},{"@type":"ListItem","position":2,"name":"部落格","item":"https://touchigh.ai/blog/zh-hant/"},{"@type":"ListItem","position":3,"name":"寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合","item":"https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">本頁目錄</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/zh-hant/">首頁</a>
+      <a href="/zh-hant/#products">產品</a>
+      <a href="/zh-hant/#faq">常見問題</a>
+      <a href="/zh-hant/pro/">ToucHigh PRO</a>
+      <a href="/blog/zh-hant/" class="on">部落格</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">繁中</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="語言" hidden><li><a href="/blog/zh/mcp-marketing-stack-small-team/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/mcp-marketing-stack-small-team/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/mcp-marketing-stack-small-team/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中" aria-current="page">繁體中文</a></li><li><a href="/blog/ja/mcp-marketing-stack-small-team/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/blog/ko/mcp-marketing-stack-small-team/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/mcp-marketing-stack-small-team/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/mcp-marketing-stack-small-team/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/blog/id/mcp-marketing-stack-small-team/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/mcp-marketing-stack-small-team/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/mcp-marketing-stack-small-team/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/mcp-marketing-stack-small-team/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/mcp-marketing-stack-small-team/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/mcp-marketing-stack-small-team/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/mcp-marketing-stack-small-team/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/mcp-marketing-stack-small-team/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/mcp-marketing-stack-small-team/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/mcp-marketing-stack-small-team/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">登入</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">預約溝通</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/zh-hant/">首頁</a><span>/</span><a href="/blog/zh-hant/">部落格</a><span>/</span><span>廣告投放</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">廣告投放</div>
+    <h1>寫給行銷人的 Model Context Protocol：兩人團隊的 MCP 工具組合</h1>
+    <p class="dek">你的數據分析、廣告、CRM 與社群工具，正一個接一個推出 MCP 伺服器。本文說明兩人團隊如何把它們接到同一個 AI 助理上，既不浪費上下文，也不交出過多權限。</p>
+    <div class="a-meta"><b>ToucHigh 研究團隊</b><span>發布於 <time datetime="2027-04-04T08:00:00+08:00">2027年4月4日</time></span><span>5 分鐘閱讀</span><span class="lang-badge">繁體中文</span></div>
+    <div class="a-langs">其他語言版本<a href="/blog/zh/mcp-marketing-stack-small-team/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/mcp-marketing-stack-small-team/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/ja/mcp-marketing-stack-small-team/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('tl','ja')}catch(e){}">日本語</a><a href="/blog/ko/mcp-marketing-stack-small-team/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/mcp-marketing-stack-small-team/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/vi/mcp-marketing-stack-small-team/" hreflang="vi" lang="vi" onclick="try{localStorage.setItem('tl','vi')}catch(e){}">Tiếng Việt</a><a href="/blog/id/mcp-marketing-stack-small-team/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/mcp-marketing-stack-small-team/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/mcp-marketing-stack-small-team/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/mcp-marketing-stack-small-team/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/mcp-marketing-stack-small-team/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/mcp-marketing-stack-small-team/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/mcp-marketing-stack-small-team/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/mcp-marketing-stack-small-team/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/mcp-marketing-stack-small-team/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/mcp-marketing-stack-small-team/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t90-768.webp 768w, /assets/blog/hero/t90-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t90.jpg" alt="一張黏土桌面上，中央是兩個小人偶和一台筆電，筆電拉出的線連到排成整齊半圓的小型應用程式積木，形狀分別是圖表、大聲公、信封和行事曆。" width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="這篇文章回答的問題"><span class="qm">“</span><div><div class="eyebrow">這篇文章回答的問題</div><p class="q">我們兩個人負責一家跨境電商的行銷。大家都在談 Model Context Protocol，我們的工具裡到底哪些能接上 AI 助理？又要怎麼避免最後變得一團亂？</p><p class="ans"><b>一句話回答</b>Model Context Protocol（MCP）是讓 AI 助理呼叫其他工具的開放標準。根據 Airbyte 的說法，HubSpot、Klaviyo、Google Ads 和 Google Analytics 都已經有 MCP 伺服器，Amazon Ads 的伺服器則處於公開測試階段。讓一個 AI 用戶端只連接每項工作需要的少數伺服器，每個連線一開始都設為唯讀，凡是會花錢、變更受眾或對外發布的動作，都保留人工核准。每接上一個伺服器，也會在模型的上下文中加入更多工具定義，所以少量、精挑細選的連線，效果比接一大堆更好。</p></div></section>
+      <section class="kt takeaways"><h2>要點速覽</h2><ul><li>Airbyte 指出，HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads 與 GA4 都已推出 MCP 伺服器，但每個伺服器只涵蓋自家平台。</li><li>根據 Amazon Ads 在 Digiday 刊登的贊助文章，Amazon Ads 已推出處於公開測試階段的 MCP 伺服器。</li><li>根據 Digital Applied，官方 MCP Registry 在 2026 年 10 月 21 日列出 47,267 個活躍伺服器，而截至 2025 年底首次發布的只有 1,204 個。</li><li>Airbyte 說明，AI 用戶端會在使用任何工具之前，就把工具定義載入模型的上下文，沒用到的定義同樣會占用空間。</li><li>依照 Airbyte 的建議，每個伺服器都先從唯讀開始，並對受眾變更、廣告活動上線及任何對外發送的動作設置核准關卡。</li></ul></section>
+      <div class="prose"><p>兩人行銷團隊每週花在各分頁之間搬數字的時間，多得驚人。從 Google Ads 拿花費、從 GA4 拿工作階段、從商店後台拿訂單、從 Klaviyo 拿電子郵件成效，最後再做一張投影片給老闆。Model Context Protocol（MCP）提供了另一種做法：一個 AI 助理就能直接讀取上述每個工具的資料，而且在你允許時，還能在其中一些工具裡執行動作。</p>
+
+<p>本文就是這種設定的實戰規劃，內容涵蓋：哪些工具已經支援 MCP、如何用一個用戶端把它們串起來、這些連線會消耗多少上下文，以及應該優先設定哪些權限。</p>
+
+<h2 id="s1">Model Context Protocol 是什麼？為什麼小團隊現在就該關注？</h2>
+
+<p>MCP 是把 AI 應用程式連接到工具與資料的開放標準。工具供應商發布一個 MCP 伺服器，你的 AI 用戶端（例如 Claude 或 ChatGPT）連上後，就能在對話中呼叫該工具的功能。</p>
+
+<p>採用速度非常快。<a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol">Digital Applied 的 MCP 採用統計</a>指出，官方 MCP Registry 在 2026 年 10 月 21 日列出 47,267 個活躍伺服器；在目前仍列出的伺服器中，有 1,204 個是在 2025 年底前首次發布。同一頁面也提醒，廣為流傳的「9,400 個伺服器」這個數字並沒有第一手來源，而且登錄數量也包含社群自行開發的伺服器。任何伺服器數量，都應該視為特定時間點的快照。</p>
+
+<p>搜尋熱度也指向同一個方向。我們在 2026 年 12 月查詢 Google 關鍵字規劃工具時，「model context protocol」在美國的每月搜尋量落在 10,000 到 100,000 次的區間，並且在前三個月內明顯攀升。</p>
+
+<h2 id="s2">哪些行銷工具已經推出 MCP 伺服器？</h2>
+
+<p>比大多數團隊想像的還多。根據 <a href="https://airbyte.com/agentic-data/mcp-for-marketing">Airbyte 的 MCP 行銷應用指南</a>，HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads 與 GA4 都已推出 MCP 伺服器。Airbyte 提到，HubSpot 的遠端伺服器已正式推出，Google 則開源了一個 Google Ads 伺服器，以及一個實驗性的 Google Analytics 伺服器。對 Amazon 賣家來說，Amazon Ads <a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows">在 Digiday 的一篇贊助文章中表示</a>，已推出處於公開測試階段的 MCP 伺服器。</p>
+
+<div class="tw"><table>
+<thead><tr><th>工作</th><th>具備 MCP 伺服器的工具</th><th>起步做法</th><th>人工把關</th></tr></thead>
+<tbody>
+<tr><td>每週流量與轉換</td><td>GA4（Google 的實驗性伺服器）</td><td>唯讀報表</td><td>單純讀取不需要</td></tr>
+<tr><td>搜尋廣告成效</td><td>Google Ads（Google 的開源伺服器）</td><td>讀取花費、點擊、轉換</td><td>任何預算或出價變更都需核准</td></tr>
+<tr><td>電商平台廣告</td><td>Amazon Ads（公開測試版）</td><td>讀取廣告活動成效</td><td>每個新廣告活動都需核准</td></tr>
+<tr><td>CRM 與電子郵件</td><td>HubSpot 或 Klaviyo</td><td>讀取聯絡人與活動成效</td><td>每次寄送與受眾變更都需核准</td></tr>
+<tr><td>社群發布</td><td>以 MCP 為核心的發布工具，例如 Postly</td><td>只建立草稿</td><td>每則貼文都需核准</td></tr>
+</tbody>
+</table></div>
+
+<p>社群這一列，可參考我們的指南〈<a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/">讓 AI 代理透過 Postly 排程貼文</a>〉。Amazon 的部分，我們在〈<a href="/blog/zh-hant/amazon-ads-agent-sellers/">Amazon 的 AI 廣告代理</a>〉一文中說明了應該先交出哪些工作。</p>
+
+<h2 id="s3">一個 AI 用戶端如何把這些工具串起來？</h2>
+
+<p>用戶端就是中樞。你把各個伺服器連到同一個助理上，然後提出橫跨多個工具的問題。以下兩套例行流程很適合小團隊。</p>
+
+<h3>週一報表</h3>
+
+<ol>
+<li>請助理從 Google Ads 抓出上週的花費與轉換；如果你也在 Amazon 銷售，再加上 Amazon Ads。</li>
+<li>從 GA4 抓出各管道的工作階段與購買數。</li>
+<li>從 Klaviyo 或 HubSpot 抓出電子郵件營收與名單成長。</li>
+<li>請它把每個數字和前一週比較，並標出變動幅度超出預期的項目。</li>
+<li>把這段提示詞存下來，每週一字不改地重複使用，讓每週報表都用同樣的方式產出。</li>
+</ol>
+
+<h3>內容產出</h3>
+
+<p>請助理找出上週帶動銷售的商品，圍繞這些商品撰寫社群貼文和一封電子郵件，再把貼文存成發布工具裡的草稿、把郵件存成電子郵件工具裡的草稿。任何內容發出前，都由一個人檢查兩者。</p>
+
+<p>Airbyte 特別指出一個值得了解的限制：每個伺服器只看得到自家平台，而且這些系統之間沒有共通的顧客識別碼，所以代理必須自己比對資料，而比對結果可能每次查詢都不一樣。對小團隊來說，解法很簡單：以管道層級來做報表、在儲存的提示詞中固定各項定義，並且不要要求代理把個別顧客的旅程拼湊起來。</p>
+
+<h2 id="s4">為什麼每接一個工具都會消耗上下文？</h2>
+
+<p>因為模型在做任何事之前，都會先讀過每個工具的說明。Airbyte 解釋，用戶端會在呼叫工具之前就把工具定義載入模型的上下文，即使沒用到的定義也會占用空間。接上的伺服器一多，在你還沒問第一個問題之前，上下文就已經用掉一大塊。Airbyte 也引用 Anthropic 的研究，指出光是 token 用量，就能解釋 80% 的代理表現差異。</p>
+
+<p>大型伺服器讓這一點更具體。<a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Glama 目錄上的 Postly MCP 連接器頁面</a>在 2026 年 12 月顯示有 91 個工具，並在工具數量一項給出 5 分中的 1 分，提醒可能有選錯工具與上下文膨脹的風險。這不代表要避開大型伺服器，但確實代表每套流程只該連接它需要的工具。如果你的 AI 用戶端支援分開的專案或設定檔，就為報表和內容各建一個，各自配一份簡短的伺服器清單。</p>
+
+<h2 id="s5">兩人團隊應該優先設定哪些權限？</h2>
+
+<p>先替每個伺服器決定是唯讀還是可寫入，再處理其他事。Airbyte 指出，即使是唯讀授權，也會開放該帳號看得到的所有資料；而對 CRM 或廣告帳戶的寫入授權，則可能直接改動正在投放的廣告活動。它的建議是：把每組憑證的範圍限縮在工作流程需要的物件與動作；受眾變更、廣告活動上線與對外發送都必須經過人工核准；並保留稽核紀錄，記下哪個代理用了哪個伺服器、做了什麼。</p>
+
+<p>Amazon 自己的描述也符合這個模式：它的 MCP 工具能把一句提示詞變成一個「可供檢視與核准」的廣告活動，而不是自動上線的活動。請保留這個檢視步驟。另外，只從供應商的官方頁面安裝伺服器。Digital Applied 統計，截至 2026 年 10 月 21 日，美國國家漏洞資料庫（National Vulnerability Database）中有 382 筆提及 MCP 的漏洞紀錄，其中包括第三方伺服器的漏洞。</p>
+
+<h2 id="s6">這個月就能建好的入門工具組合</h2>
+
+<ol>
+<li><strong>第 1 週：</strong>以唯讀方式連接 GA4 和你的主要廣告帳戶，並同時手動做一份週一報表，與 AI 版本對照檢查。</li>
+<li><strong>第 2 週：</strong>加入電子郵件或 CRM 伺服器（唯讀），擴充報表內容。</li>
+<li><strong>第 3 週：</strong>以只建立草稿的模式加入社群發布工具，試跑一次內容產出。</li>
+<li><strong>第 4 週：</strong>寫下誰負責核准什麼，之後才考慮開放有限的寫入權限，而且一次只開一個伺服器。</li>
+</ol>
+
+<p>如果你還在挑選底層工具，我們的〈<a href="/blog/zh-hant/lean-marketing-stack-smes-under-500/">每月 $500 以內的精實行銷工具組合</a>〉很適合與這份計畫搭配使用。</p></div>
+      <aside class="insight" aria-label="核心洞察"><div class="eyebrow">核心洞察</div><blockquote>每接上一個工具，模型就多一個需要權衡的選項。</blockquote><p>源自 1950 年代心理學實驗的希克定律（Hick&#x27;s law）發現，選項越多，人做決定所需的時間就越長。AI 代理不是人，但 Glama 對一個擁有 91 個工具的伺服器所做的評估，指出了類似的取捨：可選的工具越多，選錯的機會就越多，這也是為什麼小而專一、針對特定工作的連線往往效果更好。</p></aside>
+      <section class="prop" aria-label="ToucHigh 能幫您做什麼">
+        <div class="ph"><div class="eyebrow">GEO Autopilot · Social Autopilot · Ads</div><h2>ToucHigh 能幫您做什麼</h2></div>
+        <div class="pb prose"><p>如果你不想自己組裝並盯著整套工具，ToucHigh 能接手小型跨境團隊覺得最難的部分：</p><ul><li>Social Autopilot 撰寫道地的美式英文貼文，並在你逐則核准後發布；</li><li>廣告素材在上線前就會獲得預測成效分數（這是預測，不是保證）；</li><li>GEO Autopilot 追蹤你在 AI 回答中的引用占比，並在 AI 助理漏掉你的地方提供修正。</li></ul><p>預約 30 分鐘的通話，我們會一起規劃你的行銷中哪些部分適合交給 AI 用戶端，哪些可以由 ToucHigh 代為執行。</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T90')">預約30分鐘策略溝通 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T90'})}catch(e){}">登入 ToucHigh</a></div>
+      </section>
+      <section class="faq" aria-label="常見問題"><h2>常見問題</h2><details open><summary>用白話來說，Model Context Protocol 是什麼？</summary><p>它是一套開放標準，讓 AI 助理能透過軟體供應商提供的伺服器連接到其他軟體。連上之後，助理就能讀取該工具的資料，並在你允許時於其中執行動作。</p></details><details><summary>設定 MCP 伺服器需要工程師嗎？</summary><p>不一定。現在許多供應商都提供代管的伺服器，Digital Applied 也指出，官方登錄中 66% 的活躍伺服器都列有遠端端點。不過有些伺服器仍需在本機安裝，請查看各供應商的設定指南。</p></details><details><summary>讓 AI 助理擁有廣告帳戶的寫入權限安全嗎？</summary><p>先從唯讀開始。Airbyte 建議使用限定範圍的憑證、廣告活動上線與受眾變更需經人工核准，並保留代理操作的稽核紀錄。等你信任這套流程後，再一次一個伺服器地開放寫入權限。</p></details><details><summary>一次應該連接多少個 MCP 伺服器？</summary><p>每套流程需要多少就接多少，越少越好。工具定義即使沒用到也會被載入模型的上下文，所以把報表與內容分成兩套、各自搭配簡短的伺服器清單，通常比全部接在同一套設定裡效果更好。</p></details></section>
+      <section class="srcs"><h2>參考來源</h2><ol><li><a href="https://airbyte.com/agentic-data/mcp-for-marketing" rel="noopener" target="_blank">MCP for marketing</a> — Airbyte</li><li><a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol" rel="noopener" target="_blank">MCP Adoption Statistics 2026</a> — Digital Applied, 2026-04-20</li><li><a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows" rel="noopener" target="_blank">How new infrastructure, like the Model Context Protocol, is reshaping marketing workflows</a> — Digiday (sponsored)</li><li><a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp" rel="noopener" target="_blank">Postly MCP connector</a> — Glama</li></ol></section>
+      <p class="note"><b>我們為什麼寫這篇</b>我們寫這篇文章，是因為小團隊一直問我們，他們的哪些工具可以接到 AI 助理上。老實說，答案是比他們想的還多，只是要遵守幾條規則。</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="本頁目錄"><h4>本頁目錄</h4><a href="#s1">Model Context Protocol 是什麼？為什麼小團隊現在就該關注？</a><a href="#s2">哪些行銷工具已經推出 MCP 伺服器？</a><a href="#s3">一個 AI 用戶端如何把這些工具串起來？</a><a href="#s4">為什麼每接一個工具都會消耗上下文？</a><a href="#s5">兩人團隊應該優先設定哪些權限？</a><a href="#s6">這個月就能建好的入門工具組合</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>看看您在美國 AI 搜尋中的曝光盲區</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">預約溝通</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">登入</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>相關文章</h2>
+  <div class="grid"><a class="card" href="/blog/zh-hant/ai-video-production-cost-real-numbers/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t75-768.webp"><img src="/assets/blog/hero/t75.jpg" alt="一座黏土天平，一邊放著載有燈光和攝影機的大型拍攝器材推車，另一邊放著一台筆電，旁邊有一小堆片段，大多數被灰色打叉，只有少數是橘色。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hant"><div class="eyebrow">廣告投放</div><h3>2026 年 AI 影片製作成本：「便宜 99%」背後的真實數字</h3><p>「省下 99%」的說法在某個很窄的情況下是真的。對中小賣家來說，誠實的數字取決於您原本要花多少錢，以及有多少生成的片段最後進了垃圾桶。</p><div class="meta"><span class="lg">繁體中文</span><span>6 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-video-cheaper-test-more/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t81-768.webp"><img src="/assets/blog/hero/t81.jpg" alt="一個黏土小豬撲滿，硬幣從裡面流向一排小小的 A/B 測試卡片，每張卡片上都有迷你圖表，其中一張卡片頂端放著一座橘色獎盃。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hant"><div class="eyebrow">廣告投放</div><h3>AI 影片廣告做起來更便宜了：把省下的錢拿去測試，而不是砍預算</h3><p>每一次廣告的製作或投放變便宜，品牌都做出了更多廣告。中小賣家使用 AI 影片也該如此：保留一支強力的主力素材，把省下的錢投入變化版本和測試。</p><div class="meta"><span class="lg">繁體中文</span><span>6 分鐘閱讀</span></div></div></a><a class="card" href="/blog/zh-hant/ai-generated-ads-consumer-trust/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t87-768.webp"><img src="/assets/blog/hero/t87.jpg" alt="三塊並排的黏土紅綠燈面板，分別是綠、黃、紅三色，上面各放著一個小圖示：一支寫草稿的鉛筆、一段產品影片和一張合成人臉面具。" width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="zh-Hant"><div class="eyebrow">廣告投放</div><h3>AI 影片廣告與消費者信任：2026 年調查畫出的那條線</h3><p>美國消費者自認能認出 AI 做的廣告，而且不少人不喜歡。但 2026 年的調查並沒有說「不要用 AI」，而是畫出一條清楚的界線，小賣家完全可以照著做。</p><div class="meta"><span class="lg">繁體中文</span><span>5 分鐘閱讀</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/zh-hant/">← 返回部落格</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>看看您在美國 AI 搜尋中的曝光盲區</h2>
+  <p>預約一次 30 分鐘免費通話，我們會即時為您的店鋪做一次 AI 能見度檢測。</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">預約30分鐘策略溝通 →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">登入 ToucHigh</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">為中小企業與跨境賣家提供 AI 搜尋能見度、社群與廣告自動駕駛。</p></div>
+      <div><h4>ToucHigh</h4><a href="/zh-hant/">首頁</a><a href="/zh-hant/#geo">GEO Autopilot</a><a href="/zh-hant/#social">Social Autopilot</a><a href="/zh-hant/pro/">ToucHigh PRO</a></div>
+      <div><h4>部落格</h4><a href="/blog/zh-hant/">部落格</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>登入</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">預約溝通</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

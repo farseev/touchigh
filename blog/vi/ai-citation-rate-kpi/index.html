@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPI hiển thị trên tìm kiếm AI: Theo dõi tỷ lệ trích dẫn | ToucHigh</title>
+<meta name="description" content="Khi danh sách lựa chọn được hình thành ngay trong câu trả lời của AI, việc theo dõi thứ hạng không còn tác dụng. Cách đo mức độ hiển thị trên tìm kiếm AI bằng tỷ lệ trích dẫn, một bộ prompt cố định và doanh số.">
+<link rel="canonical" href="https://touchigh.ai/blog/vi/ai-citation-rate-kpi/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="mức độ hiển thị trên tìm kiếm ai, tỷ lệ trích dẫn ai, đo lường hiển thị ai, kpi ai seo, chỉ số đo lường geo, share of voice trong câu trả lời ai, theo dõi thương hiệu được chatgpt nhắc đến">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/ai-citation-rate-kpi/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/ai-citation-rate-kpi/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/vi/ai-citation-rate-kpi/">
+<meta property="og:title" content="Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng">
+<meta property="og:description" content="Khi danh sách lựa chọn được hình thành ngay trong câu trả lời của AI, việc theo dõi thứ hạng không còn tác dụng. Cách đo mức độ hiển thị trên tìm kiếm AI bằng tỷ lệ trích dẫn, một bộ prompt cố định và doanh số.">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t102-vi.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-06-28T10:00:00+08:00">
+<meta property="article:modified_time" content="2027-06-28T10:00:00+08:00">
+<meta property="article:section" content="Đo lường">
+<meta property="article:tag" content="Mức độ hiển thị trên tìm kiếm AI">
+<meta property="article:tag" content="Tỷ lệ trích dẫn">
+<meta property="article:tag" content="Đo lường GEO">
+<meta property="article:tag" content="KPI">
+<meta property="article:tag" content="Theo dõi prompt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng">
+<meta name="twitter:description" content="Khi danh sách lựa chọn được hình thành ngay trong câu trả lời của AI, việc theo dõi thứ hạng không còn tác dụng. Cách đo mức độ hiển thị trên tìm kiếm AI bằng tỷ lệ trích dẫn, một bộ prompt cố định và doanh số.">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t102-vi.jpg">
+<meta name="twitter:image:alt" content="Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/vi/ai-citation-rate-kpi/#article","url":"https://touchigh.ai/blog/vi/ai-citation-rate-kpi/","mainEntityOfPage":"https://touchigh.ai/blog/vi/ai-citation-rate-kpi/","headline":"Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng","alternativeHeadline":"KPI hiển thị trên tìm kiếm AI: Theo dõi tỷ lệ trích dẫn","description":"Khi danh sách lựa chọn được hình thành ngay trong câu trả lời của AI, việc theo dõi thứ hạng không còn tác dụng. Cách đo mức độ hiển thị trên tìm kiếm AI bằng tỷ lệ trích dẫn, một bộ prompt cố định và doanh số.","abstract":"Hãy đo tỷ lệ trích dẫn AI: tỷ lệ các prompt liên quan của người mua, trên các trợ lý AI mà bạn theo dõi, có nhắc tên thương hiệu của bạn. Đây là chỉ số gần nhất với thứ hạng khi nói đến mức độ hiển thị trên tìm kiếm AI, và hướng dẫn GEO của Similarweb cũng dùng một chỉ số chính tương tự: tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu. Hãy xây dựng một bộ cố định gồm 20 đến 50 prompt không chứa tên thương hiệu, chạy trên 4 hoặc 5 trợ lý mỗi tháng, đồng thời ghi lại vị trí, cách được nhắc đến và các nguồn được trích dẫn. Sau đó đọc nó cùng với lượt tìm kiếm thương hiệu, lượt truy cập từ AI và doanh số, vì tỷ lệ trích dẫn là chỉ số dẫn dắt, không phải doanh thu.","image":["https://touchigh.ai/assets/blog/og/t102-vi.jpg","https://touchigh.ai/assets/blog/hero/t102.jpg"],"datePublished":"2027-06-28T10:00:00+08:00","dateModified":"2027-06-28T10:00:00+08:00","inLanguage":"vi","author":{"@type":"Organization","name":"Nhóm nghiên cứu ToucHigh","url":"https://touchigh.ai/blog/vi/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"Đo lường","keywords":"mức độ hiển thị trên tìm kiếm ai, tỷ lệ trích dẫn ai, đo lường hiển thị ai, kpi ai seo, chỉ số đo lường geo, share of voice trong câu trả lời ai, theo dõi thương hiệu được chatgpt nhắc đến","wordCount":2210,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/vi/#blog","name":"Blog ToucHigh"},"about":[{"@type":"Thing","name":"Mức độ hiển thị trên tìm kiếm AI"},{"@type":"Thing","name":"Tỷ lệ trích dẫn"},{"@type":"Thing","name":"Đo lường GEO"},{"@type":"Thing","name":"KPI"},{"@type":"Thing","name":"Theo dõi prompt"}],"citation":[{"@type":"CreativeWork","name":"What Is Generative Engine Optimization (GEO): A Complete 2026 Guide","url":"https://aisearch.similarweb.com/blog/what-is-geo/","datePublished":"2026-03-23","publisher":{"@type":"Organization","name":"Similarweb"}},{"@type":"CreativeWork","name":"A Critical Survey of Generative Engine Optimization (2023-2026)","url":"https://www.alphaxiv.org/abs/2607.14035","datePublished":"2026-07-15","publisher":{"@type":"Organization","name":"Olivier Martinez (arXiv 2607.14035)"}},{"@type":"CreativeWork","name":"Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines","url":"https://arxiv.org/abs/2606.20065","datePublished":"2026-06-18","publisher":{"@type":"Organization","name":"Pratyush Kumar (arXiv 2606.20065)"}},{"@type":"CreativeWork","name":"GenOptima publishes first industry-wide AI Citation Rate Benchmark report for Q1 2026","url":"https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026","datePublished":"2026-04-01","publisher":{"@type":"Organization","name":"GenOptima via Barchart"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/ai-citation-rate-kpi/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"vi","mainEntity":[{"@type":"Question","name":"Tỷ lệ trích dẫn và share of voice khác nhau thế nào?","acceptedAnswer":{"@type":"Answer","text":"Tỷ lệ trích dẫn là tỷ lệ các prompt có nhắc tên bạn. Share of voice so sánh số lần bạn được nhắc với đối thủ, nên nó cho biết bạn chiếm bao nhiêu phần trong cuộc thảo luận khi có thương hiệu được nhắc đến."}},{"@type":"Question","name":"Chúng tôi cần bao nhiêu prompt?","acceptedAnswer":{"@type":"Answer","text":"Với một thương hiệu nhỏ, 20 đến 50 prompt không chứa tên thương hiệu trên 4 hoặc 5 trợ lý AI là đủ để thấy xu hướng. Hãy giữ bộ prompt cố định ít nhất một quý và chạy mỗi prompt nhiều hơn một lần trong mỗi chu kỳ."}},{"@type":"Question","name":"Có nên đưa các prompt chứa tên thương hiệu của chúng tôi vào không?","acceptedAnswer":{"@type":"Answer","text":"Chỉ vài prompt, và báo cáo riêng. Nghiên cứu tháng 6 năm 2026 của Kumar cho thấy prompt có tên thương hiệu khiến mọi công cụ AI nhận ra thương hiệu đó từ 94% số lần trở lên, làm tỷ lệ bị đội lên."}},{"@type":"Question","name":"Tỷ lệ trích dẫn cao hơn có nghĩa là doanh số nhiều hơn không?","acceptedAnswer":{"@type":"Answer","text":"Tự nó thì không. Similarweb xem việc được trích dẫn trong câu trả lời AI là điểm chuyển đổi mới, nhưng bạn nên xác nhận điều đó bằng lượt tìm kiếm thương hiệu, lượt truy cập từ AI, câu trả lời khảo sát và doanh số trong hai hoặc ba tháng."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/vi/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://touchigh.ai/blog/vi/"},{"@type":"ListItem","position":3,"name":"Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng","item":"https://touchigh.ai/blog/vi/ai-citation-rate-kpi/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">Trên trang này</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/vi/">Trang chủ</a>
+      <a href="/vi/#products">Sản phẩm</a>
+      <a href="/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/vi/pro/">ToucHigh PRO</a>
+      <a href="/blog/vi/" class="on">Blog</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="Ngôn ngữ: Tiếng Việt"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">VI</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="Ngôn ngữ" hidden><li><a href="/blog/zh/ai-citation-rate-kpi/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/ai-citation-rate-kpi/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/ai-citation-rate-kpi/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/ai-citation-rate-kpi/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/blog/ko/ai-citation-rate-kpi/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/ai-citation-rate-kpi/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/ai-citation-rate-kpi/" hreflang="vi" lang="vi" data-short="VI" aria-current="page">Tiếng Việt</a></li><li><a href="/blog/id/ai-citation-rate-kpi/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/ai-citation-rate-kpi/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/ai-citation-rate-kpi/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/ai-citation-rate-kpi/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/ai-citation-rate-kpi/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/ai-citation-rate-kpi/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/ai-citation-rate-kpi/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/ai-citation-rate-kpi/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/ai-citation-rate-kpi/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/ai-citation-rate-kpi/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">Đăng nhập</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">Đặt lịch gọi</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a><span>/</span><a href="/blog/vi/">Blog</a><span>/</span><span>Đo lường</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">Đo lường</div>
+    <h1>Tỷ lệ trích dẫn AI: KPI đo mức độ hiển thị trên tìm kiếm AI thay thế việc theo dõi thứ hạng</h1>
+    <p class="dek">&quot;Chúng ta xếp hạng thứ mấy?&quot; đang chuyển thành &quot;chúng ta được nhắc tên trong bao nhiêu phần trăm câu hỏi của người mua?&quot;. Dưới đây là cách định nghĩa con số đó, xây dựng một bộ prompt nhỏ để theo dõi nó, và đọc nó cùng với lượt tìm kiếm thương hiệu và doanh số.</p>
+    <div class="a-meta"><b>Nhóm nghiên cứu ToucHigh</b><span>Đăng ngày <time datetime="2027-06-28T10:00:00+08:00">28/6/2027</time></span><span>5 phút đọc</span><span class="lang-badge">Tiếng Việt</span></div>
+    <div class="a-langs">Cũng có bằng<a href="/blog/zh/ai-citation-rate-kpi/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/ai-citation-rate-kpi/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/ai-citation-rate-kpi/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ja/ai-citation-rate-kpi/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('tl','ja')}catch(e){}">日本語</a><a href="/blog/ko/ai-citation-rate-kpi/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/ai-citation-rate-kpi/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/id/ai-citation-rate-kpi/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/ai-citation-rate-kpi/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/ai-citation-rate-kpi/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/ai-citation-rate-kpi/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/ai-citation-rate-kpi/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/ai-citation-rate-kpi/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/ai-citation-rate-kpi/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/ai-citation-rate-kpi/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/ai-citation-rate-kpi/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/ai-citation-rate-kpi/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t102-768.webp 768w, /assets/blog/hero/t102-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t102.jpg" alt="Một lưới bằng đất sét gồm những bong bóng trò chuyện nhỏ xếp theo prompt và công cụ AI, một số ô sáng màu cam ở nơi thương hiệu được nhắc tên, đặt cạnh một mặt đồng hồ hiển thị phần trăm." width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="Câu hỏi đằng sau bài viết này"><span class="qm">“</span><div><div class="eyebrow">Câu hỏi đằng sau bài viết này</div><p class="q">Báo cáo SEO của chúng tôi vẫn hiển thị thứ hạng từ khóa, nhưng người mua giờ hỏi ChatGPT và Google AI Mode để xin gợi ý. Chúng tôi nên đo lường gì thay thế?</p><p class="ans"><b>Trả lời ngắn</b>Hãy đo tỷ lệ trích dẫn AI: tỷ lệ các prompt liên quan của người mua, trên các trợ lý AI mà bạn theo dõi, có nhắc tên thương hiệu của bạn. Đây là chỉ số gần nhất với thứ hạng khi nói đến mức độ hiển thị trên tìm kiếm AI, và hướng dẫn GEO của Similarweb cũng dùng một chỉ số chính tương tự: tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu. Hãy xây dựng một bộ cố định gồm 20 đến 50 prompt không chứa tên thương hiệu, chạy trên 4 hoặc 5 trợ lý mỗi tháng, đồng thời ghi lại vị trí, cách được nhắc đến và các nguồn được trích dẫn. Sau đó đọc nó cùng với lượt tìm kiếm thương hiệu, lượt truy cập từ AI và doanh số, vì tỷ lệ trích dẫn là chỉ số dẫn dắt, không phải doanh thu.</p></div></section>
+      <section class="kt takeaways"><h2>Điểm chính</h2><ul><li>Similarweb cho biết 35% người tiêu dùng Mỹ dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm, và xem việc được trích dẫn trong câu trả lời AI là điểm chuyển đổi mới.</li><li>Chỉ số GEO chính của Similarweb, điểm hiển thị thương hiệu, là tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu.</li><li>Một bản tổng quan phản biện về nghiên cứu GEO tháng 7 năm 2026 lưu ý rằng các đợt kiểm tra thương mại cho thấy mức trùng lặp nguồn thấp và độ biến động lớn giữa các lần chạy, nên kiểm tra một lần dễ gây hiểu sai.</li><li>Trong nghiên cứu tháng 6 năm 2026 của Kumar, 77,5% tổ hợp thương hiệu, prompt và công cụ AI hoặc luôn được nhắc đến hoặc không bao giờ được nhắc đến qua các lần chạy, trong khi sắc thái đảo chiều thường xuyên hơn khoảng 6,7 lần so với việc có được nhắc tên hay không.</li><li>Mức độ hiển thị ở lần chạy đầu trong cùng nghiên cứu dao động từ 73% với các thương hiệu quen thuộc, 44% với thương hiệu tầm trung, đến 11% với thương hiệu ngách và nhỏ.</li></ul></section>
+      <div class="prose"><p>Suốt hai mươi năm, báo cáo SEO luôn mở đầu bằng thứ hạng: vị trí 3 cho từ khóa "túi tote in theo yêu cầu", tăng từ vị trí 7. Con số đó mặc định có một trang gồm mười đường link xanh. Khi người mua hỏi ChatGPT hay Google AI Mode để xin gợi ý và nhận về một câu trả lời ngắn bằng văn bản, sẽ không còn vị trí 1 đến 10 nào để theo dõi. Chỉ còn một câu hỏi: bạn có được nhắc tên hay không?</p>
+
+<p>Bài hướng dẫn này định nghĩa một chỉ số thay thế là tỷ lệ trích dẫn AI, và chỉ cách một nhóm nhỏ có thể theo dõi nó chỉ với vài giờ mỗi tháng.</p>
+
+<h2 id="s1">Vì sao việc theo dõi thứ hạng không còn tác dụng với câu trả lời của AI?</h2>
+
+<p>Vì chính câu trả lời là danh sách lựa chọn. Theo Generative AI Brand Visibility Index 2026 của Similarweb, 35% người tiêu dùng Mỹ hiện dùng AI ở giai đoạn khám phá sản phẩm, so với 13,6% dùng công cụ tìm kiếm. <a href="https://aisearch.similarweb.com/blog/what-is-geo/">Hướng dẫn GEO của Similarweb</a> nói rõ hệ quả: "Được trích dẫn trong câu trả lời giờ đây chính là sự kiện chuyển đổi."</p>
+
+<p>Câu trả lời của AI cũng thay đổi giữa các lần chạy. <a href="https://www.alphaxiv.org/abs/2607.14035">Bản tổng quan phản biện về nghiên cứu GEO tháng 7 năm 2026</a> của Olivier Martinez cho biết các đợt kiểm tra thương mại phát hiện mức trùng lặp thấp giữa các nguồn được trích dẫn và độ chênh lệch đáng kể giữa các lần chạy lặp lại. Một ảnh chụp màn hình của một câu trả lời chỉ là một trường hợp riêng lẻ, không phải một chỉ số.</p>
+
+<h2 id="s2">Tỷ lệ trích dẫn AI là gì?</h2>
+
+<p>Tỷ lệ trích dẫn AI là tỷ lệ các prompt liên quan, trên các trợ lý AI mà bạn theo dõi, có nhắc tên thương hiệu của bạn. Nếu bạn theo dõi 30 prompt trên 4 trợ lý, đó là 120 lượt kiểm tra. Nếu bạn được nhắc tên trong 18 lượt, tỷ lệ trích dẫn của bạn là 15%.</p>
+
+<p>Các nhà cung cấp dùng những cái tên khác nhau cho các phiên bản gần giống của con số này. Chỉ số chính của Similarweb là điểm hiển thị thương hiệu: tỷ lệ câu trả lời AI cho một bộ prompt có nhắc đến thương hiệu. Một bài báo arXiv tháng 6 năm 2026 của Pratyush Kumar, <a href="https://arxiv.org/abs/2606.20065">đo lường mức độ hiển thị thương hiệu trên năm công cụ AI</a>, gọi nó là mức độ hiển thị và định nghĩa theo từng công cụ là tỷ lệ các prompt về thương hiệu mà trong đó thương hiệu được nhắc đến. Vào tháng 4 năm 2026, công ty GEO GenOptima công bố cái mà họ gọi là <a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026">AI Citation Rate Benchmark (bộ chuẩn tỷ lệ trích dẫn AI) đầu tiên trên toàn ngành</a>, một cách chuẩn hóa để theo dõi tần suất các công cụ tìm kiếm AI trích dẫn thương hiệu. Đó là thông báo của một nhà cung cấp, nên hãy xem đây là cách nhìn của một công ty chứ không phải tiêu chuẩn ngành.</p>
+
+<p>Hai con số đi kèm giúp tỷ lệ này hữu ích hơn. Vị trí trung bình cho bạn biết mình là gợi ý đầu tiên hay thứ năm. Share of voice (thị phần thảo luận) lấy số lần bạn được nhắc chia cho tổng số lần bạn và đối thủ được nhắc. Kumar báo cáo các con số này riêng biệt, cùng với sắc thái, thay vì gộp chung thành một điểm số, và đó là một thói quen hợp lý nên học theo.</p>
+
+<h2 id="s3">Làm sao xây dựng bộ prompt để đo mức độ hiển thị trên tìm kiếm AI?</h2>
+
+<ol>
+<li><strong>Chọn 20 đến 50 prompt</strong> mà một người mua thực sự sẽ gõ, phần lớn không có tên thương hiệu của bạn: "hộp cơm giữ nhiệt tốt nhất cho trẻ em", "nhà sản xuất thớt tre OEM có chứng nhận FSC". <a href="/blog/vi/chatgpt-supplier-shortlist-audit/">Bài kiểm tra danh sách rút gọn với 30 prompt</a> của chúng tôi hướng dẫn từng bước cách viết chúng.</li>
+<li><strong>Chọn 4 hoặc 5 trợ lý AI</strong> mà người mua của bạn sử dụng, chẳng hạn ChatGPT, Google AI Mode, Gemini, Perplexity và Claude.</li>
+<li><strong>Chạy mỗi prompt nhiều hơn một lần</strong> trong mỗi chu kỳ, mỗi lần trong một phiên mới, và đếm xem có bao nhiêu lần chạy nhắc tên bạn.</li>
+<li><strong>Ghi lại cùng các trường thông tin mỗi lần</strong>, theo bảng bên dưới.</li>
+<li><strong>Giữ bộ prompt cố định ít nhất một quý.</strong> Thay prompt giữa chừng sẽ làm đứt đường xu hướng.</li>
+<li><strong>Chạy lại hằng tháng</strong>, vào cùng một tuần mỗi tháng.</li>
+</ol>
+
+<div class="tw"><table>
+<thead><tr><th>Trường</th><th>Cần ghi lại gì</th><th>Vì sao quan trọng</th></tr></thead>
+<tbody>
+<tr><td>Có được nhắc tên?</td><td>Có hoặc không, cho mỗi lần chạy</td><td>Chính là tỷ lệ trích dẫn</td></tr>
+<tr><td>Vị trí</td><td>Thứ 1, thứ 2, thứ 3 hoặc muộn hơn trong câu trả lời</td><td>Là gợi ý đầu tiên có giá trị hơn được nhắc ở cuối</td></tr>
+<tr><td>Cách được nhắc đến</td><td>Được đề xuất, được liệt kê trong các lựa chọn, nhắc thoáng qua, hoặc tiêu cực</td><td>Phân biệt một lời đề xuất thực sự với một chú thích</td></tr>
+<tr><td>Nguồn được trích dẫn</td><td>Mọi URL mà câu trả lời dẫn link tới</td><td>Cho thấy trang nào cần sửa và danh sách bên thứ ba nào nên tiếp cận</td></tr>
+<tr><td>Đối thủ được nhắc tên</td><td>Từng thương hiệu được nhắc đến</td><td>Cho bạn chỉ số share of voice</td></tr>
+</tbody>
+</table></div>
+
+<p>Cột nguồn được trích dẫn thường hóa ra là hữu ích nhất. Nếu cùng những bài tổng hợp đánh giá cứ xuất hiện lại, hướng dẫn của chúng tôi về <a href="/blog/vi/best-of-listicles-ai-citations/">cách có mặt trong các danh sách "tốt nhất"</a> sẽ chỉ bạn bước tiếp theo.</p>
+
+<h2 id="s4">Tỷ lệ trích dẫn AI bao nhiêu là tốt?</h2>
+
+<p>Điều đó phụ thuộc vào mức độ nổi tiếng của bạn, nên hãy so sánh với chính bạn trước đây và với các đối thủ trực tiếp. Dữ liệu của Kumar cho bạn hình dung về quy mô. Ở lần theo dõi đầu tiên, các thương hiệu quen thuộc xuất hiện trong 73% số câu trả lời AI liên quan, các thương hiệu tầm trung đã có chỗ đứng là 44%, còn thương hiệu ngách và nhỏ là 11%.</p>
+
+<p>Đừng đưa tên thương hiệu vào phần lớn các prompt. Kumar nhận thấy các prompt có tên thương hiệu khiến mọi công cụ AI nhận ra thương hiệu đó từ 94% số lần trở lên, nên một bộ prompt toàn tên của bạn sẽ khiến con số đẹp hơn thực tế. Prompt không có tên thương hiệu mới là phép thử trung thực.</p>
+
+<h2 id="s5">Con số này nhiễu đến mức nào?</h2>
+
+<p>Việc được nhắc tên ổn định hơn bạn nghĩ; sắc thái thì không. Trong dữ liệu của Kumar, 77,5% tổ hợp thương hiệu, prompt và công cụ AI hoặc luôn được nhắc đến hoặc không bao giờ được nhắc đến qua các lần chạy lặp lại. Việc thương hiệu được mô tả theo hướng tích cực hay tiêu cực đảo chiều thường xuyên hơn khoảng 6,7 lần so với việc nó có được nhắc đến hay không. Hãy lấy tỷ lệ được nhắc tên làm con số chính, và xem sắc thái là ghi chú cần tìm hiểu thêm, không phải điểm số để báo cáo.</p>
+
+<p>Bản tổng quan của Martinez khuyến nghị đo lặp lại, dùng prompt diễn đạt lại và có nhóm đối chứng cho bất kỳ ai nghiên cứu tác động của GEO. Người bán nhỏ không cần một quy trình nghiên cứu, nhưng ý tưởng tương tự vẫn áp dụng được: chạy vài lần cho mỗi prompt, giữ cách diễn đạt ổn định và so sánh với đối thủ.</p>
+
+<h2 id="s6">Đọc tỷ lệ trích dẫn cùng lượt tìm kiếm thương hiệu và doanh số như thế nào?</h2>
+
+<p>Tỷ lệ trích dẫn là chỉ số dẫn dắt. Hãy đọc nó cùng những con số cho thấy người mua đã hành động dựa trên những gì họ thấy:</p>
+
+<ul>
+<li><strong>Lượt tìm kiếm thương hiệu</strong> trong Google Search Console. Nếu câu trả lời AI nhắc tên bạn thường xuyên hơn, sẽ có nhiều người tìm bạn theo tên hơn.</li>
+<li><strong>Lượt truy cập từ AI và lượt truy cập trực tiếp</strong> trong công cụ phân tích của bạn, với các phiên đến từ trợ lý AI.</li>
+<li><strong>Câu trả lời cho "Bạn biết đến chúng tôi qua đâu?"</strong> trên biểu mẫu thanh toán hoặc yêu cầu báo giá. <a href="/blog/vi/ai-attribution-post-purchase-survey/">Hướng dẫn về khảo sát sau mua hàng</a> của chúng tôi chỉ cách thêm trợ lý AI vào làm một lựa chọn.</li>
+<li><strong>Doanh số hoặc yêu cầu báo giá</strong> cho các sản phẩm và ngành hàng mà bộ prompt của bạn bao quát.</li>
+</ul>
+
+<p>Hãy tìm sự biến động cùng chiều trong hai hoặc ba tháng thay vì khớp từng tuần. Nếu tỷ lệ trích dẫn tăng nhưng lượt tìm kiếm thương hiệu và câu trả lời khảo sát vẫn đi ngang, hãy kiểm tra xem prompt nào đã cải thiện. Có thể bạn đang thắng ở những câu hỏi mà rất ít người mua thực sự hỏi.</p></div>
+      <aside class="insight" aria-label="Insight"><div class="eyebrow">Insight</div><blockquote>Trên tìm kiếm AI không có trang hai. Bạn được nhắc tên, hoặc không.</blockquote><p>Các nhà thống kê tách tín hiệu khỏi nhiễu của một phép đo bằng cách lấy mẫu lặp lại và giữ nguyên phương pháp. Một tỷ lệ trích dẫn được xây dựng theo cách đó, với prompt cố định, nhiều lần chạy và thời điểm hằng tháng, biến một chuỗi câu trả lời khó đoán thành một xu hướng bạn có thể quản lý, và đó chính là điều mà bất kỳ KPI vận hành nào cũng cần có.</p></aside>
+      <section class="prop" aria-label="ToucHigh giúp gì">
+        <div class="ph"><div class="eyebrow">GEO Autopilot</div><h2>ToucHigh giúp gì</h2></div>
+        <div class="pb prose"><p>GEO Autopilot của ToucHigh được xây dựng xoay quanh chỉ số này:</p><ul><li>một bộ prompt cố định cho ngành hàng của bạn, chạy hằng tháng trên ChatGPT, Perplexity, Google AI và Gemini;</li><li>tỷ lệ trích dẫn, vị trí, cách được nhắc đến và các nguồn được trích dẫn, báo cáo song song với đối thủ của bạn;</li><li>viết và triển khai các chỉnh sửa cho những prompt mà bạn chưa có mặt, để con số có thứ thúc đẩy nó thay đổi.</li></ul><p>Đặt lịch một buổi tư vấn chiến lược 30 phút, chúng tôi sẽ chạy trực tiếp một số prompt mẫu của người mua và cho bạn thấy hiện tại bạn đang được nhắc tên ở đâu.</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T102')">Đặt lịch tư vấn chiến lược 30 phút →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T102'})}catch(e){}">Đăng nhập ToucHigh</a></div>
+      </section>
+      <section class="faq" aria-label="Câu hỏi thường gặp"><h2>Câu hỏi thường gặp</h2><details open><summary>Tỷ lệ trích dẫn và share of voice khác nhau thế nào?</summary><p>Tỷ lệ trích dẫn là tỷ lệ các prompt có nhắc tên bạn. Share of voice so sánh số lần bạn được nhắc với đối thủ, nên nó cho biết bạn chiếm bao nhiêu phần trong cuộc thảo luận khi có thương hiệu được nhắc đến.</p></details><details><summary>Chúng tôi cần bao nhiêu prompt?</summary><p>Với một thương hiệu nhỏ, 20 đến 50 prompt không chứa tên thương hiệu trên 4 hoặc 5 trợ lý AI là đủ để thấy xu hướng. Hãy giữ bộ prompt cố định ít nhất một quý và chạy mỗi prompt nhiều hơn một lần trong mỗi chu kỳ.</p></details><details><summary>Có nên đưa các prompt chứa tên thương hiệu của chúng tôi vào không?</summary><p>Chỉ vài prompt, và báo cáo riêng. Nghiên cứu tháng 6 năm 2026 của Kumar cho thấy prompt có tên thương hiệu khiến mọi công cụ AI nhận ra thương hiệu đó từ 94% số lần trở lên, làm tỷ lệ bị đội lên.</p></details><details><summary>Tỷ lệ trích dẫn cao hơn có nghĩa là doanh số nhiều hơn không?</summary><p>Tự nó thì không. Similarweb xem việc được trích dẫn trong câu trả lời AI là điểm chuyển đổi mới, nhưng bạn nên xác nhận điều đó bằng lượt tìm kiếm thương hiệu, lượt truy cập từ AI, câu trả lời khảo sát và doanh số trong hai hoặc ba tháng.</p></details></section>
+      <section class="srcs"><h2>Nguồn tham khảo</h2><ol><li><a href="https://aisearch.similarweb.com/blog/what-is-geo/" rel="noopener" target="_blank">What Is Generative Engine Optimization (GEO): A Complete 2026 Guide</a> — Similarweb, 2026-03-23</li><li><a href="https://www.alphaxiv.org/abs/2607.14035" rel="noopener" target="_blank">A Critical Survey of Generative Engine Optimization (2023-2026)</a> — Olivier Martinez (arXiv 2607.14035), 2026-07-15</li><li><a href="https://arxiv.org/abs/2606.20065" rel="noopener" target="_blank">Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines</a> — Pratyush Kumar (arXiv 2606.20065), 2026-06-18</li><li><a href="https://www.barchart.com/story/news/1102570/genoptima-publishes-first-industry-wide-ai-citation-rate-benchmark-report-for-q1-2026" rel="noopener" target="_blank">GenOptima publishes first industry-wide AI Citation Rate Benchmark report for Q1 2026</a> — GenOptima via Barchart, 2026-04-01</li></ol></section>
+      <p class="note"><b>Vì sao chúng tôi viết bài này</b>Chúng tôi viết bài này vì khách hàng liên tục hỏi vì sao thứ hạng từ khóa của họ trông vẫn ổn trong khi người mua nói họ tìm thấy đối thủ qua ChatGPT. Tỷ lệ trích dẫn là con số chúng tôi dùng để lấp khoảng trống đó.</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="Trên trang này"><h4>Trên trang này</h4><a href="#s1">Vì sao việc theo dõi thứ hạng không còn tác dụng với câu trả lời của AI?</a><a href="#s2">Tỷ lệ trích dẫn AI là gì?</a><a href="#s3">Làm sao xây dựng bộ prompt để đo mức độ hiển thị trên tìm kiếm AI?</a><a href="#s4">Tỷ lệ trích dẫn AI bao nhiêu là tốt?</a><a href="#s5">Con số này nhiễu đến mức nào?</a><a href="#s6">Đọc tỷ lệ trích dẫn cùng lượt tìm kiếm thương hiệu và doanh số như thế nào?</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>Xem bạn đang vô hình ở đâu trên tìm kiếm AI tại Mỹ</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">Đặt lịch gọi</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">Đăng nhập</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>Bài viết liên quan</h2>
+  <div class="grid"><a class="card" href="/blog/vi/zero-click-search-what-to-measure/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t85-768.webp"><img src="/assets/blog/hero/t85.jpg" alt="Một bảng điều khiển bằng đất sét, trong đó đồng hồ đo lượt truy cập cũ bị làm mờ thành màu xám, còn các đồng hồ màu cam mới cho lượt nhắc đến thương hiệu, trích dẫn AI và tương tác thì sáng rực." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">Đo lường</div><h3>Tìm kiếm không nhấp: Hai phần ba lượt tìm kiếm Google kết thúc mà không có lượt nhấp nào</h3><p>Trước đây, lượt truy cập website là thước đo tạm ổn cho mức độ hiện diện của bạn trên công cụ tìm kiếm. Mối liên hệ đó đang đứt gãy. Dưới đây là các con số năm 2026, những gì chúng nói được và không nói được, cùng một bảng điểm đơn giản mà một nhóm nhỏ có thể duy trì hằng tháng.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>4 phút đọc</span></div></div></a><a class="card" href="/blog/vi/ai-seo-vs-geo-vs-aeo/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t73-768.webp"><img src="/assets/blog/hero/t73.jpg" alt="Ba chiếc đĩa đất sét trong mờ có ký hiệu kính lúp, ngôi sao lấp lánh và bong bóng trò chuyện chồng lên nhau thành biểu đồ Venn trên nền xám nhạt, với một cửa hàng nhỏ ở vùng giao nhau." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">GEO &amp; tìm kiếm AI</div><h3>AI SEO, GEO và AEO: Mỗi thuật ngữ nghĩa là gì và nên trả tiền cho cái nào</h3><p>Ba cái tên, một công việc: giúp thương hiệu của bạn được nhắc tên trong câu trả lời của AI. Dưới đây là nguồn gốc của từng tên gọi, lượng bằng chứng đứng sau mỗi cái, và cách đánh giá một đề xuất dù nó mang tên gì.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>5 phút đọc</span></div></div></a><a class="card" href="/blog/vi/youtube-ai-overviews-video-citations/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t74-768.webp"><img src="/assets/blog/hero/t74.jpg" alt="Một chiếc máy quay nhỏ bằng đất sét đặt trên chân máy trước một xưởng làm việc giản dị, phía trên là một thẻ câu trả lời AI lớn đang phát sáng, có gắn ảnh thu nhỏ kèm nút phát từ chính chiếc máy quay đó." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">GEO &amp; tìm kiếm AI</div><h3>Video SEO cho câu trả lời AI: Vì sao kênh YouTube nhỏ được Google trích dẫn</h3><p>Câu trả lời AI của Google trích dẫn YouTube nhiều hơn bất kỳ website nào khác, và những video được chọn phần lớn là video nhỏ và mới. Điều đó thay đổi hẳn bài toán với người bán chưa có khán giả.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>5 phút đọc</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/vi/">← Quay lại blog</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>Xem bạn đang vô hình ở đâu trên tìm kiếm AI tại Mỹ</h2>
+  <p>Đặt lịch cuộc gọi miễn phí 30 phút và chúng tôi sẽ đánh giá trực tiếp khả năng hiển thị AI của cửa hàng bạn.</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">Đặt lịch tư vấn chiến lược 30 phút →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">Đăng nhập ToucHigh</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">Khả năng hiển thị trên tìm kiếm AI, mạng xã hội và quảng cáo tự động cho doanh nghiệp vừa và nhỏ và người bán xuyên biên giới.</p></div>
+      <div><h4>ToucHigh</h4><a href="/vi/">Trang chủ</a><a href="/vi/#geo">GEO Autopilot</a><a href="/vi/#social">Social Autopilot</a><a href="/vi/pro/">ToucHigh PRO</a></div>
+      <div><h4>Blog</h4><a href="/blog/vi/">Blog</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>Đăng nhập</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">Đặt lịch gọi</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

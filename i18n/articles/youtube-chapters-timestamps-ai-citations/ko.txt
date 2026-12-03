@@ -1,0 +1,115 @@
+== title ==
+AI 답변을 위한 영상 SEO: 챕터로 영상의 한 장면이 인용되게 하는 법
+== seo_title ==
+영상 SEO: 챕터, 타임스탬프와 AI 인용 | ToucHigh
+== desc ==
+AI 검색 시대의 영상 SEO. Google AI Overviews는 YouTube 영상 속 특정 순간으로 연결하고, ChatGPT는 하우투 영상 전체를 인용합니다. 둘 다 잡는 챕터, 제목, Shorts 설정법.
+== dek ==
+Google의 AI Overviews는 사람들을 YouTube 영상의 특정 초로 보내는 경우가 많습니다. ChatGPT는 주로 하우투 질문에 대해 영상 전체를 고릅니다. 두 엔진 모두 여러분의 영상을 활용하도록 챕터, 제목, Shorts를 설정하는 방법을 소개합니다.
+== section ==
+SEO
+== tags ==
+영상 SEO | YouTube 챕터 | AI Overviews | ChatGPT | YouTube Shorts
+== keywords ==
+영상 SEO, 유튜브 챕터 타임스탬프, 유튜브 주요 장면 구글, 챗GPT 노출 방법, 유튜브 쇼츠 마케팅, AI Overviews 영상 SEO
+== read ==
+4
+== q ==
+저희는 YouTube에 제품 영상과 하우투 영상을 올립니다. Google의 AI Overviews나 ChatGPT가 구매자의 질문에 답할 때 저희 영상이 나오게 하려면 어떻게 해야 할까요?
+== a ==
+영상 SEO를 두 가지 작업으로 나눠 생각하세요. BrightEdge가 9개 산업을 추적한 결과, Google AI Overviews가 인용하는 YouTube 링크의 약 절반은 영상 속 특정 초를 가리켰지만 ChatGPT는 거의 그러지 않았습니다. 따라서 Google을 위해서는 질문형 제목을 단 챕터를 추가하고 각 챕터의 첫 문장에서 그 질문에 답하세요. BrightEdge에 따르면 YouTube 인용의 60%가 하우투 프롬프트에서 나오는 ChatGPT를 위해서는, 제목이 분명한 한 가지 작업을 해결하는 영상을 한 편 통째로 만드세요.
+== takeaways ==
+- BrightEdge에 따르면 Google AI Overviews가 인용한 YouTube URL의 약 절반은 영상 속 특정 초를 가리키며, ChatGPT에서는 거의 없습니다.
+- BrightEdge에 따르면 ChatGPT의 YouTube 인용 중 60%는 하우투 프롬프트에서 나오며, Google AI Overviews는 22%입니다.
+- YouTube 챕터는 첫 타임스탬프가 00:00이어야 하고, 오름차순으로 타임스탬프가 3개 이상 필요하며, 각 챕터는 10초 이상이어야 합니다.
+- Google은 YouTube 설명란에서 주요 장면을 만들 수 있으며, 직접 설정한 타임스탬프와 라벨을 우선한다고 밝힙니다.
+- 자체 사이트에 호스팅한 영상의 경우 Google은 주요 장면 표시를 위한 Clip 마크업과 제외를 위한 nosnippet을 지원합니다.
+== alt ==
+챕터 표시가 있는 점토 영상 타임라인 막대. 표시 하나가 주황색으로 빛나며, 가느다란 선이 위쪽의 AI 답변 카드로 이어집니다.
+== body ==
+<p>많은 셀러가 이미 유용한 영상을 갖고 있습니다. 설치 가이드, 제품 시연, 공장 둘러보기 영상 등입니다. 하지만 대부분은 표시 하나 없는 긴 파일 한 편으로 YouTube에 올라가 있습니다. 예전에는 그래도 손해가 크지 않았습니다. 이제는 AI 답변 엔진이 YouTube를 인용하는데, 엔진마다 인용 방식이 다릅니다.</p>
+
+<p>Google은 영상 속 한 순간을 가리키는 경향이 있습니다. ChatGPT는 영상 한 편을 통째로 고르는 경향이 있습니다. 두 엔진이 모두 여러분의 영상을 쓰게 하려면 업로드 방식을 조금만 바꾸면 됩니다.</p>
+
+<h2>Google AI Overviews와 ChatGPT는 YouTube를 어떻게 다르게 인용할까요?</h2>
+
+<p>Google은 영상 안을 탐색하고, ChatGPT는 영상들 가운데서 고릅니다. AI 검색 추적 서비스를 판매하는 BrightEdge는 두 엔진이 9개 산업에서 YouTube를 어떻게 인용하는지 비교했습니다. 이 회사의 <a href="https://videos.brightedge.com/stagging-files/weekly-ai-insights/YouTube-Data.pdf">데이터 시트</a>에 따르면 Google AI Overviews에서는 인용된 YouTube URL의 약 절반이 영상 속 특정 초로 연결됐지만, ChatGPT에서는 거의 없었습니다.</p>
+
+<p>질문 유형도 다릅니다. BrightEdge의 <a href="https://videos.brightedge.com/stagging-files/YouTube-AI.pdf">YouTube 인용 보고서</a>에서 ChatGPT의 YouTube 인용 중 60%는 하우투 프롬프트에서 나왔고, Google AI Overviews는 22%였습니다. Google의 YouTube 인용은 더 넓은 범위의 검색 의도에 퍼져 있었으며, 리뷰, 비교, 구매 검토 쿼리에서 가장 두드러졌습니다.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Google AI Overviews</th><th>ChatGPT</th></tr></thead>
+<tbody>
+<tr><td>특정 순간으로 연결</td><td>인용된 YouTube URL의 약 절반</td><td>거의 없음</td></tr>
+<tr><td>하우투 프롬프트에서 나온 YouTube 인용</td><td>22%</td><td>60%</td></tr>
+<tr><td>그 밖에 강한 쿼리 유형</td><td>리뷰, 비교, 구매 검토</td><td>엔터테인먼트(19%), 일반 정보(9%)</td></tr>
+<tr><td>무엇을 제공할까</td><td>라벨이 명확한 챕터</td><td>한 가지 작업을 해결하는 영상 한 편</td></tr>
+</tbody>
+</table></div>
+
+<p>이는 업체가 발표한 수치이며 문서에 표본 크기나 기간이 나와 있지 않으므로, 벤치마크가 아니라 방향성으로 받아들이세요. AI Overviews가 영상을 얼마나 자주 인용하는지는 자매 글 <a href="/blog/youtube-ai-overviews-video-citations/">AI Overviews 속 YouTube 인용</a>을 참고하세요.</p>
+
+<h2>AI가 순간을 인용할 때 영상 SEO는 무엇을 의미할까요?</h2>
+
+<p>영상 전체뿐 아니라 영상의 각 구간이 그 자체로 검색되고 인용될 수 있게 만드는 것을 뜻합니다. Google은 이런 구간을 주요 장면(key moments)이라고 부릅니다. Google의 <a href="https://developers.google.com/search/docs/data-types/video">동영상 구조화된 데이터 문서</a>에 따르면 Google은 영상의 구간을 자동으로 감지하려고 합니다. YouTube의 경우 설명란에 쓴 타임스탬프와 라벨을 사용할 수도 있으며, 직접 설정한 주요 장면을 우선합니다.</p>
+
+<p>바로 이 마지막 부분이 기회입니다. 자동화에 맡기면 구간이 어디서 시작하고 어떤 이름을 가질지는 Google이 정합니다. 챕터를 직접 쓰면 라벨을 고를 수 있고, 구매자가 묻는 질문 형태로 표현할 수 있습니다. 크로스보더 셀러라면, 텍사스의 한 바이어가 부품 장착 방법을 물었을 때 기술자가 바로 그 작업을 하는 정확한 분으로 연결될 수 있다는 뜻입니다.</p>
+
+<h2>YouTube 영상에 챕터를 추가하려면 어떻게 하나요?</h2>
+
+<p>설명란에 적으면 됩니다. <a href="https://support.google.com/youtube/answer/9884579?hl=en">챕터에 관한 YouTube 고객센터 페이지</a>는 다음 규칙을 정해 두었습니다.</p>
+
+<ol>
+<li><strong>00:00에서 시작합니다.</strong> 첫 타임스탬프는 반드시 0이어야 합니다.</li>
+<li><strong>타임스탬프를 3개 이상</strong> 오름차순으로 나열합니다.</li>
+<li><strong>각 챕터는 10초 이상이어야 합니다.</strong></li>
+<li><strong>YouTube 스튜디오에서 저장합니다.</strong> 직접 쓴 챕터가 자동 챕터를 대체합니다.</li>
+<li><strong>자격 요건을 확인합니다.</strong> 채널에 유효한 경고가 있거나 영상이 일부 시청자에게 부적절할 수 있는 경우 챕터를 사용할 수 없습니다.</li>
+</ol>
+
+<p>펌프 제조사의 설치 영상이라면 이렇게 쓸 수 있습니다. <code>00:00 어떤 크기의 펌프가 필요할까?</code>, <code>00:45 유량은 어떻게 측정할까?</code>, <code>01:40 체크 밸브는 어디에 달까?</code>, <code>02:30 펌프 압력이 떨어지는 이유는?</code>. 라벨 하나하나가 누군가 검색창에 입력하거나 어시스턴트에게 물어볼 질문입니다.</p>
+
+<p>YouTube는 자동 챕터도 생성하며, 새로 업로드한 영상에는 기본으로 켜져 있습니다. 없는 것보다는 낫지만, YouTube는 모든 영상에 자동 챕터가 생기는 것은 아니라고 밝히고 있고 문구도 직접 정할 수 없습니다.</p>
+
+<h2>각 챕터의 첫 문장에서는 무엇을 말해야 할까요?</h2>
+
+<p>답입니다. Google이 시청자를 01:40으로 보내면, 그 사람은 질문 하나를 품고 영상 중간에 들어옵니다. 챕터가 "자, 본론에 들어가기 전에..."로 시작하면 그 클릭은 낭비됩니다. "체크 밸브는 여기에 답니다"처럼 바로 답으로 시작하고, 즉시 화면으로 보여 주세요.</p>
+
+<p>이는 자막 텍스트에도 도움이 됩니다. 자막은 말을 텍스트로 바꾸므로, 첫 문장에서 말한 답은 명확한 라벨 바로 아래에 놓이는 텍스트가 됩니다. 자동 자막에만 의존하지 말고 자막을 업로드하거나 수정하세요. 특히 모델 번호와 기술 용어가 중요합니다.</p>
+
+<h2>ChatGPT에 영상이 인용되게 하려면 어떻게 하나요?</h2>
+
+<p>작업 하나당 영상 한 편을 만들고, 그 사실을 제목에 밝히세요. BrightEdge 데이터에서 ChatGPT의 YouTube 인용 대부분이 하우투 프롬프트에서 나오므로, "[제품] 필터를 3분 만에 교체하는 방법" 같은 제목은 사람들이 묻는 질문과 맞아떨어집니다. BrightEdge의 수치는 ChatGPT가 영상 전체를 고른다는 것을 보여 주므로, 한 가지 작업을 처음부터 끝까지 다루는 영상이 답이 중간에 묻힌 40분짜리 웨비나보다 더 나은 후보입니다.</p>
+
+<p>어떤 제목도 인용을 보장하지는 않습니다. 하지만 명확한 제목, 단계를 요약한 정확한 설명, 그리고 자막이 있으면 어떤 엔진이든 그 영상이 무엇을 해결하는지 쉽게 파악할 수 있습니다.</p>
+
+<h2>YouTube Shorts는 어디에 쓰면 좋을까요?</h2>
+
+<p>Shorts는 단일 답변에 쓰세요. Short 한 편은 질문 하나, 답 하나입니다. "최대 하중은 얼마인가요?", "220 V에서도 쓸 수 있나요?" 같은 식입니다. 질문을 제목으로 삼고, 처음 몇 초 안에 답하고, 자세한 내용은 전체 영상으로 안내하세요. 저희의 <a href="/blog/short-form-video-plan-small-brand/">숏폼 영상 계획</a>에서 이런 영상을 Reels, TikTok과 함께 몰아서 만드는 방법을 보여 줍니다.</p>
+
+<p>자체 웹사이트의 영상에도 마크업으로 같은 논리를 적용할 수 있습니다. Google 문서는 각 구간의 시작, 끝, 라벨을 표시하는 Clip 마크업을 설명하며, <code>nosnippet</code> 태그를 쓰면 페이지 전체가 주요 장면에서 완전히 제외된다고 안내합니다. 이후 AI 기능에서 트래픽이 들어오는지 확인하려면 <a href="/blog/en/search-console-ai-overviews-ai-mode-traffic/">Search Console에서 AI Overviews 트래픽 읽는 법</a> 가이드에서 무엇을 봐야 하는지 설명합니다. 또는 <a href="/#geo">GEO Autopilot</a>이 AI 인용을 어떻게 추적하는지 확인해 보세요.</p>
+== insight_quote ==
+Google은 맞는 1분을, ChatGPT는 맞는 영상 한 편을 원합니다.
+== insight ==
+사서들은 오래전부터 책의 색인이 처음부터 끝까지 읽지 않는 사람에게도 그 책을 쓸모 있게 만든다는 것을 알고 있었습니다. 챕터는 영상의 색인 역할을 합니다. 검색 엔진이 사람을 필요한 바로 그 페이지로 보낼 수 있게 해 주며, 이것이 바로 Google의 AI Overviews가 하려는 일입니다.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+ToucHigh의 GEO Autopilot은 영상을 별도 채널이 아니라 AI 검색 가시성의 일부로 다룹니다.
+== prop_items ==
+- 구매자의 어떤 질문에 Google AI Overviews와 ChatGPT가 YouTube로 답하는지, 그리고 누구의 영상을 인용하는지 확인합니다.
+- 기존 영상에 맞춰 질문형 챕터 라벨, 제목, 설명 초안을 작성하고 담당자가 검토하도록 합니다.
+- 이후 몇 주 동안 여러분의 영상이 AI 답변에 나타나기 시작하는지 추적합니다.
+== prop_outro ==
+30분 상담을 예약해 주시면 현재 AI 엔진이 여러분의 영상을 어떻게 다루는지 함께 살펴보겠습니다.
+== faq ==
+Q: YouTube 챕터가 영상 SEO에 도움이 되나요?
+A: 챕터는 Google이 링크할 수 있는 라벨 붙은 구간을 제공합니다. Google은 YouTube 설명란의 타임스탬프와 라벨을 주요 장면에 사용할 수 있고 직접 설정한 것을 우선한다고 밝혔으며, BrightEdge는 AI Overviews 속 YouTube 링크의 약 절반이 특정 초를 가리킨다는 사실을 확인했습니다.
+Q: YouTube 챕터의 규칙은 무엇인가요?
+A: YouTube 고객센터 페이지에 따르면 첫 타임스탬프는 00:00이어야 하고, 오름차순으로 타임스탬프가 3개 이상 필요하며, 각 챕터는 10초 이상이어야 합니다. 직접 쓴 챕터는 자동 챕터보다 우선합니다.
+Q: ChatGPT에서 영상 순위를 올리려면 어떻게 하나요?
+A: 확실한 방법은 없지만, BrightEdge는 ChatGPT의 YouTube 인용 중 60%가 하우투 프롬프트에서 나오고 ChatGPT가 영상 전체를 인용한다는 사실을 확인했습니다. 영상 하나에 작업 하나, 하우투 형식의 제목, 정확한 설명이 가장 좋은 기회를 줍니다.
+Q: Google이 우리 영상의 주요 장면을 표시하지 않게 할 수 있나요?
+A: 자체 사이트의 페이지라면 가능합니다. Google 문서에 따르면 nosnippet 메타 태그를 쓰면 자동 감지를 포함해 페이지가 주요 장면에서 제외됩니다. YouTube에서는 설명란과 자동 챕터 설정으로 챕터를 관리합니다.
+== note ==
+저희와 함께 일하는 많은 셀러가 YouTube에 수년간 쌓은 유용한 영상을 갖고 있지만 AI 엔진은 이를 거의 활용하지 못하며, 몇 시간의 챕터 작업으로 이를 바꿀 수 있기에 이 글을 썼습니다.

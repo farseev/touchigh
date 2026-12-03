@@ -1,0 +1,125 @@
+== title ==
+Model Context Protocol营销实战：两人团队的MCP工具栈怎么搭
+== seo_title ==
+Model Context Protocol：小团队的MCP营销工具栈 | ToucHigh
+== desc ==
+哪些营销工具已经提供Model Context Protocol服务器，如何用一个AI客户端跑周报和内容生产，以及两人小团队接入前该先设好哪些权限。
+== dek ==
+你在用的数据分析、广告、CRM和社媒工具，正一个接一个地推出MCP服务器。本文讲两人团队如何把它们接到同一个AI助手上，既不浪费上下文，也不过度放权。
+== section ==
+广告投放
+== tags ==
+Model Context Protocol | MCP服务器 | AI营销智能体 | 营销工具栈 | 权限管理
+== keywords ==
+model context protocol, MCP服务器, AI营销智能体, MCP营销应用, MCP营销工具栈, Google Ads MCP, MCP权限设置
+== read ==
+5
+== q ==
+我们两个人负责一家跨境店铺的全部营销。大家都在聊Model Context Protocol，我们手上的工具到底哪些能接到AI助手上？怎么接才不会乱成一团？
+== a ==
+Model Context Protocol（MCP）是一个开放标准，让AI助手可以调用你的其他工具。据Airbyte介绍，HubSpot、Klaviyo、Google Ads和Google Analytics都已经有MCP服务器，Amazon Ads的MCP服务器也已开放公测。做法是：用一个AI客户端，只连接每项工作真正需要的几个服务器；每个连接都先从只读开始；凡是花钱、改受众或对外发布的动作，都保留人工审批。每多连一个服务器，模型的上下文里就多一批工具定义，所以连得少而精，比连得多效果更好。
+== takeaways ==
+- Airbyte指出，HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads和GA4都已提供MCP服务器，但每个只覆盖自家平台。
+- 据Amazon Ads在Digiday发布的赞助文章，Amazon Ads已推出处于公测阶段的MCP服务器。
+- 据Digital Applied统计，2026年10月21日官方MCP Registry中有47,267个活跃服务器，而2025年底前首次发布的只有1,204个。
+- Airbyte解释，AI客户端会在调用任何工具之前，把工具定义加载进模型上下文；没用到的定义同样占空间。
+- 按Airbyte的建议，每个服务器先从只读开始，对受众调整、广告上线和一切对外发送设置审批关卡。
+== alt ==
+一张黏土桌面，中间是两个小人和一台笔记本电脑，电脑引出的线连到排成整齐半圆的几个应用小方块上，分别是图表、喇叭、信封和日历。
+== body ==
+<p>两人营销团队每周有相当一部分时间，花在不同标签页之间搬数字上：从Google Ads拿花费，从GA4拿访问量，从店铺后台拿订单，从Klaviyo拿邮件数据，最后再给老板做一页汇报。Model Context Protocol（MCP）提供了另一种做法：用一个AI助手直接读取这些工具的数据，并在你允许的范围内到其中一些工具里执行操作。</p>
+
+<p>本文给出这套做法的实操方案：哪些工具已经支持MCP，怎么用一个客户端把它们串起来，这些连接要占用多少上下文，以及应该先设好哪些权限。</p>
+
+<h2>Model Context Protocol是什么？小团队为什么现在就该关注？</h2>
+
+<p>MCP是一个把AI应用连接到工具和数据的开放标准。工具厂商发布MCP服务器，你的AI客户端（比如Claude或ChatGPT）连上之后，就能在对话里直接调用这个工具的功能。</p>
+
+<p>普及速度很快。<a href="https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol">Digital Applied的MCP采用数据</a>显示，2026年10月21日官方MCP Registry中有47,267个活跃服务器；在仍被收录的服务器中，2025年底前首次发布的只有1,204个。同一页面还提醒，网上广为流传的“9,400个服务器”这一数字找不到原始出处，而且注册表的统计包含社区开发的服务器。任何服务器数量，都应当看作某个日期的快照。</p>
+
+<p>搜索热度也印证了这一点。我们在2026年12月查看Google Keyword Planner时，“model context protocol”在美国的月搜索量处于10,000到100,000区间，而且过去三个月明显上升。</p>
+
+<h2>哪些营销工具已经推出了MCP服务器？</h2>
+
+<p>比大多数团队想象的要多。根据<a href="https://airbyte.com/agentic-data/mcp-for-marketing">Airbyte关于MCP营销应用的指南</a>，HubSpot、Salesforce Marketing Cloud Engagement、Klaviyo、Google Ads和GA4都已提供MCP服务器。Airbyte提到，HubSpot的远程服务器已正式上线，Google则开源了一个Google Ads服务器，以及一个仍处于实验阶段的Google Analytics服务器。对亚马逊卖家来说，Amazon Ads<a href="https://digiday.com/sponsored/how-new-infrastructure-like-the-model-context-protocol-is-reshaping-marketing-workflows">在Digiday的一篇赞助文章中表示</a>，已推出处于公测阶段的MCP服务器。</p>
+
+<div class="tw"><table>
+<thead><tr><th>工作</th><th>有MCP服务器的工具</th><th>从哪里开始</th><th>人工关卡</th></tr></thead>
+<tbody>
+<tr><td>每周流量与转化</td><td>GA4（Google的实验性服务器）</td><td>只读报表</td><td>只读无需审批</td></tr>
+<tr><td>搜索广告表现</td><td>Google Ads（Google开源服务器）</td><td>读取花费、点击、转化</td><td>任何预算或出价调整都要审批</td></tr>
+<tr><td>电商平台广告</td><td>Amazon Ads（公测中）</td><td>读取广告活动结果</td><td>每个新广告活动都要审批</td></tr>
+<tr><td>CRM与邮件</td><td>HubSpot或Klaviyo</td><td>读取联系人和活动结果</td><td>每次发送、每次受众调整都要审批</td></tr>
+<tr><td>社媒发布</td><td>Postly等MCP优先的发布工具</td><td>只存草稿</td><td>每条帖子都要审批</td></tr>
+</tbody>
+</table></div>
+
+<p>社媒这一行，可参考我们的<a href="/blog/postly-mcp-ai-agent-publishing/">用Postly让AI智能体排期发帖</a>。亚马逊方面，<a href="/blog/en/amazon-ads-agent-sellers/">亚马逊AI广告智能体</a>一文讲了哪些工作可以先交出去。</p>
+
+<h2>一个AI客户端怎么把这些工具串起来？</h2>
+
+<p>客户端就是中枢。你把各个服务器接到同一个助手上，然后提出跨工具的问题。有两个固定流程很适合小团队。</p>
+
+<h3>周一报表</h3>
+
+<ol>
+<li>让助手拉取上周Google Ads的花费和转化；如果你在亚马逊开店，再拉Amazon Ads的数据。</li>
+<li>从GA4拉取各渠道的访问量和购买数。</li>
+<li>从Klaviyo或HubSpot拉取邮件收入和名单增长。</li>
+<li>让它逐项和前一周对比，标出变化幅度超出预期的数字。</li>
+<li>把这段提示词保存下来，每周原样复用，确保每期报表的口径一致。</li>
+</ol>
+
+<h3>内容生产</h3>
+
+<p>让助手找出上周带动销售的产品，围绕这些产品起草社媒帖子和一封邮件，把帖子存为发布工具里的草稿，把邮件存为邮件工具里的草稿。两者都由人审过之后才发出。</p>
+
+<p>Airbyte提醒了一个需要了解的局限：每个服务器只能看到自家平台，这些系统之间也没有共同的客户标识，所以智能体只能自己去匹配记录，而且每次查询的匹配结果可能不一样。对小团队来说，解决办法很简单：按渠道层面出报表，把指标口径写死在保存好的提示词里，不要让智能体去拼接单个客户的完整路径。</p>
+
+<h2>为什么每多连一个工具，都要消耗上下文？</h2>
+
+<p>因为模型在做任何事之前，都要先读一遍所有工具的说明。Airbyte解释，客户端会在调用工具之前把工具定义加载进模型上下文，没用到的定义同样占用空间。连接的服务器一多，你还没提问，上下文就已经被占掉一大块。Airbyte还引用了Anthropic的研究：单是token用量，就能解释智能体表现差异的80%。</p>
+
+<p>大型服务器让这一点更直观。目录网站<a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Glama上的Postly MCP连接器页面</a>显示，2026年12月共有91个工具，其工具数量一项只得了1分（满分5分），评估提醒会带来选错工具的风险和上下文膨胀。这不是说要避开大型服务器，而是说每个流程只连真正需要的部分。如果你的AI客户端支持分项目或分配置，就建一个专做报表、一个专做内容，各自只挂一份精简的服务器清单。</p>
+
+<h2>两人团队应该先设好哪些权限？</h2>
+
+<p>先给每个服务器定好“只读”还是“可写”。Airbyte指出，即使是只读授权，也会暴露该账号能看到的全部内容；而对CRM或广告账户的写入授权，可以直接改动正在投放的广告。它的建议是：每个凭证只开放某个流程需要的对象和操作；受众调整、广告上线和对外发送都需要人工审批；并保留审计日志，记录哪个智能体用了哪个服务器、做了什么。</p>
+
+<p>亚马逊自己的描述也符合这个思路：它的MCP工具可以把一句提示变成一个“ready for review and approval”（待审核和批准）的广告活动，而不是自动上线。请保留这个审核环节。另外，只从厂商的官方渠道安装服务器。据Digital Applied统计，2026年10月21日，美国国家漏洞数据库（NVD）中有382条漏洞记录提到MCP，其中包括第三方服务器的漏洞。</p>
+
+<h2>这个月就能搭起来的入门工具栈</h2>
+
+<ol>
+<li><strong>第1周：</strong>以只读方式连接GA4和你的主广告账户，周一报表手工做一份、AI做一份，互相核对。</li>
+<li><strong>第2周：</strong>以只读方式加入邮件或CRM服务器，扩充报表内容。</li>
+<li><strong>第3周：</strong>加入一个只存草稿的社媒发布工具，试跑一次内容生产。</li>
+<li><strong>第4周：</strong>写清楚谁审批什么，之后再考虑逐个服务器开放有限的写入权限。</li>
+</ol>
+
+<p>如果底层工具还没选定，可以配合阅读我们的<a href="/blog/lean-marketing-stack-smes-under-500/">每月500美元以内的精简营销工具栈</a>。</p>
+== insight_quote ==
+每多连一个工具，模型就多一个需要权衡的选项。
+== insight ==
+心理学里的希克定律来自1950年代的实验：选项越多，人做决定所需的时间越长。AI智能体不是人，但Glama对一个91个工具的服务器的评估，指向了类似的取舍：可选的工具越多，选错的机会就越多。这也是为什么按任务精简的连接往往效果更好。
+== prop_eyebrow ==
+GEO自执行 · 社媒自动化 · 广告
+== prop_intro ==
+如果你不想自己搭建并盯着整套工具栈，ToucHigh可以接手跨境小团队觉得最难的几块：
+== prop_items ==
+- Social Autopilot用地道美式英语撰写帖子，每条经你审批后再发布；
+- 广告素材在上线前获得表现预测分（仅为预测，不构成保证）；
+- GEO Autopilot追踪你的AI引用份额，并在AI助手漏掉你的地方上线修复内容。
+== prop_outro ==
+可以预约30分钟沟通，我们一起梳理：哪些营销环节适合交给AI客户端，哪些可以由ToucHigh替你运行。
+== faq ==
+Q: 用大白话说，Model Context Protocol是什么？
+A: 它是一个开放标准，让AI助手通过软件厂商提供的服务器连接其他软件。连上之后，助手可以读取该工具的数据；在你允许的情况下，还能在里面执行操作。
+Q: 搭建MCP服务器需要开发人员吗？
+A: 不一定。很多厂商现在提供托管服务器，据Digital Applied统计，官方注册表中66%的活跃服务器列出了远程端点。但仍有一些服务器需要本地安装，具体要看各厂商的设置说明。
+Q: 给AI助手开放广告账户的写入权限安全吗？
+A: 先从只读开始。Airbyte建议使用限定范围的凭证，对广告上线和受众调整设置人工审批，并保留智能体操作的审计日志。等流程跑顺、信得过之后，再逐个服务器开放写入权限。
+Q: 一次应该连接多少个MCP服务器？
+A: 每个流程需要几个就连几个。工具定义即使用不到也会被加载进模型上下文，所以报表和内容分开设置、各配一份精简的服务器清单，通常比把所有工具都连在一起效果更好。
+== note ==
+我们写这篇，是因为小团队经常问我们：手上哪些工具能接到AI助手上？老实说，能接的比他们想的多，只是要守几条规矩。

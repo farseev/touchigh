@@ -1,0 +1,30 @@
+{
+ "num": "t96",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t96",
+ "published": "2027-05-16T10:10:00+08:00",
+ "related": [
+  "ai-video-production-cost-real-numbers",
+  "ai-video-cheaper-test-more",
+  "ai-generated-ads-consumer-trust"
+ ],
+ "sources": [
+  {
+   "name": "Advertising Week New York 2026: nuevas capacidades de IA para guiar campañas y llegar a los clientes",
+   "url": "https://about.fb.com/ltam/news/2026/10/advertising-week-new-york-2026-nuevas-capacidades-de-ia-para-guiar-campanas-y-llegar-a-los-clientes/",
+   "publisher": "Meta",
+   "date": "2026-10-06"
+  },
+  {
+   "name": "Meta Unveils Enhanced AI Business Assistant, Automated Ad Tools",
+   "url": "https://www.mediapost.com/publications/article/418580/meta-unveils-enhanced-ai-business-assistant-autom.html",
+   "publisher": "MediaPost"
+  },
+  {
+   "name": "Meta ramps up genAI powered ad creation as marketers weigh consumer trust",
+   "url": "https://www.emarketer.com/content/meta-ramps-up-genai-powered-ad-creation-marketers-weigh-consumer-trust",
+   "publisher": "eMarketer"
+  }
+ ]
+}

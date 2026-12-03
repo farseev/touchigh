@@ -1,0 +1,114 @@
+== title ==
+How to Rank in ChatGPT: Why "Best Of" Lists Win AI Citations
+== seo_title ==
+How to Rank in ChatGPT: Get on "Best Of" Lists | ToucHigh
+== desc ==
+Ranked "best of" lists are the most-cited page type in AI answers. How a small brand finds the lists ChatGPT already cites and earns a place on them.
+== dek ==
+A small brand rarely owns the pages AI assistants quote most. The practical route into ChatGPT's answers is to find the lists it already cites for your category and give their writers a reason to include you.
+== section ==
+GEO & AI search
+== tags ==
+ChatGPT SEO | Listicles | AI citations | Digital PR | GEO
+== keywords ==
+how to rank in chatgpt, chatgpt seo, get mentioned by chatgpt, best of lists ai citations, generative engine optimization, listicle seo, chatgpt product recommendations
+== read ==
+5
+== q ==
+When I ask ChatGPT for the best products in my category, it names the same big brands every time. How does a small brand get into that answer?
+== a ==
+Mostly by appearing on the pages ChatGPT already reads, not just on your own site. A June 2026 arXiv study of more than 100,000 AI answers found the ranked "best-of" listicle was the most-cited content format, at about 21% of all citations, while the brands' own websites drew only 2.9%. So the way to rank in ChatGPT is to find the lists it cites for your buyers' questions and earn inclusion with samples, data and honest comparisons. For shopping results, also keep your product data accurate, since OpenAI says it ranks merchants on factors such as availability, price and quality.
+== takeaways ==
+- In Kumar's June 2026 arXiv study, ranked "best-of" listicles were the most-cited content format, at about 21% of all citations and 35.7% of citations to content pages.
+- The same study found only 2.9% of citations pointed at the tracked brand's own domain.
+- First-run visibility fell from 73% of relevant answers for household names to 11% for niche and small brands.
+- OpenAI says product results in ChatGPT search are not ads, and that merchants are ranked on factors such as availability, price and quality.
+- Shopify merchants' product data reaches ChatGPT through Shopify Catalog, according to OpenAI; other merchants can apply for direct product feed access.
+== alt ==
+A clay podium with numbered steps 1, 2 and 3 holds small product boxes, a sparkle-topped chat bubble hovers above pointing at it, and a new orange box climbs a little ladder onto the podium.
+== body ==
+<p>Ask ChatGPT for "the best portable blender for travel" or "reliable custom packaging suppliers" and look at the sources under the answer. Very often you'll find the same kind of page: a ranked "best of" list written by a review site, a blog or a trade publication. For a small brand, that is both the problem and the opening.</p>
+
+<h2>Why do AI answers lean on "best of" lists?</h2>
+
+<p>Because a ranked list already does what the assistant was asked to do: name a few options and say why. In a <a href="https://arxiv.org/abs/2606.20065">June 2026 arXiv paper</a>, Pratyush Kumar analysed more than 100,000 AI answers about 100-plus brands, collected between March and May 2026 through the Ranqo tracking platform that the paper describes. The ranked "best-of" listicle was the most-cited content format, at about 21% of all citations and 35.7% of citations to content pages such as articles and guides.</p>
+
+<p>The same paper found that only 2.9% of citations pointed at the tracked brand's own website. Most went to pages from other companies in the same space. Among sources that weren't company websites, YouTube was cited most often, ahead of Reddit, editorial media and Wikipedia.</p>
+
+<p>Kumar's explanation for the listicle's weight is practical. Once a ranked list includes a brand, the engines reuse that single page across many different prompts. One good placement can surface a brand across many answers at once.</p>
+
+<h2>How do you rank in ChatGPT if you don't own the lists?</h2>
+
+<p>You earn a place on the lists it already reads, and you make your own pages easy to quote. There is no ranking you can buy or apply for in ChatGPT's written answers. Even for shopping results, OpenAI's help page names the kinds of factors it uses but not how they're weighted.</p>
+
+<p>The size of the gap is real. Kumar's data shows first-run visibility falling from 73% of relevant answers for household names to 44% for established mid-market brands and 11% for niche and small brands. A small brand can't close that gap from its own site alone. It needs other sites to vouch for it. If the terms GEO, AEO and AI SEO are muddling the conversation with agencies, our <a href="/blog/ai-seo-vs-geo-vs-aeo/">plain guide to the three labels</a> sorts them out.</p>
+
+<h2>How do you find the lists AI already cites?</h2>
+
+<p>Start from your buyers' questions, not from a list of websites. This takes an afternoon:</p>
+
+<ol>
+<li><strong>Write 20 to 30 buyer prompts</strong> in your customers' words, without your brand name: "best waterproof dog bed for large dogs", "custom silicone parts manufacturer for small batches". Our <a href="/blog/en/chatgpt-supplier-shortlist-audit/">30-prompt shortlist audit</a> shows how to build the set.</li>
+<li><strong>Run them in ChatGPT, Perplexity, Gemini and Google AI Mode</strong> with web search on, and save every cited URL.</li>
+<li><strong>Sort the URLs by how often they recur</strong> across prompts and assistants. Pages that keep coming back are your targets.</li>
+<li><strong>Tag each page by type</strong>: ranked list, single review, comparison, video, forum thread.</li>
+<li><strong>Note who is already listed and when the page was last updated.</strong> Recently updated lists with a named editor or contact are the realistic ones.</li>
+<li><strong>Repeat every month.</strong> In Kumar's CRM case study, the five engines tested cited largely different sources for the same prompt, so one assistant's list of sources won't hold for the others.</li>
+</ol>
+
+<h2>What earns a place on a "best of" list?</h2>
+
+<p>Give the writer something that makes their list better. They need to justify every pick to their readers, so offer evidence, not adjectives.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Type of list</th><th>What the writer needs</th><th>What you can offer</th></tr></thead>
+<tbody>
+<tr><td>Consumer review site ("best X for Y")</td><td>Hands-on testing and clear differences</td><td>A sample unit, a spec sheet and an honest note on where you beat or trail the category leaders</td></tr>
+<tr><td>Niche blog or creator roundup</td><td>Something their readers will care about</td><td>A sample, real photos, and the specific use case your product handles well</td></tr>
+<tr><td>B2B trade publication or supplier roundup</td><td>Verifiable capability</td><td>Certifications, capacity, lead times, minimum order quantities and the industries you serve</td></tr>
+<tr><td>"Alternatives to X" or comparison page</td><td>Accurate side-by-side facts</td><td>A one-page comparison table with prices and specs, kept current</td></tr>
+<tr><td>YouTube review</td><td>The product in hand</td><td>A sample and freedom to be critical</td></tr>
+</tbody>
+</table></div>
+
+<p>Your own pages still matter as the place writers check facts. Kumar notes that the original GEO research found quotations, statistics and citations drove the biggest gains, and advises stating key facts clearly and early on the page. That is also what a list writer looks for when they decide whether you're credible. For more on why assistants prefer first-hand facts, see <a href="/blog/en/backlinks-vs-primary-sources-chatgpt-citations/">our piece on primary sources and ChatGPT citations</a>.</p>
+
+<h2>What about ChatGPT's shopping results?</h2>
+
+<p>Product results are a separate route with clearer rules. <a href="https://help.openai.com/en/articles/11128490">OpenAI's help page on shopping with ChatGPT search</a> says product results are not ads, and that merchants are ranked on factors such as availability, price and quality, and on whether they make the product or are its primary seller. It draws on structured product data such as price and description from first- and third-party providers, and summarises reviews from public review sites.</p>
+
+<p>For a Shopify store, OpenAI says product data arrives through Shopify Catalog with no extra work from individual merchants. Other merchants can apply for direct product feed access. Either way, check that titles, prices and stock status are accurate, because an assistant can only recommend what it can read correctly.</p>
+
+<h2>What shouldn't you do?</h2>
+
+<ul>
+<li><strong>Don't publish a "best of" list with yourself at number one.</strong> Brand-owned pages were a small share of citations in Kumar's data, and a self-ranked list gives readers little reason to trust it.</li>
+<li><strong>Don't hide paid placements.</strong> If you pay to be included anywhere, make sure it's labelled. A hidden deal is a reputational risk you can't control.</li>
+<li><strong>Don't chase every list.</strong> Ten lists that recur across your prompts are worth more than fifty that never get cited.</li>
+<li><strong>Don't over-read tone.</strong> Kumar found that whether an assistant frames a brand positively or negatively flips about 6.7 times more often than whether it mentions the brand at all. Track mentions first.</li>
+</ul>
+== insight_quote ==
+Don't build your own podium. Get invited onto the ones AI already trusts.
+== insight ==
+Psychologists call this social proof: when people are unsure, they lean on what others have already chosen or endorsed. AI answers behave in a similar way at scale, drawing on lists where independent writers have already put options side by side, so a credible third-party mention does work your own claims can't.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot
+== prop_intro ==
+ToucHigh's GEO Autopilot does the groundwork in this guide, with Social Autopilot keeping your channels active alongside it:
+== prop_items ==
+- a prompt panel for your category that records which lists, reviews and videos ChatGPT, Perplexity, Google AI and Gemini cite;
+- fact-led product and comparison pages, plus outreach-ready spec sheets for the list writers you choose to approach;
+- monthly tracking of how often you're named, so you can see which placements moved the needle.
+== prop_outro ==
+Book a 30-minute strategy call and we'll pull the lists AI cites for your category live.
+== faq ==
+Q: Can I pay to rank in ChatGPT?
+A: Not in its written answers. OpenAI's help page says product results in ChatGPT search are not ads and that ads are kept separate. Being named depends on the sources the assistant reads and the product data it can access.
+Q: Why does ChatGPT keep recommending big brands?
+A: Partly because they appear in more sources. In Kumar's June 2026 study, household names appeared in 73% of relevant answers on their first tracking run, compared with 11% for niche and small brands.
+Q: Should I write my own "best of" list?
+A: You can publish useful comparisons, but don't rank yourself first and call it a review. In Kumar's data only 2.9% of citations went to a brand's own domain, so third-party lists carry far more weight.
+Q: Does this work for B2B suppliers as well as consumer brands?
+A: The same logic applies. Trade publications, supplier roundups and comparison pages play the role that review sites play for consumer products, and they need verifiable facts such as certifications, capacity and lead times.
+== note ==
+We wrote this because the first thing we see when we audit a small brand's AI visibility is usually the same: the answers quote lists the brand isn't on. Getting onto those lists is slower than publishing a blog post, but it's the work that shows up.

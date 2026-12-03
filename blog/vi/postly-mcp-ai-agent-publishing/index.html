@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postly MCP: để AI agent lên lịch bài đăng mạng xã hội | ToucHigh</title>
+<meta name="description" content="Cách Postly và các công cụ đăng bài ưu tiên MCP cho phép AI agent soạn, kiểm tra và lên lịch bài đăng mạng xã hội mà không cần biết mật khẩu của bạn, và những việc vẫn cần con người.">
+<link rel="canonical" href="https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="ToucHigh">
+<meta name="theme-color" content="#FF934D">
+<meta name="format-detection" content="telephone=no">
+<meta name="keywords" content="postly, postly mcp, mcp server mạng xã hội, công cụ lên lịch đăng bài, ai agent đăng bài mạng xã hội, tự động đăng bài bằng AI, công cụ đăng bài mcp">
+<!--hreflang-->
+<link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/postly-mcp-ai-agent-publishing/">
+<link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/">
+<!--/hreflang-->
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToucHigh">
+<meta property="og:url" content="https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/">
+<meta property="og:title" content="Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn">
+<meta property="og:description" content="Cách Postly và các công cụ đăng bài ưu tiên MCP cho phép AI agent soạn, kiểm tra và lên lịch bài đăng mạng xã hội mà không cần biết mật khẩu của bạn, và những việc vẫn cần con người.">
+<meta property="og:image" content="https://touchigh.ai/assets/blog/og/t84-vi.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="article:published_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:modified_time" content="2027-02-20T08:45:00+08:00">
+<meta property="article:section" content="Mạng xã hội">
+<meta property="article:tag" content="Postly">
+<meta property="article:tag" content="Máy chủ MCP">
+<meta property="article:tag" content="AI agent">
+<meta property="article:tag" content="Lên lịch bài đăng">
+<meta property="article:tag" content="Đội nhỏ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn">
+<meta name="twitter:description" content="Cách Postly và các công cụ đăng bài ưu tiên MCP cho phép AI agent soạn, kiểm tra và lên lịch bài đăng mạng xã hội mà không cần biết mật khẩu của bạn, và những việc vẫn cần con người.">
+<meta name="twitter:image" content="https://touchigh.ai/assets/blog/og/t84-vi.jpg">
+<meta name="twitter:image:alt" content="Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" type="image/svg+xml" href="/touchigh_spark.svg?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/touchigh-blog.css">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCXZPEFP94');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/#article","url":"https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/","mainEntityOfPage":"https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/","headline":"Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn","alternativeHeadline":"Postly MCP: để AI agent lên lịch bài đăng mạng xã hội","description":"Cách Postly và các công cụ đăng bài ưu tiên MCP cho phép AI agent soạn, kiểm tra và lên lịch bài đăng mạng xã hội mà không cần biết mật khẩu của bạn, và những việc vẫn cần con người.","abstract":"Có, các công cụ đăng bài ưu tiên MCP như Postly được làm ra chính cho việc này. Trợ lý AI chỉ thao tác qua một bộ công cụ có giới hạn, còn kết nối với tài khoản mạng xã hội do Postly giữ, nên mô hình không bao giờ chạm vào mật khẩu hay token của bạn. Bạn có thể giới hạn khóa API trong một số workspace nhất định, và Postly sẽ lưu bản nháp khi không có chế độ đăng nào được chỉ định. Dù vậy, vẫn nên có người duyệt nội dung trước khi đăng, kiểm tra bài nhắm tới tài khoản nào và xác nhận bài đã lên sau đó.","image":["https://touchigh.ai/assets/blog/og/t84-vi.jpg","https://touchigh.ai/assets/blog/hero/t84.jpg"],"datePublished":"2027-02-20T08:45:00+08:00","dateModified":"2027-02-20T08:45:00+08:00","inLanguage":"vi","author":{"@type":"Organization","name":"Nhóm nghiên cứu ToucHigh","url":"https://touchigh.ai/blog/vi/"},"publisher":{"@type":"Organization","@id":"https://touchigh.ai/#org","name":"ToucHigh","url":"https://touchigh.ai/","logo":{"@type":"ImageObject","url":"https://touchigh.ai/apple-touch-icon.png","width":180,"height":180}},"articleSection":"Mạng xã hội","keywords":"postly, postly mcp, mcp server mạng xã hội, công cụ lên lịch đăng bài, ai agent đăng bài mạng xã hội, tự động đăng bài bằng AI, công cụ đăng bài mcp","wordCount":2156,"timeRequired":"PT5M","isPartOf":{"@type":"Blog","@id":"https://touchigh.ai/blog/vi/#blog","name":"Blog ToucHigh"},"about":[{"@type":"Thing","name":"Postly"},{"@type":"Thing","name":"Máy chủ MCP"},{"@type":"Thing","name":"AI agent"},{"@type":"Thing","name":"Lên lịch bài đăng"},{"@type":"Thing","name":"Đội nhỏ"}],"citation":[{"@type":"CreativeWork","name":"Postly MCP: Connect your agent to social publishing","url":"https://postly.ai/mcp","publisher":{"@type":"Organization","name":"Postly"}},{"@type":"CreativeWork","name":"MCP Agent Workflows","url":"https://postly.ai/docs/help-docs/mcp-agent-workflows","publisher":{"@type":"Organization","name":"Postly Docs"}},{"@type":"CreativeWork","name":"Postly MCP connector","url":"https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp","publisher":{"@type":"Organization","name":"Glama"}},{"@type":"CreativeWork","name":"Schedule posts from any AI agent","url":"https://www.poster.ly/agents","publisher":{"@type":"Organization","name":"Posterly"}}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".takeaways"]},"translationOfWork":{"@type":"BlogPosting","@id":"https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/#article","inLanguage":"en"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"vi","mainEntity":[{"@type":"Question","name":"Postly có liên quan đến ToucHigh không?","acceptedAnswer":{"@type":"Answer","text":"Không. ToucHigh không hợp tác với Postly. Chúng tôi dùng Postly làm ví dụ về công cụ đăng bài ưu tiên MCP, dựa trên tài liệu của chính Postly và một trang danh mục độc lập."}},{"@type":"Question","name":"Trợ lý AI có lấy được mật khẩu Instagram hay Facebook của tôi không?","acceptedAnswer":{"@type":"Answer","text":"Với cách thiết lập này thì không. Postly cho biết họ giữ kết nối tới tài khoản của bạn và đóng vai trò lớp thực thi, nên mô hình không cần thông tin đăng nhập mạng xã hội của bạn."}},{"@type":"Question","name":"Agent có đăng bài mà không hỏi tôi không?","acceptedAnswer":{"@type":"Answer","text":"Postly lưu bản nháp khi yêu cầu MCP không nêu chế độ đăng, và các bài cần phê duyệt sẽ chờ trong hàng đợi Pending approval. Việc bài có thể đăng ngay hay không phụ thuộc vào cách bạn thiết lập quyền, vì vậy hãy bật phê duyệt trước khi kết nối agent."}},{"@type":"Question","name":"Agent có thể xóa bài đã đăng nhầm không?","acceptedAnswer":{"@type":"Answer","text":"Chỉ một phần. Hướng dẫn của Postly cho biết xóa bài qua API hoặc MCP chỉ gỡ bài khỏi Postly, không gỡ khỏi nền tảng mạng xã hội. Bạn vẫn cần gỡ bài trên nền tảng hoặc dùng tùy chọn xóa trên nền tảng trong bảng điều khiển của Postly."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/vi/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://touchigh.ai/blog/vi/"},{"@type":"ListItem","position":3,"name":"Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn","item":"https://touchigh.ai/blog/vi/postly-mcp-ai-agent-publishing/"}]}</script>
+
+<link rel="stylesheet" href="/assets/css/lang-menu.css">
+<script src="/assets/js/lang-menu.js" defer></script>
+<link rel="stylesheet" href="/assets/css/blog-extra.css">
+</head>
+<body>
+<a class="skip" href="#main">Trên trang này</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/vi/">Trang chủ</a>
+      <a href="/vi/#products">Sản phẩm</a>
+      <a href="/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/vi/pro/">ToucHigh PRO</a>
+      <a href="/blog/vi/" class="on">Blog</a>
+    </nav>
+    <div class="nav-right">
+      <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="Ngôn ngữ: Tiếng Việt"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">VI</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="Ngôn ngữ" hidden><li><a href="/blog/zh/postly-mcp-ai-agent-publishing/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/blog/ja/postly-mcp-ai-agent-publishing/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/blog/vi/postly-mcp-ai-agent-publishing/" hreflang="vi" lang="vi" data-short="VI" aria-current="page">Tiếng Việt</a></li><li><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
+      <a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_nav'})}catch(e){}">Đăng nhập</a>
+      <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_nav')">Đặt lịch gọi</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/vi/">Trang chủ</a><span>/</span><a href="/blog/vi/">Blog</a><span>/</span><span>Mạng xã hội</span></nav>
+  <header class="a-head">
+    <div class="eyebrow">Mạng xã hội</div>
+    <h1>Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn</h1>
+    <p class="dek">Một kiểu công cụ lên lịch mạng xã hội mới được xây dựng trước hết cho AI agent. Bài viết giải thích cách máy chủ MCP của Postly hoạt động, ý nghĩa của nó với một đội nhỏ, và những chỗ vẫn phải có người duyệt.</p>
+    <div class="a-meta"><b>Nhóm nghiên cứu ToucHigh</b><span>Đăng ngày <time datetime="2027-02-20T08:45:00+08:00">20/2/2027</time></span><span>5 phút đọc</span><span class="lang-badge">Tiếng Việt</span></div>
+    <div class="a-langs">Cũng có bằng<a href="/blog/zh/postly-mcp-ai-agent-publishing/" hreflang="zh-Hans" lang="zh-Hans" onclick="try{localStorage.setItem('tl','zh')}catch(e){}">简体中文</a><a href="/blog/postly-mcp-ai-agent-publishing/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tl','en')}catch(e){}">English</a><a href="/blog/zh-hant/postly-mcp-ai-agent-publishing/" hreflang="zh-Hant" lang="zh-Hant" onclick="try{localStorage.setItem('tl','zh-hant')}catch(e){}">繁體中文</a><a href="/blog/ja/postly-mcp-ai-agent-publishing/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('tl','ja')}catch(e){}">日本語</a><a href="/blog/ko/postly-mcp-ai-agent-publishing/" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('tl','ko')}catch(e){}">한국어</a><a href="/blog/th/postly-mcp-ai-agent-publishing/" hreflang="th" lang="th" onclick="try{localStorage.setItem('tl','th')}catch(e){}">ไทย</a><a href="/blog/id/postly-mcp-ai-agent-publishing/" hreflang="id" lang="id" onclick="try{localStorage.setItem('tl','id')}catch(e){}">Bahasa Indonesia</a><a href="/blog/ms/postly-mcp-ai-agent-publishing/" hreflang="ms" lang="ms" onclick="try{localStorage.setItem('tl','ms')}catch(e){}">Bahasa Melayu</a><a href="/blog/hi/postly-mcp-ai-agent-publishing/" hreflang="hi" lang="hi" onclick="try{localStorage.setItem('tl','hi')}catch(e){}">हिन्दी</a><a href="/blog/fil/postly-mcp-ai-agent-publishing/" hreflang="fil" lang="fil" onclick="try{localStorage.setItem('tl','fil')}catch(e){}">Filipino</a><a href="/blog/es/postly-mcp-ai-agent-publishing/" hreflang="es" lang="es" onclick="try{localStorage.setItem('tl','es')}catch(e){}">Español</a><a href="/blog/fr/postly-mcp-ai-agent-publishing/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('tl','fr')}catch(e){}">Français</a><a href="/blog/de/postly-mcp-ai-agent-publishing/" hreflang="de" lang="de" onclick="try{localStorage.setItem('tl','de')}catch(e){}">Deutsch</a><a href="/blog/pt/postly-mcp-ai-agent-publishing/" hreflang="pt" lang="pt" onclick="try{localStorage.setItem('tl','pt')}catch(e){}">Português</a><a href="/blog/ar/postly-mcp-ai-agent-publishing/" hreflang="ar" lang="ar" dir="rtl" onclick="try{localStorage.setItem('tl','ar')}catch(e){}">العربية</a><a href="/blog/ru/postly-mcp-ai-agent-publishing/" hreflang="ru" lang="ru" onclick="try{localStorage.setItem('tl','ru')}catch(e){}">Русский</a></div>
+  </header>
+  <figure class="hero-fig"><picture><source type="image/webp" srcset="/assets/blog/hero/t84-768.webp 768w, /assets/blog/hero/t84-1536.webp 1536w" sizes="(max-width:1250px) 100vw, 1152px"><img src="/assets/blog/hero/t84.jpg" alt="Một chú robot đất sét nhỏ ngồi bên bàn đặt các thẻ bài đăng vào lịch, cạnh đó là một hộp chìa khóa bằng đất sét có khóa, in biểu tượng chiếc khiên và nối với các ô ứng dụng." width="1536" height="1024" fetchpriority="high"></picture></figure>
+  <div class="layout">
+    <div class="col">
+      <section class="answer-lead answer-box" aria-label="Câu hỏi đằng sau bài viết này"><span class="qm">“</span><div><div class="eyebrow">Câu hỏi đằng sau bài viết này</div><p class="q">Tôi đã dùng ChatGPT hoặc Claude để viết caption. Giờ tôi có thể để trợ lý AI lên lịch đăng luôn qua một công cụ như Postly không, và kết nối tài khoản thương hiệu như vậy có an toàn không?</p><p class="ans"><b>Trả lời ngắn</b>Có, các công cụ đăng bài ưu tiên MCP như Postly được làm ra chính cho việc này. Trợ lý AI chỉ thao tác qua một bộ công cụ có giới hạn, còn kết nối với tài khoản mạng xã hội do Postly giữ, nên mô hình không bao giờ chạm vào mật khẩu hay token của bạn. Bạn có thể giới hạn khóa API trong một số workspace nhất định, và Postly sẽ lưu bản nháp khi không có chế độ đăng nào được chỉ định. Dù vậy, vẫn nên có người duyệt nội dung trước khi đăng, kiểm tra bài nhắm tới tài khoản nào và xác nhận bài đã lên sau đó.</p></div></section>
+      <section class="kt takeaways"><h2>Điểm chính</h2><ul><li>Postly tự mô tả mình là lớp thực thi an toàn nằm giữa ứng dụng AI và các tài khoản đã kết nối của bạn; mô hình không cần thông tin đăng nhập mạng xã hội.</li><li>Tài liệu của Postly cho biết khóa API có thể giới hạn trong các workspace được chọn, và agent nên tìm nơi đăng bằng công cụ liệt kê thay vì tự bịa ra ID kênh.</li><li>Nếu một yêu cầu MCP không nêu chế độ đăng, Postly sẽ lưu thành bản nháp; bài cần phê duyệt vẫn chờ trong hàng đợi Pending approval (chờ phê duyệt).</li><li>Danh mục Glama liệt kê 91 công cụ của Postly vào tháng 12 năm 2026 và chấm số lượng công cụ 1 trên 5 điểm, cho thấy bộ công cụ quá lớn cũng có cái giá của nó.</li><li>Posterly, một công cụ lên lịch ưu tiên agent khác hỗ trợ 18 nền tảng, khuyên người dùng luôn giữ con người trong vòng kiểm soát khi để agent đăng bài.</li></ul></section>
+      <div class="prose"><p>Nhiều năm qua, các công cụ lên lịch mạng xã hội được làm cho con người bấm nút. Giờ đây có một nhóm công cụ mới được xây dựng trước hết cho AI agent. Bạn kết nối tài khoản với công cụ một lần, sau đó một trợ lý như ChatGPT hay Claude sẽ soạn, kiểm tra và lên lịch bài đăng bằng cách gọi công cụ qua MCP (Model Context Protocol), tiêu chuẩn mở cho phép ứng dụng AI sử dụng công cụ bên ngoài. Nếu cần kiến thức nền, hãy bắt đầu với bài giải thích của chúng tôi về <a href="/blog/vi/what-is-a-social-media-mcp-server/">máy chủ MCP cho mạng xã hội là gì</a>.</p>
+
+<p>Postly là một ví dụ điển hình của nhóm công cụ này, nên chúng tôi dùng nó để minh họa cách thiết lập hoạt động. ToucHigh không có quan hệ gì với Postly; mọi thông tin dưới đây đều lấy từ chính các trang của Postly và một trang danh mục độc lập.</p>
+
+<h2 id="s1">Máy chủ MCP của Postly là gì, và agent có thể làm gì với nó?</h2>
+
+<p>Đó là một bộ công cụ mà trợ lý AI có thể gọi để thực hiện các tác vụ đăng bài bên trong Postly. Theo <a href="https://postly.ai/mcp">trang MCP của Postly</a>, các công cụ hiện tại bao gồm tìm workspace và các kênh đã kết nối, kiểm tra nội dung, lưu bản nháp, đăng ngay, lên lịch, kiểm tra trạng thái bài đăng, nhập media và đọc số liệu phân tích. Postly liệt kê ChatGPT, Claude và Gemini trong số các trợ lý được hỗ trợ, dùng OAuth hoặc khóa API tùy theo ứng dụng.</p>
+
+<p>Có một chi tiết thực tế quan trọng với bất kỳ ai tạo hình ảnh hay video bằng AI. Postly cho biết agent có thể đưa media vừa tạo thẳng vào bước tạo hoặc cập nhật bài, nên không ai phải tải tệp lên đâu đó trước. Postly cũng lưu ý rằng các tham chiếu tệp tạm thời có thể hết hạn, vì vậy tốt nhất nên tạo và đăng trong cùng một yêu cầu.</p>
+
+<h2 id="s2">Vì sao AI không cần mật khẩu mạng xã hội của bạn?</h2>
+
+<p>Vì công cụ đăng bài giữ kết nối, chứ không phải mô hình. Postly tự mô tả mình là lớp thực thi nằm giữa ứng dụng AI và các tài khoản đã kết nối của bạn, đồng thời cho biết ranh giới workspace, việc kiểm tra và các quyền kiểm soát đăng bài nằm bên trong sản phẩm chứ không dựa vào chỉ dẫn trong prompt.</p>
+
+<p>Với người bán hàng, đây là thay đổi lớn nhất. Trước đây, "để AI đăng bài" thường có nghĩa là tự động hóa trình duyệt hoặc dán token vào script. Giờ agent nhờ Postly thực hiện, và theo Postly, agent đi qua đúng quy trình đăng bài và quy tắc kênh mà người dùng thật của bạn vẫn dùng. Thông tin đăng nhập Instagram của bạn không bao giờ xuất hiện trong cuộc trò chuyện.</p>
+
+<h2 id="s3">Quy trình trong thực tế trông như thế nào?</h2>
+
+<p><a href="https://postly.ai/docs/help-docs/mcp-agent-workflows">Hướng dẫn quy trình agent qua MCP</a> của Postly đưa ra một trình tự đáng học theo, dù bạn chọn công cụ nào:</p>
+
+<ol>
+<li><strong>Kết nối kênh trong Postly trước.</strong> Agent chỉ có thể dùng những nơi đăng bạn đã cấp quyền.</li>
+<li><strong>Để agent tự tìm nơi đăng.</strong> Agent nên gọi các công cụ liệt kê workspace và tài khoản mạng xã hội. Hướng dẫn nói rõ agent tuyệt đối không được tự bịa ra ID kênh.</li>
+<li><strong>Kiểm tra trước khi tạo.</strong> Một công cụ schema trả về giới hạn của từng nền tảng, và một công cụ kiểm tra rà soát văn bản, cài đặt và nơi đăng trước khi bất cứ thứ gì được lên lịch.</li>
+<li><strong>Chọn chế độ đăng một cách có chủ đích.</strong> Yêu cầu có thể là <code>draft</code>, <code>publish_now</code> hoặc <code>schedule</code>. Nếu không chỉ định chế độ, thao tác tạo qua MCP sẽ lưu bản nháp.</li>
+<li><strong>Kiểm tra việc đăng sau đó.</strong> Trạng thái được báo theo từng kênh, nên có thể bài đã lên LinkedIn trong khi Instagram vẫn cần xử lý.</li>
+</ol>
+
+<p>Hãy hình dung một cửa hàng Shopify bán sang Mỹ. Sáng thứ Hai, chủ shop nhờ Claude viết năm bài đăng kèm hình ảnh về một sản phẩm mới. Trợ lý kiểm tra các bài theo giới hạn của từng nền tảng, lưu chúng thành bản nháp trong workspace của thương hiệu và liệt kê các khung giờ đề xuất. Chủ shop đọc lại trên điện thoại, sửa một caption rồi phê duyệt. Không có gì được công khai cho đến khi có phê duyệt đó.</p>
+
+<h2 id="s4">Đội nhỏ nên giới hạn gì trước khi kết nối agent?</h2>
+
+<p>Bắt đầu từ phạm vi. Tài liệu của Postly cho biết một khóa API có thể bao gồm tất cả workspace hoặc chỉ một số workspace được chọn, và đưa ví dụ về một khóa có thể truy cập workspace của khách hàng này nhưng không truy cập được workspace của khách hàng khác, kể cả khi agent cung cấp ID của workspace kia. Nếu bạn vận hành nhiều cửa hàng, hoặc một agency quản lý nhiều thương hiệu, hãy cấp cho mỗi kết nối trợ lý một khóa riêng với phạm vi hẹp.</p>
+
+<p>Sau đó, xem công cụ mở ra những gì. Trang danh mục độc lập <a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp">Glama về Postly</a> hiển thị 91 công cụ vào đầu tháng 12 năm 2026, bao gồm bài đăng, email, quảng cáo, chiến dịch, workspace, media và kênh. Bản đánh giá chất lượng của Glama ngày 1 tháng 12 năm 2026 chấm phần định nghĩa công cụ 2,9 trên 5 điểm và số lượng công cụ 1 trên 5 điểm, cho rằng số lượng lớn tạo ra rủi ro chọn nhầm công cụ. Đánh giá cũng ghi nhận các chiến dịch dường như chỉ đọc được và quảng cáo không có cách xóa. Trong chính danh sách công cụ, công cụ media hỗ trợ tải lên và liệt kê, và chúng tôi không tìm thấy công cụ nào để trả lời bình luận. Hãy lên kế hoạch xử lý việc trả lời cộng đồng theo cách khác.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Công việc</th><th>Agent làm được qua MCP</th><th>Vẫn cần con người</th></tr></thead>
+<tbody>
+<tr><td>Soạn caption và đính kèm hình ảnh đã tạo</td><td>Có, với tính năng nhập media trực tiếp</td><td>Kiểm tra giọng điệu thương hiệu và các tuyên bố</td></tr>
+<tr><td>Chọn đúng tài khoản</td><td>Có, bằng cách liệt kê các nơi đăng đã kết nối</td><td>Xác nhận workspace đúng là thương hiệu dự định</td></tr>
+<tr><td>Đáp ứng giới hạn của từng nền tảng</td><td>Có, qua công cụ schema và công cụ kiểm tra</td><td>Đánh giá bản rút gọn có còn đọc ổn không</td></tr>
+<tr><td>Lên lịch hoặc đăng</td><td>Có</td><td>Phê duyệt bài và giờ đăng cuối cùng</td></tr>
+<tr><td>Gỡ bài đã đăng</td><td>Một phần: xóa trong Postly chỉ xóa bản ghi trong Postly</td><td>Gỡ bài ngay trên nền tảng</td></tr>
+<tr><td>Trả lời bình luận</td><td>Không có trong các công cụ được liệt kê</td><td>Xử lý trong ứng dụng gốc hoặc công cụ khác</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="s5">Ngoài Postly còn có công cụ đăng bài ưu tiên MCP nào khác không?</h2>
+
+<p>Có, và mô hình khá giống nhau. <a href="https://www.poster.ly/agents">Trang dành cho agent của Posterly</a> cho biết công cụ này hỗ trợ 18 nền tảng và cung cấp máy chủ MCP, REST API, công cụ dòng lệnh và agent skill. Quy trình demo của họ là soạn nháp, kiểm tra rồi phê duyệt, với một công cụ kiểm tra được gọi trước khi tạo bài. Trang này cũng nói thẳng về việc giám sát: "Luôn giữ con người trong vòng kiểm soát khi dùng AI agent để đăng bài." Các bộ công cụ lâu đời hơn cũng đang bổ sung quyền truy cập cho agent; chúng tôi đã so sánh một số trong <a href="/blog/vi/hootsuite-alternatives-ai-agents/">bài tìm hiểu các lựa chọn thay thế Hootsuite cho AI agent</a>.</p>
+
+<p>Mức độ quan tâm vẫn còn sớm. Khi chúng tôi kiểm tra Google Keyword Planner vào tháng 12 năm 2026, "postly" nằm trong khoảng 100 đến 1.000 lượt tìm kiếm mỗi tháng tại Mỹ và gần như không xuất hiện trên Google Trends toàn cầu, trong khi "MCP server" tăng đều và đạt đỉnh vào khoảng tháng 7 năm 2026. Giao thức này đang thu hút sự chú ý nhanh hơn bất kỳ công cụ đăng bài riêng lẻ nào.</p>
+
+<h2 id="s6">Sau khi kết nối agent, những việc gì vẫn cần con người?</h2>
+
+<p>Ba việc: phê duyệt, nơi đăng và dọn dẹp. Phê duyệt, vì agent có thể viết những câu chữ trôi chảy nhưng đưa ra tuyên bố mà sản phẩm của bạn không chứng minh được. Nơi đăng, vì một bài dành cho tài khoản cửa hàng ở Mỹ của bạn không bao giờ được rơi vào trang của khách hàng. Dọn dẹp, vì hướng dẫn của Postly cảnh báo rằng xóa bài trong Postly không xác nhận bài đã bị gỡ khỏi bất kỳ nền tảng nào.</p>
+
+<p>Hãy duy trì một nhịp làm việc hằng tuần đơn giản: agent soạn và kiểm tra, một người được chỉ định phê duyệt, và có người xem lại báo cáo trạng thái khi bài đã đăng. Nếu bạn muốn một hệ thống gọn nhẹ xoay quanh nhịp này, <a href="/blog/vi/social-media-system-for-busy-founders/">hệ thống mạng xã hội hai giờ mỗi tuần</a> của chúng tôi rất hợp với việc để agent đảm nhận phần soạn bài.</p></div>
+      <aside class="insight" aria-label="Insight"><div class="eyebrow">Insight</div><blockquote>Hãy để agent chuẩn bị bài đăng. Hãy để con người bấm nút đăng.</blockquote><p>Ngành kế toán từ lâu đã áp dụng nguyên tắc phân tách nhiệm vụ: người chuẩn bị khoản thanh toán không phải là người phê duyệt nó, nhờ vậy một lỗi đơn lẻ hay một quyết định sai khó lọt qua mà không ai nhận ra. Các công cụ đăng bài MCP giúp mạng xã hội áp dụng cách phân tách này với chi phí thấp, vì agent có thể chuẩn bị mọi thứ trong khi quyền phê duyệt vẫn nằm ở một người được chỉ định.</p></aside>
+      <section class="prop" aria-label="ToucHigh giúp gì">
+        <div class="ph"><div class="eyebrow">Social Autopilot</div><h2>ToucHigh giúp gì</h2></div>
+        <div class="pb prose"><p>Social Autopilot của ToucHigh được xây dựng quanh chính nhịp soạn nháp rồi phê duyệt đó:</p><ul><li>bài đăng tiếng Anh Mỹ tự nhiên được soạn cho từng nền tảng theo giọng điệu thương hiệu của bạn;</li><li>đội ngũ của bạn phê duyệt, chỉnh sửa hoặc từ chối từng bài trước khi đăng, hoặc để nội dung đã duyệt tự đăng theo lịch;</li><li>điểm tương tác dự đoán cho từng bài trước khi lên lịch (chỉ để tham khảo trước khi đăng, không phải cam kết).</li></ul><p>Đặt lịch một cuộc gọi 30 phút và chúng tôi sẽ cùng bạn xem cách áp dụng điều này cho các kênh của bạn.</p></div>
+        <div class="pa"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_T84')">Đặt lịch tư vấn chiến lược 30 phút →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'article_T84'})}catch(e){}">Đăng nhập ToucHigh</a></div>
+      </section>
+      <section class="faq" aria-label="Câu hỏi thường gặp"><h2>Câu hỏi thường gặp</h2><details open><summary>Postly có liên quan đến ToucHigh không?</summary><p>Không. ToucHigh không hợp tác với Postly. Chúng tôi dùng Postly làm ví dụ về công cụ đăng bài ưu tiên MCP, dựa trên tài liệu của chính Postly và một trang danh mục độc lập.</p></details><details><summary>Trợ lý AI có lấy được mật khẩu Instagram hay Facebook của tôi không?</summary><p>Với cách thiết lập này thì không. Postly cho biết họ giữ kết nối tới tài khoản của bạn và đóng vai trò lớp thực thi, nên mô hình không cần thông tin đăng nhập mạng xã hội của bạn.</p></details><details><summary>Agent có đăng bài mà không hỏi tôi không?</summary><p>Postly lưu bản nháp khi yêu cầu MCP không nêu chế độ đăng, và các bài cần phê duyệt sẽ chờ trong hàng đợi Pending approval. Việc bài có thể đăng ngay hay không phụ thuộc vào cách bạn thiết lập quyền, vì vậy hãy bật phê duyệt trước khi kết nối agent.</p></details><details><summary>Agent có thể xóa bài đã đăng nhầm không?</summary><p>Chỉ một phần. Hướng dẫn của Postly cho biết xóa bài qua API hoặc MCP chỉ gỡ bài khỏi Postly, không gỡ khỏi nền tảng mạng xã hội. Bạn vẫn cần gỡ bài trên nền tảng hoặc dùng tùy chọn xóa trên nền tảng trong bảng điều khiển của Postly.</p></details></section>
+      <section class="srcs"><h2>Nguồn tham khảo</h2><ol><li><a href="https://postly.ai/mcp" rel="noopener" target="_blank">Postly MCP: Connect your agent to social publishing</a> — Postly</li><li><a href="https://postly.ai/docs/help-docs/mcp-agent-workflows" rel="noopener" target="_blank">MCP Agent Workflows</a> — Postly Docs</li><li><a href="https://glama.ai/mcp/connectors/ai.postly.mcp/postly-mcp" rel="noopener" target="_blank">Postly MCP connector</a> — Glama</li><li><a href="https://www.poster.ly/agents" rel="noopener" target="_blank">Schedule posts from any AI agent</a> — Posterly</li></ol></section>
+      <p class="note"><b>Vì sao chúng tôi viết bài này</b>Chúng tôi viết bài này vì ngày càng nhiều người bán hàng chúng tôi trao đổi đã soạn bài bằng trợ lý AI, và câu hỏi tiếp theo luôn là: để trợ lý đó lên lịch đăng luôn có an toàn không?</p>
+    </div>
+    <aside class="side"><div class="side-in">
+      <nav class="toc" aria-label="Trên trang này"><h4>Trên trang này</h4><a href="#s1">Máy chủ MCP của Postly là gì, và agent có thể làm gì với nó?</a><a href="#s2">Vì sao AI không cần mật khẩu mạng xã hội của bạn?</a><a href="#s3">Quy trình trong thực tế trông như thế nào?</a><a href="#s4">Đội nhỏ nên giới hạn gì trước khi kết nối agent?</a><a href="#s5">Ngoài Postly còn có công cụ đăng bài ưu tiên MCP nào khác không?</a><a href="#s6">Sau khi kết nối agent, những việc gì vẫn cần con người?</a></nav>
+      <div class="side-cta"><h4>ToucHigh</h4><p>Xem bạn đang vô hình ở đâu trên tìm kiếm AI tại Mỹ</p><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'article_side')">Đặt lịch gọi</a><a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai" rel="noopener">Đăng nhập</a></div>
+    </div></aside>
+  </div>
+</article>
+<section class="related"><div class="wrap"><h2>Bài viết liên quan</h2>
+  <div class="grid"><a class="card" href="/blog/vi/social-media-management-2026/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t76-768.webp"><img src="/assets/blog/hero/t76.jpg" alt="Một chiếc bàn bằng đất sét nhìn từ trên xuống, với tờ lịch chỉ ghi vài mục, một hộp thư lớn đầy bong bóng trò chuyện và một con dấu duyệt nhỏ màu cam." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">Mạng xã hội</div><h3>Quản lý mạng xã hội năm 2026: Công việc này giờ trông như thế nào</h3><p>Ít người tìm &quot;công cụ quản lý mạng xã hội&quot; hơn và nhiều người tìm AI agent hơn. Công việc không biến mất; nó đã chuyển từ lịch đăng bài sang hộp thư và hàng chờ duyệt.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>5 phút đọc</span></div></div></a><a class="card" href="/blog/vi/hootsuite-alternatives-ai-agents/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t77-768.webp"><img src="/assets/blog/hero/t77.jpg" alt="Một bảng điều khiển phòng điều hành bằng đất sét to và nặng nề với nhiều mặt đồng hồ, phía bên trái mờ đi một phần, còn bên phải là một bong bóng chat nhỏ có dây phích cắm đang làm cùng công việc đó, phát sáng màu cam." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">Mạng xã hội</div><h3>Lựa chọn thay thế Hootsuite năm 2026: Nhóm nhỏ còn cần dashboard không?</h3><p>Mùa thu này, lượt tìm kiếm về giá Hootsuite tăng vọt khi các nhóm rà soát lại hóa đơn phần mềm. Trước khi đổi công cụ, hãy xác định bạn cần làm những việc gì và liệu dashboard có còn là cách tốt nhất để làm những việc đó.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>5 phút đọc</span></div></div></a><a class="card" href="/blog/vi/what-is-a-social-media-mcp-server/"><div class="im"><picture><source type="image/webp" srcset="/assets/blog/hero/t78-768.webp"><img src="/assets/blog/hero/t78.jpg" alt="Một phích cắm chuyển đổi đa năng bằng đất sét ở giữa nối một bong bóng chat ở một bên với nhiều ô ứng dụng mạng xã hội nhỏ ở bên kia bằng những sợi dây gọn gàng, với điểm nhấn màu cam trên bộ chuyển đổi." width="1536" height="1024" loading="lazy"></picture></div><div class="tx" lang="vi"><div class="eyebrow">Mạng xã hội</div><h3>MCP server cho mạng xã hội là gì? Hướng dẫn dễ hiểu cho người làm marketing</h3><p>&quot;MCP server&quot; đã trở thành một trong những thuật ngữ marketing được tìm kiếm nhiều nhất năm 2026. Đây là ý nghĩa của nó với một đội nhỏ đăng bài trên Instagram, LinkedIn và TikTok, và những điều cần kiểm tra trước khi cắm nó vào.</p><div class="meta"><span class="lg">Tiếng Việt</span><span>5 phút đọc</span></div></div></a></div>
+  <a class="btn btn-ghost" href="/blog/vi/">← Quay lại blog</a><div style="height:50px"></div>
+</div></section>
+</main>
+<section class="final" aria-label="Get started">
+  <div class="eyebrow">ToucHigh</div>
+  <h2>Xem bạn đang vô hình ở đâu trên tìm kiếm AI tại Mỹ</h2>
+  <p>Đặt lịch cuộc gọi miễn phí 30 phút và chúng tôi sẽ đánh giá trực tiếp khả năng hiển thị AI của cửa hàng bạn.</p>
+  <div class="row"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_final')">Đặt lịch tư vấn chiến lược 30 phút →</a><a class="btn btn-ghost" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'blog_final'})}catch(e){}">Đăng nhập ToucHigh</a></div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/"><img src="/touchigh-lockup-on-dark.svg" alt="" width="143" height="28"></a><p style="margin-top:12px;max-width:38ch;font-size:14px">Khả năng hiển thị trên tìm kiếm AI, mạng xã hội và quảng cáo tự động cho doanh nghiệp vừa và nhỏ và người bán xuyên biên giới.</p></div>
+      <div><h4>ToucHigh</h4><a href="/vi/">Trang chủ</a><a href="/vi/#geo">GEO Autopilot</a><a href="/vi/#social">Social Autopilot</a><a href="/vi/pro/">ToucHigh PRO</a></div>
+      <div><h4>Blog</h4><a href="/blog/vi/">Blog</a><a href="/llms.txt">llms.txt</a><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR ↗</a></div>
+      <div><h4>Đăng nhập</h4><a href="https://pro.touchigh.ai" rel="noopener">pro.touchigh.ai</a><a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'blog_footer')">Đặt lịch gọi</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 ToucHigh</span><span>touchigh.ai</span></div>
+  </div>
+</footer>
+<script>
+window.book=function(e,loc){try{gtag('event','book_call_click',{location:loc})}catch(_){}if(window.Calendly&&Calendly.initPopupWidget){if(e&&e.preventDefault)e.preventDefault();Calendly.initPopupWidget({url:'https://calendly.com/a-touchigh/30min'});return false;}return true;};
+</script>
+</body>
+</html>

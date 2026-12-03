@@ -1,0 +1,32 @@
+{
+ "num": "t93",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t93",
+ "published": "2027-04-25T08:40:00+08:00",
+ "related": [
+  "ai-video-production-cost-real-numbers",
+  "ai-video-cheaper-test-more",
+  "ai-generated-ads-consumer-trust"
+ ],
+ "sources": [
+  {
+   "name": "AI avatar ads vs real UGC creators: cost and trust",
+   "url": "https://www.digitalapplied.com/blog/ai-avatar-ads-vs-real-ugc-creators-cost-trust-2026",
+   "publisher": "Digital Applied",
+   "date": "2026-09-17"
+  },
+  {
+   "name": "AI Characters Are Beating UGC Creators in Performance Ads",
+   "url": "https://admiral.media/ai-characters-vs-ugc-performance-ads/",
+   "publisher": "Admiral Media",
+   "date": "2026-05-04"
+  },
+  {
+   "name": "Americans Aren't Sold on Businesses Using AI in Advertising",
+   "url": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+   "publisher": "Gallup / Bentley University",
+   "date": "2026-08-19"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "num": "t98",
+ "original": "en",
+ "cat": "cross-border",
+ "hero": "t98",
+ "published": "2027-05-30T10:50:00+08:00",
+ "related": [
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations",
+  "ai-video-production-cost-real-numbers"
+ ],
+ "sources": [
+  {
+   "name": "AEO and AI Overviews: A Guide to Optimizing E-Commerce for AI Search",
+   "url": "https://www.brightedge.com/blog/aeo-ai-overviews-ecommerce-guide",
+   "publisher": "BrightEdge",
+   "date": "2026-10-06"
+  },
+  {
+   "name": "The AI path to purchase",
+   "url": "https://www.uschamber.com/co/good-company/launch-pad/ai-path-to-purchase-marketing",
+   "publisher": "U.S. Chamber of Commerce (CO—)",
+   "date": "2026-11-13"
+  }
+ ]
+}

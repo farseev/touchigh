@@ -1,0 +1,26 @@
+{
+ "num": "t100",
+ "original": "en",
+ "cat": "geo-ai-search",
+ "hero": "t100",
+ "published": "2027-06-14T08:40:00+08:00",
+ "landing": "supplier",
+ "related": [
+  "ai-seo-vs-geo-vs-aeo",
+  "youtube-ai-overviews-video-citations",
+  "llms-txt-worth-it"
+ ],
+ "sources": [
+  {
+   "name": "What Gets Cited: Competitive GEO in AI Answer Engines (SIGIR '26)",
+   "url": "https://arxiv.org/abs/2605.25517",
+   "publisher": "Vishwakarma, Kumar & Jamidar (ACM SIGIR 2026)"
+  },
+  {
+   "name": "AI Answer Engine Citation Behavior: An Empirical Analysis of the GEO16 Framework",
+   "url": "https://arxiv.org/abs/2509.10762",
+   "publisher": "Kumar & Palkhouski (arXiv 2509.10762)",
+   "date": "2025-09-13"
+  }
+ ]
+}

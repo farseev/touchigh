@@ -1,0 +1,37 @@
+{
+ "num": "t97",
+ "original": "en",
+ "cat": "social-media",
+ "hero": "t97",
+ "published": "2027-05-23T08:45:00+08:00",
+ "related": [
+  "social-media-management-2026",
+  "hootsuite-alternatives-ai-agents",
+  "what-is-a-social-media-mcp-server"
+ ],
+ "sources": [
+  {
+   "name": "YouTube clarifies policies around AI slop and upsetting videos",
+   "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+   "publisher": "TechCrunch",
+   "date": "2026-07-20"
+  },
+  {
+   "name": "YouTube Tightens Monetization Rules for AI-Generated and Low-Quality Content",
+   "url": "https://techrepublic.com/article/news-youtube-ai-video-monetization-rules",
+   "publisher": "TechRepublic",
+   "date": "2026-07-21"
+  },
+  {
+   "name": "Disclosing use of GenAI content",
+   "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+   "publisher": "YouTube Help"
+  },
+  {
+   "name": "Improving AI labels for viewers and creators",
+   "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527",
+   "publisher": "YouTube Official Blog",
+   "date": "2026-05-27"
+  }
+ ]
+}

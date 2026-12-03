@@ -1,0 +1,124 @@
+== title ==
+llms.txt có đáng công sức không? Dữ liệu năm 2026 thực sự cho thấy gì
+== seo_title ==
+llms.txt năm 2026: Có đáng bỏ công không? | ToucHigh
+== desc ==
+Ahrefs phát hiện 97% tệp llms.txt không nhận được yêu cầu nào trong tháng 5 năm 2026, và Google nói bạn không cần đến nó. Khi nào llms.txt đáng bỏ ra 30 phút, và nên sửa gì trước.
+== dek ==
+llms.txt được tìm kiếm nhiều và được thổi phồng không ít. Dữ liệu năm 2026 kể một câu chuyện trầm lắng hơn: một nhóm thiểu số đáng kể các website có đăng tệp này, rất ít hệ thống AI đọc nó, và Google nói nó không cần thiết. Dưới đây là lượng thời gian nó xứng đáng nhận được.
+== section ==
+GEO & tìm kiếm AI
+== tags ==
+llms.txt | Trình thu thập AI | GEO kỹ thuật | AI SEO | Nghiên cứu
+== keywords ==
+llms.txt, llms.txt là gì, llms.txt có cần thiết không, chatgpt có đọc llms.txt không, ai seo, ai crawler, llms.txt shopify
+== read ==
+4
+== q ==
+Một agency nói với chúng tôi rằng website nào cũng cần tệp llms.txt để xuất hiện trên ChatGPT. Điều đó có đúng không, và chúng tôi nên dành bao nhiêu thời gian cho nó?
+== a ==
+Không, ít nhất là theo bằng chứng hiện tại. Ahrefs đã nghiên cứu 137.000 website và phát hiện 97% số website có tệp llms.txt không nhận được yêu cầu nào đến tệp này trong tháng 5 năm 2026, còn hướng dẫn của Google về các tính năng AI tạo sinh nói rằng những tệp như llms.txt là không cần thiết. Dù vậy, một tệp cơ bản vẫn là khoản phòng hờ rẻ, phòng khi các AI agent bắt đầu dựa vào nó. Hãy dành cho llms.txt khoảng 30 phút, sau khi bạn đã chắc chắn trình thu thập AI truy cập được website và các trang quan trọng trả lời được câu hỏi của người mua.
+== takeaways ==
+- Jeremy Howard đề xuất llms.txt vào ngày 3 tháng 9 năm 2024, là một tệp markdown đặt ở thư mục gốc của website để tóm tắt website và dẫn link đến các trang hữu ích nhất.
+- Trong nghiên cứu của Ahrefs trên 137.210 tên miền, 97% số website có tệp llms.txt không nhận được yêu cầu nào đến tệp này trong tháng 5 năm 2026.
+- Công cụ kiểm tra SEO, bot không xác định và trình thu thập web thông thường, mỗi nhóm đều gửi nhiều yêu cầu llms.txt hơn bất kỳ bot AI đơn lẻ nào.
+- Đợt quét ngày 13 tháng 9 năm 2026 của SEOmator tìm thấy tệp llms.txt thật trên 8.598 trong số 100.000 tên miền hàng đầu, với tỷ lệ áp dụng ở tên miền .ai cao hơn nhiều so với .com.
+- Theo Ahrefs, cuối tháng 5 năm 2026, hướng dẫn của Google về các tính năng AI tạo sinh cho biết những tệp máy đọc được như llms.txt là không cần thiết.
+== alt ==
+Một biểu tượng tệp văn bản nhỏ bằng đất sét đứng trên tấm thảm chào mừng trước cửa chính của một website, trong khi các robot thu thập dữ liệu bằng đất sét đi ngang qua nó, hướng về những ô cửa sổ đang mở của tòa nhà chính.
+== body ==
+<p>Ít chủ đề GEO nào nhận được nhiều lời khuyên chắc nịch như llms.txt. Khi chúng tôi kiểm tra Google Keyword Planner vào tháng 12 năm 2026, "llms txt" có từ 1.000 đến 10.000 lượt tìm kiếm mỗi tháng tại Mỹ, và các agency bán nó như một thứ bắt buộc phải có. Google Trends lại kể một câu chuyện khác: mức quan tâm toàn cầu đến llms.txt rất nhỏ so với các truy vấn rộng như "AI SEO".</p>
+
+<p>Bài viết này xem xét dữ liệu năm 2026 cho thấy ai đăng tệp này, ai đọc nó và Google nói gì, rồi đưa ra một khuyến nghị thẳng thắn về việc nên dành bao nhiêu thời gian cho nó.</p>
+
+<h2>llms.txt là gì?</h2>
+
+<p>Đây là một tiêu chuẩn được đề xuất, không phải tiêu chuẩn chính thức. Jeremy Howard, đồng sáng lập Answer.AI, đã <a href="https://www.answer.ai/posts/2024-09-03-llmstxt">đề xuất llms.txt vào ngày 3 tháng 9 năm 2024</a>. Ý tưởng là một tệp markdown tại <code>yoursite.com/llms.txt</code>, đưa ra phần tổng quan ngắn về website và dẫn link đến các trang markdown chi tiết hơn mà mô hình ngôn ngữ có thể dùng làm ngữ cảnh.</p>
+
+<p>Nó không phải robots.txt. robots.txt cho trình thu thập biết chúng được truy cập những gì; llms.txt chỉ gợi ý những gì đáng đọc. Nó không thể chặn hay cho phép bất cứ thứ gì, và không công ty AI nào bắt buộc phải dùng nó.</p>
+
+<p>Một số website còn đăng <code>llms-full.txt</code>, một tệp đi kèm dài hơn nhằm chứa nội dung đầy đủ hơn. SEOmator đếm được 2.516 tên miền có tệp này, khoảng 29% số website có llms.txt.</p>
+
+<h2>Có bao nhiêu website đăng llms.txt?</h2>
+
+<p>Một nhóm thiểu số đáng kể, dù ít hơn những gì các con số trên tiêu đề gợi ý. <a href="https://seomator.com/blog/llms-txt-adoption">Cuộc thống kê của SEOmator</a> ngày 13 tháng 9 năm 2026 đã kiểm tra 100.000 tên miền trong danh sách hàng đầu của Cloudflare Radar và tìm thấy tệp llms.txt thật trên 8.598 tên miền, tức 11,4% số tên miền có phản hồi. Thêm 10.775 tên miền khác trả về một trang web bình thường tại địa chỉ đó, nên cách kiểm tra chỉ nhìn vào mã trạng thái "200 OK" sẽ đếm gấp hơn hai lần con số thực.</p>
+
+<p>Mức độ áp dụng đi theo đối tượng người dùng. Trong số các tên miền có phản hồi, 39,3% website .ai có đăng tệp này, so với 13,4% website .com. Nhiều tệp được nền tảng tự tạo chứ không phải viết tay: SEOmator tìm thấy dấu hiệu của Shopify trên 18,2% số tệp. Để so sánh, theo một đợt quét riêng của SEOmator vào tháng 7 năm 2026, 81,2% tên miền hàng đầu có quy tắc dành cho trình thu thập AI trong robots.txt.</p>
+
+<p><a href="https://ahrefs.com/blog/llmstxt-study/">Nghiên cứu của Ahrefs</a> cho ra tỷ lệ cao hơn nhiều, 28% trong mẫu 137.210 tên miền, nhưng các tác giả gọi đó là giới hạn trên vì khách hàng của Ahrefs thiên về người am hiểu kỹ thuật và SEO.</p>
+
+<h2>ChatGPT và các hệ thống AI khác có đọc llms.txt không?</h2>
+
+<p>Hiếm khi. Ahrefs xem xét các website có traffic trong tháng 5 năm 2026. Trong số những website có đăng llms.txt, 97% không nhận được yêu cầu nào đến tệp này trong tháng đó. 3% còn lại, khoảng 1.100 tên miền, nhận toàn bộ khoảng 22.000 yêu cầu mà Ahrefs đo được. Và phần lớn các yêu cầu đó đến từ công cụ, không phải trợ lý AI:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Ai đã yêu cầu tệp llms.txt (Ahrefs, tháng 5 năm 2026)</th><th>Tỷ trọng yêu cầu</th></tr></thead>
+<tbody>
+<tr><td>Công cụ kiểm tra SEO</td><td>21,7%</td></tr>
+<tr><td>Bot khác và bot không xác định</td><td>14,9%</td></tr>
+<tr><td>Trình thu thập web thông thường</td><td>13,1%</td></tr>
+<tr><td>GPTBot, bot AI đơn lẻ đứng đầu</td><td>4,51%</td></tr>
+<tr><td>ClaudeBot</td><td>0,8%</td></tr>
+<tr><td>OAI-SearchBot, bot truy xuất AI đứng đầu</td><td>0,74%</td></tr>
+</tbody>
+</table></div>
+
+<p>Tất cả bot AI cộng lại chiếm 19,5% số yêu cầu. Googlebot đã lấy các tệp llms.txt khoảng 900 lần trong tháng, điều mà các tác giả hiểu là hoạt động thu thập thông thường chứ không phải sự quan tâm đến tệp này. Kết luận của họ là với mức độ hiện diện trên tìm kiếm AI, llms.txt hiện "phần lớn chỉ để trang trí".</p>
+
+<h2>Google nói gì về llms.txt?</h2>
+
+<p>Google nói bạn không cần nó cho tìm kiếm. Theo Ahrefs, hướng dẫn tối ưu cho các tính năng AI tạo sinh của Google, công bố cuối tháng 5 năm 2026, có một phần về những việc chủ website không cần làm, và trong đó nói rằng những tệp máy đọc được như llms.txt là không cần thiết để xuất hiện trong tìm kiếm AI tạo sinh.</p>
+
+<p>Tín hiệu không hoàn toàn một chiều. Vài ngày sau, Chrome đã thêm bước kiểm tra llms.txt vào các bài kiểm tra Agentic Browsing thử nghiệm trong Lighthouse. Điều đó gợi ý rằng tệp này có thể quan trọng với các AI agent duyệt web thay cho người dùng hơn là với thứ hạng tìm kiếm. Đáng để theo dõi, nhưng chưa đáng để làm thành một dự án.</p>
+
+<h2>Nên sửa gì trước llms.txt?</h2>
+
+<p>Nếu công cụ AI chưa bao giờ trích dẫn cửa hàng hay nhà máy của bạn, gần như chắc chắn lý do không nằm ở llms.txt. Hãy xử lý những việc sau trước:</p>
+
+<ol>
+<li><strong>Quyền truy cập của trình thu thập.</strong> Đảm bảo robots.txt, CDN và mọi plugin bảo mật đều cho trình thu thập của các công cụ tìm kiếm AI đi vào. <a href="/blog/en/ai-crawlers-robots-txt-b2b-website/">Hướng dẫn robots.txt cho trình thu thập AI</a> của chúng tôi nói rõ nên cho phép những bot nào.</li>
+<li><strong>Các trang trả lời câu hỏi của người mua.</strong> Thông số kỹ thuật, MOQ, thời gian sản xuất, chứng nhận và so sánh, viết dưới dạng văn bản thuần trên các trang có thể thu thập được.</li>
+<li><strong>Dữ liệu có cấu trúc.</strong> Markup Organization và Product khớp với nội dung trên trang. Xem hướng dẫn của chúng tôi về <a href="/blog/en/factory-website-schema-markup/">schema markup cho website nhà máy</a>.</li>
+<li><strong>Đo lường.</strong> Theo dõi xem câu trả lời AI có nhắc đến bạn hay không, không chỉ xem chúng có mang lại lượt nhấp. Bài viết của chúng tôi về <a href="/blog/zero-click-search-what-to-measure/">những gì cần đo trong tìm kiếm không nhấp</a> đưa ra một bảng điểm đơn giản.</li>
+</ol>
+
+<p>Để hiểu các mảnh ghép này khớp với nhau thế nào, bài giải thích của chúng tôi về <a href="/blog/ai-seo-vs-geo-vs-aeo/">AI SEO, GEO và AEO</a> là điểm khởi đầu tốt.</p>
+
+<h2>Thiết lập llms.txt trong 30 phút như thế nào?</h2>
+
+<p>Khi những việc cơ bản đã xong, một tệp đơn giản tốn rất ít chi phí và có thể giúp ích cho AI agent sau này. Chúng tôi đăng <code>llms.txt</code> và <code>llms-full.txt</code> trên touchigh.ai cũng vì lý do đó: như một khoản phòng hờ rẻ, không phải đòn bẩy xếp hạng. Hãy giới hạn trong nửa giờ:</p>
+
+<ol>
+<li><strong>Kiểm tra xem bạn đã có chưa.</strong> Mở <code>yoursite.com/llms.txt</code>. Shopify, Yoast và các nền tảng khác có thể đã tự tạo sẵn.</li>
+<li><strong>Đảm bảo đó là tệp văn bản thật.</strong> Nếu địa chỉ này trả về trang web bình thường của bạn, đó chính là lỗi soft 404 mà SEOmator phát hiện trên hơn 10.000 tên miền.</li>
+<li><strong>Viết một tệp ngắn:</strong> tên công ty làm tiêu đề, một đoạn tóm tắt bạn bán gì và bán cho ai, sau đó là link đến 10 đến 20 trang hữu ích nhất, mỗi trang kèm một dòng mô tả.</li>
+<li><strong>Đối xử với nó như code.</strong> Ahrefs khuyên nên rà soát tệp cẩn thận vì văn bản nhắm đến hệ thống AI có thể tạo ra rủi ro prompt injection. Đừng để ai thêm vào những chỉ dẫn mà bạn sẽ không đăng trên trang chủ.</li>
+<li><strong>Kiểm tra log máy chủ sau một tháng</strong> để xem có gì yêu cầu tệp này không. Rồi chuyển sang việc khác.</li>
+</ol>
+
+<p>Nếu sau một tháng vẫn không có yêu cầu nào, điều đó là bình thường: theo số liệu của Ahrefs, phần lớn website đều ở tình trạng tương tự. Cứ để tệp ở đó, và dành giờ tiếp theo cho một trang trả lời câu hỏi thật của người mua.</p>
+== insight_quote ==
+llms.txt là khoản phòng hờ rẻ, không phải đòn bẩy xếp hạng.
+== insight ==
+Trong tài chính, một quyền chọn đáng nắm giữ khi chi phí nhỏ và có giới hạn trong khi lợi ích chưa chắc chắn. Một tệp llms.txt làm trong nửa giờ chính là kiểu quyền chọn như vậy, đặt vào một tiêu chuẩn có thể phổ biến hoặc không; dành cả tuần cho nó sẽ biến khoản phòng hờ rẻ thành một canh bạc đắt đỏ.
+== prop_eyebrow ==
+GEO Autopilot
+== prop_intro ==
+GEO Autopilot của ToucHigh phân bổ công sức GEO của bạn theo thứ tự mà bằng chứng ủng hộ:
+== prop_items ==
+- kiểm tra quyền truy cập của trình thu thập, các trang quan trọng và dữ liệu thực thể trên ChatGPT, Perplexity, Google AI và Gemini trước mọi hạng mục bổ sung;
+- viết và triển khai các bản sửa cho bạn, kèm một tệp llms.txt cơ bản như bước nhỏ cuối cùng nếu bạn muốn;
+- theo dõi tỷ lệ được AI trích dẫn sau đó, để bạn thấy thay đổi nào thực sự tạo ra kết quả.
+== prop_outro ==
+Hãy đặt lịch một buổi tư vấn chiến lược 30 phút, chúng tôi sẽ cùng bạn kiểm tra những yếu tố cơ bản về mức hiện diện trên AI của website.
+== faq ==
+Q: llms.txt có cải thiện thứ hạng Google của tôi không?
+A: Không có bằng chứng nào cho thấy điều đó. Theo Ahrefs, hướng dẫn của Google về các tính năng AI tạo sinh từ cuối tháng 5 năm 2026 nói rằng những tệp như llms.txt là không cần thiết để xuất hiện trong tìm kiếm AI tạo sinh.
+Q: ChatGPT có đọc llms.txt không?
+A: Hiếm khi, theo dữ liệu tháng 5 năm 2026 của Ahrefs. OAI-SearchBot, trình thu thập phục vụ tìm kiếm của OpenAI, chiếm 0,74% số yêu cầu llms.txt, còn GPTBot, trình thu thập dữ liệu huấn luyện của OpenAI, chiếm 4,51%. Các công cụ kiểm tra SEO gửi nhiều yêu cầu hơn hẳn cả hai.
+Q: llms.txt có giống robots.txt không?
+A: Không. robots.txt cho trình thu thập biết chúng được truy cập những phần nào của website. llms.txt là một bản tóm tắt markdown được đề xuất nhằm chỉ cho mô hình ngôn ngữ đến các trang hữu ích; nó không cho phép hay chặn bất cứ thứ gì.
+Q: Cửa hàng Shopify có nên thêm llms.txt không?
+A: Trước hết hãy kiểm tra xem cửa hàng đã có chưa. SEOmator tìm thấy dấu hiệu của Shopify trên 18,2% số tệp llms.txt mà họ thống kê. Nếu tệp của bạn đã tồn tại và liệt kê các trang quan trọng, cứ giữ nguyên; nếu chưa có, một tệp ngắn viết tay mất khoảng 30 phút.
+== note ==
+Chúng tôi viết bài này vì người bán liên tục được bảo rằng llms.txt là thiết yếu, trong khi chúng tôi muốn họ dành thời gian cho quyền truy cập của trình thu thập và những trang tốt hơn, là những việc có bằng chứng ủng hộ.
