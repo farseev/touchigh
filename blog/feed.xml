@@ -1,0 +1,1035 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>ToucHigh 博客</title>
+<link>https://touchigh.com/blog/</link>
+<description>出海卖家、工厂与中小企业的 SEO、GEO/AEO、海外社媒与广告投放实战。</description>
+<language>zh-Hans</language>
+<lastBuildDate>Mon, 28 Jun 2027 10:00:00 +0800</lastBuildDate>
+<atom:link href="https://touchigh.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AI引用率：取代关键词排名追踪的AI搜索可见度KPI</title>
+<link>https://touchigh.com/blog/zh/ai-citation-rate-kpi/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-citation-rate-kpi/</guid>
+<description>当买家的候选名单在AI回答里形成，关键词排名追踪就失灵了。本文讲清如何用AI引用率、一组固定提示词和销售数据，持续衡量品牌在AI回答中的搜索可见度。</description>
+<category>效果衡量</category>
+<pubDate>Mon, 28 Jun 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>AI时代的视频营销：哪些交给AI，哪些必须留给真人</title>
+<link>https://touchigh.com/blog/zh/hybrid-human-ai-video-workflow/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/hybrid-human-ai-video-workflow/</guid>
+<description>给跨境小团队的人机混合视频营销流程：脚本、多版本、空镜和字幕交给AI；真人出镜、声音、客户证言和最终拍板留给人。附2026年美国消费者调查数据。</description>
+<category>海外社媒</category>
+<pubDate>Mon, 21 Jun 2027 10:05:00 +0800</pubDate>
+</item>
+<item>
+<title>Perplexity SEO：研究告诉你什么样的页面会被引用</title>
+<link>https://touchigh.com/blog/zh/perplexity-seo-get-cited/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/perplexity-seo-get-cited/</guid>
+<description>用大白话讲Perplexity SEO：两项研究说明，为什么答案引擎读了很多页面却只引用少数，以及哪些页面信号与被引用相关，从日期、价格到参数。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Mon, 14 Jun 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂老板的每周营销一小时：哪些自己做、哪些交给别人、哪些交给AI</title>
+<link>https://touchigh.com/blog/zh/factory-owner-weekly-marketing-hour-ai/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-owner-weekly-marketing-hour-ai/</guid>
+<description>AI能起草、翻译和排期，但它不了解你的工厂。工厂老板在营销中该保留什么、交给谁、用AI自动化什么，每周一小时。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Tue, 08 Jun 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>热度退去之后：营销团队怎么选AI视频生成工具</title>
+<link>https://touchigh.com/blog/zh/ai-video-generator-after-the-hype/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-video-generator-after-the-hype/</guid>
+<description>AI视频热度退去后，跨境卖家和营销团队选AI视频生成工具，别只看演示片：要看商用授权、镜头一致性、编辑控制、AI标注，以及每条可用素材的真实成本。</description>
+<category>海外社媒</category>
+<pubDate>Mon, 07 Jun 2027 08:25:00 +0800</pubDate>
+</item>
+<item>
+<title>外贸营销ROI：从询盘到出柜的衡量方法</title>
+<link>https://touchigh.com/blog/zh/export-marketing-roi-inquiry-to-container/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/export-marketing-roi-inquiry-to-container/</guid>
+<description>B2B出口成交要几个月，最后点击报告会低估营销。一个简单方法，帮工厂从第一条询盘衡量到第一柜货的营销ROI。</description>
+<category>效果衡量</category>
+<pubDate>Tue, 01 Jun 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>答案引擎优化（AEO）：ChatGPT如何决定推荐哪些产品</title>
+<link>https://touchigh.com/blog/zh/chatgpt-product-recommendations-aeo/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/chatgpt-product-recommendations-aeo/</guid>
+<description>ChatGPT在购物类提问中点名的品牌数量逐年减少。本文给面向美国市场的跨境店铺一份答案引擎优化（AEO）清单，从产品数据、评价到每月提示词监测。</description>
+<category>跨境出海</category>
+<pubDate>Sun, 30 May 2027 10:50:00 +0800</pubDate>
+</item>
+<item>
+<title>制造商的评价与推荐人：让经销商为你背书</title>
+<link>https://touchigh.com/blog/zh/b2b-reviews-references-manufacturers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/b2b-reviews-references-manufacturers/</guid>
+<description>买家在信任供应商之前会看其他客户怎么说。制造商如何合乎道德、持续一致地收集经销商的评价、推荐语和推荐人。</description>
+<category>SEO</category>
+<pubDate>Tue, 25 May 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>用AI视频生成器做内容？品牌必须了解的YouTube“AI垃圾内容”规则</title>
+<link>https://touchigh.com/blog/zh/youtube-ai-slop-rules-brands/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/youtube-ai-slop-rules-brands/</guid>
+<description>YouTube明确了哪些重度依赖AI的视频不能赚广告收入。本文讲清这些AI垃圾内容规则和AI标签，对用AI视频生成器做内容的品牌意味着什么，并附发布前检查清单。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 23 May 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>外贸多语言网站：先做哪些语言？</title>
+<link>https://touchigh.com/blog/zh/multilingual-website-exporters-which-languages/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/multilingual-website-exporters-which-languages/</guid>
+<description>买家更愿意读母语内容。出口企业如何选择先加哪些语言、先翻译什么，以及如何设置hreflang让Google展示正确的版本。</description>
+<category>SEO</category>
+<pubDate>Tue, 18 May 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>Meta能把产品图变成AI视频广告了：怎么用才不会千篇一律</title>
+<link>https://touchigh.com/blog/zh/meta-ai-video-from-product-photos/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/meta-ai-video-from-product-photos/</guid>
+<description>Meta现在可以把静态产品图直接生成AI视频广告。本文讲清每个工具能做什么、Meta公布的效果数据，以及中小卖家怎样避免广告做得和别人一模一样。</description>
+<category>广告投放</category>
+<pubDate>Sun, 16 May 2027 10:10:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂参观视频：买家来访前就会看的信任资产</title>
+<link>https://touchigh.com/blog/zh/factory-tour-video-buyer-trust/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-tour-video-buyer-trust/</guid>
+<description>买家来一趟工厂要花几天和机票钱，一段好的参观视频只要几分钟。如何拍一段回答买家真实问题、建立信任的工厂参观视频。</description>
+<category>海外社媒</category>
+<pubDate>Tue, 11 May 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>如何让ChatGPT推荐你的产品？“Best of”榜单为何最常被AI引用</title>
+<link>https://touchigh.com/blog/zh/best-of-listicles-ai-citations/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/best-of-listicles-ai-citations/</guid>
+<description>带排名的“best of”榜单是AI回答中被引用最多的页面类型。本文讲清中小品牌如何找到ChatGPT已经在引用的榜单，并用样品、数据和对比凭实力争取被收录。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 09 May 2027 09:40:00 +0800</pubDate>
+</item>
+<item>
+<title>制造商的B2B获客：用内容证明信任，用精准开发触达</title>
+<link>https://touchigh.com/blog/zh/b2b-lead-generation-manufacturers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/b2b-lead-generation-manufacturers/</guid>
+<description>群发开发信会损害声誉，坐等询盘又太慢。制造商如何把集客证据和精准外拓结合起来，获取B2B线索。</description>
+<category>广告投放</category>
+<pubDate>Tue, 04 May 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>用AI智能体做社媒自动化：放手发布之前的6道护栏</title>
+<link>https://touchigh.com/blog/zh/ai-agent-social-posting-guardrails/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-agent-social-posting-guardrails/</guid>
+<description>AI智能体已经可以直接往你的海外社媒账号发帖。做社媒自动化之前，先设好6道护栏：限定范围的密钥、人工审批、发布前校验、AI内容标注和一键停用。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 02 May 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>经销商营销：你的合作伙伴卖好产品所需的销售工具包</title>
+<link>https://touchigh.com/blog/zh/distributor-marketing-sales-kit/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/distributor-marketing-sales-kit/</guid>
+<description>经销商卖的是容易讲清楚的产品。制造商的经销商销售工具包应包含什么、用哪些语言，以及如何保持更新和一致。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 27 Apr 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>UGC广告还是AI数字人？付费社媒里两者各自赢在哪</title>
+<link>https://touchigh.com/blog/zh/ai-avatars-vs-real-ugc-ads/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-avatars-vs-real-ugc-ads/</guid>
+<description>AI数字人每条视频只要几美分到几美元，在部分测试中胜出；真人创作者则承载信任。本文讲清UGC广告如何在数字人和真人之间分工，以及各平台的标注规则。</description>
+<category>广告投放</category>
+<pubDate>Sun, 25 Apr 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>向终端客户证明质量：品控视频、测试报告和诚实的规格</title>
+<link>https://touchigh.com/blog/zh/prove-product-quality-end-customers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/prove-product-quality-end-customers/</guid>
+<description>终端客户要的是证据，不是承诺。中国制造商如何用品控视频、测试报告和诚实的规格展示质量，并让经销商可以复用。</description>
+<category>海外社媒</category>
+<pubDate>Tue, 20 Apr 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>AI时代的视频SEO：用章节让Google引用你视频里的某一刻</title>
+<link>https://touchigh.com/blog/zh/youtube-chapters-timestamps-ai-citations/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/youtube-chapters-timestamps-ai-citations/</guid>
+<description>AI搜索时代的视频SEO：Google AI概览会链接到YouTube视频里的具体时刻，ChatGPT则引用整条教程视频。教你设置章节、标题和Shorts，两边都能用上你的视频。</description>
+<category>SEO</category>
+<pubDate>Sun, 18 Apr 2027 09:30:00 +0800</pubDate>
+</item>
+<item>
+<title>与海外买家谈关税和到岸成本，又不失去信任</title>
+<link>https://touchigh.com/blog/zh/landed-cost-tariffs-talking-to-buyers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/landed-cost-tariffs-talking-to-buyers/</guid>
+<description>关税规则不断变化。中国工厂如何向海外买家清楚解释到岸成本、贸易术语和价格变化，让不确定不变成不信任。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 13 Apr 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>llms.txt值得花功夫吗？2026年的数据真实说明了什么</title>
+<link>https://touchigh.com/blog/zh/llms-txt-worth-it/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/llms-txt-worth-it/</guid>
+<description>Ahrefs发现，2026年5月97%的llms.txt文件没有收到任何请求，Google也说不需要它。llms.txt值得花30分钟的场景，以及应该先修好的地方。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 11 Apr 2027 10:10:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂外贸团队的LinkedIn B2B营销：不只是老板</title>
+<link>https://touchigh.com/blog/zh/linkedin-b2b-marketing-factory-sales-team/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/linkedin-b2b-marketing-factory-sales-team/</guid>
+<description>经销商打交道的是你的业务和工程人员，不只是老板。工厂整个外贸团队如何用LinkedIn建立信任，又不骚扰买家。</description>
+<category>海外社媒</category>
+<pubDate>Tue, 06 Apr 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>Model Context Protocol营销实战：两人团队的MCP工具栈怎么搭</title>
+<link>https://touchigh.com/blog/zh/mcp-marketing-stack-small-team/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/mcp-marketing-stack-small-team/</guid>
+<description>哪些营销工具已经提供Model Context Protocol服务器，如何用一个AI客户端跑周报和内容生产，以及两人小团队接入前该先设好哪些权限。</description>
+<category>广告投放</category>
+<pubDate>Sun, 04 Apr 2027 08:00:00 +0800</pubDate>
+</item>
+<item>
+<title>赢得经销商信任的B2B客户案例：制造商模板</title>
+<link>https://touchigh.com/blog/zh/b2b-case-study-template-manufacturers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/b2b-case-study-template-manufacturers/</guid>
+<description>经销商更相信其他客户，而不是你的自我介绍。给工厂的简单B2B案例模板：衡量什么、如何匿名、在哪里发布。</description>
+<category>SEO</category>
+<pubDate>Tue, 30 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>MCP时代的Buffer与Hootsuite：一个免费连接器，还是三台服务器？</title>
+<link>https://touchigh.com/blog/zh/buffer-vs-hootsuite-mcp/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/buffer-vs-hootsuite-mcp/</guid>
+<description>Buffer和Hootsuite谁更适合配合AI助手？Buffer全套餐含一个MCP连接器，Hootsuite按发布、收件箱、舆情监听拆分服务器。小卖家该怎么选，一文看懂。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 28 Mar 2027 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>B2B答案引擎优化（AEO）：写出经销商真正会问的答案</title>
+<link>https://touchigh.com/blog/zh/answer-engine-optimization-b2b-distributor-questions/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/answer-engine-optimization-b2b-distributor-questions/</guid>
+<description>工厂的答案引擎优化：收集经销商真正会问的问题，在官网上直接回答，让Google和AI助手引用你。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Tue, 23 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>社媒AI智能体营销：2026年哪些已经能用，哪些还只是演示</title>
+<link>https://touchigh.com/blog/zh/ai-agents-social-media-whats-real/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-agents-social-media-whats-real/</guid>
+<description>写给小团队的AI智能体营销说明：2026年市面上三类社媒“智能体”到底有什么区别，哪些社媒运营工作现在可以放心交给AI，以及该问厂商哪些问题。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 20 Mar 2027 10:45:00 +0800</pubDate>
+</item>
+<item>
+<title>展会之后：把名片变成经销商的14天跟进计划</title>
+<link>https://touchigh.com/blog/zh/trade-show-follow-up-14-days/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/trade-show-follow-up-14-days/</guid>
+<description>大多数展会线索两周内就会冷掉。给工厂的逐日跟进计划：个人回顾邮件、证据、样品和参观工厂邀请。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 16 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>AI视频广告与消费者信任：2026年调查划出的那条线</title>
+<link>https://touchigh.com/blog/zh/ai-generated-ads-consumer-trust/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-generated-ads-consumer-trust/</guid>
+<description>79%的美国人近期看到过像是AI做的广告。2026年多份调查显示，AI视频广告哪些用法依然没问题，而合成的人物和声音会让品牌失去美国消费者的信任。</description>
+<category>广告投放</category>
+<pubDate>Sat, 13 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>2027春季广交会：在买家抵达广州之前就被找到</title>
+<link>https://touchigh.com/blog/zh/canton-fair-2027-get-found-before-the-show/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/canton-fair-2027-get-found-before-the-show/</guid>
+<description>第141届广交会于2027年4月15日至5月5日举行。参展商如何利用搜索、AI回答和社媒帖子，在开馆前进入买家的名单。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 09 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>短视频营销：两个人的团队也能坚持下去的每周计划</title>
+<link>https://touchigh.com/blog/zh/short-form-video-plan-small-brand/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/short-form-video-plan-small-brand/</guid>
+<description>专为两人小团队设计的短视频营销计划：三种固定内容形式、每周一次集中拍摄、一条视频同时发Reels、Shorts和TikTok，以及每周该看哪几个数据。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 06 Mar 2027 10:50:00 +0800</pubDate>
+</item>
+<item>
+<title>制造业的生成式引擎优化（GEO）：30天行动计划</title>
+<link>https://touchigh.com/blog/zh/geo-for-manufacturers-30-day-plan/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/geo-for-manufacturers-30-day-plan/</guid>
+<description>工厂的四周GEO计划：找出买家问题、统一事实、发布答案页，并跟踪ChatGPT、Gemini和Google AI是否提到你。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Tue, 02 Mar 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>零点击搜索：三分之二的Google搜索不再带来点击，卖家该看什么指标</title>
+<link>https://touchigh.com/blog/zh/zero-click-search-what-to-measure/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/zero-click-search-what-to-measure/</guid>
+<description>SparkToro数据显示，2026年初美国68%的Google搜索没有产生任何点击。自然流量下滑时，用这张五项指标记分卡衡量品牌在搜索中的真实可见度。</description>
+<category>效果衡量</category>
+<pubDate>Sat, 27 Feb 2027 08:15:00 +0800</pubDate>
+</item>
+<item>
+<title>OEM与贴牌代工厂官网：品牌买家想看到什么</title>
+<link>https://touchigh.com/blog/zh/oem-private-label-manufacturer-website/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/oem-private-label-manufacturer-website/</guid>
+<description>选择OEM或贴牌代工厂的品牌方，看的是流程、灵活性和保护。官网上该放什么，才能进入他们的候选名单。</description>
+<category>SEO</category>
+<pubDate>Tue, 23 Feb 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>Postly与新一代MCP发布工具：让AI智能体替你排期发帖</title>
+<link>https://touchigh.com/blog/zh/postly-mcp-ai-agent-publishing/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/postly-mcp-ai-agent-publishing/</guid>
+<description>Postly等MCP优先的发布工具，如何让AI智能体起草、校验并排期海外社媒帖子，同时接触不到你的账号密码；接入前该限制什么，哪些环节仍必须由人把关。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 20 Feb 2027 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>把验厂和认证变成营销：发布买家和AI都能核实的证据</title>
+<link>https://touchigh.com/blog/zh/factory-audit-certifications-trust-content/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-audit-certifications-trust-content/</guid>
+<description>锁在抽屉里的证书卖不出货。工厂如何公开验厂报告、认证和测试报告，让经销商、采购团队和AI工具都能核实。</description>
+<category>SEO</category>
+<pubDate>Tue, 16 Feb 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>按席位收费的社媒管理工具，正被AI智能体挤压</title>
+<link>https://touchigh.com/blog/zh/per-seat-social-software-ai-agents/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/per-seat-social-software-ai-agents/</guid>
+<description>按席位收费的社媒管理工具默认“一人一个账号”，但AI智能体不需要席位。2026年初的软件股抛售，对小卖家买工具意味着什么？一文讲清怎么谈价、怎么选。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 13 Feb 2027 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>不止阿里巴巴：工厂如何拥有自己的买家关系</title>
+<link>https://touchigh.com/blog/zh/beyond-alibaba-own-buyer-relationships/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/beyond-alibaba-own-buyer-relationships/</guid>
+<description>B2B平台能带来询盘，但买家关系留在平台上。工厂如何在使用B2B平台的同时，建立自己的官网、内容和联系人名单。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 09 Feb 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>73%的人说不回复就换品牌：小团队的海外社媒管理回复流程</title>
+<link>https://touchigh.com/blog/zh/social-media-response-routine-small-team/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-media-response-routine-small-team/</guid>
+<description>Sprout Social称，73%的消费者表示品牌不在社媒上回复就会转投竞品。本文给出一套社媒管理回复流程：每天两个回复时段、消息分拣规则和AI的使用边界。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 06 Feb 2027 08:05:00 +0800</pubDate>
+</item>
+<item>
+<title>2027年春节：工厂放假期间，如何让海外询盘不冷场</title>
+<link>https://touchigh.com/blog/zh/chinese-new-year-2027-overseas-inquiries/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/chinese-new-year-2027-overseas-inquiries/</guid>
+<description>2027年春节在2月6日。工厂如何在放假期间让海外询盘继续推进，以及该发布什么，让买家不用猜。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 02 Feb 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>AI视频广告做得更便宜了：省下的钱拿去做测试，别直接砍预算</title>
+<link>https://touchigh.com/blog/zh/ai-video-cheaper-test-more/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-video-cheaper-test-more/</guid>
+<description>AI视频广告的制作成本降了，省下的钱该怎么花？历史经验说明品牌应该做更多版本、跑更多测试，而不是直接砍预算。文中附一张把省下的钱转投测试的预算分配表。</description>
+<category>广告投放</category>
+<pubDate>Sat, 30 Jan 2027 09:05:00 +0800</pubDate>
+</item>
+<item>
+<title>"中国+1"：中国工厂如何留住正在分散采购的海外买家</title>
+<link>https://touchigh.com/blog/zh/china-plus-one-keep-overseas-buyers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/china-plus-one-keep-overseas-buyers/</guid>
+<description>买家在中国以外增加供应商，但很多人又会回来。中国工厂如何用证据、透明度和对"+1"的规划，留在买家的候选名单上。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 26 Jan 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>2026视频营销：小团队真正该看的8个数据</title>
+<link>https://touchigh.com/blog/zh/video-marketing-statistics-small-teams/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/video-marketing-statistics-small-teams/</guid>
+<description>2026年做视频营销，小团队只需看8个调查数据：企业普及率、最有效时长、先发哪个平台、成本门槛与AI工具，以及每个数据对外贸卖家意味着该改变哪个决定。</description>
+<category>海外社媒</category>
+<pubDate>Sat, 23 Jan 2027 08:30:00 +0800</pubDate>
+</item>
+<item>
+<title>如何寻找海外经销商：当他们先Google（和ChatGPT）你的时候</title>
+<link>https://touchigh.com/blog/zh/how-to-find-distributors-abroad/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/how-to-find-distributors-abroad/</guid>
+<description>经销商在回复开发信之前，早就调查过供应商。中国工厂如何通过让自己容易被找到、被核实、被联系，来找到海外经销商。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 19 Jan 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>1,100人实验：Google AI Mode让网站点击大减，卖家该怎么应对</title>
+<link>https://touchigh.com/blog/zh/google-ai-mode-clicks-study/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/google-ai-mode-clicks-study/</guid>
+<description>一项随机实验发现，Google AI Mode让网站点击率下降18.8个百分点，用户满意度也没有提高。本文解读研究结论，并给出独立站卖家该做的调整。</description>
+<category>SEO</category>
+<pubDate>Fri, 15 Jan 2027 08:00:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂老板、营销专员还是外包公司：谁来做外贸营销？</title>
+<link>https://touchigh.com/blog/zh/factory-owner-marketing-hire-or-agency/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-owner-marketing-hire-or-agency/</guid>
+<description>外贸营销该老板亲自做、招营销人员还是交给代理公司？中国工厂的利弊分析，以及把专业知识留在内部的混合模式。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 12 Jan 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>社媒MCP服务器是什么？写给营销人的大白话指南</title>
+<link>https://touchigh.com/blog/zh/what-is-a-social-media-mcp-server/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/what-is-a-social-media-mcp-server/</guid>
+<description>一文讲清社媒MCP服务器是什么：它能让ChatGPT、Claude替你的社媒账号做哪些事，两种接入架构有何区别，以及正式接入前必须做的8项安全检查。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 08 Jan 2027 08:40:00 +0800</pubDate>
+</item>
+<item>
+<title>2027年工厂营销预算该花多少？</title>
+<link>https://touchigh.com/blog/zh/factory-marketing-budget-2027/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-marketing-budget-2027/</guid>
+<description>大公司营销预算约占营收的7.8%。这对出海的中国工厂意味着什么，以及如何分配一笔较小的预算。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 05 Jan 2027 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年Hootsuite替代方案：小团队还需要社媒管理后台吗？</title>
+<link>https://touchigh.com/blog/zh/hootsuite-alternatives-ai-agents/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/hootsuite-alternatives-ai-agents/</guid>
+<description>在找Hootsuite替代工具？先按要完成的工作来比，看清Hootsuite这两年发生了什么，再判断接入连接器的AI助手能不能取代社媒管理后台。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 01 Jan 2027 09:45:00 +0800</pubDate>
+</item>
+<item>
+<title>制造业SEO：每个工厂官网都需要的10个页面</title>
+<link>https://touchigh.com/blog/zh/seo-for-manufacturers-factory-website-pages/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/seo-for-manufacturers-factory-website-pages/</guid>
+<description>多数工厂官网只是线上宣传册。按优先顺序列出让买家、Google和AI助手找到、读懂并信任制造商的10个页面。</description>
+<category>SEO</category>
+<pubDate>Tue, 29 Dec 2026 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年的社媒运营：这份工作现在长什么样</title>
+<link>https://touchigh.com/blog/zh/social-media-management-2026/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-media-management-2026/</guid>
+<description>2026年的海外社媒运营，排期发帖的时间少了，回复客户、守住信任、审核AI草稿的时间多了。跨境小团队该怎样重新分配每周的时间，本文给出具体做法。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 25 Dec 2026 10:05:00 +0800</pubDate>
+</item>
+<item>
+<title>海外经销商如何审核中国供应商：在给你发邮件之前</title>
+<link>https://touchigh.com/blog/zh/how-distributors-vet-chinese-suppliers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/how-distributors-vet-chinese-suppliers/</guid>
+<description>经销商在第一封邮件前就会查你的官网、Google、AI回答和评价。他们看什么，以及工厂如何让自己容易被核实。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 22 Dec 2026 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年AI视频制作成本：“便宜99%”背后的真实数字</title>
+<link>https://touchigh.com/blog/zh/ai-video-production-cost-real-numbers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-video-production-cost-real-numbers/</guid>
+<description>2026年AI视频制作成本拆解：每分钟成片的真实价格、“便宜99%”需要怎样的对比基准、被丢弃的废片，以及一张卖家可以直接填写的成本模型表。</description>
+<category>广告投放</category>
+<pubDate>Fri, 18 Dec 2026 08:05:00 +0800</pubDate>
+</item>
+<item>
+<title>制造业营销：工厂老板为什么永远没时间做营销，以及每周3小时的可行方案</title>
+<link>https://touchigh.com/blog/zh/marketing-for-manufacturers-owner-time/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/marketing-for-manufacturers-owner-time/</guid>
+<description>订单、品控和工资总是比营销更急。为什么这会让出海工厂错失海外订单，以及老板能长期坚持的每周3小时营销例程。</description>
+<category>跨境出海</category>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>视频SEO新机会：小YouTube频道也能被Google AI答案引用</title>
+<link>https://touchigh.com/blog/zh/youtube-ai-overviews-video-citations/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/youtube-ai-overviews-video-citations/</guid>
+<description>YouTube是Google AI概览和AI模式中被引用最多的域名，而被引用的视频大多播放不到1万。本文给小卖家一套可直接执行的视频SEO做法，没有大频道也能起步。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 11 Dec 2026 09:50:00 +0800</pubDate>
+</item>
+<item>
+<title>AI SEO、GEO、AEO有什么区别？三个概念讲清楚，钱该花在哪</title>
+<link>https://touchigh.com/blog/zh/ai-seo-vs-geo-vs-aeo/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-seo-vs-geo-vs-aeo/</guid>
+<description>AI SEO、GEO和AEO说的其实是高度重叠的同一类工作。本文讲清三个词的来历、研究证明了什么、没证明什么，以及跨境中小卖家到底该为哪项服务付钱。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 04 Dec 2026 09:10:00 +0800</pubDate>
+</item>
+<item>
+<title>建立美国品牌实体：中国品牌如何被Google和AI正确识别</title>
+<link>https://touchigh.com/blog/us-brand-entity-chinese-brands-google-ai/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/us-brand-entity-chinese-brands-google-ai/</guid>
+<description>为什么Google和AI助手常把中国品牌搞混，以及如何建立统一的美国品牌实体：唯一的英文名、“关于我们”页、sameAs链接和知识面板。</description>
+<category>跨境出海</category>
+<pubDate>Sun, 08 Nov 2026 12:40:00 +0800</pubDate>
+</item>
+<item>
+<title>Instagram SEO：让你的帖子在Instagram搜索和Google上都能被找到</title>
+<link>https://touchigh.com/blog/instagram-seo-google-search-posts/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/instagram-seo-google-search-posts/</guid>
+<description>Instagram专业账号的公开帖子可以出现在Google搜索结果中。如何写好名称、简介、文案和替代文本，让买家通过搜索找到你的品牌帖子。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 08 Nov 2026 12:20:00 +0800</pubDate>
+</item>
+<item>
+<title>Instagram试播Reels：小品牌如何在不打乱发帖节奏的前提下测试新内容</title>
+<link>https://touchigh.com/blog/instagram-trial-reels-small-brands/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/instagram-trial-reels-small-brands/</guid>
+<description>Instagram试播Reels怎么用，24小时和72小时这两个时间窗口意味着什么，以及一套让小品牌先在非粉丝中测试开头和形式的每周计划。</description>
+<category>海外社媒</category>
+<pubDate>Sun, 08 Nov 2026 12:00:00 +0800</pubDate>
+</item>
+<item>
+<title>亚马逊搜索词报告：每周一次的否定词与关键词收割流程</title>
+<link>https://touchigh.com/blog/amazon-search-term-report-negative-keywords/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/amazon-search-term-report-negative-keywords/</guid>
+<description>每周30分钟的亚马逊商品推广搜索词报告流程：哪些词该否定、哪些词该移入精准匹配，以及如何用自己的数据设定判断门槛。</description>
+<category>广告投放</category>
+<pubDate>Sun, 08 Nov 2026 11:40:00 +0800</pubDate>
+</item>
+<item>
+<title>盈亏平衡ACoS、TACoS和ROAS：亚马逊卖家必须会算的广告账</title>
+<link>https://touchigh.com/blog/amazon-break-even-acos-tacos/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/amazon-break-even-acos-tacos/</guid>
+<description>如何用真实利润率算出盈亏平衡ACoS，ACoS和ROAS的关系，TACoS补充了什么，以及按盈利、新品和清仓分别设定目标ACoS。</description>
+<category>广告投放</category>
+<pubDate>Sun, 08 Nov 2026 11:20:00 +0800</pubDate>
+</item>
+<item>
+<title>第一个亚马逊商品推广广告怎么开：自动与手动投放、出价和预算</title>
+<link>https://touchigh.com/blog/amazon-sponsored-products-first-campaign/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/amazon-sponsored-products-first-campaign/</guid>
+<description>亚马逊新卖家第一个商品推广广告的分步设置：自动投放和手动投放怎么配合、如何用利润率算出最高出价、第二周该看什么。</description>
+<category>广告投放</category>
+<pubDate>Sun, 08 Nov 2026 11:00:00 +0800</pubDate>
+</item>
+<item>
+<title>“您是怎么知道我们的？”用问卷统计ChatGPT和AI助手带来的成交</title>
+<link>https://touchigh.com/blog/ai-attribution-post-purchase-survey/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ai-attribution-post-purchase-survey/</guid>
+<description>分析工具看不到那些在AI答案里看到你、过几天才回来的买家。如何设计一道题的购后问卷和询盘表单字段，衡量ChatGPT的真实影响。</description>
+<category>效果衡量</category>
+<pubDate>Sun, 08 Nov 2026 10:40:00 +0800</pubDate>
+</item>
+<item>
+<title>在Google Search Console里怎么看AI概览和AI模式带来的流量</title>
+<link>https://touchigh.com/blog/search-console-ai-overviews-ai-mode-traffic/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/search-console-ai-overviews-ai-mode-traffic/</guid>
+<description>Google把AI概览和AI模式计入Search Console的“网页”搜索数据。AI答案出现后，怎么看展示、点击和页面变化，又该做哪些对比。</description>
+<category>效果衡量</category>
+<pubDate>Sun, 08 Nov 2026 10:20:00 +0800</pubDate>
+</item>
+<item>
+<title>GA4的“AI助手”渠道：统计了什么、漏了什么、什么时候要自建渠道组</title>
+<link>https://touchigh.com/blog/ga4-ai-assistant-channel/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ga4-ai-assistant-channel/</guid>
+<description>GA4默认渠道分组新增了AI Assistant渠道。它统计哪些访问，为什么AI概览和无来源访问不在其中，以及如何自建自定义渠道组。</description>
+<category>效果衡量</category>
+<pubDate>Sun, 08 Nov 2026 10:00:00 +0800</pubDate>
+</item>
+<item>
+<title>你的官网屏蔽了ChatGPT吗？B2B网站的AI爬虫robots.txt设置</title>
+<link>https://touchigh.com/blog/ai-crawlers-robots-txt-b2b-website/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ai-crawlers-robots-txt-b2b-website/</guid>
+<description>B2B和工厂官网该放行哪些AI爬虫：OAI-SearchBot与GPTBot的区别、PerplexityBot、Google-Extended，以及会悄悄拦截它们的防火墙设置。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 08 Nov 2026 09:40:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂官网结构化数据怎么加：Organization、Product和FAQ的正确做法</title>
+<link>https://touchigh.com/blog/factory-website-schema-markup/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/factory-website-schema-markup/</guid>
+<description>B2B工厂官网需要哪些结构化数据：Organization、Product摘要和面包屑；为什么FAQ标记几乎拿不到富媒体结果；以及Google对AI功能的官方说法。</description>
+<category>SEO</category>
+<pubDate>Sun, 08 Nov 2026 09:20:00 +0800</pubDate>
+</item>
+<item>
+<title>ChatGPT的供应商短名单里有你吗？30个问题的自查法</title>
+<link>https://touchigh.com/blog/chatgpt-supplier-shortlist-audit/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/chatgpt-supplier-shortlist-audit/</guid>
+<description>一套可重复的30个问题自查法：检查ChatGPT、Perplexity、Gemini和Google AI答案有没有提到你的工厂、描述是否准确、是否引用你的官网。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Sun, 08 Nov 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>从工厂到品牌：中国卖家在美国做 SEO、AEO 和 GEO</title>
+<link>https://touchigh.com/blog/zh/factory-to-brand-seo-aeo-geo-us/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/factory-to-brand-seo-aeo-geo-us/</guid>
+<description>小额豁免取消，Google AI 已抢先回答品牌词搜索。一文讲清中国跨境电商品牌如何在美国做 SEO、AEO 和 GEO，附 6 步实操计划。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 14:00:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂出海做创始人 IP：为什么要让美国买家看到老板</title>
+<link>https://touchigh.com/blog/zh/chinese-manufacturers-founder-thought-leadership/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/chinese-manufacturers-founder-thought-leadership/</guid>
+<description>中国工厂为什么需要创始人 IP？社媒帖子如何进入 AI 答案、哪些 AI 工具真正有用，以及一份让美国买家信任的 30 天启动计划。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 13:53:00 +0800</pubDate>
+</item>
+<item>
+<title>展会之后怎么办？把广交会和海外展曝光变成长期搜索资产</title>
+<link>https://touchigh.com/blog/trade-show-to-search-social-assets/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/trade-show-to-search-social-assets/</guid>
+<description>广交会和海外展一结束询盘就断？本文用成本收益账讲清展会内容为何值得沉淀，给出展前、展中、展后的协作框架和七个步骤，让买家搜索或问AI时还能找到你。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 13:46:00 +0800</pubDate>
+</item>
+<item>
+<title>美国买家用AI找供应商：出海企业要准备哪些可被引用的内容</title>
+<link>https://touchigh.com/blog/us-buyers-ai-research-citable-content/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/us-buyers-ai-research-citable-content/</guid>
+<description>美国买家开始用ChatGPT、Gemini筛选供应商。本文讲清SEO、AEO、GEO的区别，列出出海企业要准备的六类可被AI引用的内容，以及六个准备步骤。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 13:39:00 +0800</pubDate>
+</item>
+<item>
+<title>中国制造的故事怎么讲给美国人听？出海内容本土化指南</title>
+<link>https://touchigh.com/blog/made-in-china-story-localized-thought-leadership/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/made-in-china-story-localized-thought-leadership/</guid>
+<description>中国工厂和跨境卖家怎样把“中国制造”讲给美国客户听？从高溢价睡袍案例讲起，用一张对照表和七个步骤，教你写出不被淹没、能被AI引用的本土化内容。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 13:32:00 +0800</pubDate>
+</item>
+<item>
+<title>海外社媒算法偏爱什么？出海品牌思想领导力怎么写</title>
+<link>https://touchigh.com/blog/overseas-social-algorithms-thought-leadership/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/overseas-social-algorithms-thought-leadership/</guid>
+<description>海外社媒算法偏爱什么？Instagram负责人亲讲排序逻辑，Facebook让用户用一句话调整算法。讲清原创、时效与互动率，教出海品牌写思想领导力内容。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 13:25:00 +0800</pubDate>
+</item>
+<item>
+<title>出海SEO自学路线：AEO、GEO入门不花冤枉钱</title>
+<link>https://touchigh.com/blog/seo-aeo-geo-learning-path-exporters/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/seo-aeo-geo-learning-path-exporters/</guid>
+<description>出海SEO自学从哪开始？给小团队一份12周免费学习路线，覆盖SEO、AEO、GEO，并结合谷歌9月垃圾内容更新，告诉你哪些技巧别再学。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 13:18:00 +0800</pubDate>
+</item>
+<item>
+<title>SEO、AEO、GEO有什么区别？出海企业要三位一体</title>
+<link>https://touchigh.com/blog/seo-aeo-geo-explained-chinese-exporters/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/seo-aeo-geo-explained-chinese-exporters/</guid>
+<description>SEO、AEO、GEO有什么区别？用一张表讲清三者的目标、出现位置和衡量方式，并结合谷歌AI模式新变化，告诉出海企业如何用一套流程同时做好。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 13:11:00 +0800</pubDate>
+</item>
+<item>
+<title>让ChatGPT推荐你的工厂：工厂官网GEO入门</title>
+<link>https://touchigh.com/blog/factory-website-geo-chatgpt-supplier/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/factory-website-geo-chatgpt-supplier/</guid>
+<description>工厂官网GEO怎么做？ChatGPT引用正转向一手信息源，Google AI概览已覆盖八成品牌词。教你把产能、认证和工艺写成AI能引用的英文页面。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 13:04:00 +0800</pubDate>
+</item>
+<item>
+<title>工厂LinkedIn获客：老板为什么要做思想领导力</title>
+<link>https://touchigh.com/blog/factory-founder-linkedin-thought-leadership/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/factory-founder-linkedin-thought-leadership/</guid>
+<description>工厂LinkedIn获客怎么做？LinkedIn正在压低AI水帖，AI搜索又偏爱活跃社媒账号。本文讲清老板为何要亲自发声，并附四周起步清单。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 12:57:00 +0800</pubDate>
+</item>
+<item>
+<title>不是数据分析师，怎么衡量社媒营销效果？看3个指标</title>
+<link>https://touchigh.com/blog/zh/medir-campanas-redes-sociales-pymes/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/medir-campanas-redes-sociales-pymes/</guid>
+<description>用注意力、连接、行动三层指标，加一张每周复盘表和一个简单的ROI公式，学会衡量社媒营销效果。写给不懂数据分析的中小企业和出海卖家。</description>
+<category>效果衡量</category>
+<pubDate>Fri, 16 Oct 2026 12:50:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企业 AI 广告投放：Meta Muse 来了，哪些不该自动化</title>
+<link>https://touchigh.com/blog/zh/publicidad-ia-pymes-meta-muse/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/publicidad-ia-pymes-meta-muse/</guid>
+<description>Meta 推出面向小企业的 AI 智能体 Muse。它能为你的广告做什么、哪些权限暂时别给、什么情况下不该自动化，这篇一次讲清楚。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 12:43:00 +0800</pubDate>
+</item>
+<item>
+<title>Google 商家资料与社媒：中小企业本地曝光工具包</title>
+<link>https://touchigh.com/blog/zh/perfil-empresa-google-redes-pymes/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/perfil-empresa-google-redes-pymes/</guid>
+<description>用户提交的修改建议，四天内不处理，Google 就可能直接发布到你的商家资料上。这份工具包帮中小企业管好商家信息、评价、社媒和每周例行检查。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 12:36:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企业做 GEO：哪些真正有效，哪些只是噱头</title>
+<link>https://touchigh.com/blog/zh/geo-pymes-que-funciona/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/geo-pymes-que-funciona/</guid>
+<description>中小企业做 GEO 不踩坑：哪些做法有依据，哪些承诺要警惕（如 llms.txt、保证上 ChatGPT），以及签约服务商前要问的六个问题。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 12:29:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 品牌可见度：ChatGPT 和谷歌会推荐你的企业吗？</title>
+<link>https://touchigh.com/blog/zh/visibilidad-marca-ia-pymes/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/visibilidad-marca-ia-pymes/</guid>
+<description>如何衡量中小企业的 AI 品牌可见度：用 20 个问题、四个 AI 引擎和五项指标，判断 ChatGPT 和谷歌是否在推荐你。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 12:22:00 +0800</pubDate>
+</item>
+<item>
+<title>社媒算法怎么变？Facebook新控制项与IG排序逻辑</title>
+<link>https://touchigh.com/blog/zh/social-algorithms-explained-facebook-instagram/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-algorithms-explained-facebook-instagram/</guid>
+<description>Facebook让用户用日常语言调整算法，社媒算法的规则变了。看懂FB和IG各版位的排序逻辑，用7个步骤调整内容，让曝光不再只靠运气。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 12:15:00 +0800</pubDate>
+</item>
+<item>
+<title>降低营销成本又不牺牲质量：中小企业的AI运营清单</title>
+<link>https://touchigh.com/blog/zh/reduce-marketing-costs-ai-smes/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/reduce-marketing-costs-ai-smes/</guid>
+<description>广告越来越贵，怎么降低营销成本又不牺牲质量？从全球广告支出增长11.9%说起，教中小企业盘点5大成本，并用6个步骤让AI接手重复工作。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 12:08:00 +0800</pubDate>
+</item>
+<item>
+<title>2026内容营销趋势：AI为什么越来越爱引用一手资料？</title>
+<link>https://touchigh.com/blog/zh/content-marketing-trends-2026-primary-sources/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/content-marketing-trends-2026-primary-sources/</guid>
+<description>2026内容营销趋势不在新形式。数据显示ChatGPT引用转向一手来源，Google的AI答案则大量引用社媒内容。中小企业该怎么调整内容策略？6个步骤一次讲清楚。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 12:01:00 +0800</pubDate>
+</item>
+<item>
+<title>本地化营销怎么做？港台品牌打入美国社媒的5个内容框架</title>
+<link>https://touchigh.com/blog/zh/localized-social-content-frameworks/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/localized-social-content-frameworks/</guid>
+<description>本地化营销不只是把帖子翻译成英文。从一件售价129.99美元的加热睡袍说起，拆解港台品牌打入美国社媒的5个内容框架，附一周上手步骤与常见雷区。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 11:54:00 +0800</pubDate>
+</item>
+<item>
+<title>SEO工具推荐怎么选？AI搜索时代中小企业的精简清单</title>
+<link>https://touchigh.com/blog/zh/seo-tools-buying-guide-ai-search/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/seo-tools-buying-guide-ai-search/</guid>
+<description>SEO工具推荐不是越多越好。Google AI Overviews已出现在超过八成受追踪的品牌搜索中，用一张对比表和6个步骤，帮中小企业挑出真正有回报的工具组合。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 11:47:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业广告 KPI 怎么看？真正重要的只有 3 个数字</title>
+<link>https://touchigh.com/blog/zh/digital-advertising-kpis-small-business/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/digital-advertising-kpis-small-business/</guid>
+<description>广告指标太多看不过来？这份小企业数字广告 KPI 指南只留 3 个核心数字，附盈亏平衡公式、每周复盘流程和 Google Ads 设置调整。</description>
+<category>效果衡量</category>
+<pubDate>Fri, 16 Oct 2026 11:40:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 购物助手：小品牌如何被推荐、登上“AI 货架”</title>
+<link>https://touchigh.com/blog/zh/ai-shelf-small-brands-shopping-assistants/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-shelf-small-brands-shopping-assistants/</guid>
+<description>Adobe 预计今年美国假日季 AI 辅助购物流量将增长 130%。小品牌如何被 AI 购物助手推荐、登上 AI 货架？附 7 步实操方法。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 11:33:00 +0800</pubDate>
+</item>
+<item>
+<title>小商家 TikTok 广告怎么投：30 天聚焦测试计划</title>
+<link>https://touchigh.com/blog/zh/tiktok-ads-playbook-small-advertisers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/tiktok-ads-playbook-small-advertisers/</guid>
+<description>TikTok 刚上线 AI 购物助手、Buy Direct 一键购买和美国广告联盟。小商家投 TikTok 广告，就用这套 30 天计划：一个产品、一个目标、一个数字。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 11:26:00 +0800</pubDate>
+</item>
+<item>
+<title>真实内容营销：Temu 清理假网红给中小企业的启示</title>
+<link>https://touchigh.com/blog/zh/temu-fake-influencers-authentic-brand-voice/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/temu-fake-influencers-authentic-brand-voice/</guid>
+<description>Temu 砍掉了近 10 亿美元的假网红广告网络。看小品牌如何做真实内容营销：清晰的品牌语气、真实的证据，以及值得信任的达人。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 11:19:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业社媒运营：每周 2 小时的省时系统</title>
+<link>https://touchigh.com/blog/zh/social-media-system-for-busy-founders/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-media-system-for-busy-founders/</guid>
+<description>没时间做社媒？这套专为时间紧张的老板设计的小企业社媒运营系统，每周只需两小时：一个固定流程、更少的工具，下周一就能照着搭起来。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 11:12:00 +0800</pubDate>
+</item>
+<item>
+<title>小品牌如何衡量 TikTok Shop 达人营销 ROI</title>
+<link>https://touchigh.com/blog/zh/measure-influencer-roi-tiktok-shop/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/measure-influencer-roi-tiktok-shop/</guid>
+<description>TikTok Shop 达人营销 ROI 怎么衡量？本文给出能预测销量的达人指标、一个简单的 ROI 公式，以及识别站外光环效应的方法。</description>
+<category>效果衡量</category>
+<pubDate>Fri, 16 Oct 2026 11:05:00 +0800</pubDate>
+</item>
+<item>
+<title>如何提升社媒互动率：发帖前先预测效果</title>
+<link>https://touchigh.com/blog/zh/predict-social-engagement-before-publishing/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/predict-social-engagement-before-publishing/</guid>
+<description>想提升社媒互动率？先看懂中小企业的社媒帖子为什么没人理，再用一份发布前评分表，在帖子上线之前揪出那些注定反响平平的弱帖。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 10:58:00 +0800</pubDate>
+</item>
+<item>
+<title>2026年社媒最佳发帖时间：为什么持续稳定比掐准时间更重要</title>
+<link>https://touchigh.com/blog/zh/best-time-to-post-2026/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/best-time-to-post-2026/</guid>
+<description>2026年社媒并没有通用的最佳发帖时间。教你用两周找到自己粉丝的活跃时段，并弄明白为什么发得少一点、稳一点，效果反而更好。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 10:51:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企业AI广告工具：Meta Muse和X Lift到底能做什么</title>
+<link>https://touchigh.com/blog/zh/ai-ad-tools-small-business-compared/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/ai-ad-tools-small-business-compared/</guid>
+<description>Meta和X刚为中小广告主推出AI广告工具。看懂每款工具做什么、哪些仍由你掌控，再用一套设好亏损上限的30天测试计划把风险控制住。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 10:44:00 +0800</pubDate>
+</item>
+<item>
+<title>SEO内容创作工具怎么选？一套AI引擎愿意引用的流程</title>
+<link>https://touchigh.com/blog/zh/content-ai-engines-cite-workflow/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/content-ai-engines-cite-workflow/</guid>
+<description>ChatGPT正从转述类网站转向引用一手信息源。这套精简的内容流程和工具组合，帮小团队更快产出SEO内容，质量不打折，也更容易被AI引用。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 10:37:00 +0800</pubDate>
+</item>
+<item>
+<title>AI 概览与 AI 模式下的 SEO 最佳实践（2026年10月）</title>
+<link>https://touchigh.com/blog/zh/seo-best-practices-ai-overviews-ai-mode/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/seo-best-practices-ai-overviews-ai-mode/</guid>
+<description>AI 概览已覆盖大多数品牌词搜索，内嵌链接也更多了。这份精简 SEO 清单告诉你哪些做法仍然有回报，哪些可以放心停掉。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 10:30:00 +0800</pubDate>
+</item>
+<item>
+<title>广告越来越贵，小企业怎么获客：策略先行的主动开发</title>
+<link>https://touchigh.com/blog/zh/lead-generation-strategy-first-outbound/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/lead-generation-strategy-first-outbound/</guid>
+<description>广告竞价越来越拥挤，线索越来越贵。本文讲小企业如何用策略先行的主动开发提升线索转化率：该联系谁、说什么、何时跟进。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 10:23:00 +0800</pubDate>
+</item>
+<item>
+<title>搜索词变长、点击更挑：落地页转化率怎么提升</title>
+<link>https://touchigh.com/blog/zh/landing-pages-ai-era-search-traffic/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/landing-pages-ai-era-search-traffic/</guid>
+<description>用户的搜索词越来越长、越来越具体。本文一步步教你围绕搜索意图重做落地页，让首屏直接回答访客的问题，提升落地页转化率。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 10:16:00 +0800</pubDate>
+</item>
+<item>
+<title>小企业低成本营销：每月 500 美元以内的精简营销体系</title>
+<link>https://touchigh.com/blog/zh/lean-marketing-stack-smes-under-500/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/lean-marketing-stack-smes-under-500/</guid>
+<description>2026 年全球广告支出预计达 1.34 万亿美元。本文给出小企业每月 500 美元以内的低成本营销体系，以及正确的搭建顺序。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 10:09:00 +0800</pubDate>
+</item>
+<item>
+<title>中小企业真正该看的社交媒体指标：别只盯粉丝数</title>
+<link>https://touchigh.com/blog/zh/social-media-metrics-that-matter-smes/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-media-metrics-that-matter-smes/</guid>
+<description>粉丝数交不了房租。本文讲清中小企业真正该看的社交媒体指标、每周该如何追踪，以及一个值得新增的指标：AI 搜索引用。</description>
+<category>效果衡量</category>
+<pubDate>Fri, 16 Oct 2026 10:02:00 +0800</pubDate>
+</item>
+<item>
+<title>LinkedIn 互动策略：AI 垃圾帖被砍，小 B2B 品牌怎么赢</title>
+<link>https://touchigh.com/blog/zh/linkedin-ai-slop-b2b-engagement/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/linkedin-ai-slop-b2b-engagement/</guid>
+<description>LinkedIn 称其识别泛泛 AI 帖子的准确率已达 94%。这份 LinkedIn 互动策略专为小型 B2B 品牌设计，每天大约 30 分钟就能执行。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 09:55:00 +0800</pubDate>
+</item>
+<item>
+<title>Threads SEO：社媒帖子能帮你被 AI 引用吗？</title>
+<link>https://touchigh.com/blog/zh/social-posts-ai-citations-threads-seo/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/social-posts-ai-citations-threads-seo/</guid>
+<description>研究显示多数谷歌 AI 概览回答都引用了社媒链接。这对 Threads SEO 意味着什么？附一份每周执行计划，把社媒帖子变成品牌的 AI 引用。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 09:48:00 +0800</pubDate>
+</item>
+<item>
+<title>Facebook 算法变了：用户能直接“告诉”信息流后如何保持曝光</title>
+<link>https://touchigh.com/blog/zh/facebook-algorithm-controls-small-business/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/zh/facebook-algorithm-controls-small-business/</guid>
+<description>Facebook 现在允许用户用大白话告诉信息流想看什么。这次社交媒体算法变化对小商家意味着什么？本文给出周一就能执行的调整清单。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 09:41:00 +0800</pubDate>
+</item>
+<item>
+<title>假日季AI购物助手流量预计涨130%：卖家该准备什么</title>
+<link>https://touchigh.com/blog/holiday-2026-ai-shopping-agents/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/holiday-2026-ai-shopping-agents/</guid>
+<description>Adobe预测今年美国假日季来自AI购物助手的流量同比增长130%。本文帮出海卖家在选择过多时理清优先级：先做哪几件事，ChatGPT广告要不要投。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 09:34:00 +0800</pubDate>
+</item>
+<item>
+<title>TikTok Shop收紧、SHEIN加补贴：跨境电商渠道怎么选</title>
+<link>https://touchigh.com/blog/tiktok-shop-shein-channel-mix/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/tiktok-shop-shein-channel-mix/</guid>
+<description>TikTok Shop美国站合规与内容规则收紧，SHEIN开启超补双11和黑五招商。本文用市场结构理论拆解各渠道适合谁，给出卖家渠道组合的四步选择法。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 09:27:00 +0800</pubDate>
+</item>
+<item>
+<title>亚马逊AI广告智能体来了：不会投广告的卖家该交出什么</title>
+<link>https://touchigh.com/blog/amazon-ads-agent-sellers/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/amazon-ads-agent-sellers/</guid>
+<description>亚马逊发布Amazon Ads Agent，用自然语言给出投放建议。本文帮不会投广告的卖家理清：哪些交给AI智能体，哪些必须自己把关，第一个月又该怎么测试。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 09:20:00 +0800</pubDate>
+</item>
+<item>
+<title>电商视频制作成本太高？用AI把一次拍摄变成一套素材</title>
+<link>https://touchigh.com/blog/ecommerce-video-production-ai-cost/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ecommerce-video-production-ai-cost/</guid>
+<description>YouTube推出视频A/B测试等AI创作工具，做视频不再是大品牌的专利。本文用成本收益思路，拆解出海卖家如何用AI加真人协作，低成本批量产出带货视频。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 09:13:00 +0800</pubDate>
+</item>
+<item>
+<title>跨平台广告预算怎么分配？谷歌渠道优先级上线后的新解法</title>
+<link>https://touchigh.com/blog/google-ads-channel-prioritization-budget/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/google-ads-channel-prioritization-budget/</guid>
+<description>谷歌广告推出渠道优先级和预算分配控制，2027年2月起取消开启展示网络的搜索广告旧支出设置。本文给出卖家在亚马逊、谷歌、Meta之间分预算的四步法和止损信号。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 09:06:00 +0800</pubDate>
+</item>
+<item>
+<title>美国消费者购物习惯变了：不再从谷歌开始，卖家如何被找到</title>
+<link>https://touchigh.com/blog/us-shoppers-ai-shelf-discovery/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/us-shoppers-ai-shelf-discovery/</guid>
+<description>一项美妆调查显示，仅43%的美国消费者从Google开始找商品。本文拆解影响美国买家决策的四个因素、AI货架的含义，以及卖家一周摸清决策路径的方法。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 08:59:00 +0800</pubDate>
+</item>
+<item>
+<title>跨境电商全球化运营：中小卖家为什么要学会做减法</title>
+<link>https://touchigh.com/blog/global-ecommerce-operations-less-is-more/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/global-ecommerce-operations-less-is-more/</guid>
+<description>出海重心正从增量转向经营。本文拆解跨境电商全球化运营的五个关键要素，解释渠道越铺越多为何效果越差，并给出中小卖家做减法的6个步骤。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 08:52:00 +0800</pubDate>
+</item>
+<item>
+<title>AI生成社媒内容会被限流吗？出海品牌如何不被淹没</title>
+<link>https://touchigh.com/blog/ai-slop-brand-content-standout/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ai-slop-brand-content-standout/</guid>
+<description>LinkedIn已用分类器识别并降权AI垃圾内容。本文讲清平台的判定标准、各类AI内容工具的优劣，以及出海品牌用AI做出“不像AI”的社媒内容的6个步骤。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 08:45:00 +0800</pubDate>
+</item>
+<item>
+<title>AI生成广告素材：批量做不难，先打分再投放才省钱</title>
+<link>https://touchigh.com/blog/ad-creatives-at-scale-prescore/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ad-creatives-at-scale-prescore/</guid>
+<description>X和Meta都推出了AI广告工具，生成素材几乎零成本。本文给中小出海卖家一套“先打分、再投放”的素材流程和投放前自查表，少花冤枉的测试预算。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 08:38:00 +0800</pubDate>
+</item>
+<item>
+<title>美国小额豁免取消后，跨境卖家如何走出平台依赖</title>
+<link>https://touchigh.com/blog/de-minimis-end-brand-independent-site/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/de-minimis-end-brand-independent-site/</guid>
+<description>美国小额豁免取消后，小包直邮的价格优势被税费抹平。本文拆解出海卖家要预判的四类挑战，并给出从平台依赖走向品牌独立站的90天行动清单。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 08:31:00 +0800</pubDate>
+</item>
+<item>
+<title>出海本土化营销不是翻译：普通产品如何卖出美国品牌感</title>
+<link>https://touchigh.com/blog/localization-not-translation-brand-premium/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/localization-not-translation-brand-premium/</guid>
+<description>出海本土化营销不是翻译。从一件卖到 129.99 美元的加热睡袍讲起，列出中国卖家最常踩的本土化坑，并给出把普通产品放进美国生活场景的七个步骤。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 08:24:00 +0800</pubDate>
+</item>
+<item>
+<title>Meta Advantage+ 受众定向：中小卖家如何找准美国客户</title>
+<link>https://touchigh.com/blog/meta-advantage-plus-targeting-smb/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/meta-advantage-plus-targeting-smb/</guid>
+<description>Meta Advantage+ 让手动定向越来越弱，素材成了新定向。结合 Meta 和 TikTok 最新 AI 投放工具，教中小卖家用人群假设和素材复盘找准美国受众。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 08:17:00 +0800</pubDate>
+</item>
+<item>
+<title>谷歌 AI Mode 广告来了：中小卖家该不该试新渠道？</title>
+<link>https://touchigh.com/blog/ai-mode-ads-chatgpt-ads-new-channels/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ai-mode-ads-chatgpt-ads-new-channels/</guid>
+<description>谷歌 AI Mode 广告和 ChatGPT 视觉广告接连有新进展。本文讲清 AI Mode 广告怎么进入、ChatGPT 广告能否投放，并给中小卖家一套止损式测试步骤。</description>
+<category>广告投放</category>
+<pubDate>Fri, 16 Oct 2026 08:10:00 +0800</pubDate>
+</item>
+<item>
+<title>独立站弃购率怎么降？谷歌 AI 购物车时代的结账优化</title>
+<link>https://touchigh.com/blog/google-universal-cart-cart-abandonment/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/google-universal-cart-cart-abandonment/</guid>
+<description>独立站弃购率高，多半是结账选项太多、费用出现太晚。结合谷歌 Universal Cart 上线，本文给出结账环节诊断表和两周优化步骤，帮你把加购变成订单。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 08:03:00 +0800</pubDate>
+</item>
+<item>
+<title>TikTok Shop 美区短视频：小达人+多视频怎么做起来</title>
+<link>https://touchigh.com/blog/tiktok-shop-us-small-creators-video/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/tiktok-shop-us-small-creators-video/</guid>
+<description>美区数据显示，发超过 1,000 条视频的店铺占 8% 却贡献 60% 销售。本文拆解 TikTok Shop 美区短视频的小达人加多视频打法，附钩子模板和日更流水线。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 07:56:00 +0800</pubDate>
+</item>
+<item>
+<title>Instagram 发帖频率怎么定？出海品牌稳定更新的简化法</title>
+<link>https://touchigh.com/blog/instagram-algorithm-posting-consistency/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/instagram-algorithm-posting-consistency/</guid>
+<description>Instagram 负责人称信息流大致按时间排序、新帖更占优势。本文教出海品牌按团队产能定 Instagram 发帖频率，用每周批量排期告别断更，稳定更新又不牺牲质量。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 07:49:00 +0800</pubDate>
+</item>
+<item>
+<title>海外社媒运营工具太贵？中小卖家用AI托管的成本账</title>
+<link>https://touchigh.com/blog/affordable-social-media-management-ai/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/affordable-social-media-management-ai/</guid>
+<description>海外社媒运营工具怎么选才划算？拆解工具、内容、本地化和时间四块成本，对比四种做法，结合Meta Muse新动向给出6步低成本方案。</description>
+<category>海外社媒</category>
+<pubDate>Fri, 16 Oct 2026 07:42:00 +0800</pubDate>
+</item>
+<item>
+<title>2026谷歌SEO趋势：垃圾内容更新后，卖家只需盯这5件事</title>
+<link>https://touchigh.com/blog/google-spam-update-seo-trends-cross-border/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/google-spam-update-seo-trends-cross-border/</guid>
+<description>谷歌9月垃圾内容更新历时两周落幕，AI模式又加了更多链接。2026谷歌SEO趋势只需盯5件事，附本周就能做的SEO体检清单。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 07:35:00 +0800</pubDate>
+</item>
+<item>
+<title>外链还有用吗？ChatGPT正在偏爱一手信息源</title>
+<link>https://touchigh.com/blog/backlinks-vs-primary-sources-chatgpt-citations/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/backlinks-vs-primary-sources-chatgpt-citations/</guid>
+<description>外链还有用吗？Ahrefs数据显示ChatGPT引用正转向一手信息源，Reddit占比从19.1%跌到2.3%。教你少买外链，用实测数据成为被引用的源头。</description>
+<category>GEO / AI 搜索</category>
+<pubDate>Fri, 16 Oct 2026 07:28:00 +0800</pubDate>
+</item>
+<item>
+<title>ChatGPT不再带UTM：AI带来的流量还怎么统计？</title>
+<link>https://touchigh.com/blog/chatgpt-utm-ai-referral-measurement/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/chatgpt-utm-ai-referral-measurement/</guid>
+<description>ChatGPT外链疑似不再带UTM，AI访问被记成直接流量。教你用AI引用份额、直接流量和订单三层指标统计ChatGPT流量，算清GEO回报。</description>
+<category>效果衡量</category>
+<pubDate>Fri, 16 Oct 2026 07:21:00 +0800</pubDate>
+</item>
+<item>
+<title>独立站SEO+GEO怎么做？一张表理清出海流量策略</title>
+<link>https://touchigh.com/blog/seo-geo-dual-engine-independent-site/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/seo-geo-dual-engine-independent-site/</guid>
+<description>独立站SEO+GEO策略怎么定？一张表讲清两者区别，按卖家类型对齐业务目标，附90天落地步骤和“不做清单”，帮你走出选择过载。</description>
+<category>跨境出海</category>
+<pubDate>Fri, 16 Oct 2026 07:14:00 +0800</pubDate>
+</item>
+<item>
+<title>独立站SEO流量下降怎么办？AI概览已覆盖八成品牌词</title>
+<link>https://touchigh.com/blog/ai-overviews-branded-queries-seo-traffic/</link>
+<guid isPermaLink="true">https://touchigh.com/blog/ai-overviews-branded-queries-seo-traffic/</guid>
+<description>谷歌AI概览已覆盖超八成品牌词搜索，独立站SEO流量下降不只是你的问题。本文讲清原因，并给出先诊断、再转向GEO的5步做法。</description>
+<category>SEO</category>
+<pubDate>Fri, 16 Oct 2026 07:07:00 +0800</pubDate>
+</item>
+</channel>
+</rss>
