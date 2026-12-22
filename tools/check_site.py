@@ -210,7 +210,7 @@ def check_sitemaps():
 
 def main():
     hmap = {}
-    files = [f for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True) if "/.git/" not in f and "/tools/" not in f]
+    files = [f for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True) if not re.search(r"/(\.git|tools|node_modules)/", f)]
     for f in sorted(files):
         check_page(f, hmap)
     check_clusters(hmap)

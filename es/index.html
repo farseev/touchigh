@@ -129,8 +129,15 @@ a:hover{color:#9A4600}
 .th-flow-arrow{display:flex}
 @media (max-width:900px){.th-flow-arrow{display:none}}
 .th-btn{transition:transform .15s ease}
-.th-cmp{border-collapse:separate;border-spacing:0;overflow:clip}
+.th-cmp{border-collapse:separate;border-spacing:0;overflow:clip}.th-cmp th{text-align:start}
 .th-cmp tbody tr:last-child th,.th-cmp tbody tr:last-child td{border-bottom:none}
+.th-cmp-l{display:none}
+@media (max-width:680px){   /* phones: no sideways scrolling, each step lists the two answers under each other */
+  .th-cmp{min-width:0!important}.th-cmp,.th-cmp tbody,.th-cmp tr,.th-cmp th,.th-cmp td{display:block}.th-cmp thead{display:none}
+  .th-cmp tbody th,.th-cmp tbody td{padding:0 20px 16px!important;border-bottom:0!important}.th-cmp tbody th{padding:20px 20px 10px!important;font-size:17px}
+  .th-cmp tbody td:last-child{padding:14px 20px 18px!important;border-bottom:1px solid #413A36!important}.th-cmp tbody tr:last-child td:last-child{border-bottom:0!important}
+  .th-cmp-l{display:block;margin-bottom:4px;font-size:13px;font-weight:600;color:#B4A9A4}.th-cmp td:last-child .th-cmp-l{margin-bottom:8px;color:#FF934D}
+}
 .th-plat{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.th-plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.th-plat{grid-template-columns:minmax(0,1fr)}}
@@ -171,14 +178,24 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 @media (max-width:480px){header .lm-btn .lm-txt,header .lm-btn .lm-car{display:none}header .lm-btn{padding:7px 9px}header a.th-btn{padding:0 12px!important;font-size:14px!important;white-space:nowrap!important}}
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]>span{display:inline-block}
-@media (max-width:480px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{white-space:normal!important;text-align:end}}
+/* Dark number strip: two or four columns, never three and one; longer units get a smaller number so both stay on one line */
+@media (min-width:641px) and (max-width:1020px){[style*="minmax(min(230px, 100%), 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (min-width:1021px) and (max-width:1200px){html:is([lang="vi"],[lang="ar"],[lang="fil"],[lang="es"],[lang="fr"]) [style*="minmax(min(230px, 100%), 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:610px){html:not([lang^="zh"],[lang="en"],[lang="ja"],[lang="ko"]) [style*="minmax(min(230px, 100%), 1fr)"]{grid-template-columns:minmax(0,1fr)!important}}
+html:not([lang^="zh"],[lang="en"],[lang="ja"],[lang="ko"]) p[style*="clamp(44px, 4.6vw, 64px)"]{font-size:clamp(44px,4.6vw,52px)!important}
+html:not([lang^="zh"],[lang="en"],[lang="ja"],[lang="ko"]) p[style*="clamp(44px, 4.6vw, 64px)"]>span[style*="0.42em"]{font-size:.36em!important}
+html[lang="vi"] p[style*="clamp(44px, 4.6vw, 64px)"]{font-size:46px!important}
+html:is([lang="vi"],[lang="ar"]) p[style*="clamp(44px, 4.6vw, 64px)"]>span[style*="0.42em"]{font-size:.3em!important}
+@media (max-width:359px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{font-size:14px!important}html:not([lang^="zh"]) [style*="align-items: baseline; gap: 16px"]{gap:8px!important}html:not([lang^="zh"]) [style*="align-items: baseline; gap: 16px"]>span{min-width:0;overflow-wrap:anywhere;hyphens:auto}}
 /* Phones fall back to their own fonts, which can be wider than Inter: a word that does not fit its column breaks instead of running over the next one */
 html:not([lang^="zh"]) .th{overflow-wrap:break-word}
-html:not([lang^="zh"]) li[style*="display: flex"]>span:last-child{min-width:0}
+html:not([lang^="zh"]) li[style*="display: flex"]>span:last-child{min-width:0;hyphens:auto;hyphenate-limit-chars:14 5 4;-webkit-hyphenate-limit-before:5;-webkit-hyphenate-limit-after:4}
 /* Six steps: whole rows of 6, 3, 2 or 1 cards outside Chinese; smaller titles where single words are long */
-html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:18px!important}
-html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 14px 28px 16px!important}
+html:is([lang="en"],[lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:18px!important}
+html:is([lang="en"],[lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 14px 28px 16px!important}
+html:not([lang^="zh"]) ol>li>b[style*="font-size: 20px"]{hyphens:auto;hyphenate-limit-chars:12 5 4;-webkit-hyphenate-limit-before:5;-webkit-hyphenate-limit-after:4}
 html:not([lang^="zh"]) ol>li [style*="border-radius: 999px"]>svg{flex:none}
+@media (min-width:641px) and (max-width:1130px){html[lang^="zh"] ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] ol[style*="minmax(min(170px, 100%), 1fr)"] .th-flow-arrow{display:none}}
 @media (max-width:1200px){
   html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
   html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"] .th-flow-arrow{display:none}
@@ -186,8 +203,8 @@ html:not([lang^="zh"]) ol>li [style*="border-radius: 999px"]>svg{flex:none}
 @media (max-width:640px){html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width:374px){html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:minmax(0,1fr)!important}}
 @media (min-width:1201px){   /* the arrows between the cards need this much room */
-  html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 20px 28px 24px!important}
-  html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:17px!important}
+  html:is([lang="en"],[lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 20px 28px 24px!important}
+  html:is([lang="en"],[lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:17px!important}
 }
 /* Engine figures: a number never breaks; where the three cards are narrow, number and label sit side by side */
 #engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{white-space:nowrap!important;overflow-wrap:normal}
@@ -205,6 +222,8 @@ html:not([lang^="zh"]) ol>li [style*="border-radius: 999px"]>svg{flex:none}
 header a.th-btn[style][style]{white-space:nowrap!important}
 html:not([lang^="zh"]) .th-btn[style*="height: 60px"]{height:auto!important;min-height:60px;padding-top:12px!important;padding-bottom:12px!important}
 html:not([lang^="zh"]) .th-btn[style*="height: 54px"]{height:auto!important;min-height:54px;padding-top:10px!important;padding-bottom:10px!important;line-height:1.4}
+html:not([lang^="zh"]) .th-btn[style*="height: 54px"]:not([style*="padding"]){padding-left:10px!important;padding-right:10px!important;text-align:center}
+html:not([lang^="zh"]) .th-btn[style*="height: 46px"]{height:auto!important;min-height:46px;padding-top:8px!important;padding-bottom:8px!important;line-height:1.4}
 html:not([lang^="zh"]) .th-btn>svg{flex:none}
 @media (min-width:641px){html:not([lang^="zh"]) #top h1{hyphens:manual}}
 html[dir="rtl"] .th-btn svg:has(path[d="M5 12h14M13 6l6 6-6 6"]){transform:scaleX(-1)}
@@ -223,11 +242,12 @@ html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{over
 }
 @media (max-width:359px){
   html:not([lang^="zh"]) .th-btn[style*="padding: 0 34px"]{padding:0 20px!important}
-  html:not([lang^="zh"]) p[style*="align-items: baseline; gap: 6px"]{flex-wrap:wrap}
 }
+@media (max-width:480px){html:not([lang^="zh"]) p[style*="align-items: baseline; gap: 6px"]{flex-wrap:wrap}}
 @media (max-width:374px){html[lang^="zh"] #top h1{font-size:36px!important}}
 @media (max-width:339px){html[lang^="zh"] #top h1{font-size:32px!important}}
 html[dir="rtl"] p[style*="clamp(44px, 4.6vw, 64px)"]:has(>span[style*="font-size: 0.5em"]){direction:ltr;text-align:right}
+html[dir="rtl"] p[style*="clamp(44px, 4.6vw, 64px)"]>span[style*="margin-left: 6px"]{margin-left:0!important;margin-right:8px}
 html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:auto!important}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
@@ -256,6 +276,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 .th-head.fold .th-navlinks{display:none}.th-head.fold .th-menu{display:inline-flex}
 .th-head.fold.open .th-navlinks{display:flex;flex-direction:column;align-items:stretch!important;gap:0!important;position:absolute;top:68px;left:0;right:0;padding:6px clamp(20px,4vw,40px) 18px;background:#fff;border-bottom:1px solid #F2E6E0;box-shadow:0 24px 40px -24px rgba(29,29,29,.3);max-height:calc(100vh - 68px);overflow:auto}
 .th-head.fold.open .th-navlinks a{padding:14px 2px;border-bottom:1px solid #F2E6E0;font-size:17px;white-space:normal}.th-head.fold.open .th-nav-login,.th-head.tight.open .th-nav-book{display:block}
+.th-head.small>div{padding:0 14px!important;gap:8px!important}.th-head.small>div>div{gap:5px!important}.th-head.small a.th-btn{padding:0 8px!important;font-size:12px!important}.th-head.small a[href="#top"] img{height:19px!important}
 /* .tight: the folded header is still too wide for the screen, so the booking button moves into the menu */
 .th-head.tight .th-headcta{display:none!important}
 @media (max-width:900px){.th-menu{display:inline-flex}.th-demo{grid-template-columns:minmax(0,1fr)}.th-game{min-height:0}}
@@ -594,7 +615,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <div style="flex: 1 1 320px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
 <div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">4</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF">competidores internacionales</p></div>
-<div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">1,231</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF">publicaciones</p></div>
+<div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">1.231</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF">publicaciones</p></div>
 <div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">0</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF">sobre baterías al por mayor</p></div>
 </div>
 </div>
@@ -626,7 +647,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <div style="margin-top: clamp(40px, 5vw, 64px); overflow-x: auto; border-radius: 20px; border: 1px solid #413A36">
-<table class="th-cmp" style="width: 100%; min-width: 600px; font-size: 15.5px; line-height: 1.6; text-align: left">
+<table class="th-cmp" style="width: 100%; min-width: 600px; font-size: 15.5px; line-height: 1.6; text-align: start">
 <thead>
 <tr>
 <th scope="col" style="width: 18%; padding: 16px 24px; border-bottom: 1px solid #413A36; font-size: 13px; font-weight: 600; color: #B4A9A4">Paso</th>
@@ -637,18 +658,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <tbody>
 <tr>
 <th scope="row" style="padding: 20px 24px; border-bottom: 1px solid #3A3330; font-weight: 700; color: #FFFFFF; vertical-align: top">Analizar a la competencia</th>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top">Revisar cuentas una a una: incompleto y sin nada con qué comparar</td>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>El motor recopila sin parar publicaciones y anuncios de la competencia y le da datos comparativos cada mes</span></div></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top"><span class="th-cmp-l">Hacerlo usted mismo</span><span>Revisar cuentas una a una: incompleto y sin nada con qué comparar</span></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><span class="th-cmp-l">Con ToucHigh</span><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>El motor recopila sin parar publicaciones y anuncios de la competencia y le da datos comparativos cada mes</span></div></td>
 </tr>
 <tr>
 <th scope="row" style="padding: 20px 24px; border-bottom: 1px solid #3A3330; font-weight: 700; color: #FFFFFF; vertical-align: top">Elegir temas</th>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top">A ojo, publicando lo primero que se ocurre</td>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Los datos muestran los temas que interesan a los compradores y que la competencia ha pasado por alto, organizados en un calendario de un mes</span></div></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top"><span class="th-cmp-l">Hacerlo usted mismo</span><span>A ojo, publicando lo primero que se ocurre</span></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><span class="th-cmp-l">Con ToucHigh</span><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Los datos muestran los temas que interesan a los compradores y que la competencia ha pasado por alto, organizados en un calendario de un mes</span></div></td>
 </tr>
 <tr>
 <th scope="row" style="padding: 20px 24px; border-bottom: 1px solid #3A3330; font-weight: 700; color: #FFFFFF; vertical-align: top">Crear contenido</th>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top">Contratar o externalizar, y la calidad depende de la persona</td>
-<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>La IA acelera el trabajo, y diseñadores y gestores revisan cada publicación antes de que salga</span></div></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #B4A9A4; vertical-align: top"><span class="th-cmp-l">Hacerlo usted mismo</span><span>Contratar o externalizar, y la calidad depende de la persona</span></td>
+<td style="padding: 20px 24px; border-bottom: 1px solid #3A3330; color: #FFFFFF; font-weight: 500; background: #241E1B; vertical-align: top"><span class="th-cmp-l">Con ToucHigh</span><div style="display: flex; gap: 12px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 2px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>La IA acelera el trabajo, y diseñadores y gestores revisan cada publicación antes de que salga</span></div></td>
 </tr>
 </tbody>
 </table>
@@ -1284,8 +1305,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </script>
 <script>
 (function(){
-  // header: the first of these that fits the screen. Tighter links, a wider row, the links in the menu, the booking button in the menu too
-  var steps=['','snug','snug roomy','fold','fold tight'];
+  // header: the first of these that fits the screen. Tighter links, a wider row, the links in the menu, smaller buttons, the booking button in the menu too
+  var steps=['','snug','snug roomy','fold','fold small','fold tight'];
   var h=document.querySelector('.th-head'),row=h.firstElementChild,mb=h.querySelector('.th-menu');
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}

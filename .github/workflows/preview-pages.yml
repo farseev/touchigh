@@ -1,7 +1,8 @@
 name: Preview site (GitHub Pages, cheung-create fork only)
 
 # Publishes the whole site for review at https://cheung-create.github.io/touchigh/
-# Runs only in the cheung-create/touchigh fork: in farseev/touchigh the job is skipped.
+# Publishes only from the cheung-create/touchigh fork. In farseev/touchigh a push to main
+# runs the checks (site-checks.yml) and stops there.
 # The copy is noindex and its robots.txt disallows everything; analytics do not load
 # there (assets/js/ta.js loads nothing on hosts other than touchigh.ai and touchigh.com).
 on:

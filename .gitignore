@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 _i18n_todo/
+node_modules/
 
 .DS_Store
 .zcode/

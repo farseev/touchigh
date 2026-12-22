@@ -76,7 +76,7 @@ function brokenText() {
     const range = document.createRange(), btn = e.closest('.th-btn');
     range.selectNodeContents(n);
     const lines = [...range.getClientRects()].filter(b => b.width > 3), tops = new Set(lines.map(b => Math.round(b.top)));
-    if (tops.size > 1 && /^[\d.,\s]+$/.test(t)) found.add(`the number "${t}" is split over ${tops.size} lines`);
+    if (tops.size > 1 && /^(?=.*\d)(US\$|[¥$€元\d.,\s–~〜～-])+$/.test(t)) found.add(`the number "${t}" is split over ${tops.size} lines`);
     if (!btn) continue;
     const box = btn.getBoundingClientRect(), size = parseFloat(getComputedStyle(e).fontSize);
     if (tops.size > 1 && btn.closest('header')) found.add(`header button "${t}" takes ${tops.size} lines`);
