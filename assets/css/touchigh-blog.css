@@ -129,6 +129,7 @@ html[lang^="zh"] .insight blockquote{letter-spacing:0;line-height:1.45}
 .prop h2{font-size:28px;font-weight:800;margin-top:8px;letter-spacing:-.02em}
 .prop .pb{padding:10px 32px 2px}
 .prop .pa{display:flex;gap:12px;flex-wrap:wrap;padding:12px 32px 30px}
+@media(max-width:600px){.prop .pa .btn{max-width:100%;white-space:normal;text-align:center}}
 .faq{margin:48px 0}
 .faq>h2{font-size:28px;font-weight:800;margin-bottom:8px}
 .faq details{border-bottom:1px solid var(--g100);padding:18px 0}
