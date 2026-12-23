@@ -20,7 +20,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 
 const ROOT = path.resolve(process.argv[2] || path.join(__dirname, '..'));
 const HOMES = ['/', '/?lang=en', ...['zh-hant', 'ja', 'ko', 'th', 'vi', 'id', 'ms', 'hi', 'fil', 'es', 'fr', 'de', 'pt', 'ar', 'ru'].map(c => `/${c}/`)];
-const OTHERS = ['/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/blog/', '/blog/en/', '/blog/ja/',
+const OTHERS = ['/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/ru/supplier-ai-visibility/', '/id/amazon-ads-autopilot/', '/blog/', '/blog/en/', '/blog/ja/',
   '/blog/zh/factory-to-brand-seo-aeo-geo-us/', '/blog/factory-to-brand-seo-aeo-geo-us/', '/blog/de/pepsi-india-case-study/', '/privacy/', '/zh/privacy/', '/zh-hant/terms/'];
 const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
