@@ -5,7 +5,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://touchigh.ai/?lang=en</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/supplier-ai-visibility/?lang=en</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/supplier-ai-visibility/"/>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/amazon-ads-autopilot/?lang=en</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/amazon-ads-autopilot/"/>
@@ -97,7 +97,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/blog/en/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/"/>

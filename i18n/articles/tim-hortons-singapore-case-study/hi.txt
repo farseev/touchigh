@@ -27,7 +27,7 @@ ToucHigh ने Tim Hortons Singapore का विश्लेषण किय�
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Theo Savory</td><td>खान-पान के चुनावों से गुज़रना: स्थानीय डाइनिंग की चुनौतियों की खोज</td><td>सौंदर्य और अनुभव की अपेक्षाएं</td></tr><tr><td>Janice Tan</td><td>रोज़ के पलों को ऊंचा उठाना: जुड़ाव और आनंद की उपभोक्ता ज़रूरतों को संबोधित करना</td><td>सामाजिक जुड़ाव</td></tr><tr><td>Ayla Chen</td><td>शहरी जीवनशैली में सुविधा और वेलनेस को संबोधित करना</td><td>सामाजिक प्रमाण</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · खोज का ठिकाना</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · स्वादिष्ट खोजी</strong><br>खान-पान के चुनावों से गुज़रना: स्थानीय डाइनिंग की चुनौतियों की खोज</p></div>
 <p>फ़ूडी के लिए क्रिएटर जो छापते हैं उसका 63% खोज है, जबकि Tim Hortons और सभी छह प्रतिस्पर्धी 0% पर हैं। यह कड़े अर्थ में WHITESPACE है: क्रिएटर ऊंचे, हर ब्रांड गायब।</p>

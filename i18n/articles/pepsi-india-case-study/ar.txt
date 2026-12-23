@@ -27,7 +27,7 @@ ToucHigh تحلّل Pepsi India: ثلاث شرائح وثلاث مشكلات و�
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>استكشاف التراث الطهوي للهند: سد فجوات الوعي وسهولة الوصول</td><td>فجوة المعرفة بين الأجيال</td></tr><tr><td>Vikram Joshi</td><td>الموازنة بين الاستمتاع والصحة في تنافس على المتعة</td><td>معضلة الصحة مقابل الاستمتاع</td></tr><tr><td>Reva Desai</td><td>التنقل بين الثقافات الطهوية: احتفالات وخيارات وتحديات</td><td>عامل الحنين في الخيارات الطهوية</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · مشروب لحظات الطعام الحقيقية في الهند</h2>
 <div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · رحّالة المطبخ</strong><br>استكشاف التراث الطهوي للهند: سد فجوات الوعي وسهولة الوصول</p></div>
 <p>يخصص المبدعون 47% من محتوى الطعام لديهم لتراث الطعام الهندي بينما كل علامات الكولا غائبة — ومحتوى الاقتران في القطاع تراجع من 34% إلى 0%، وهذا موثّق. إنها مساحة شاغرة: استحوذ عليها.</p>

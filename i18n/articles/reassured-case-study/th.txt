@@ -27,7 +27,7 @@ ToucHigh วิเคราะห์ Reassured: 3 กลุ่มเป้าห
 == body ==
 <h2>ช่องว่างในตลาด</h2>
 <div class="tw"><table><thead><tr><th>เพอร์โซนา</th><th>Pain point</th><th>มุมมอง</th></tr></thead><tbody><tr><td>Clara Wren</td><td>ความมั่นคงทางการเงินและการคุ้มครองครอบครัว</td><td>อคติต่อปัจจุบัน</td></tr><tr><td>Jordan Ellis</td><td>วัยทำงานที่ประกันไม่พอ เกิดปี 1956–96</td><td>ภาระทางการเงินที่รู้สึก</td></tr><tr><td>Liam Foster</td><td>ความรู้ทางการเงิน สุขภาพจิต และความครอบคลุม</td><td>ช่องว่างความรู้ทางการเงิน</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>สร้างแคมเปญแรกของคุณ</h3><p>เล่นกรณีนี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">เล่นเลย</button></div>
+<div class="case-play"><div><h3>ลองวางแคมเปญแรกของคุณ</h3><p>ลองกลยุทธ์นี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">สำรวจกลยุทธ์</button></div>
 <h2>แคมเปญที่ 1 · ความแน่นอนในราคาที่จ่ายไหว</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · ผู้พิทักษ์ผู้เปี่ยมด้วยความห่วงใย</strong><br>ความมั่นคงทางการเงินและการคุ้มครองครอบครัว</p></div>
 <p>การคุ้มครองครอบครัวเต็ม 47% ของโฆษณา Reassured และคู่แข่งก็เผยแพร่ที่นี่ด้วย — ผลคือ CONTESTED คุณชนะด้วยการปรากฏตัวอย่างเดียวไม่ได้ จึงทำให้ Reassured แตกต่างด้วยความเรียบง่ายและราคา</p>

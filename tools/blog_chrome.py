@@ -33,7 +33,7 @@ CAL = "https://calendly.com/a-touchigh/30min"
 E = html.escape
 CJK = ("zh-Hans", "zh-Hant", "ja")
 LEAD_FORM = '<script src="/assets/js/lead-form.js" defer></script>'
-GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css">', '<script src="/assets/js/campaign-game.js" defer></script>')
+GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">', '<script src="/assets/js/campaign-game.js?v=2" defer></script>')
 CSS_ID = "th-blog-chrome"
 # Width (px) below which the nav links fold into the menu button, per language: header width the language needs
 # with 14 px links (measured in Chromium, 2026-12-16) plus 10 px; never below the stylesheet's own 900 px.

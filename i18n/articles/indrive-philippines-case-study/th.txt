@@ -27,7 +27,7 @@ ToucHigh วิเคราะห์ inDrive Philippines: 3 กลุ่มเ�
 == body ==
 <h2>ช่องว่างในตลาด</h2>
 <div class="tw"><table><thead><tr><th>เพอร์โซนา</th><th>Pain point</th><th>มุมมอง</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>ฝ่าปัญหาบริการเรียกรถ: ราคา ความปลอดภัย และการควบคุม</td><td>อธิปไตยของผู้บริโภค</td></tr><tr><td>Karla Limon</td><td>เสริมความปลอดภัยและความไว้วางใจในบริการเรียกรถ</td><td>การรับรู้ว่าควบคุมได้</td></tr><tr><td>Alonzo V. Cruz</td><td>ฝ่ารถติดในเมือง: ความต้องการโซลูชันการขนส่งที่มีประสิทธิภาพ</td><td>การเกลียดความสูญเสีย</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>สร้างแคมเปญแรกของคุณ</h3><p>เล่นกรณีนี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">เล่นเลย</button></div>
+<div class="case-play"><div><h3>ลองวางแคมเปญแรกของคุณ</h3><p>ลองกลยุทธ์นี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">สำรวจกลยุทธ์</button></div>
 <h2>แคมเปญที่ 1 · ควบคุมค่าโดยสารอย่างเป็นธรรม</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>ฝ่าปัญหาบริการเรียกรถ: ราคา ความปลอดภัย และการควบคุม</p></div>
 <p>ในความตึงเครียดนี้ inDrive เป็นเสียงที่โดดเด่นอยู่แล้ว — 18 จาก 21 ในไตรมาสล่าสุด หรือ 86% ผลคือ CLAIMABLE / OWNED คุณกำลังปกป้องพื้นที่ที่ถืออยู่แล้ว ไม่ใช่ไล่ตาม</p>

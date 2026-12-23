@@ -27,7 +27,7 @@ ToucHigh 分析 Pepsi India：3 類人群、3 個痛點、3 個行銷思路
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>探索印度的飲食傳承：彌合認知與可及性的落差</td><td>世代間的知識落差</td></tr><tr><td>Vikram Joshi</td><td>在競爭激烈的享樂中，平衡放縱與健康</td><td>健康與放縱的兩難</td></tr><tr><td>Reva Desai</td><td>穿梭飲食文化：慶典、選擇與挑戰</td><td>飲食選擇中的懷舊因素</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 印度真實美食時刻的飲品</h2>
 <div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · 美食航行者</strong><br>探索印度的飲食傳承：彌合認知與可及性的落差</p></div>
 <p>創作者將 47% 的美食內容投入印度飲食傳承，卻沒有任何可樂品牌出現——而且品類自身的搭配內容已從 34% 衰退到 0%，經查證屬實。這是空白地帶：佔據它。</p>

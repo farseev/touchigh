@@ -27,7 +27,7 @@ ToucHigh วิเคราะห์ Caltex Malaysia: 3 กลุ่มเป้
 == body ==
 <h2>ช่องว่างในตลาด</h2>
 <div class="tw"><table><thead><tr><th>เพอร์โซนา</th><th>Pain point</th><th>มุมมอง</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>ขับเคลื่อนสู่สมรรถนะที่ดีที่สุด: การรู้เรื่องยานยนต์และการบำรุงรักษา</td><td>ความต้องการควบคุม</td></tr><tr><td>The Savvy Navigator</td><td>ความสะดวกและราคาเข้าถึงได้: ความท้าทายในชีวิตประจำวันของผู้บริโภค</td><td>การเกลียดความสูญเสีย</td></tr><tr><td>The Adventurous Soul</td><td>ฟื้นฟูสายสัมพันธ์และความภักดีของชุมชนผ่านการมีส่วนร่วมในท้องถิ่น</td><td>ความต้องการการยอมรับ</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>สร้างแคมเปญแรกของคุณ</h3><p>เล่นกรณีนี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">เล่นเลย</button></div>
+<div class="case-play"><div><h3>ลองวางแคมเปญแรกของคุณ</h3><p>ลองกลยุทธ์นี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">สำรวจกลยุทธ์</button></div>
 <h2>แคมเปญที่ 1 · ความจริงของ Techron</h2>
 <div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>ขับเคลื่อนสู่สมรรถนะที่ดีที่สุด: การรู้เรื่องยานยนต์และการบำรุงรักษา</p></div>
 <p>การรักษาเครื่องยนต์ให้แข็งแรงและได้รับการปกป้องคือบทสนทนาอันดับ 1 ของกลุ่มเป้าหมาย แต่แบรนด์พูดถึงน้อยที่สุดในหมวด — 8% การดูแลเครื่องยนต์ก็ไม่มีในเสียงของ Caltex เองในช่วง 90 วัน: WHITESPACE</p>

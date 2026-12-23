@@ -27,7 +27,7 @@ ToucHighがBallroom Dance Academyの市場を分析：3つの顧客層と3つの
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Rhythm Seeker</td><td>ダンスで力を引き出す：機会と承認をつなぐ</td><td>地位と居場所は、観客の前で勝ち取るもの。</td></tr><tr><td>The Empowered Family Builder</td><td>総合的なコミュニティへの関わりと成長を育む</td><td>上達は階段であって、跳躍ではない。</td></tr><tr><td>The Vibrant Trailblazer</td><td>ダンスの課題を乗り越える：自信、コミュニティ、スキル</td><td>踊りを阻むのは才能ではなく、恥をかくという想像上のコストだ。</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · ダンサーが見てもらえる舞台</h2>
 <div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Rhythm Seeker</strong><br>ダンスで力を引き出す：機会と承認をつなぐ</p></div>
 <p>承認は、このカテゴリで持続的に最も大きい葛藤であり、毎四半期、投稿の44〜89%を占めます。ブランドも競合も大量に発信しているため、状況は「CONTESTED」。勝つ鍵は、ただ参加することではなく差別化することです。</p>

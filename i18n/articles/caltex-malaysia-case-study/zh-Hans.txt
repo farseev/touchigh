@@ -27,7 +27,7 @@ ToucHigh 分析 Caltex Malaysia：3 类人群、3 个痛点、3 个营销思路
 == body ==
 <h2>市场上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>驱动最佳性能：汽车认知与保养</td><td>渴望掌控</td></tr><tr><td>The Savvy Navigator</td><td>便利与实惠：日常消费者的挑战</td><td>损失厌恶</td></tr><tr><td>The Adventurous Soul</td><td>通过本地互动重燃社区纽带与忠诚</td><td>被认可的需求</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<div class="case-play"><div><h3>试做您的第一个营销方案</h3><p>用 60 秒试做这个方案：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">探索营销策略</button></div>
 <h2>方案 1 · Techron 的真相</h2>
 <div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>驱动最佳性能：汽车认知与保养</p></div>
 <p>保持引擎强劲并受到保护是受众的头号话题，却是行业中品牌声量最少的——只有 8%。引擎养护在 Caltex 自己 90 天的内容里也是缺席的：空白地带。</p>

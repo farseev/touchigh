@@ -27,7 +27,7 @@ ToucHigh تحلّل Ballroom Dance Academy: ثلاث شرائح وثلاث مش�
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>The Rhythm Seeker</td><td>رقص يمكّن: جسور نحو الفرص والتقدير</td><td>المكانة والانتماء يُكتسبان أمام جمهور.</td></tr><tr><td>The Empowered Family Builder</td><td>تعزيز مشاركة مجتمعية وتنمية شاملة</td><td>الكفاءة سلّم يُصعد درجةً درجة، لا قفزة.</td></tr><tr><td>The Vibrant Trailblazer</td><td>تجاوز تحديات الرقص: الثقة والمجتمع والمهارة</td><td>العائق أمام الرقص ليس القدرة، بل الثمن المتخيَّل لأن تبدو سخيفًا.</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · المسرح الذي يُرى فيه الراقصون</h2>
 <div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Rhythm Seeker</strong><br>رقص يمكّن: جسور نحو الفرص والتقدير</p></div>
 <p>التقدير هو التوتر المستمر الأول في القطاع، ويستحوذ على 44–89% من المنشورات كل ربع سنة. العلامة ومنافسوها ينشرون عنه بكثافة، لذا هو متنازع عليه — تفوز بالتميّز لا بمجرد الحضور.</p>

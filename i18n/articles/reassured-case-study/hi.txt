@@ -27,7 +27,7 @@ ToucHigh ने Reassured का विश्लेषण किया: 3 ऑड
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Clara Wren</td><td>परिवार की आर्थिक सुरक्षा और संरक्षण</td><td>वर्तमान पूर्वाग्रह</td></tr><tr><td>Jordan Ellis</td><td>कम बीमित कामकाजी उम्र के वयस्क, जन्म 1956–96</td><td>अनुभूत आर्थिक बोझ</td></tr><tr><td>Liam Foster</td><td>वित्तीय साक्षरता, मानसिक स्वास्थ्य और समावेशिता</td><td>वित्तीय साक्षरता की खाई</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · किफ़ायती निश्चिंतता</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · स्नेही संरक्षक</strong><br>परिवार की आर्थिक सुरक्षा और संरक्षण</p></div>
 <p>पारिवारिक सुरक्षा Reassured के 47% विज्ञापन भरती है, और प्रतिद्वंद्वी भी यहां छापते हैं, निष्कर्ष CONTESTED है। आप सिर्फ़ मौजूदगी से नहीं जीतेंगे, इसलिए Reassured को सरलता और कीमत पर अलग दिखाएं।</p>

@@ -27,7 +27,7 @@ ToucHighがCaltex Malaysiaの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</td><td>コントロールへの欲求</td></tr><tr><td>The Savvy Navigator</td><td>利便性と手頃さ：日々の消費者の課題</td><td>損失回避</td></tr><tr><td>The Adventurous Soul</td><td>地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する</td><td>承認欲求</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · Techronの真実</h2>
 <div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</p></div>
 <p>エンジンを力強く守ることは、オーディエンスの#1の話題でありながら、カテゴリ内でブランドの発信が最も少なく、わずか8%です。Caltex自身の90日間の発信にもエンジンケアはありません：WHITESPACE。</p>

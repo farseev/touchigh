@@ -27,7 +27,7 @@ ToucHigh 分析 Ballroom Dance Academy：3 类人群、3 个痛点、3 个营销
 == body ==
 <h2>市场上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>The Rhythm Seeker</td><td>赋能舞蹈：连接机会与认可</td><td>地位与归属，要在观众面前赢得。</td></tr><tr><td>The Empowered Family Builder</td><td>培育整体社区参与与成长</td><td>能力是一架阶梯，而非一次飞跃。</td></tr><tr><td>The Vibrant Trailblazer</td><td>应对舞蹈挑战：信心、社群与技艺</td><td>阻碍人们跳舞的不是能力，而是想象中出丑的代价。</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<div class="case-play"><div><h3>试做您的第一个营销方案</h3><p>用 60 秒试做这个方案：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">探索营销策略</button></div>
 <h2>方案 1 · 让舞者被看见的舞台</h2>
 <div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Rhythm Seeker</strong><br>赋能舞蹈：连接机会与认可</p></div>
 <p>认可是行业中持续排名第一的矛盾，每个季度都占据 44–89% 的帖子。品牌与对手都在大量发声，因此属于“激烈争夺”——要靠差异化取胜，而不是靠露面。</p>

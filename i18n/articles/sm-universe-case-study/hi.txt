@@ -27,7 +27,7 @@ ToucHigh ने SM Universe का विश्लेषण किया: 3 ऑ�
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>वोकल विकास की यात्रा से गुज़रना</td><td>असफलता का डर</td></tr><tr><td>Aria Lim</td><td>महत्वाकांक्षी K-Pop कलाकारों के लिए संरचित प्रशिक्षण के अवसर</td><td>सूचना की असमानता</td></tr><tr><td>Jasmine Tan</td><td>प्रामाणिक आवाज़ें संवारना: स्वर की चुनौतियों पर काबू</td><td>सहयोगी समुदायों की कमी</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · हुनर को अपनाएं</h2>
 <div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · स्वर दूरदर्शी</strong><br>वोकल विकास की यात्रा से गुज़रना</p></div>
 <p>क्रिएटर्स ने अपने गायन कंटेंट का 79% वोकल तकनीक को दिया, जबकि SM Universe इसे 4% और प्रतिस्पर्धी 14% देते हैं। निष्कर्ष AUDIENCE LEFT → RECOVER है: आवाज़ पर अधिकार की कुर्सी आपके लिए खाली है।</p>

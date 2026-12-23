@@ -27,7 +27,7 @@ ToucHigh تحلّل inDrive Philippines: ثلاث شرائح وثلاث مشكل
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>التعامل مع متاعب النقل التشاركي: الأسعار والسلامة والتحكم</td><td>سيادة المستهلك</td></tr><tr><td>Karla Limon</td><td>تعزيز السلامة والثقة في خدمات النقل التشاركي</td><td>التحكم المُدرَك</td></tr><tr><td>Alonzo V. Cruz</td><td>التنقل في الازدحام الحضري: الحاجة إلى حلول نقل فعّالة</td><td>النفور من الخسارة</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · التحكم في عادلية الأجرة</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>التعامل مع متاعب النقل التشاركي: الأسعار والسلامة والتحكم</p></div>
 <p>في هذا التوتر تحديدًا، inDrive هي الصوت المهيمن بالفعل — 18 من 21 في الربع الأخير، أي 86%. الحكم هو قابل للمطالبة / مملوك، فأنت تدافع عن ساحة تملكها لا تلاحقها.</p>

@@ -27,7 +27,7 @@ ToucHigh تحلّل Reassured: ثلاث شرائح وثلاث مشكلات وث�
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>Clara Wren</td><td>الأمان المالي للعائلة وحمايتها</td><td>الانحياز للحاضر</td></tr><tr><td>Jordan Ellis</td><td>بالغون في سن العمل غير مؤمَّن عليهم بالقدر الكافي، مواليد 1956–96</td><td>العبء المالي المُدرَك</td></tr><tr><td>Liam Foster</td><td>الثقافة المالية والصحة النفسية والشمول</td><td>فجوة الثقافة المالية</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · يقين بسعر معقول</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · الحارس الراعي</strong><br>الأمان المالي للعائلة وحمايتها</p></div>
 <p>تشغل حماية الأسرة 47% من إعلانات Reassured، وينشر المنافسون هنا أيضًا — والحكم هو متنازع عليه. لن تفوز بالحضور وحده، فميّز Reassured بالبساطة والسعر.</p>

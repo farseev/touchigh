@@ -27,7 +27,7 @@ ToucHigh 分析 SM Universe：3 類人群、3 個痛點、3 個行銷思路
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>走過聲樂發展之旅</td><td>害怕失敗</td></tr><tr><td>Aria Lim</td><td>為懷抱夢想的 K-Pop 藝人提供系統化訓練機會</td><td>資訊不對稱</td></tr><tr><td>Jasmine Tan</td><td>培育真實的嗓音：克服聲樂挑戰</td><td>缺乏支持性社群</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 掌握技藝</h2>
 <div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · 聲樂遠見者</strong><br>走過聲樂發展之旅</p></div>
 <p>創作者將聲樂技巧占其歌唱內容的 79%，而 SM Universe 僅 4%、競爭對手 14%。結論為「受眾流失 → 奪回」——嗓音領域的權威席位空著，等你坐上去。</p>

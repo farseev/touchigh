@@ -27,7 +27,7 @@ ToucHigh ने inDrive Philippines का विश्लेषण किया
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>राइड-शेयरिंग की परेशानियों से निपटना: कीमत, सुरक्षा और नियंत्रण</td><td>उपभोक्ता संप्रभुता</td></tr><tr><td>Karla Limon</td><td>राइड-शेयरिंग सेवाओं में सुरक्षा और भरोसा बढ़ाना</td><td>अनुभूत नियंत्रण</td></tr><tr><td>Alonzo V. Cruz</td><td>शहरी जाम से निपटना: कुशल परिवहन समाधानों की ज़रूरत</td><td>हानि से बचने की प्रवृत्ति</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · किराये पर नियंत्रण</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>राइड-शेयरिंग की परेशानियों से निपटना: कीमत, सुरक्षा और नियंत्रण</p></div>
 <p>इसी तनाव पर inDrive पहले से प्रमुख आवाज़ है: ताज़ा तिमाही में 21 में से 18, यानी 86%। निष्कर्ष CLAIMABLE / OWNED है, यानी आप उस मैदान की रक्षा कर रहे हैं जो आपके पास पहले से है, उसका पीछा नहीं कर रहे।</p>

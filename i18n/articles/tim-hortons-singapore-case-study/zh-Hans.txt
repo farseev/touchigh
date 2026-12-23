@@ -27,7 +27,7 @@ ToucHigh 分析 Tim Hortons Singapore：3 类人群、3 个痛点、3 个营销�
 == body ==
 <h2>市场上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>Theo Savory</td><td>应对餐饮选择：探索本地餐饮的挑战</td><td>对美学与体验的期待</td></tr><tr><td>Janice Tan</td><td>提升日常时刻：满足联结与享受的消费者需求</td><td>社交联结</td></tr><tr><td>Ayla Chen</td><td>应对都市生活中的便利与健康</td><td>社会认同</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<div class="case-play"><div><h3>试做您的第一个营销方案</h3><p>用 60 秒试做这个方案：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">探索营销策略</button></div>
 <h2>方案 1 · 发现之地</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · 风味探索者</strong><br>应对餐饮选择：探索本地餐饮的挑战</p></div>
 <p>发现占创作者为美食爱好者发布内容的 63%，而 Tim Hortons 和所有六家竞争对手均为 0%。这是严格意义上的“空白地带”——创作者高度聚集，所有品牌缺席。</p>

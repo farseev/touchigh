@@ -27,7 +27,7 @@ ToucHigh วิเคราะห์ Pepsi India: 3 กลุ่มเป้า�
 == body ==
 <h2>ช่องว่างในตลาด</h2>
 <div class="tw"><table><thead><tr><th>เพอร์โซนา</th><th>Pain point</th><th>มุมมอง</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>สำรวจมรดกอาหารของอินเดีย: เชื่อมช่องว่างด้านการรับรู้และการเข้าถึง</td><td>ช่องว่างความรู้ระหว่างรุ่น</td></tr><tr><td>Vikram Joshi</td><td>สมดุลระหว่างความหรรษากับสุขภาพท่ามกลางการเสพสุขที่แข่งขันกัน</td><td>ภาวะกลืนไม่เข้าคายไม่ออกระหว่างสุขภาพกับความหรรษา</td></tr><tr><td>Reva Desai</td><td>ฝ่าวัฒนธรรมอาหาร: การเฉลิมฉลอง ทางเลือก และความท้าทาย</td><td>ปัจจัยความคิดถึงในการเลือกอาหาร</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>สร้างแคมเปญแรกของคุณ</h3><p>เล่นกรณีนี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">เล่นเลย</button></div>
+<div class="case-play"><div><h3>ลองวางแคมเปญแรกของคุณ</h3><p>ลองกลยุทธ์นี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">สำรวจกลยุทธ์</button></div>
 <h2>แคมเปญที่ 1 · เครื่องดื่มแห่งช่วงเวลาอาหารจริงของอินเดีย</h2>
 <div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · นักเดินทางสายอาหาร</strong><br>สำรวจมรดกอาหารของอินเดีย: เชื่อมช่องว่างด้านการรับรู้และการเข้าถึง</p></div>
 <p>ครีเอเตอร์ใส่ 47% ของคอนเทนต์ Foodie ไปกับมรดกอาหารของอินเดีย ขณะที่โคล่าทุกยี่ห้อไม่อยู่เลย — และคอนเทนต์การจับคู่ของหมวดเองลดจาก 34% เป็น 0% ยืนยันแล้ว นี่คือ WHITESPACE: ยึดมันไว้</p>

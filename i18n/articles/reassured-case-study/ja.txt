@@ -27,7 +27,7 @@ ToucHighがReassuredの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Clara Wren</td><td>家族の経済的安心と保護</td><td>現在バイアス</td></tr><tr><td>Jordan Ellis</td><td>保険が不十分な現役世代の成人（1956〜96年生まれ）</td><td>認識される経済的負担</td></tr><tr><td>Liam Foster</td><td>金融リテラシー、メンタルヘルス、インクルージョン</td><td>金融リテラシーのギャップ</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 手の届く安心</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · 慈しむ守護者</strong><br>家族の経済的安心と保護</p></div>
 <p>Reassuredの広告の47%が家族の保護で、競合もここで発信しているため、判定は「CONTESTED」。存在感だけでは勝てないので、シンプルさと価格でReassuredを差別化します。</p>

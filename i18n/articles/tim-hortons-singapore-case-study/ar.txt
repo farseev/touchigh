@@ -27,7 +27,7 @@ ToucHigh تحلّل Tim Hortons Singapore: ثلاث شرائح وثلاث مشك
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>Theo Savory</td><td>التنقل بين الخيارات الطهوية: استكشاف تحديات تناول الطعام محليًا</td><td>توقعات جمالية وتجريبية</td></tr><tr><td>Janice Tan</td><td>الارتقاء باللحظات اليومية: تلبية احتياجات المستهلك للتواصل والاستمتاع</td><td>التواصل الاجتماعي</td></tr><tr><td>Ayla Chen</td><td>معالجة الراحة والعافية في أنماط الحياة الحضرية</td><td>الدليل الاجتماعي</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · وجهة الاكتشاف</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · المستكشف المحب للنكهات</strong><br>التنقل بين الخيارات الطهوية: استكشاف تحديات تناول الطعام محليًا</p></div>
 <p>يشكّل الاكتشاف 63% مما ينشره المبدعون لمحبي الطعام، بينما Tim Hortons والمنافسون الستة كلهم عند 0%. هذه مساحة شاغرة بالمعنى الصارم — المبدعون في القمة، وكل علامة غائبة.</p>

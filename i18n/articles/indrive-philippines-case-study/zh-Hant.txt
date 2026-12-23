@@ -27,7 +27,7 @@ ToucHigh 分析 inDrive Philippines：3 類人群、3 個痛點、3 個行銷思
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>應對共乘煩惱：價格、安全與掌控</td><td>消費者主權</td></tr><tr><td>Karla Limon</td><td>提升共乘服務的安全與信任</td><td>感知控制</td></tr><tr><td>Alonzo V. Cruz</td><td>應對都市塞車：對高效交通方案的需求</td><td>損失趨避</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 公平車資掌控</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>應對共乘煩惱：價格、安全與掌控</p></div>
 <p>在這項矛盾上，inDrive 已經是主導聲音——最新一季 21 則中占 18 則，即 86%。結論為「可主張／已獨佔」，所以你是在守護已握有的領域，而非追逐。</p>

@@ -27,7 +27,7 @@ ToucHighがTim Hortons Singaporeの市場を分析：3つの顧客層と3つの�
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Theo Savory</td><td>料理の選択を乗り越える：地元の飲食をめぐる課題を探る</td><td>美的・体験的な期待</td></tr><tr><td>Janice Tan</td><td>日常の瞬間を高める：つながりとぜいたくへの消費者ニーズに応える</td><td>社会的つながり</td></tr><tr><td>Ayla Chen</td><td>都市のライフスタイルにおける利便性とウェルネスに応える</td><td>ソーシャルプルーフ</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 発見の目的地</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · フレーバー・エクスプローラー</strong><br>料理の選択を乗り越える：地元の飲食をめぐる課題を探る</p></div>
 <p>発見は、クリエイターがフーディー向けに発信する内容の63%を占めますが、Tim Hortonsも競合6社もすべて0%。厳密な意味での「WHITESPACE」：クリエイターは高く、ブランドはすべて不在です。</p>

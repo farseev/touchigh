@@ -27,7 +27,7 @@ ToucHighがThomson Medicalの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Lina Tan</td><td>儚い子ども時代の瞬間を慈しむ：現代の子育ての苦労</td><td>愛着理論（つながりへの欲求）</td></tr><tr><td>Lian Tan</td><td>現代の人間関係と、個人の幸福の複雑さを乗り越える</td><td>認知的不協和理論</td></tr><tr><td>Mei Lin Tan</td><td>親になる感情の旅路を乗り越える</td><td>社会的比較理論</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 家族の絆とマイルストーンづくり</h2>
 <div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · 家族の暮らしを楽しく設計する人</strong><br>儚い子ども時代の瞬間を慈しむ：現代の子育ての苦労</p></div>
 <p>この葛藤はオーディエンスコンテンツの26.5%を占めますが、Thomson Medicalは0%で、12か月間ずっと高い水準でした。デッキで唯一の「WHITESPACE」判定で、手つかずの領域であり、最初に投資すべき場所です。</p>

@@ -27,7 +27,7 @@ ToucHighがPepsi Indiaの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>インドの食文化を探る：認知とアクセスのギャップを埋める</td><td>世代間の知識ギャップ</td></tr><tr><td>Vikram Joshi</td><td>ぜいたくと健康のバランス：競争の中で楽しむために</td><td>健康 vs ぜいたくのジレンマ</td></tr><tr><td>Reva Desai</td><td>料理文化を渡り歩く：祝祭、選択、そして課題</td><td>料理の選択におけるノスタルジア要因</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · インドの本物の食の瞬間を彩るドリンク</h2>
 <div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · 料理の冒険家</strong><br>インドの食文化を探る：認知とアクセスのギャップを埋める</p></div>
 <p>クリエイターはフーディー系コンテンツの47%をインドの食の伝統に充てていますが、コーラはどのブランドも不在で、カテゴリ自体のペアリングコンテンツも34%から0%へ衰退（検証済み）。これが「WHITESPACE」：自分のものにしましょう。</p>

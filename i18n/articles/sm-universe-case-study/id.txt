@@ -27,7 +27,7 @@ ToucHigh menganalisis SM Universe: 3 audiens, 3 masalah, 3 ide kampanye
 == body ==
 <h2>Celah di pasar</h2>
 <div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>Menavigasi Perjalanan Pengembangan Vokal</td><td>Takut Gagal</td></tr><tr><td>Aria Lim</td><td>Peluang Pelatihan Terstruktur bagi Calon Artis K-Pop</td><td>Asimetri Informasi</td></tr><tr><td>Jasmine Tan</td><td>Memupuk Suara Autentik: Mengatasi Tantangan Vokal</td><td>Kurangnya Komunitas yang Suportif</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>Buat kampanye pertama Anda</h3><p>Mainkan kasus ini dalam 60 detik: pilih pembeli, cocokkan masalah, tentukan sudut pandang, lalu luncurkan.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">Main sekarang</button></div>
+<div class="case-play"><div><h3>Coba kampanye pertama Anda</h3><p>Coba strategi ini dalam 60 detik: pilih pembeli, cocokkan masalahnya, pilih sudut pandang, lalu luncurkan.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">Jelajahi strategi</button></div>
 <h2>Kampanye 1 · Kuasai Keahlian</h2>
 <div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · The Vocal Visionary</strong><br>Menavigasi Perjalanan Pengembangan Vokal</p></div>
 <p>Kreator menjadikan teknik vokal 79% konten Menyanyi mereka, sementara SM Universe memberinya 4% dan pesaing 14%. Vonisnya AUDIENS TERLEPAS → PULIHKAN — kursi otoritas soal suara terbuka untuk Anda ambil.</p>

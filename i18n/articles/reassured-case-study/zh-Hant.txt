@@ -27,7 +27,7 @@ ToucHigh 分析 Reassured：3 類人群、3 個痛點、3 個行銷思路
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Clara Wren</td><td>家庭財務安全與保障</td><td>現時偏誤</td></tr><tr><td>Jordan Ellis</td><td>保障不足的工作年齡成人，1956–96 年出生</td><td>感知財務負擔</td></tr><tr><td>Liam Foster</td><td>財務素養、心理健康與包容</td><td>財務素養落差</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 買得起的安心</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · 呵護型守護者</strong><br>家庭財務安全與保障</p></div>
 <p>家庭保障占 Reassured 廣告的 47%，對手也在這裡發文——結論為「競爭激烈」。光靠曝光無法取勝，所以要以簡單與價格讓 Reassured 脫穎而出。</p>

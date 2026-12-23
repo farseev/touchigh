@@ -27,7 +27,7 @@ ToucHigh ने Pepsi India का विश्लेषण किया: 3 ऑ�
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>भारत की पाक विरासत की खोज: जागरूकता और पहुंच की खाइयां पाटना</td><td>पीढ़ीगत ज्ञान की खाई</td></tr><tr><td>Vikram Joshi</td><td>प्रतिस्पर्धी आनंद में स्वाद और सेहत का संतुलन</td><td>सेहत बनाम स्वाद की दुविधा</td></tr><tr><td>Reva Desai</td><td>पाक संस्कृतियों में राह बनाना: उत्सव, चुनाव और चुनौतियां</td><td>पाक चुनावों में पुरानी यादों का कारक</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · भारत के असली खाने के पलों का पेय</h2>
 <div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · पाक यात्री</strong><br>भारत की पाक विरासत की खोज: जागरूकता और पहुंच की खाइयां पाटना</p></div>
 <p>क्रिएटर अपने फ़ूडी कंटेंट का 47% भारत की खाद्य विरासत को देते हैं जबकि हर कोला गायब है, और श्रेणी का अपना जोड़ी कंटेंट 34% से 0% तक घट गया, सत्यापित। यह WHITESPACE है: इसे अपना बनाएं।</p>

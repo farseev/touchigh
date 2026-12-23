@@ -27,7 +27,7 @@ ToucHigh ने Thomson Medical का विश्लेषण किया: 3 
 == body ==
 <h2>बाज़ार में खाली जगह</h2>
 <div class="tw"><table><thead><tr><th>पर्सोना</th><th>पेन पॉइंट</th><th>एंगल</th></tr></thead><tbody><tr><td>Lina Tan</td><td>बचपन के क्षणभंगुर पलों को संजोना: आधुनिक पालन-पोषण के संघर्ष</td><td>अटैचमेंट सिद्धांत (जुड़ाव की चाह)</td></tr><tr><td>Lian Tan</td><td>आधुनिक रिश्तों और निजी कल्याण की जटिलताओं से निपटना</td><td>संज्ञानात्मक असंगति सिद्धांत</td></tr><tr><td>Mei Lin Tan</td><td>पालक बनने की भावनात्मक यात्रा से गुज़रना</td><td>सामाजिक तुलना सिद्धांत</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>अपना पहला कैंपेन बनाएँ</h3><p>यह केस 60 सेकंड में खेलें: खरीदार चुनें, समस्या मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">अभी खेलें</button></div>
+<div class="case-play"><div><h3>अपना पहला कैंपेन आज़माएँ</h3><p>60 सेकंड में यह रणनीति आज़माएँ: खरीदार चुनें, परेशानी मिलाएँ, एंगल चुनें और लॉन्च करें।</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">रणनीतियाँ देखें</button></div>
 <h2>कैंपेन 1 · पारिवारिक साथ और मील के पत्थर बनाना</h2>
 <div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · पारिवारिक जीवन का आनंदित शिल्पकार</strong><br>बचपन के क्षणभंगुर पलों को संजोना: आधुनिक पालन-पोषण के संघर्ष</p></div>
 <p>यह तनाव दर्शक कंटेंट का 26.5% और Thomson Medical का 0% रखता है, और सभी 12 महीने ऊंचा रहा। यह डेक का एकमात्र WHITESPACE निष्कर्ष है: खुला इलाका, और निवेश की पहली जगह।</p>

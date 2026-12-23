@@ -27,7 +27,7 @@ ToucHighがFujifilm UKの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Creative Connector</td><td>女性と新進写真家は、このカテゴリのコンテンツで最も代弁されていない声であり、その底流には「AIが人間の創造性を平板にしている」という新たな不安が高まっている。</td><td>OWN IT――メカニズムから感情へ</td></tr><tr><td>The Nature-Inspired Visionary</td><td>写真家は、一瞬を逃すことを恐れている</td><td>RIDE THE SEASON――春と秋に集中</td></tr><tr><td>The Creative Explorer</td><td>機材への不安は、スペックの問題のふりをしている。</td><td>REFRAME――スペック競争を拒む</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 帰属と承認</h2>
 <div class="case-who"><img src="/assets/game/img/p/fuji-creative-connector.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Connector</strong><br>女性と新進写真家は、このカテゴリのコンテンツで最も代弁されていない声であり、その底流には「AIが人間の創造性を平板にしている」という新たな不安が高まっている。</p></div>
 <p>女性と新進写真家は、このカテゴリで最も代弁されていない声であり、AIが人間の創造性を平板にしているという恐れが高まっています。競合は帰属意識をUGCやリポストで発信していますが、「見てもらえる」という感覚は、まだあなたが取れる領域です。</p>

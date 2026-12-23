@@ -28,7 +28,8 @@ Run everything from the repo root.
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
 `blog_click`, `paper_click`, `pro_click` (links to pro.touchigh.ai), `landing_click`
-(article → landing page), `language_switch`. Campaign game: `play_game_click` (button, with location), `game_start`,
+(article → landing page), `language_switch`. Campaign builder (shown to visitors as "Try your first campaign", never as a game; engine `assets/js/campaign-game.js`,
+wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
 `book_call_click` before the WeCom form opens (`lead_form_open`).

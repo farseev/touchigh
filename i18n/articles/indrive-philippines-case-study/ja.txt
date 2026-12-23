@@ -27,7 +27,7 @@ ToucHighがinDrive Philippinesの市場を分析：3つの顧客層と3つの悩
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>ライドシェアの悩みを乗り越える：料金、安全、コントロール</td><td>消費者主権</td></tr><tr><td>Karla Limon</td><td>ライドシェアサービスの安全性と信頼を高める</td><td>知覚されたコントロール</td></tr><tr><td>Alonzo V. Cruz</td><td>都市の渋滞を乗り越える：効率的な交通ソリューションの必要性</td><td>損失回避</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 運賃を自分で決める</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>ライドシェアの悩みを乗り越える：料金、安全、コントロール</p></div>
 <p>まさにこの葛藤について、inDriveはすでに圧倒的な声です。直近の四半期では21件中18件、86%。判定は「CLAIMABLE / OWNED」で、追いかけるのではなく、すでに握っている領域を守る立場です。</p>

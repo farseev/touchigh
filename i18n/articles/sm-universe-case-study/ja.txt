@@ -27,7 +27,7 @@ ToucHighがSM Universeの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
 <div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>ボーカル上達の旅を乗り越える</td><td>失敗への恐れ</td></tr><tr><td>Aria Lim</td><td>K-Popアーティストを目指す人のための体系的なトレーニングの機会</td><td>情報の非対称性</td></tr><tr><td>Jasmine Tan</td><td>本物の声を育てる：ボーカルの壁を乗り越える</td><td>支えとなるコミュニティの欠如</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 技を、自分のものに</h2>
 <div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · ボーカル・ビジョナリー</strong><br>ボーカル上達の旅を乗り越える</p></div>
 <p>クリエイターはシンギングコンテンツの79%をボーカルテクニックに充てていますが、SM Universeは4%、競合は14%。判定は「AUDIENCE LEFT → RECOVER」。声に関する権威の席が空いており、取りに行けます。</p>

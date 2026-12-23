@@ -27,7 +27,7 @@ ToucHigh 分析 Thomson Medical：3 類人群、3 個痛點、3 個行銷思路
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Lina Tan</td><td>珍惜稍縱即逝的童年時光：現代育兒的掙扎</td><td>依附理論（渴望連結）</td></tr><tr><td>Lian Tan</td><td>應對現代關係與個人幸福的複雜性</td><td>認知失調理論</td></tr><tr><td>Mei Lin Tan</td><td>走過為人父母的情感旅程</td><td>社會比較理論</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 家庭團聚與里程碑時刻</h2>
 <div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · 家庭生活的快樂建築師</strong><br>珍惜稍縱即逝的童年時光：現代育兒的掙扎</p></div>
 <p>這個矛盾占受眾內容的 26.5%，Thomson Medical 的內容則為 0%，且全年 12 個月都維持高位。這是簡報中唯一的「空白地帶」結論——開放領域，也是第一個該投入的地方。</p>

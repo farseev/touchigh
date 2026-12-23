@@ -27,7 +27,7 @@ ToucHigh تحلّل SM Universe: ثلاث شرائح وثلاث مشكلات و�
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
 <div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>التنقل في رحلة التطوير الصوتي</td><td>الخوف من الفشل</td></tr><tr><td>Aria Lim</td><td>فرص تدريب منظمة لفناني الكيبوب الطامحين</td><td>عدم تماثل المعلومات</td></tr><tr><td>Jasmine Tan</td><td>رعاية الأصوات الأصيلة: التغلب على التحديات الصوتية</td><td>غياب المجتمعات الداعمة</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>أنشئ حملتك الأولى</h3><p>العب هذه الحالة في 60 ثانية: اختر المشتري، وطابق المشكلة، وحدد الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">العب الآن</button></div>
+<div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · أتقن الحرفة</h2>
 <div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · صاحب الرؤية الصوتية</strong><br>التنقل في رحلة التطوير الصوتي</p></div>
 <p>جعل المبدعون التقنية الصوتية 79% من محتوى الغناء لديهم، بينما تمنحها SM Universe 4% والمنافسون 14%. الحكم هو جمهور مُهمَل ← استعد — مقعد السلطة في الصوت مفتوح لك لتأخذه.</p>

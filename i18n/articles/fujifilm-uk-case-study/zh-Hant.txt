@@ -27,7 +27,7 @@ ToucHigh 分析 Fujifilm UK：3 類人群、3 個痛點、3 個行銷思路
 == body ==
 <h2>市場上的空白</h2>
 <div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>The Creative Connector</td><td>女性與新興攝影師是品類內容中最缺乏代表的聲音，而在這之下，一種新的焦慮——AI 正在讓人類創意趨於扁平——正在升起。</td><td>OWN IT——從機械轉向情感</td></tr><tr><td>The Nature-Inspired Visionary</td><td>攝影師害怕錯過稍縱即逝的瞬間</td><td>RIDE THE SEASON——集中在春季與秋季</td></tr><tr><td>The Creative Explorer</td><td>器材焦慮偽裝成規格問題。</td><td>REFRAME——拒絕規格戰</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<div class="case-play"><div><h3>試做您的第一個行銷方案</h3><p>用 60 秒試做這個方案：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">探索行銷策略</button></div>
 <h2>方案 1 · 歸屬與肯定</h2>
 <div class="case-who"><img src="/assets/game/img/p/fuji-creative-connector.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Connector</strong><br>女性與新興攝影師是品類內容中最缺乏代表的聲音，而在這之下，一種新的焦慮——AI 正在讓人類創意趨於扁平——正在升起。</p></div>
 <p>女性與新興攝影師是品類中最缺乏代表的聲音，而 AI 正在讓人類創意趨於扁平的恐懼也在升高。對手以用戶原創內容與轉發的方式談歸屬——「被看見」的感覺，仍等著你去拿下。</p>

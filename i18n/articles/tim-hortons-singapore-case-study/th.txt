@@ -27,7 +27,7 @@ ToucHigh วิเคราะห์ Tim Hortons Singapore: 3 กลุ่มเ
 == body ==
 <h2>ช่องว่างในตลาด</h2>
 <div class="tw"><table><thead><tr><th>เพอร์โซนา</th><th>Pain point</th><th>มุมมอง</th></tr></thead><tbody><tr><td>Theo Savory</td><td>ฝ่าทางเลือกด้านอาหาร: สำรวจความท้าทายของการรับประทานในท้องถิ่น</td><td>ความคาดหวังด้านความงามและประสบการณ์</td></tr><tr><td>Janice Tan</td><td>ยกระดับช่วงเวลาทุกวัน: ตอบความต้องการเรื่องความเชื่อมโยงและความหรรษา</td><td>ความเชื่อมโยงทางสังคม</td></tr><tr><td>Ayla Chen</td><td>ตอบความสะดวกและสุขภาพในไลฟ์สไตล์เมือง</td><td>หลักฐานทางสังคม</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>สร้างแคมเปญแรกของคุณ</h3><p>เล่นกรณีนี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">เล่นเลย</button></div>
+<div class="case-play"><div><h3>ลองวางแคมเปญแรกของคุณ</h3><p>ลองกลยุทธ์นี้ใน 60 วินาที: เลือกผู้ซื้อ จับคู่ปัญหา เลือกมุมมอง แล้วเปิดตัว</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">สำรวจกลยุทธ์</button></div>
 <h2>แคมเปญที่ 1 · จุดหมายแห่งการค้นพบ</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · นักสำรวจรสชาติ</strong><br>ฝ่าทางเลือกด้านอาหาร: สำรวจความท้าทายของการรับประทานในท้องถิ่น</p></div>
 <p>การค้นพบเป็น 63% ของสิ่งที่ครีเอเตอร์เผยแพร่สำหรับ Foodie ขณะที่ Tim Hortons และคู่แข่งทั้งหกอยู่ที่ 0% นั่นคือ WHITESPACE ในความหมายเคร่งครัด — ครีเอเตอร์สูง ทุกแบรนด์ไม่อยู่</p>

@@ -27,7 +27,7 @@ ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas
 == body ==
 <h2>The opening in the market</h2>
 <div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Family financial security &amp; protection</td><td>Present Bias</td></tr><tr><td>Jordan Ellis</td><td>Under-insured working-age adults, born 1956–96</td><td>Perceived Financial Burden</td></tr><tr><td>Liam Foster</td><td>Financial literacy, mental health &amp; inclusivity</td><td>Financial Literacy Gap</td></tr></tbody></table></div>
-<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<div class="case-play"><div><h3>Try your first campaign</h3><p>Try this strategy in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Explore strategies</button></div>
 <h2>Campaign 1 · Affordable certainty</h2>
 <div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · The Nurturing Guardian</strong><br>Family financial security &amp; protection</p></div>
 <p>Family protection fills 47% of Reassured's ads, and rivals publish here too — the verdict is contested. You will not win on presence alone, so set Reassured apart on simplicity and price.</p>
