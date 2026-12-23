@@ -65,9 +65,9 @@ def css(hl):
 # Help box: home-page sentences, looked up by their English text in index.html (data-en).
 BOX_EYEBROW = "Overseas social media lead generation for Chinese factories"
 BOX_INTRO = ("Our own AI engine reads your overseas competitors and buyers. Then we run the factory's overseas social media: "
-             "we make the content, publish on plan, reply to enquiries, and hand buyers who ask for a quote to your sales team.")
+             "we make the content, publish on plan, and hand buyers who ask for a quote to your sales team.")
 BOX_ITEMS = ("AI engine analyses competitors; a strategy report every month", "15 posts and 15 short videos a month",
-             "Publishing on plan, replies to comments and messages", "Monthly data review; topics adjusted from the data",
+             "Publishing on plan, day-to-day account upkeep", "Monthly data review; topics adjusted from the data",
              "200 leads committed in three months; refund if not satisfied")
 # Price line (Carl, 2026-12-16: "每月不到 5000 人民币起"); RMB on the Simplified Chinese pages, US dollars everywhere else.
 BOX_PRICE = {

@@ -245,6 +245,8 @@ def render(slug, hl, meta, reg, versions):
     og = meta.get("og_by_lang", {}).get(hl) or "/assets/blog/og/%s%s.jpg" % (meta["num"], "" if hl == "zh-Hans" else "-" + L[hl]["code"])
     if not os.path.exists(os.path.join(ROOT, og.lstrip("/"))):
         og = "/assets/blog/og/%s-en.jpg" % meta["num"]
+        if not os.path.exists(os.path.join(ROOT, og.lstrip("/"))):   # imported articles: the English card has no suffix
+            og = "/assets/blog/og/%s.jpg" % meta["num"]
     pub = meta["published"]
     mod = meta.get("modified_by_lang", {}).get(hl, meta.get("modified", pub))
     hero = meta["hero"]

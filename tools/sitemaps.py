@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = date.today().isoformat()
 E = lambda s: html.escape(s, quote=True)  # noqa: E731
 
-HOME_MEDIA = """    <image:image><image:loc>https://touchigh.ai/og-cover.jpg</image:loc><image:title>ToucHigh — AI search visibility on autopilot</image:title></image:image>
+HOME_MEDIA = """    <image:image><image:loc>https://touchigh.ai/og-cover.jpg</image:loc><image:title>ToucHigh — overseas social media lead generation for Chinese factories</image:title></image:image>
     <image:image><image:loc>https://touchigh.ai/media/seo.jpg</image:loc><image:title>ToucHigh SEO, AEO and GEO dashboard</image:title></image:image>
     <image:image><image:loc>https://touchigh.ai/media/social-lib.jpg</image:loc><image:title>ToucHigh Social Autopilot content library</image:title></image:image>
     <video:video>

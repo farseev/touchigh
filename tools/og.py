@@ -54,7 +54,7 @@ def wrap(draw, text, f, width, cjk):
     return lines
 
 
-def card(out, title, eyebrow, art, lang="en", footer="touchigh.ai/blog"):
+def card(out, title, eyebrow, art, lang="en", footer="touchigh.ai/blog", lockup=None):
     W, H = 1200, 630
     im = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(im)
@@ -80,6 +80,10 @@ def card(out, title, eyebrow, art, lang="en", footer="touchigh.ai/blog"):
         lw = d.textlength("ToucHigh", font=logo_f)
         im.paste(spark, (x0 + tw - 40, 56), spark)
         d.text((x0 + tw - 52 - lw, 58), "ToucHigh", font=logo_f, fill=INK)
+    elif lockup:   # the current ToucHigh logo (rendered from touchigh-lockup.svg)
+        lk = Image.open(lockup).convert("RGBA")
+        lk = lk.resize((round(lk.width * 44 / lk.height), 44), Image.LANCZOS)
+        im.paste(lk, (x0, 54), lk)
     else:
         im.paste(spark, (x0, 56), spark)
         d.text((x0 + 52, 58), "ToucHigh", font=logo_f, fill=INK)
@@ -158,4 +162,8 @@ if __name__ == "__main__":
          "亚马逊卖家 · 广告自动驾驶", os.path.join(ROOT, "media/ads.jpg"), "zh-Hans", "touchigh.ai")
     card(os.path.join(ROOT, "assets/og/amazon-ads-autopilot-en.jpg"), "Amazon ads without a full-time ads team: score first, then spend",
          "Amazon sellers · Ads Autopilot", os.path.join(ROOT, "media/ads.jpg"), "en", "touchigh.ai")
+    # share image of the home page in the 15 languages other than Chinese and English
+    card(os.path.join(ROOT, "assets/og/home-en.jpg"), "Reach overseas buyers on social media. Win them with ToucHigh.",
+         "Overseas social media for factories", os.path.join(ROOT, "assets/blog/hero/t124.jpg"), "en", "touchigh.ai",
+         os.path.join(ROOT, "assets/og/lockup.png"))
     print("ok")

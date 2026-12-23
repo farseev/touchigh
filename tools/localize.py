@@ -220,7 +220,7 @@ def jsonld_for(page, hl, tm, url, src):
     blocks = []
     blocks.append({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": P["title"],
                    "description": P["description"], "inLanguage": hl, "isPartOf": {"@id": SITE + "/#website"},
-                   "about": {"@id": SITE + "/#org"}, "primaryImageOfPage": SITE + "/og-cover-en.jpg",
+                   "about": {"@id": SITE + "/#org"}, "primaryImageOfPage": SITE + ("/assets/og/home-en.jpg" if page == "home" else "/og-cover-en.jpg"),
                    "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#top h1", "#top h1 + p"] if page == "home" else [".hero h1", ".hero .lead"]}})
     faq = re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>", src, re.S)
     if faq:
@@ -289,9 +289,9 @@ def render(page, hl, tm):
     head = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, head, count=1)
     ogimg = "/assets/og/%s-%s.jpg" % (page, code)
     if not os.path.exists(os.path.join(ROOT, ogimg.lstrip("/"))):
-        ogimg = "/og-cover-en.jpg"
+        ogimg = "/assets/og/home-en.jpg" if page == "home" else "/og-cover-en.jpg"
     for k, v in (("og:url", url), ("og:title", P.get("og_title", P["title"])), ("og:description", P.get("og_description", P["description"])),
-                 ("og:image", SITE + ogimg), ("og:image:alt", P.get("og_title", P["title"])), ("og:locale", L[hl]["locale"])):
+                 ("og:image", SITE + ogimg), ("og:image:width", "1200"), ("og:image:height", "630"), ("og:image:alt", P.get("og_title", P["title"])), ("og:locale", L[hl]["locale"])):
         head = meta("property", k, v, head)
     head = re.sub(r'\s*<meta property="og:locale:alternate" content="[^"]*">', "", head)
     head = head.replace('<meta property="og:locale" content="%s">' % L[hl]["locale"],
