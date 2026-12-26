@@ -9,7 +9,7 @@ On every blog hub and article page, in every language:
     generation for Chinese factories, what the monthly service includes, the price and the 30-minute call, then the
     article's own use-case line (landing page + ToucHigh PRO) where it has one
     (the per-article prop_* fields in i18n/articles are no longer shown);
-  - Chinese pages (zh-Hans, zh-Hant) load /assets/js/lead-form.js, so booking opens the WeCom form as on the home page.
+  - Chinese pages (zh-Hans, zh-Hant) load /assets/js/lead-form.js, so booking opens the questionnaire as on the home page.
 
 All wording is read from the home page (index.html: data-zh / data-en), and for the other languages from the
 home page's translation memory (i18n/<code>.json), so the blog always says what the home page says.
@@ -32,7 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAL = "https://calendly.com/a-touchigh/30min"
 E = html.escape
 CJK = ("zh-Hans", "zh-Hant", "ja")
-LEAD_FORM = '<script src="/assets/js/lead-form.js" defer></script>'
+LEAD_FORM = '<script src="/assets/js/lead-form.js?v=2" defer></script>'   # raise v when the script changes: touchigh.com may cache it for 7 days
 GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">', '<script src="/assets/js/campaign-game.js?v=2" defer></script>')
 CSS_ID = "th-blog-chrome"
 # Width (px) below which the nav links fold into the menu button, per language: header width the language needs
@@ -260,6 +260,7 @@ def apply(page, hl):
         page = page.replace("</head>", GAME[0] + "\n</head>", 1).replace("</body>", GAME[1] + "\n</body>", 1)
     page = re.sub(r'<style id="%s">.*?</style>\n?' % CSS_ID, "", page, flags=re.S)
     page = page.replace("</head>", css(hl) + "\n</head>", 1)
+    page = re.sub(r'<script src="/assets/js/lead-form\.js[^"]*" defer></script>', LEAD_FORM, page)   # current version
     if hl in ("zh-Hans", "zh-Hant"):
         if LEAD_FORM not in page:
             page = page.replace("</body>", LEAD_FORM + "\n</body>", 1)

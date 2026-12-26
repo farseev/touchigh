@@ -22,8 +22,8 @@ Run everything from the repo root.
 | `build_i18n.py` | Runs everything above in order (static pages, hubs, articles, menus on every page, sitemaps). |
 | `track_links.py` | Adds the missing click event to Log in, research paper and home page blog links. `build_i18n.py` runs it last; run it by hand after rebuilding articles, blog pages or landing pages. |
 | `og.py` | 1200×630 OG cards (text left, artwork right). |
-| `check_site.py` | Click tracking on booking, Log in, blog and paper links; Calendly / WeCom form loading; phone menu button and Log in in the header; JSON-LD parses, one `<h1>`, self-canonical, hreflang targets exist and are reciprocal, internal links/assets resolve, sitemaps/feeds are valid XML. Exit 1 on errors. |
-| `browser_check.cjs` | Opens every language's home page and one page of each other type in Chrome at 6 widths (360–1280 px), looks for text printed over other text, split numbers and text outside its button on the home pages (also with letters 5% wider, as phones use other fonts), uses the menu, taps every tracked link and checks that exactly one GA event is sent and the right booking popup opens. Needs `npm install --no-save playwright-core` and Chrome. Exit 1 on failures. |
+| `check_site.py` | Click tracking on booking, Log in, blog and paper links; Calendly / questionnaire script loading; phone menu button and Log in in the header; JSON-LD parses, one `<h1>`, self-canonical, hreflang targets exist and are reciprocal, internal links/assets resolve, sitemaps/feeds are valid XML. Exit 1 on errors. |
+| `browser_check.cjs` | Opens every language's home page and one page of each other type in Chrome at 6 widths (360–1280 px), looks for text printed over other text, split numbers and text outside its button on the home pages (also with letters 5% wider, as phones use other fonts), uses the menu, taps every tracked link and checks that exactly one GA event is sent and that booking opens the right thing: on Chinese pages exactly the questionnaire in `lead-form.js`, also from a phone browser. Needs `npm install --no-save playwright-core` and Chrome. Exit 1 on failures. |
 
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
@@ -32,7 +32,9 @@ GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing patter
 wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
-`book_call_click` before the WeCom form opens (`lead_form_open`).
+`book_call_click`, then `lead_form_go` as the questionnaire (`WEB_FORM_URL` in that file) opens. `lead_form_open` belongs to
+the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. After changing `lead-form.js`, raise its `?v=` in
+`index.html`, `tools/blog_chrome.py` and `tools/make_landings.py`: touchigh.com may cache scripts for 7 days.
 
 Before replacing a page's HTML (a redesign, an export from a design tool), run both checks on the result:
 the `onclick` handlers, the booking code and the phone menu are easy to lose and nothing looks broken on a desktop.

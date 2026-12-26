@@ -11,7 +11,8 @@
  *     phones and CI machines use other fonts than this one; if the nav links are folded,
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
- *   - booking opens the WeCom form popup on Chinese pages and the Calendly popup on all other pages
+ *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
+ *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
  */
@@ -25,6 +26,7 @@ const OTHERS = ['/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/
 const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
+const SURVEY = (/WEB_FORM_URL = '([^']*)'/.exec(fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8')) || [])[1] || '';
 const failures = [];
 
 const server = http.createServer((req, res) => {
@@ -36,8 +38,8 @@ const server = http.createServer((req, res) => {
   });
 });
 
-async function newPage(browser, base, width) {
-  const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: 'reduce' });
+async function newPage(browser, base, width, more) {
+  const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: 'reduce', ...more });
   await ctx.route(u => !u.href.startsWith(base), r => r.request().url().endsWith('/external/widget.js')
     ? r.fulfill({ contentType: 'text/javascript', body: CALENDLY }) : r.abort());
   return ctx.newPage();
@@ -151,10 +153,11 @@ async function checkClicks(page, base, url) {
   await page.goto(base + url);
   await page.waitForTimeout(150);
   const zh = await page.evaluate(() => /^zh/i.test(document.documentElement.lang));
-  const out = await page.evaluate(([home]) => {
+  const out = await page.evaluate(([home, survey]) => {
     addEventListener('click', e => e.preventDefault());                       // stay on the page
     const events = () => dataLayer.filter(a => a[0] === 'event');
-    const res = [];
+    const res = [], opened = [];
+    window.open = u => { opened.push(String(u)); return null; };              // the questionnaire opens in a new tab
     for (const a of document.querySelectorAll('a[href]')) {
       const h = a.getAttribute('href');
       if (a.dataset.short || a.closest('.thlf-back')) continue;
@@ -163,23 +166,34 @@ async function checkClicks(page, base, url) {
           : home && h.startsWith('/blog/') ? 'blog_click'
             : home && /^https:\/\/(dl\.acm|doi)\.org\//.test(h) ? 'paper_click' : null;
       if (!want) continue;
-      const before = events().length, cal = (window.__cal || []).length;
+      const before = events().length, cal = (window.__cal || []).length, tabs = opened.length;
       a.click();
       const got = events().slice(before), hit = got.filter(e => e[1] === want);
       const form = document.querySelector('.thlf-back');
       const bad = hit.length !== 1 ? `${want} sent ${hit.length} times` : !(hit[0][2] || {}).location ? `${want} has no location` : null;
-      const popup = want === 'book_call_click' ? (form ? 'form' : (window.__cal || []).length > cal ? 'calendly' : 'none') : null;
+      const popup = want === 'book_call_click' ? (form ? 'form' : opened.length > tabs ? (opened[tabs] === survey ? 'form' : opened[tabs]) : (window.__cal || []).length > cal ? 'calendly' : 'none') : null;
       if (form) form.querySelector('.thlf-x').click();
       res.push({ want, text: a.textContent.trim().slice(0, 30), loc: hit[0] && (hit[0][2] || {}).location, bad, popup });
     }
     return res;
-  }, [HOMES.includes(url)]);
+  }, [HOMES.includes(url), SURVEY]);
   if (!out.some(r => r.want === 'book_call_click')) failures.push(`${url}: no booking link found`);
   for (const r of out) {
     if (r.bad) failures.push(`${url}: "${r.text}" ${r.bad}`);
-    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the WeCom form' : 'Calendly'}`);
+    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the questionnaire' : 'Calendly'}`);
   }
   return out.length;
+}
+
+// A phone browser leaves the page for the questionnaire in the same tab.
+async function checkPhoneBooking(browser, base, url) {
+  const page = await newPage(browser, base, 390, { isMobile: true, hasTouch: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' });
+  const left = page.waitForRequest(r => r.isNavigationRequest() && !r.url().startsWith(base + url), { timeout: 5000 }).then(r => r.url(), () => 'nothing');
+  await page.goto(base + url);
+  await page.waitForTimeout(150);
+  await page.evaluate(() => document.querySelector('a[href*="calendly.com/a-touchigh"]').click());
+  const got = await left;
+  if (got !== SURVEY) failures.push(`${url}: booking from a phone browser opens ${got}, expected ${SURVEY}`);
 }
 
 server.listen(0, '127.0.0.1', async () => {
@@ -190,6 +204,7 @@ server.listen(0, '127.0.0.1', async () => {
     await Promise.all([
       ...WIDTHS.map(async w => { const p = await newPage(browser, base, w); for (const u of [...HOMES, ...OTHERS]) await checkLayout(p, base, u, w); }),
       (async () => { const p = await newPage(browser, base, 1280); for (const u of [...HOMES, ...OTHERS]) clicks += await checkClicks(p, base, u); })(),
+      ...(SURVEY ? ['/', '/zh-hant/', '/blog/', '/zh/privacy/'] : []).map(u => checkPhoneBooking(browser, base, u)),
     ]);
   } catch (e) { failures.push('check stopped: ' + e.message); }
   await browser.close();

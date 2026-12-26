@@ -16,7 +16,8 @@ out = sys.argv[2]
 SKIP_DIRS = {'.git', '.github', 'tools', 'i18n', os.path.basename(out)}
 SKIP_FILES = {'CNAME'}
 
-ATTR = re.compile(r'(\s(?!srcset=)[A-Za-z_:][-A-Za-z0-9_:.]*=")/(?!/)')
+# data-zh / data-en hold page text such as "/月", never a link
+ATTR = re.compile(r'(\s(?!srcset=|data-(?:zh|en)=)[A-Za-z_:][-A-Za-z0-9_:.]*=")/(?!/)')
 SRCSET = re.compile(r'(\ssrcset=")([^"]*)"')
 ESCAPED = re.compile(r'((?:href|src)=&quot;)/(?!/)')
 CSSURL = re.compile(r'url\((["\']?)/(?!/)')

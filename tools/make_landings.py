@@ -245,7 +245,7 @@ def build(P):
   </div>
 </footer>
 %s
-<script src="/assets/js/lead-form.js" defer></script>
+<script src="/assets/js/lead-form.js?v=2" defer></script>
 </body>
 </html>
 """ % (t("p", P["foot_en"], P["foot_zh"], 'style="margin-top:12px;max-width:38ch;font-size:14px"'), P["key"], CAL, P["key"], SCRIPT % (CAL, P["key"]))

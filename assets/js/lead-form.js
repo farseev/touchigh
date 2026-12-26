@@ -12,15 +12,20 @@
  *   WeChat   - the button goes straight to the form.
  * Every other language keeps Calendly.
  *
+ * WEB_FORM_URL is a questionnaire that opens in any browser without a login (腾讯问卷). Once it is set, the
+ * booking buttons go straight to it on every device, and nothing of the above is used any more.
+ *
+ *   WEB_FORM_URL the questionnaire link ('' = not in use, the buttons then work as described above)
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
  */
 (function () {
+  var WEB_FORM_URL = 'https://wj.qq.com/s2/29178998/5yal/';
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
   var BIZ_QR_IMG = '';
-  if (!FORM_URL) return;
+  if (!FORM_URL && !WEB_FORM_URL) return;
 
   var me = document.currentScript && document.currentScript.src;
   var base = me ? me.replace(/assets\/js\/lead-form\.js.*$/, '') : '/';
@@ -226,17 +231,31 @@
     try { gtag('event', 'lead_form_open', { location: where }); } catch (e) {}
   }
 
+  var leaving = 0;
   // capture phase, so the Calendly handlers on the same links never run on Chinese pages
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="calendly.com/a-touchigh"]');
     if (!a || !lang()) return;
     e.preventDefault();
     e.stopPropagation();
+    if (leaving) return;
+    // the phone menu closes itself on the link's click, which never gets there
+    var head = a.closest('header'), menu = head && head.querySelector('.th-menu[aria-expanded="true"],.menu-btn[aria-expanded="true"]');
+    if (menu) menu.click();
     // stopPropagation above also stops the link's own onclick (book()), so send its book_call_click here,
     // with the same location name, to keep one booking event across all languages
     var on = /book\(event,\s*'([^']+)'/.exec(a.getAttribute('onclick') || '');
     var where = on ? on[1] : (a.closest('footer') ? 'footer' : (a.closest('header,nav') ? 'nav' : 'page'));
     try { gtag('event', 'book_call_click', { location: where }); } catch (_) {}
+    if (WEB_FORM_URL) {
+      try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
+      // phones and WeChat's own browser: same tab, so the back button returns to the page; desktop: a new tab
+      if (PHONE || /MicroMessenger|wxwork/i.test(navigator.userAgent)) {
+        // a very early tap would leave before the tracker has loaded and could send the two events above
+        leaving = setTimeout(function () { leaving = 0; location.href = WEB_FORM_URL; }, window.google_tag_manager || performance.now() > 4000 ? 0 : 600);
+      } else window.open(WEB_FORM_URL, '_blank', 'noopener');
+      return;
+    }
     if (/MicroMessenger|wxwork/i.test(navigator.userAgent)) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       location.href = FORM_URL;
