@@ -1,0 +1,4 @@
+{
+  "_note": "What touchigh.com says or does differently from touchigh.ai; applied by tools/build_china.py each time the china branch is rebuilt. One entry: {\"why\": ..., \"file\": ..., \"find\": ..., \"replace\": ...}. 'find' is text as it is in this repo (before touchigh.ai becomes touchigh.com) and must be in the file exactly once, otherwise the build stops.",
+  "edits": []
+}

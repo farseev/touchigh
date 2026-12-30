@@ -9,6 +9,9 @@ china 分支在 touchigh.ai 每次更新后自动生成（约 1–2 分钟），
 - 每个页面已自动加入你们的埋点代码（/assets/js/track.js 的引用）
 - 备案号（粤ICP备2024295011号-4）会自动显示在每个页面底部
 - sitemap.xml 只列出 touchigh.com 的网址
+- 只属于中国站的改动（列在 main 的 `tools/china_edits.json` 里）
+
+不要直接改 china 分支：下次自动生成时会被覆盖。
 
 ## 方法一：下载压缩包（最简单）
 
@@ -64,6 +67,8 @@ nginx 示例：
         index index.html;
         charset utf-8;
         location / { try_files $uri $uri/ $uri/index.html =404; }
+        # 预约表单的接收程序，装好后再加，见 BOOKING-API-zh.md
+        # location = /api/booking { proxy_pass http://127.0.0.1:5610; proxy_set_header X-Real-IP $remote_addr; }
         location ~* \.(jpg|jpeg|png|webp|svg|ico|woff2|css|js)$ { expires 7d; }
     }
 

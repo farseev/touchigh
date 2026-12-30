@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Xem cách một nhà máy làm marketing quốc tế",
+  "case_label": "Dự án khách hàng",
+  "case_note": "Khách hàng thí điểm, giấu tên",
+  "pics_note": "Ảnh chủ đề chỉ để minh họa",
+  "back": "Về website",
+  "language": "Ngôn ngữ",
+  "step_of": "Bước {n}/{m}",
+  "steps": [
+   "Đọc đối thủ",
+   "Định chiến lược",
+   "Làm nội dung",
+   "Đăng theo kế hoạch",
+   "Trả lời yêu cầu",
+   "Chuyển khách tiềm năng"
+  ],
+  "we": "Chúng tôi làm",
+  "you": "Bạn làm",
+  "get": "Bạn nhận được",
+  "side": [
+   {
+    "we": "Công cụ AI của chúng tôi đọc bài đăng và quảng cáo của tối đa 8 đối thủ quốc tế: nội dung nào được tương tác, người mua hỏi gì",
+    "you": "Chia sẻ về sản phẩm và thị trường mục tiêu, rồi thêm chúng tôi làm quản trị viên tài khoản mạng xã hội, không cần trao mật khẩu",
+    "get": "Bản phân tích đối thủ: chủ đề nào họ nói nhiều, chủ đề nào hầu như không nhắc đến",
+    "when": "Từ tháng đầu tiên, cập nhật hằng tháng"
+   },
+   {
+    "we": "Đội chiến lược đặt ra ba hướng nội dung, viết báo cáo chiến lược hằng tháng và lên lịch nội dung cho tháng sau",
+    "you": "Đọc qua và cho chúng tôi biết điểm nào bạn chưa đồng ý",
+    "get": "Mỗi tháng một báo cáo chiến lược, kèm lịch nội dung tháng sau, ghi rõ ngày nào đăng gì",
+    "when": "Khoảng ngày 15 hằng tháng"
+   },
+   {
+    "we": "Viết nội dung tiếng Anh, thiết kế bài đăng, dựng video, thêm phụ đề tiếng Anh và lồng tiếng",
+    "you": "Quay một lô cảnh theo danh sách của chúng tôi. Chỉ cần điện thoại",
+    "get": "15 bài đăng tiếng Anh và 15 video ngắn mỗi tháng",
+    "when": "Cả tháng"
+   },
+   {
+    "we": "Đăng theo lịch bạn đã duyệt và chăm sóc tài khoản hằng ngày",
+    "you": "Mỗi tháng duyệt lịch một lần, cần sửa gì thì báo",
+    "get": "Nội dung đăng trên chính tài khoản mạng xã hội của bạn, đúng ngày trong lịch",
+    "when": "Bạn duyệt trong khoảng ngày 16–21, chúng tôi đăng vào tháng sau"
+   },
+   {
+    "we": "Trả lời bình luận và tin nhắn, và chỉ làm ba việc: chào hỏi, hỏi nhu cầu, xin thông tin liên hệ",
+    "you": "Trả lời các câu hỏi về giá, số lượng đặt tối thiểu và thời gian giao hàng",
+    "get": "Một khách tiềm năng: tên và một cách liên lạc của người mua, kèm nhu cầu họ đã cho biết",
+    "when": "Cả tháng"
+   },
+   {
+    "we": "Ghi nhận khách tiềm năng và chuyển cho đội bán hàng của bạn. Đánh giá kết quả cả tháng và định chủ đề cho tháng sau",
+    "you": "Tiếp nhận người mua: báo giá, đàm phán và chốt đơn",
+    "get": "Tên và một cách liên lạc của từng người mua quốc tế, kèm đánh giá dữ liệu hằng tháng: bài đăng, lượt tiếp cận, tương tác và khách tiềm năng",
+    "when": "Có khách tiềm năng là chuyển ngay, đánh giá khoảng ngày 15"
+   }
+  ],
+  "q": [
+   "Chủ đề nào đối thủ ít nói đến nhất?",
+   "Người mua lo điều gì, và nội dung nào giải tỏa được?",
+   "Tư liệu nào hợp với nội dung này?",
+   "Lịch nội dung tháng sau đã sẵn sàng, mời bạn duyệt",
+   "Người mua xem nội dung rồi nhắn tin. Trả lời thế nào?",
+   "Chuyển khách tiềm năng này cho đội bán hàng của bạn"
+  ],
+  "hint": [
+   "Đây chỉ là một số chủ đề. Chọn một chủ đề để xem đối thủ đã đăng bao nhiêu bài.",
+   "Chọn một người mua, rồi chọn nỗi lo của họ, sau cùng chọn nội dung giải tỏa nỗi lo đó.",
+   "Chọn một tư liệu cho mỗi nội dung mẫu. Chỉ dùng tư liệu thật của nhà máy.",
+   "Cả tháng đã được lên lịch. Đây là ba nội dung làm ví dụ. Với mỗi nội dung, hãy bấm “Duyệt” hoặc “Yêu cầu sửa”.",
+   "Chọn câu trả lời phù hợp hơn trong hai câu.",
+   "Bấm “Chuyển cho đội bán hàng”."
+  ],
+  "why": [
+   "Tìm hiểu trước, làm sau. Chúng tôi bắt đầu với những chủ đề người mua quan tâm mà đối thủ ít nói đến.",
+   "Không có gì được đăng theo cảm hứng. Mỗi nội dung đều giải tỏa một nỗi lo của người mua.",
+   "Sản phẩm thật và xưởng thật là tư liệu thuyết phục nhất của một nhà máy.",
+   "Không có gì được đăng trước khi bạn duyệt.",
+   "Chúng tôi trả lời bình luận và tin nhắn bằng tiếng Anh. Câu hỏi về giá, số lượng đặt tối thiểu và thời gian giao hàng được chuyển cho bạn trả lời.",
+   "Chúng tôi đưa người mua đến đội bán hàng của bạn. Đơn hàng là do bạn đàm phán."
+  ],
+  "next": "Tiếp",
+  "prev": "Quay lại",
+  "help": "Xem kết quả",
+  "peers": "đối thủ",
+  "days": "ngày",
+  "posts": "bài đăng",
+  "topic_posts": "{n} bài đăng",
+  "gap_tag": "Ít nói đến nhất",
+  "crowded": "Đối thủ đã đăng {n} bài về chủ đề này, nên đây không phải là chủ đề họ ít nói đến nhất. Vẫn có thể dùng, nhưng với góc tiếp cận khác. Hãy thử một chủ đề khác.",
+  "buyers": "Người mua quốc tế",
+  "concerns": "Điều họ lo lắng",
+  "pillars": "Hướng nội dung",
+  "pick_buyer": "Trước tiên, chọn một người mua",
+  "pick_concern": "Rồi chọn nỗi lo của họ",
+  "pick_pillar": "Giờ chọn nội dung giải tỏa nỗi lo đó",
+  "wrong_concern": "Chưa đúng. Câu hỏi này hợp hơn với một người mua khác: {x}.",
+  "wrong_pillar": "Chưa đúng. Hướng này giải tỏa một nỗi lo khác: “{x}”",
+  "three_done": "Bạn đã ghép đúng một bộ, và đội chiến lược đã ghép hai bộ còn lại. Nội dung tháng sau sẽ xoay quanh ba hướng này.",
+  "formats": [
+   "Bài đăng",
+   "Video ngắn",
+   "Bài trên website"
+  ],
+  "material": "Tư liệu",
+  "trap_ai": "Ảnh xưởng do AI tạo",
+  "trap_web": "Ảnh của đối thủ lấy trên mạng",
+  "questions": "Những câu người mua hay hỏi",
+  "wrong_ai": "Không dùng ảnh này. Chúng tôi không dùng AI để tạo ra sản phẩm, thiết bị hay con người. Người mua muốn thấy hình ảnh thật.",
+  "wrong_web": "Không dùng ảnh này. Ảnh của bên khác không chứng minh được gì về bạn, lại có rủi ro bản quyền.",
+  "wrong_mat": "Tư liệu này là thật, nhưng hợp hơn với nội dung khác. Hãy xem dòng mô tả dưới tiêu đề này rồi chọn lại.",
+  "right_mat": "Đúng rồi. Sang nội dung tiếp theo.",
+  "mats_done": "Cả ba đã ghép xong. Mỗi tháng chúng tôi làm 15 bài đăng và 15 video ngắn theo cách này, và viết câu hỏi của người mua thành bài trên website của bạn.",
+  "calendar": "Lịch nội dung tháng sau (mẫu)",
+  "weekdays": [
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "CN"
+  ],
+  "day": "Ngày {n}",
+  "st_wait": "Chờ bạn duyệt",
+  "st_ok": "Đã duyệt",
+  "st_fix": "Đang sửa",
+  "st_live": "Đã lên lịch",
+  "approve": "Duyệt",
+  "change": "Yêu cầu sửa",
+  "change_q": "Bạn muốn sửa gì?",
+  "changes": [
+   "Đổi ảnh",
+   "Sửa chữ",
+   "Đổi ngày"
+  ],
+  "change_got": "Đã nhận yêu cầu: {x}. Chúng tôi sẽ sửa rồi gửi bạn xem lại. Không có gì được đăng cho đến khi bạn duyệt.",
+  "change_back": "Đã sửa xong. Mời bạn xem lại.",
+  "cal_done": "Cả ba đã được duyệt và sẽ đăng đúng ngày. Thường chúng tôi bắt đầu với Facebook và Instagram.",
+  "sim": "Ví dụ mô phỏng, người mua là hư cấu",
+  "ours": "Câu trả lời của chúng tôi",
+  "ticks": [
+   "Chào hỏi",
+   "Hỏi nhu cầu",
+   "Xin thông tin liên hệ"
+  ],
+  "wrong_reply1": "Bàn chuyện tiền bạc lúc này còn quá sớm. Chưa hỏi rõ người mua cần gì thì đội bán hàng của bạn chưa thể báo giá đúng.",
+  "wrong_reply2": "Chúng tôi không bao giờ nói câu này. Giá, số lượng đặt tối thiểu và thời gian giao hàng là do bạn trả lời. Chúng tôi không báo giá hay đàm phán thay bạn.",
+  "right_reply1": "Đúng rồi. Chào hỏi trước, rồi hỏi người mua cần gì.",
+  "right_reply2": "Đúng rồi. Giá là do đội bán hàng của bạn trả lời. Chúng tôi xin thông tin liên hệ của người mua trước.",
+  "chat_done": "Đã xong cả ba việc. Chúng tôi có tên và một cách liên lạc của người mua. Đó là một khách tiềm năng.",
+  "lead": "Khách tiềm năng",
+  "lead_fields": [
+   "Tên",
+   "Người mua",
+   "Nhu cầu",
+   "Số lượng",
+   "Liên hệ",
+   "Nguồn"
+  ],
+  "lead_from": "Tin nhắn Facebook",
+  "lead_note": "Một khách tiềm năng là tên và một cách liên lạc",
+  "send": "Chuyển cho đội bán hàng",
+  "sent": "Đã chuyển cho đội bán hàng của bạn",
+  "sales": "Đội bán hàng của bạn",
+  "sales_steps": [
+   "Báo giá",
+   "Đàm phán",
+   "Chốt đơn"
+  ],
+  "sales_note": "Ba bước này do bạn đảm nhận. Chúng tôi không cam kết đơn hàng.",
+  "month": "Một tháng làm việc diễn ra thế nào",
+  "month_steps": [
+   [
+    "Khoảng ngày 15",
+    "Báo cáo chiến lược, lịch nội dung tháng sau, đánh giá dữ liệu tháng trước"
+   ],
+   [
+    "Ngày 16–21",
+    "Bạn duyệt lịch của tháng sau"
+   ],
+   [
+    "Cả tháng",
+    "Đăng bài, trả lời yêu cầu, chuyển khách tiềm năng"
+   ]
+  ],
+  "yours": "Mỗi tháng bạn làm ba việc",
+  "yours_list": [
+   "Duyệt lịch một lần",
+   "Quay một lô cảnh",
+   "Tiếp nhận người mua hỏi báo giá"
+  ],
+  "real": "Phân tích chúng tôi đã làm cho khách hàng này",
+  "real_posts": "bài đăng của đối thủ",
+  "real_searches": "lượt tìm kiếm, theo cách người mua hay tìm",
+  "real_pillars": "hướng nội dung",
+  "real_plan": "chủ đề trọng tâm trong kế hoạch 13 tuần",
+  "cta_h": "Với nhà máy của bạn thì sẽ thế nào?",
+  "promise": "Cam kết 200 khách tiềm năng trong ba tháng, hoàn tiền nếu bạn không hài lòng",
+  "book": "Đặt lịch gọi",
+  "price": "Xem gói dịch vụ và giá",
+  "another": "Xem dự án khác",
+  "topics_h": "Chủ đề",
+  "bot": "ToucHigh bot",
+  "got": "Đã hiểu",
+  "mute": "Ẩn mẹo",
+  "unmute": "Tự động hiện mẹo",
+  "yes": "Chính nó.",
+  "replay": "Xem lại",
+  "close": "Đóng",
+  "reach": "Độ phủ",
+  "engage": "Tương tác",
+  "result": "Kết quả"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Nhà máy pin điện thoại",
+   "intro": "Sản xuất pin điện thoại thay thế cho tiệm sửa chữa, nhà bán sỉ và khách đặt hàng nhãn riêng ở nước ngoài.",
+   "topics": [
+    "Sạc dự phòng, sạc nhanh và phụ kiện bảo vệ điện thoại",
+    "Phụ kiện bán sỉ cho cửa hàng điện thoại",
+    "Bài đăng có nhắc đến nhà máy",
+    "Pin điện thoại cho nhà bán sỉ và tiệm sửa chữa"
+   ],
+   "gap": "Bốn đối thủ đã đăng 1.231 bài, và không bài nào nói với nhà bán sỉ hay tiệm sửa chữa về pin điện thoại. Vì vậy, nhà máy này lấy chủ đề đó làm trọng tâm nội dung.",
+   "buyers": [
+    [
+     "Chủ tiệm sửa chữa",
+     "Tuần nào cũng thay pin"
+    ],
+    [
+     "Nhà bán sỉ linh kiện",
+     "Nhiều model, tháng nào cũng nhập thêm hàng"
+    ],
+    [
+     "Khách đặt hàng nhãn riêng",
+     "Muốn có pin mang thương hiệu của mình"
+    ]
+   ],
+   "concerns": [
+    "Pin nhận về có đúng model và dung lượng như đã nói không?",
+    "Nhiều model như vậy, một nhà cung cấp có lo đủ không?",
+    "Đây là nhà máy hay bên trung gian?"
+   ],
+   "pillars": [
+    [
+     "Pin mà người mua kiểm tra được",
+     "Model, dung lượng định mức và hạng cell, ghi rõ từng dòng"
+    ],
+    [
+     "Mọi model trong một danh sách",
+     "iPhone 6 đến 17 Pro Max, 39 model"
+    ],
+    [
+     "Xưởng mà người mua nhìn thấy được",
+     "Phủ điện cực và lắp ráp, quay cho người mua xem"
+    ]
+   ],
+   "why": [
+    "Tiệm sửa chữa sợ hàng không đúng mô tả rồi bị khách trả lại. Thông tin kiểm tra được trước khi đặt hàng có sức nặng hơn câu “chất lượng tốt”.",
+    "Nhà bán sỉ nhập hàng theo model. Gửi một danh sách là họ biết ngay bạn đáp ứng được những gì.",
+    "Khách đặt hàng nhãn riêng cần nhà sản xuất cung cấp được lâu dài. Cho họ thấy dây chuyền thì thuyết phục hơn một lời quảng cáo."
+   ],
+   "mats": [
+    "Ảnh sản phẩm pin",
+    "Cảnh quay dây chuyền phủ điện cực"
+   ],
+   "needs": [
+    "Model và dung lượng định mức, kèm ảnh thấy rõ nhãn",
+    "15 giây cho thấy một viên pin được làm ra thế nào",
+    "Giải đáp những gì người mua tìm kiếm trước khi đặt hàng"
+   ],
+   "tr": {
+    "post": "Hiểu rõ viên pin trước khi đặt hàng.",
+    "video": "Viên pin này rồi sẽ nằm trong một chiếc điện thoại.",
+    "article": "Cách kiểm tra nhà cung cấp pin điện thoại trước đơn hàng đầu tiên",
+    "alt": [
+     "Model, dung lượng, hạng cell. Kiểm tra được cả ba.",
+     "Một viên pin điện thoại bắt đầu từ đây.",
+     "Mua pin điện thoại? Hãy hỏi nhà cung cấp năm điều này"
+    ],
+    "chat": [
+     [
+      "Chào bạn, bên bạn có cung cấp pin iPhone không? Tôi có hai tiệm sửa chữa.",
+      "Chào anh/chị, cảm ơn anh/chị đã nhắn tin! Có ạ. Anh/chị cần nhất những model nào, và mỗi tháng khoảng bao nhiêu viên?",
+      "Chào anh/chị! Đây là bảng giá của chúng tôi. Anh/chị muốn lấy bao nhiêu thùng?"
+     ],
+     [
+      "Chủ yếu là 12, 13 và 14, khoảng 300 viên mỗi tháng. Giá tốt nhất là bao nhiêu?",
+      "Vâng, tôi đã nắm được, cảm ơn anh/chị. Đồng nghiệp phụ trách bán hàng sẽ gửi báo giá. Anh/chị cho xin số WhatsApp hoặc email tiện liên hệ nhất nhé?",
+      "300 viên thì chúng tôi có thể để giá rất thấp. Tôi xác nhận đơn hàng luôn nhé?"
+     ],
+     [
+      "WhatsApp là tiện nhất: +44 7700 900123. Cứ hỏi gặp Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Chủ tiệm sửa chữa, hai tiệm",
+    "Pin cho iPhone 12, 13 và 14",
+    "Khoảng 300 viên mỗi tháng"
+   ]
+  },
+  "energy-storage": {
+   "name": "Nhà máy pin lưu trữ gia đình",
+   "intro": "Sản xuất pin lưu trữ gia đình và bộ lưu trữ all-in-one cho đơn vị lắp đặt, nhà bán sỉ và đại lý ở nước ngoài.",
+   "topics": [
+    "Mất điện, điện dự phòng và giảm tiền điện",
+    "Cách chọn dung lượng phù hợp",
+    "Nhà cung cấp có đáng tin không",
+    "Video đóng gói và gửi đơn hàng thật"
+   ],
+   "gap": "Trong 1.420 bài đăng của năm đối thủ, chỉ 13 video quay cảnh đóng gói hoặc gửi đơn hàng thật. Nhà máy này đã có sẵn cảnh quay như vậy, nên chúng tôi bắt đầu từ đây.",
+   "buyers": [
+    [
+     "Đơn vị lắp đặt điện mặt trời",
+     "Chọn và lắp thiết bị cho chủ nhà"
+    ],
+    [
+     "Nhà bán sỉ nhỏ",
+     "Muốn thử thị trường bằng lô hàng đầu tiên"
+    ],
+    [
+     "Đại lý địa phương",
+     "Bán hàng ở nơi hay mất điện"
+    ]
+   ],
+   "concerns": [
+    "Chủ nhà hỏi cần dung lượng bao nhiêu, mà tôi không chắc",
+    "Tôi chưa từng đến nhà máy này. Sao tôi dám đặt cọc?",
+    "Khi mất điện, nó chạy được những thiết bị nào?"
+   ],
+   "pillars": [
+    [
+     "Dung lượng đúng nhu cầu",
+     "kW và kWh, cách tính dung lượng, giải thích để chủ nhà cũng hiểu"
+    ],
+    [
+     "Nhà cung cấp kiểm chứng được",
+     "Cảnh đóng gói và gửi đơn hàng thật, quay cho người mua xem"
+    ],
+    [
+     "Mất điện vẫn dùng được gì",
+     "Thiết bị nào vẫn chạy, gói gọn trong một hình"
+    ]
+   ],
+   "why": [
+    "Đơn vị lắp đặt dùng nội dung này để nói chuyện với chủ nhà. Càng dễ hiểu, họ càng muốn giới thiệu bạn.",
+    "Cách nhau cả đại dương, người mua tin điều họ kiểm tra được, không tin câu “chất lượng là trên hết”.",
+    "Khách của đại lý sợ những đêm mất điện. Nói rõ thiết bị nào chạy được có sức nặng hơn là đọc thông số."
+   ],
+   "mats": [
+    "Ảnh bộ lưu trữ all-in-one",
+    "Cảnh quay đóng thùng gỗ"
+   ],
+   "needs": [
+    "Giải thích kW và kWh, kèm ảnh thấy rõ công suất và dung lượng",
+    "15 giây quay cảnh đóng gói một đơn hàng",
+    "Giải đáp những gì đơn vị lắp đặt và chủ nhà tìm kiếm"
+   ],
+   "tr": {
+    "post": "6,2 kW là công suất dùng được cùng một lúc. 16 kWh là lượng điện trữ được.",
+    "video": "Đã đóng gói, đóng thùng, sẵn sàng gửi đi.",
+    "article": "kW hay kWh? Cách chọn dung lượng pin lưu trữ gia đình",
+    "alt": [
+     "16 kWh dùng cho một gia đình được bao lâu?",
+     "Xem một đơn hàng rời nhà máy như thế nào.",
+     "Pin lưu trữ gia đình cỡ nào là vừa?"
+    ],
+    "chat": [
+     [
+      "Chào bạn, tôi lắp đặt điện mặt trời. Bên bạn có pin lưu trữ cho nhà ở không?",
+      "Chào anh/chị, cảm ơn anh/chị đã nhắn tin! Có ạ. Khách của anh/chị thường cần dung lượng bao nhiêu, và anh/chị ở nước nào?",
+      "Chào anh/chị! Đây là toàn bộ bảng giá. Mời anh/chị chọn một loại."
+     ],
+     [
+      "Khoảng 16 kWh, ở Nam Phi. 10 bộ thì giá bao nhiêu, và thời gian giao hàng là bao lâu?",
+      "Cảm ơn anh/chị, thông tin rất hữu ích. Đồng nghiệp phụ trách bán hàng sẽ trả lời về giá và thời gian giao hàng. Chúng tôi nên liên hệ qua WhatsApp hay email nào?",
+      "10 bộ, 25 ngày, tôi giảm giá thêm cho anh/chị. Chốt nhé?"
+     ],
+     [
+      "Email là tiện nhất: thabo@example.com. Tôi tên là Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Đơn vị lắp đặt điện mặt trời, Nam Phi",
+    "Pin lưu trữ gia đình khoảng 16 kWh",
+    "10 bộ"
+   ]
+  },
+  "bathroom": {
+   "name": "Thiết bị phòng tắm người cao tuổi",
+   "intro": "Cung cấp tay vịn, ghế tắm và khung hỗ trợ đứng dậy cho đại lý, viện dưỡng lão và khách đặt hàng nhãn riêng ở nước ngoài.",
+   "topics": [
+    "Nguồn hàng nhà bếp và phòng tắm nói chung",
+    "Bài đăng dành cho người cao tuổi",
+    "Phòng tắm cho người cao tuổi, dành cho khách doanh nghiệp"
+   ],
+   "gap": "Bốn đối thủ đã đăng 202 bài, và không bài nào nói với khách doanh nghiệp về phòng tắm cho người cao tuổi. Cả 22 bài dành cho người cao tuổi đều của một đối thủ Nhật Bản, viết bằng tiếng Nhật. Vì vậy, nhà cung cấp này viết cho khách doanh nghiệp, bằng tiếng Anh.",
+   "buyers": [
+    [
+     "Đại lý thiết bị phòng tắm",
+     "Nhờ nhân viên bán hàng của mình giới thiệu sản phẩm"
+    ],
+    [
+     "Người thu mua của viện dưỡng lão",
+     "Có hàng chục phòng tắm cần trang bị"
+    ],
+    [
+     "Khách đặt hàng nhãn riêng",
+     "Muốn có dòng sản phẩm riêng cho người cao tuổi"
+    ]
+   ],
+   "concerns": [
+    "Khách hỏi chi tiết thì nhân viên bán hàng của tôi lúng túng",
+    "Người cao tuổi dùng có an toàn không, và họ có muốn dùng không?",
+    "Ai làm được theo bản vẽ của tôi, mang thương hiệu của tôi?"
+   ],
+   "pillars": [
+    [
+     "Tài liệu giúp đại lý bán hàng",
+     "Bảng thông số, hướng dẫn chọn mua và ảnh sản phẩm"
+    ],
+    [
+     "An toàn và tự chủ trong phòng tắm",
+     "Đứng dậy, ngồi tắm, đi vệ sinh ban đêm: mỗi lần một động tác"
+    ],
+    [
+     "Nhà cung cấp hàng nhãn riêng kiểm chứng được",
+     "Làm theo bản vẽ và logo của người mua, hẹn trước để xem mẫu tại showroom"
+    ]
+   ],
+   "why": [
+    "Khó nhất với đại lý là giải thích sản phẩm. Thông số và cách dùng làm sẵn là thứ họ dùng được ngay.",
+    "Người cao tuổi không muốn bị coi như người bệnh. Nội dung cho thấy những gì họ vẫn tự làm được, và không bao giờ lấy chuyện té ngã ra dọa.",
+    "Điều khách đặt hàng nhãn riêng hỏi đầu tiên là bạn có làm được theo bản vẽ và cho xem mẫu không. Giá tính sau."
+   ],
+   "mats": [
+    "Ảnh khung hỗ trợ đứng dậy",
+    "Ảnh tay vịn gập"
+   ],
+   "needs": [
+    "Một động tác: đứng dậy khỏi bồn cầu, kèm ảnh thấy rõ hai chỗ tựa tay",
+    "15 giây: bên cạnh bồn cầu không có tường thì lắp tay vịn ở đâu",
+    "Giải đáp những gì gia đình và người thu mua tìm kiếm"
+   ],
+   "tr": {
+    "post": "Đứng dậy, theo cách của chính mình.",
+    "video": "Bên cạnh bồn cầu không có tường? Tay vịn này gập lên được và gắn vào tường phía sau.",
+    "article": "Nhu cầu nào thì chọn thiết bị hỗ trợ phòng tắm nào",
+    "alt": [
+     "Có chỗ để vịn khi bạn đứng dậy.",
+     "Hạ xuống khi cần. Gập lên khi không dùng.",
+     "Tay vịn hay ghế tắm? Cách chọn"
+    ],
+    "chat": [
+     [
+      "Chào buổi sáng, chúng tôi có năm viện dưỡng lão. Bên bạn có cung cấp tay vịn và ghế tắm không?",
+      "Chào buổi sáng, cảm ơn anh/chị đã liên hệ! Có ạ. Anh/chị cần trang bị những phòng nào, và khoảng bao nhiêu phòng?",
+      "Chào buổi sáng! Có ạ. Anh/chị đặt cọc là chúng tôi bắt đầu ngay."
+     ],
+     [
+      "Khoảng 60 phòng tắm, bắt đầu vào mùa xuân. Số lượng đặt tối thiểu là bao nhiêu, và giá thế nào?",
+      "Cảm ơn anh/chị. Đồng nghiệp phụ trách bán hàng sẽ trả lời về số lượng đặt tối thiểu và giá. Anh/chị tiện liên hệ nhất qua email hay WhatsApp nào?",
+      "Tối thiểu 100 cái. Hôm nay tôi có thể giảm 20% cho anh/chị."
+     ],
+     [
+      "Vui lòng gửi về helen@example.com. Tôi là Helen, bộ phận thu mua."
+     ]
+    ]
+   },
+   "lead": [
+    "Người thu mua cho năm viện dưỡng lão",
+    "Tay vịn và ghế tắm",
+    "Khoảng 60 phòng tắm"
+   ]
+  }
+ }
+}

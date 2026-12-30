@@ -37,7 +37,7 @@ Um pequeno robô branco com um olho violeta estende o braço além de uma pilha 
 
 <h2 id="what-counts-as-primary-data-and-why-is-it-now-the-ticket-to">O que conta como "dado primário", e por que agora ele é o passaporte para as citações de IA?</h2>
 <p>Dado primário é conteúdo que só você pode produzir: especificações e resultados de testes dos seus próprios produtos, padrões que você percebeu nos pedidos e no atendimento, o que você vê no chão de loja, comparações que você mesmo fez. Reembalar o artigo de outra pessoa, por outro lado, é conteúdo secundário.</p>
-<p>Do ponto de vista da IA, citar uma fonte primária é mais seguro, porque a resposta pode ser rastreada até a origem. Para pequenas empresas, isso é uma boa notícia: você não precisa do orçamento de uma grande marca, só do hábito de organizar os dados com que já lida todos os dias. Imagine uma loja de artigos para pets em Taiwan que transforma um ano de perguntas de clientes em "As 10 perguntas que novos tutores de pets mais fazem". Ninguém mais na internet tem essa lista.</p>
+<p>Do ponto de vista da IA, citar uma fonte primária é mais seguro, porque a resposta pode ser rastreada até a origem. Para pequenas empresas, isso é uma boa notícia: você não precisa do orçamento de uma grande marca, só do hábito de organizar os dados com que já lida todos os dias. Imagine uma loja de artigos para pets que transforma um ano de perguntas de clientes em "As 10 perguntas que novos tutores de pets mais fazem". Ninguém mais na internet tem essa lista.</p>
 <p>Dados primários têm cara diferente em cada setor:</p>
 <ul>
 <li><strong>Restaurantes:</strong> como os pedidos mudam com os cardápios sazonais e as perguntas sobre alergênicos que os clientes mais fazem.</li>

@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Paano nagma-market sa ibang bansa ang pabrika",
+  "case_label": "Case study",
+  "case_note": "Pilot client, hindi binanggit ang pangalan",
+  "pics_note": "Halimbawa lang ang mga larawan ng paksa",
+  "back": "Bumalik sa website",
+  "language": "Wika",
+  "step_of": "Hakbang {n} ng {m}",
+  "steps": [
+   "Pagbasa sa kakumpitensya",
+   "Pagtakda ng estratehiya",
+   "Paggawa ng content",
+   "Pag-post ayon sa plano",
+   "Pagsagot sa inquiry",
+   "Pagpasa ng lead"
+  ],
+  "we": "Ginagawa namin",
+  "you": "Ginagawa ninyo",
+  "get": "Makukuha ninyo",
+  "side": [
+   {
+    "we": "Binabasa ng aming AI engine ang mga post at ad ng hanggang 8 kakumpitensya sa ibang bansa: ano ang nakakakuha ng engagement, at ano ang tanong ng mga mamimili",
+    "you": "Sabihin sa amin ang inyong mga produkto at target na merkado, at idagdag kami bilang admin ng inyong mga social account, nang walang pagbabahagi ng password",
+    "get": "Pagsusuri ng kakumpitensya: aling paksa ang madalas nilang talakayin, at alin ang halos hindi nila nababanggit",
+    "when": "Simula sa unang buwan, ina-update bawat buwan"
+   },
+   {
+    "we": "Itinatakda ng strategy team ang tatlong direksyon ng content, isinusulat ang buwanang ulat ng estratehiya, at pinaplano ang content calendar ng susunod na buwan",
+    "you": "Basahin ito at sabihin sa amin kung may hindi kayo sinasang-ayunan",
+    "get": "Ulat ng estratehiya bawat buwan, kasama ang content calendar ng susunod na buwan na nagsasabi kung ano ang ilalabas sa bawat araw",
+    "when": "Mga ika-15 ng bawat buwan"
+   },
+   {
+    "we": "Pagsulat ng kopya sa Ingles, pagdisenyo ng mga post, pag-edit ng mga video, at paglalagay ng English subtitle at voice-over",
+    "you": "Kumuha ng footage ayon sa aming listahan. Sapat na ang phone",
+    "get": "15 post sa Ingles at 15 maikling video bawat buwan",
+    "when": "Buong buwan"
+   },
+   {
+    "we": "Pag-post ayon sa kalendaryong inaprubahan ninyo, at araw-araw na pag-aalaga sa mga account",
+    "you": "Suriin ang kalendaryo minsan sa isang buwan at sabihin kung may babaguhin",
+    "get": "Lumalabas ang content sa sarili ninyong social media account, ayon sa petsa sa kalendaryo",
+    "when": "Magsusuri kayo mula ika-16 hanggang ika-21, at magpo-post kami sa susunod na buwan"
+   },
+   {
+    "we": "Pagsagot sa mga komento at mensahe, at tatlong bagay lang: batiin ang mamimili, alamin ang kailangan niya, kunin ang contact details",
+    "you": "Sagutin ang mga tanong tungkol sa presyo, minimum order, at lead time",
+    "get": "Isang lead: pangalan ng mamimili at isang paraan para makontak siya, kasama ang pangangailangang sinabi niya",
+    "when": "Buong buwan"
+   },
+   {
+    "we": "Pagtatala ng lead at pagpasa nito sa inyong sales team. Pagsusuri ng buong buwan at pagtakda ng mga susunod na paksa",
+    "you": "Hawakan ang mamimili: quotation, tawaran, at pagsasara ng deal",
+    "get": "Pangalan ng bawat mamimili sa ibang bansa at isang paraan para makontak siya, kasama ang buwanang pagsusuri ng data: mga post, abot, engagement, at lead",
+    "when": "Agad na ipinapasa ang lead, mga ika-15 ang pagsusuri"
+   }
+  ],
+  "q": [
+   "Aling paksa ang pinakabihirang talakayin ng mga kakumpitensya?",
+   "Ano ang inaalala ng mamimili, at anong content ang sagot dito?",
+   "Aling materyal ang bagay sa content na ito?",
+   "Handa na ang kalendaryo ng susunod na buwan para suriin ninyo",
+   "Nakita ng mamimili ang content at nagpadala ng mensahe. Paano ito sasagutin?",
+   "Ipasa ang lead na ito sa inyong sales team"
+  ],
+  "hint": [
+   "Ilan lang ito sa mga paksa. Pumili ng isa para makita kung ilang post ang ginawa ng mga kakumpitensya.",
+   "Pumili ng mamimili, saka ang inaalala niya, saka ang content na sumasagot dito.",
+   "Pumili ng isang materyal para sa bawat halimbawang content. Totoong materyales lang ng pabrika ang gamitin.",
+   "Nakaplano na ang buong buwan. Narito ang tatlong content bilang halimbawa. Sa bawat isa, pindutin ang “Aprubahan” o “Ipabago”.",
+   "Piliin ang mas angkop sa dalawang sagot.",
+   "Pindutin ang “Ipasa sa sales team”."
+  ],
+  "why": [
+   "Alamin muna, saka kumilos. Nagsisimula kami sa mga paksang interesado ang mga mamimili pero bihirang talakayin ng mga kakumpitensya.",
+   "Walang ipino-post nang basta-basta. Bawat content ay sumasagot sa isang inaalala ng mamimili.",
+   "Ang totoong produkto at totoong workshop ang pinakamabisang materyales ng isang pabrika.",
+   "Walang ilalabas hangga't hindi ninyo naaaprubahan.",
+   "Sa Ingles kami sumasagot sa mga komento at mensahe. Ipinapasa namin sa inyo ang mga tanong tungkol sa presyo, minimum order, at lead time.",
+   "Dinadala namin ang mamimili sa inyong sales team. Kayo na ang makikipag-usap tungkol sa order."
+  ],
+  "next": "Susunod",
+  "prev": "Bumalik",
+  "help": "Ipakita",
+  "peers": "kakumpitensya",
+  "days": "araw",
+  "posts": "post",
+  "topic_posts": "{n} post",
+  "gap_tag": "Pinakabihira",
+  "crowded": "Nakagawa na ang mga kakumpitensya ng {n} post tungkol dito, kaya hindi ito ang pinakabihira nilang talakayin. Puwede pa rin itong gamitin, sa ibang anggulo. Subukan ang ibang paksa.",
+  "buyers": "Mga mamimili sa ibang bansa",
+  "concerns": "Ang inaalala nila",
+  "pillars": "Mga direksyon ng content",
+  "pick_buyer": "Pumili muna ng mamimili",
+  "pick_concern": "Piliin naman ang inaalala niya",
+  "pick_pillar": "Ngayon, piliin ang content na sagot dito",
+  "wrong_concern": "Hindi pa tama. Mas bagay ang tanong na iyan sa ibang mamimili: {x}.",
+  "wrong_pillar": "Hindi pa tama. Ibang alalahanin ang sinasagot ng direksyong ito: “{x}”",
+  "three_done": "Isang set ang naitugma ninyo, at itinugma ng strategy team ang dalawa pa. Sa tatlong direksyong ito nakabatay ang content ng susunod na buwan.",
+  "formats": [
+   "Post",
+   "Maikling video",
+   "Artikulo sa website"
+  ],
+  "material": "Mga materyales",
+  "trap_ai": "Larawan ng workshop na gawa ng AI",
+  "trap_web": "Larawan ng kakumpitensya mula sa web",
+  "questions": "Mga madalas itanong ng mamimili",
+  "wrong_ai": "Hindi ito. Hindi kami gumagamit ng AI para gumawa ng pekeng produkto, kagamitan, o tao. Gusto ng mga mamimili na makita ang totoo.",
+  "wrong_web": "Hindi ito. Walang napapatunayan tungkol sa inyo ang larawan ng iba, at may panganib ito sa copyright.",
+  "wrong_mat": "Totoo ang materyal na ito, pero mas bagay ito sa ibang content. Basahin ang nakasulat sa ilalim ng pamagat na ito at pumili ulit.",
+  "right_mat": "Bagay iyan. Sunod na content.",
+  "mats_done": "Naitugma na ang tatlo. Bawat buwan, sa ganitong paraan kami gumagawa ng 15 post at 15 maikling video, at isinusulat namin bilang artikulo sa inyong website ang mga tanong ng mamimili.",
+  "calendar": "Content calendar ng susunod na buwan (halimbawa)",
+  "weekdays": [
+   "Lun",
+   "Mar",
+   "Miy",
+   "Huw",
+   "Biy",
+   "Sab",
+   "Lin"
+  ],
+  "day": "Ika-{n}",
+  "st_wait": "Para suriin ninyo",
+  "st_ok": "Aprubado",
+  "st_fix": "Binabago",
+  "st_live": "Nakatakda",
+  "approve": "Aprubahan",
+  "change": "Ipabago",
+  "change_q": "Ano ang babaguhin?",
+  "changes": [
+   "Ang larawan",
+   "Ang teksto",
+   "Ang petsa"
+  ],
+  "change_got": "Natanggap namin: {x}. Babaguhin namin ito at ipapakita ulit sa inyo. Walang ilalabas hangga't hindi ninyo naaaprubahan.",
+  "change_back": "Nabago na. Pakitingnan ulit.",
+  "cal_done": "Aprubado na ang tatlo at ilalabas sa takdang petsa. Karaniwan, nagsisimula kami sa Facebook at Instagram.",
+  "sim": "Halimbawang simulasyon, kathang-isip ang mamimili",
+  "ours": "Ang sagot namin",
+  "ticks": [
+   "Batiin",
+   "Alamin ang kailangan",
+   "Kunin ang contact"
+  ],
+  "wrong_reply1": "Masyado pang maaga para pag-usapan ang pera. Hindi pa namin naitatanong ang kailangan ng mamimili, kaya hindi pa makapagbibigay ng tamang quotation ang inyong sales team.",
+  "wrong_reply2": "Hindi namin ito sinasabi kailanman. Kayo ang sasagot tungkol sa presyo, minimum order, at lead time. Hindi kami nagbibigay ng quotation o nakikipagtawaran para sa inyo.",
+  "right_reply1": "Tama. Batiin muna, saka itanong kung ano ang kailangan ng mamimili.",
+  "right_reply2": "Tama. Ang inyong sales team ang sasagot tungkol sa presyo. Hinihingi muna namin ang contact details ng mamimili.",
+  "chat_done": "Tapos na ang tatlo. Nakuha na namin ang pangalan ng mamimili at isang paraan para makontak siya. Isa na iyang lead.",
+  "lead": "Lead",
+  "lead_fields": [
+   "Pangalan",
+   "Mamimili",
+   "Kailangan",
+   "Dami",
+   "Contact",
+   "Pinagmulan"
+  ],
+  "lead_from": "Mensahe sa Facebook",
+  "lead_note": "Ang lead ay pangalan at isang paraan para makontak ang mamimili",
+  "send": "Ipasa sa sales team",
+  "sent": "Naipasa na sa inyong sales team",
+  "sales": "Ang inyong sales team",
+  "sales_steps": [
+   "Quotation",
+   "Tawaran",
+   "Deal"
+  ],
+  "sales_note": "Nasa inyo ang tatlong ito. Hindi kami nangangako ng order.",
+  "month": "Ang takbo ng isang buong buwan",
+  "month_steps": [
+   [
+    "Mga ika-15",
+    "Ulat ng estratehiya, kalendaryo ng susunod na buwan, pagsusuri ng data noong nakaraang buwan"
+   ],
+   [
+    "Ika-16 hanggang ika-21",
+    "Sinusuri ninyo ang kalendaryo ng susunod na buwan"
+   ],
+   [
+    "Buong buwan",
+    "Pag-post, pagsagot sa mga inquiry, pagpasa ng mga lead"
+   ]
+  ],
+  "yours": "Tatlong bagay ang gagawin ninyo bawat buwan",
+  "yours_list": [
+   "Suriin ang kalendaryo nang isang beses",
+   "Kumuha ng footage",
+   "Hawakan ang mga mamimiling humihingi ng quotation"
+  ],
+  "real": "Ang pagsusuring ginawa namin para sa kliyenteng ito",
+  "real_posts": "post ng kakumpitensya",
+  "real_searches": "paghahanap, sa paraang ginagawa ng mamimili",
+  "real_pillars": "direksyon ng content",
+  "real_plan": "pangunahing paksa sa 13-linggong plano",
+  "cta_h": "Ano ang magiging hitsura nito para sa inyong pabrika?",
+  "promise": "200 lead ang garantiya sa loob ng tatlong buwan, at ibabalik ang bayad kung hindi kayo kuntento",
+  "book": "Mag-book ng tawag",
+  "price": "Tingnan ang package at presyo",
+  "another": "Ibang case study",
+  "topics_h": "Mga paksa",
+  "bot": "ToucHigh bot",
+  "got": "Gets ko",
+  "mute": "Itago ang tips",
+  "unmute": "Awtomatikong ipakita ang tips",
+  "yes": "Iyan nga.",
+  "replay": "Ulitin",
+  "close": "Isara",
+  "reach": "Reach",
+  "engage": "Engagement",
+  "result": "Resulta"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Pabrika ng baterya ng phone",
+   "intro": "Gumagawa ng pamalit na baterya ng phone para sa mga repair shop, wholesaler, at mamimiling may sariling brand sa ibang bansa.",
+   "topics": [
+    "Power bank, fast charger, at proteksyon ng phone",
+    "Wholesale na accessories para sa mga tindahan ng phone",
+    "Mga post na bumabanggit ng pabrika",
+    "Baterya ng phone para sa mga wholesaler at repair shop"
+   ],
+   "gap": "Gumawa ang apat na kakumpitensya ng 1,231 post, at wala ni isang tungkol sa baterya ng phone para sa mga wholesaler o repair shop. Kaya ito ang inuuna ng content ng pabrikang ito.",
+   "buyers": [
+    [
+     "May-ari ng repair shop",
+     "Linggo-linggong nagpapalit ng baterya"
+    ],
+    [
+     "Wholesaler ng piyesa",
+     "Maraming modelo, nagre-restock bawat buwan"
+    ],
+    [
+     "Mamimiling may sariling brand",
+     "Gusto ng bateryang may sarili niyang pangalan"
+    ]
+   ],
+   "concerns": [
+    "Tugma ba sa sinabi ang modelo at kapasidad ng darating na baterya?",
+    "Ang daming modelo. Kaya ba lahat ng iisang supplier?",
+    "Pabrika ba ito, o middleman?"
+   ],
+   "pillars": [
+    [
+     "Mga bateryang masusuri ng mamimili",
+     "Modelo, rated capacity, at cell grade, nakasulat nang isa-isa"
+    ],
+    [
+     "Lahat ng modelo sa iisang listahan",
+     "iPhone 6 hanggang 17 Pro Max, 39 na modelo"
+    ],
+    [
+     "Workshop na makikita ng mamimili",
+     "Electrode coating at assembly, kinunan para sa mga mamimili"
+    ]
+   ],
+   "why": [
+    "Takot ang mga repair shop na iba sa sinabi ang dumating at ibalik ito ng customer. Mas mabisa ang impormasyong masusuri bago umorder kaysa sa mga salitang “magandang kalidad”.",
+    "Nagre-restock ang mga wholesaler ayon sa modelo. Magpadala ng isang listahan, at malalaman nila agad kung ano ang kaya ninyong i-supply.",
+    "Kailangan ng mamimiling may sariling brand ng manufacturer na makapagsu-supply nang maraming taon. Mas nakakakumbinsi ang makita ang production line kaysa sa puro salita."
+   ],
+   "mats": [
+    "Larawan ng baterya",
+    "Footage ng coating line"
+   ],
+   "needs": [
+    "Modelo at rated capacity, may larawang malinaw ang label",
+    "15 segundo na nagpapakita kung paano ginagawa ang baterya",
+    "Mga sagot sa hinahanap ng mamimili bago umorder"
+   ],
+   "tr": {
+    "post": "Kilalanin ang baterya bago kayo umorder.",
+    "video": "Sa isang phone ito mapupunta.",
+    "article": "Paano suriin ang supplier ng baterya ng phone bago ang unang order",
+    "alt": [
+     "Modelo. Kapasidad. Cell grade. Masusuri ang tatlo.",
+     "Dito nagsisimula ang baterya ng phone.",
+     "Bibili ng baterya ng phone? Itanong muna ang limang ito sa supplier"
+    ],
+    "chat": [
+     [
+      "Hi, nagsu-supply ba kayo ng baterya ng iPhone? May dalawa akong repair shop.",
+      "Hi, salamat sa mensahe! Opo, mayroon kami. Aling mga modelo ang pinakakailangan ninyo, at mga ilan bawat buwan?",
+      "Hi! Narito ang price list namin. Ilang kahon ang gusto ninyo?"
+     ],
+     [
+      "Karamihan ay 12, 13, at 14, mga 300 bawat buwan. Ano ang pinakamagandang presyo ninyo?",
+      "Naintindihan namin, salamat. Ipapadala ng kasamahan namin sa sales ang quotation. Saang WhatsApp o email kayo pinakamadaling makontak?",
+      "Sa 300 piraso, kaya naming ibaba nang husto ang presyo. Kumpirmahin ko na ba ang order?"
+     ],
+     [
+      "WhatsApp ang pinakamadali: +44 7700 900123. Hanapin si Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "May-ari ng repair shop, dalawang shop",
+    "Baterya para sa iPhone 12, 13, at 14",
+    "Mga 300 bawat buwan"
+   ]
+  },
+  "energy-storage": {
+   "name": "Pabrika ng baterya para sa bahay",
+   "intro": "Gumagawa ng mga baterya para sa bahay at all-in-one unit para sa mga installer, wholesaler, at dealer sa ibang bansa.",
+   "topics": [
+    "Brownout, backup, at mas mababang bayarin sa kuryente",
+    "Paano pumili ng tamang kapasidad",
+    "Mapagkakatiwalaan ba ang supplier",
+    "Mga video ng pag-iimpake at pagpapadala ng totoong order"
+   ],
+   "gap": "Sa 1,420 post ng limang kakumpitensya, 13 video lang ang nagpapakita ng totoong order na iniimpake o ipinapadala. Mayroon nang ganitong footage ang pabrikang ito, kaya dito kami magsisimula.",
+   "buyers": [
+    [
+     "Solar installer",
+     "Pumipili at nagkakabit ng kagamitan para sa mga may-ari ng bahay"
+    ],
+    [
+     "Maliit na wholesaler",
+     "Gustong subukan ang merkado sa unang batch"
+    ],
+    [
+     "Lokal na dealer",
+     "Nagbebenta kung saan madalas mag-brownout"
+    ]
+   ],
+   "concerns": [
+    "Tinatanong ng may-ari ng bahay kung anong kapasidad ang kailangan, at hindi ako sigurado",
+    "Hindi ko pa napupuntahan ang pabrikang ito. Bakit ako magbabayad ng deposito?",
+    "Kapag brownout, ano ang mapapagana nito?"
+   ],
+   "pillars": [
+    [
+     "Tamang kapasidad para sa kailangan",
+     "kW at kWh, at paano kuwentahin ang kapasidad, sa mga salitang naiintindihan ng may-ari ng bahay"
+    ],
+    [
+     "Supplier na masusuri ng mamimili",
+     "Pag-iimpake at pagpapadala ng totoong order, kinunan para sa mga mamimili"
+    ],
+    [
+     "Ano ang gumagana pa kapag brownout",
+     "Aling mga appliance ang tuloy ang andar, sa iisang larawan"
+    ]
+   ],
+   "why": [
+    "Ginagamit ng mga installer ang content na ito kapag kausap ang mga may-ari ng bahay. Kapag mas malinaw ito, mas madalas nila kayong irerekomenda.",
+    "Mula sa ibayong dagat, nagtitiwala ang mga mamimili sa kaya nilang suriin, hindi sa mga salitang “una ang kalidad”.",
+    "Takot ang mga customer ng dealer sa gabing walang kuryente. Mas mabisa ang pagbanggit ng mga appliance kaysa sa pagbanggit ng specs."
+   ],
+   "mats": [
+    "Larawan ng all-in-one unit",
+    "Footage ng paglalagay sa crate"
+   ],
+   "needs": [
+    "Paliwanag sa kW at kWh, may larawang malinaw ang power at kapasidad",
+    "15 segundo ng pag-iimpake ng isang order",
+    "Mga sagot sa hinahanap ng mga installer at may-ari ng bahay"
+   ],
+   "tr": {
+    "post": "6.2 kW ang kaya nitong paganahin nang sabay-sabay. 16 kWh ang kaya nitong iimbak.",
+    "video": "Naka-impake, nasa crate, handa nang ipadala.",
+    "article": "kW o kWh? Paano pumili ng kapasidad ng baterya para sa bahay",
+    "alt": [
+     "16 kWh: gaano katagal kaya nito ang isang bahay?",
+     "Tingnan kung paano umaalis sa pabrika ang isang order.",
+     "Gaano kalaking baterya ang bagay sa bahay?"
+    ],
+    "chat": [
+     [
+      "Hello, nagkakabit ako ng mga solar system. May baterya ba kayo para sa bahay?",
+      "Hello, salamat sa mensahe! Opo, mayroon kami. Anong kapasidad ang karaniwang kailangan ng mga customer ninyo, at nasaang bansa kayo?",
+      "Hello! Narito ang buong price list namin. Pumili lang ng isa."
+     ],
+     [
+      "Mga 16 kWh, sa South Africa. Ano ang presyo at lead time para sa 10 unit?",
+      "Salamat, malaking tulong iyan. Sasagutin ng kasamahan namin sa sales ang presyo at lead time. Saang WhatsApp o email kayo puwedeng kontakin?",
+      "10 unit, 25 araw, at bibigyan ko kayo ng discount. Deal?"
+     ],
+     [
+      "Email ang pinakamadali: thabo@example.com. Ako si Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Solar installer, South Africa",
+    "Baterya para sa bahay, mga 16 kWh",
+    "10 unit"
+   ]
+  },
+  "bathroom": {
+   "name": "Supplier ng banyong pang-senior",
+   "intro": "Nagsu-supply ng grab bar, shower seat, at frame na pantulong sa pagtayo sa mga dealer, care home, at mamimiling may sariling brand sa ibang bansa.",
+   "topics": [
+    "Pangkalahatang supply para sa kusina at banyo",
+    "Mga post para sa mga nakatatanda",
+    "Banyong pang-senior para sa mga business buyer"
+   ],
+   "gap": "Gumawa ang apat na kakumpitensya ng 202 post, at wala ni isang tungkol sa banyong pang-senior para sa mga business buyer. Galing lahat sa isang kakumpitensyang Hapon ang 22 post para sa mga nakatatanda, at nasa wikang Hapon ang mga ito. Kaya sa mga business buyer nakikipag-usap ang supplier na ito, sa Ingles.",
+   "buyers": [
+    [
+     "Dealer ng gamit sa banyo",
+     "Umaasa sa sariling sales rep para ipaliwanag ang produkto"
+    ],
+    [
+     "Purchaser ng care home",
+     "May dose-dosenang banyong kailangang lagyan ng gamit"
+    ],
+    [
+     "Mamimiling may sariling brand",
+     "Gusto ng sariling linya ng gamit na pang-senior"
+    ]
+   ],
+   "concerns": [
+    "Hindi makasagot ang mga sales rep ko kapag detalye na ang tanong ng customer",
+    "Ligtas ba ito para sa mga nakatatanda, at gugustuhin ba nilang gamitin?",
+    "Sino ang makagagawa nito ayon sa drawing ko, sa ilalim ng brand ko?"
+   ],
+   "pillars": [
+    [
+     "Materyales na tumutulong sa dealer na magbenta",
+     "Spec sheet, gabay sa pagbili, at mga larawan ng produkto"
+    ],
+    [
+     "Ligtas at nakakakilos nang mag-isa sa banyo",
+     "Pagtayo, pagligo nang nakaupo, pagbanyo sa gabi: isa-isang ipinapaliwanag"
+    ],
+    [
+     "Own-brand supplier na masusuri ng mamimili",
+     "Gawa ayon sa drawing at logo ng mamimili, may sample na makikita sa showroom kapag may appointment"
+    ]
+   ],
+   "why": [
+    "Nahihirapan ang mga dealer na ipaliwanag ang produkto. Magagamit nila agad ang mga nakahandang specs at paraan ng paggamit.",
+    "Ayaw ng mga nakatatanda na tratuhin silang parang pasyente. Ipinapakita ng content ang kaya pa nilang gawin, at hindi sila kailanman tinatakot tungkol sa pagkatumba.",
+    "Unang itinatanong ng mamimiling may sariling brand kung kaya ninyong gumawa ayon sa drawing at magpakita ng sample. Saka na ang presyo."
+   ],
+   "mats": [
+    "Larawan ng frame na pantulong sa pagtayo",
+    "Larawan ng natitiklop na grab bar"
+   ],
+   "needs": [
+    "Isang kilos: pagtayo mula sa inidoro, may larawang malinaw ang mga armrest",
+    "15 segundo kung saan ilalagay ang grab bar kapag walang pader sa tabi ng inidoro",
+    "Mga sagot sa hinahanap ng mga pamilya at purchaser"
+   ],
+   "tr": {
+    "post": "Pagtayo, sa sarili ninyong paraan.",
+    "video": "Walang pader sa tabi ng inidoro? Naititiklop pataas ang grab bar na ito at ikinakabit sa pader sa likod.",
+    "article": "Tamang pantulong sa banyo para sa bawat pangangailangan",
+    "alt": [
+     "May mahahawakan kapag tatayo ka.",
+     "Ibaba kapag kailangan. Itaas kapag hindi.",
+     "Grab bar o shower seat? Paano pumili"
+    ],
+    "chat": [
+     [
+      "Magandang umaga, may lima kaming care home. Nagsu-supply ba kayo ng grab bar at shower seat?",
+      "Magandang umaga, salamat sa pakikipag-ugnayan sa amin! Opo, mayroon kami. Aling mga kuwarto ang lalagyan ninyo ng gamit, at mga ilan?",
+      "Magandang umaga! Opo. Magbayad lang ng deposito at magsisimula na kami."
+     ],
+     [
+      "Mga 60 na banyo, simula sa tagsibol. Ano ang minimum order, at magkano?",
+      "Salamat. Sasagutin ng kasamahan namin sa sales ang minimum order at ang presyo. Aling email o WhatsApp ang pinakamadali para sa inyo?",
+      "Minimum na 100 piraso. Mabibigyan ko kayo ng 20% discount ngayong araw."
+     ],
+     [
+      "Paki-email ako sa helen@example.com. Ako si Helen, mula sa purchasing."
+     ]
+    ]
+   },
+   "lead": [
+    "Purchaser para sa limang care home",
+    "Mga grab bar at shower seat",
+    "Mga 60 na banyo"
+   ]
+  }
+ }
+}

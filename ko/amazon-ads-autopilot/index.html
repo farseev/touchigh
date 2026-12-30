@@ -356,7 +356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="문제">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">문제</div><h2>광고를 AI에 맡기기는 쉽습니다. 무엇을 맡길지 아는 게 어렵습니다.</h2><p class="lead">Amazon의 AI 광고 에이전트와 자동 타기팅으로 광고 시작은 간단해졌습니다. 전략과 가드레일이 없으면, 마진을 넘겨 지출하는 것도 그만큼 간단합니다.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>마진을 넘는 ACoS는 손실</h3><p>Amazon 자체 가이드: 수익을 내려면 ACoS가 이익률보다 낮아야 합니다. 플랫폼 리포트가 보여 주는 것은 귀속 매출이지 실제 남는 이익이 아닙니다.</p></div><div class="card"><div class="k">02</div><h3>하나의 마켓플레이스, 하나의 약점</h3><p>모든 수요가 Amazon 광고에서 나오면 모든 비용 상승이 마진에 그대로 반영됩니다. Meta, Google, AI 검색이 위험을 분산합니다.</p></div><div class="card"><div class="k">03</div><h3>아무도 모르는 소재 피로도</h3><p>전담 광고 담당자가 없으면 지친 크리에이티브와 흐트러진 예산이 숫자가 나빠질 때까지 계속 돌아갑니다.</p></div></div>
+<div class="sec-head"><div class="eyebrow">문제</div><h2>광고를 AI에 맡기기는 쉽습니다. 무엇을 맡길지 아는 게 어렵습니다.</h2><p class="lead">Amazon의 AI 광고 에이전트와 자동 타기팅으로 광고 시작은 간단해졌습니다. 전략과 가드레일이 없으면, 마진을 넘겨 지출하는 것도 그만큼 간단합니다.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>마진을 넘는 ACoS는 손실</h3><p>수익을 내려면 ACoS가 이익률보다 낮아야 합니다. 플랫폼 리포트가 보여 주는 것은 귀속 매출이지 실제 남는 이익이 아닙니다.</p></div><div class="card"><div class="k">02</div><h3>하나의 마켓플레이스, 하나의 약점</h3><p>모든 수요가 Amazon 광고에서 나오면 모든 비용 상승이 마진에 그대로 반영됩니다. Meta, Google, AI 검색이 위험을 분산합니다.</p></div><div class="card"><div class="k">03</div><h3>아무도 모르는 소재 피로도</h3><p>전담 광고 담당자가 없으면 지친 크리에이티브와 흐트러진 예산이 숫자가 나빠질 때까지 계속 돌아갑니다.</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="ToucHigh가 돕는 방법" style="padding-top:30px">
@@ -421,7 +421,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · ToucHigh 엔진으로 측정</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · ToucHigh 엔진으로 측정</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>미국 AI 검색에서 발견되세요. 미국 소셜은 오토파일럿으로.</span>
     </div>
   </div>
@@ -429,13 +430,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +447,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static ko page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Comment une usine fait du marketing à l’export",
+  "case_label": "Cas client",
+  "case_note": "Client pilote, nom non communiqué",
+  "pics_note": "Images des sujets à titre d’illustration",
+  "back": "Retour au site",
+  "language": "Langue",
+  "step_of": "Étape {n} sur {m}",
+  "steps": [
+   "Analyser les concurrents",
+   "Définir la stratégie",
+   "Créer le contenu",
+   "Publier selon le plan",
+   "Répondre aux demandes",
+   "Transmettre le prospect"
+  ],
+  "we": "Nous faisons",
+  "you": "Vous faites",
+  "get": "Vous recevez",
+  "side": [
+   {
+    "we": "Notre moteur d’IA lit les publications et publicités de 8 concurrents étrangers au plus : ce qui fait réagir et ce que demandent les acheteurs",
+    "you": "Nous indiquer vos produits et marchés cibles, et nous nommer administrateurs de vos comptes sociaux, sans échange de mot de passe",
+    "get": "Une analyse des concurrents : les sujets qu’ils traitent beaucoup et ceux qu’ils effleurent",
+    "when": "Dès le mois 1, mise à jour chaque mois"
+   },
+   {
+    "we": "L’équipe stratégie fixe trois axes de contenu, rédige le rapport de stratégie mensuel et prépare le calendrier de contenu du mois suivant",
+    "you": "Le lire et nous dire ce qui ne vous convient pas",
+    "get": "Un rapport de stratégie chaque mois, avec le calendrier de contenu du mois suivant, qui indique ce qui est publié chaque jour",
+    "when": "Vers le 15 de chaque mois"
+   },
+   {
+    "we": "Rédiger les textes en anglais, créer les visuels, monter les vidéos, ajouter les sous-titres et la voix off en anglais",
+    "you": "Tourner un lot d’images selon notre liste de plans. Un téléphone suffit",
+    "get": "15 publications en anglais et 15 vidéos courtes par mois",
+    "when": "Tout le mois"
+   },
+   {
+    "we": "Publier selon le calendrier que vous avez validé et entretenir les comptes au quotidien",
+    "you": "Relire le calendrier une fois par mois et demander les changements voulus",
+    "get": "Les contenus paraissent sur vos propres comptes sociaux, aux dates du calendrier",
+    "when": "Vous validez entre le 16 et le 21, et nous publions le mois suivant"
+   },
+   {
+    "we": "Répondre aux commentaires et messages, et ne faire que trois choses : saluer l’acheteur, cerner son besoin, obtenir ses coordonnées",
+    "you": "Répondre aux questions de prix, de quantité minimale et de délai",
+    "get": "Un prospect : le nom de l’acheteur et un moyen de le joindre, avec les besoins qu’il nous a indiqués",
+    "when": "Tout le mois"
+   },
+   {
+    "we": "Enregistrer le prospect et le transmettre à votre équipe commerciale. Faire le bilan du mois et fixer les prochains sujets",
+    "you": "Prendre en main l’acheteur : devis, négociation et conclusion",
+    "get": "Le nom de chaque acheteur étranger et un moyen de le joindre, plus un bilan mensuel des données : publications, portée, engagement et prospects",
+    "when": "Prospects dès leur arrivée, bilan vers le 15"
+   }
+  ],
+  "q": [
+   "Quel sujet les concurrents traitent-ils le moins ?",
+   "Qu’est-ce qui inquiète l’acheteur, et quel contenu y répond ?",
+   "Quel support convient à ce contenu ?",
+   "Le calendrier du mois prochain attend votre validation",
+   "Un acheteur a vu le contenu et a envoyé un message. Que répondre ?",
+   "Transmettez ce prospect à votre équipe commerciale"
+  ],
+  "hint": [
+   "Ce ne sont que quelques sujets. Cliquez sur l’un d’eux pour voir combien de publications les concurrents y ont consacrées.",
+   "Cliquez sur un acheteur, puis sur son inquiétude, puis sur le contenu qui y répond.",
+   "Choisissez un support pour chaque contenu d’exemple. N’utilisez que de vrais supports de l’usine.",
+   "Le mois entier est planifié. Voici trois contenus à titre d’exemple. Pour chacun, cliquez sur « Valider » ou « Faire modifier ».",
+   "Choisissez la meilleure des deux réponses.",
+   "Cliquez sur « Transmettre au commercial »."
+  ],
+  "why": [
+   "Observer d’abord, agir ensuite. Nous commençons par les sujets qui intéressent les acheteurs et que les concurrents traitent à peine.",
+   "Rien n’est publié au hasard. Chaque contenu répond à une inquiétude de l’acheteur.",
+   "De vrais produits et un véritable atelier sont les supports les plus convaincants d’une usine.",
+   "Rien n’est publié avant votre validation.",
+   "Nous répondons en anglais aux commentaires et messages. Les questions de prix, de quantité minimale et de délai vous sont transmises.",
+   "Nous amenons l’acheteur jusqu’à votre équipe commerciale. La commande, c’est à vous de la gagner."
+  ],
+  "next": "Suivant",
+  "prev": "Retour",
+  "help": "Voir le résultat",
+  "peers": "concurrents",
+  "days": "jours",
+  "posts": "publications",
+  "topic_posts": "{n} publ.",
+  "gap_tag": "Le moins traité",
+  "crowded": "Les concurrents ont déjà mis en ligne {n} publications sur ce sujet : ce n’est donc pas celui qu’ils traitent le moins. Nous pouvons l’utiliser, mais sous un autre angle. Essayez un autre sujet.",
+  "buyers": "Acheteurs étrangers",
+  "concerns": "Ce qui les inquiète",
+  "pillars": "Axes de contenu",
+  "pick_buyer": "Choisissez d’abord un acheteur",
+  "pick_concern": "Choisissez ensuite son inquiétude",
+  "pick_pillar": "Choisissez maintenant le contenu qui y répond",
+  "wrong_concern": "Pas tout à fait. Cette question correspond mieux à un autre acheteur : {x}.",
+  "wrong_pillar": "Pas tout à fait. Cet axe répond à une autre inquiétude : « {x} »",
+  "three_done": "Vous avez trouvé une combinaison, l’équipe stratégie les deux autres. Le contenu du mois prochain s’appuie sur ces trois axes.",
+  "formats": [
+   "Publication",
+   "Vidéo courte",
+   "Article du site"
+  ],
+  "material": "Supports",
+  "trap_ai": "Image d’atelier créée par IA",
+  "trap_web": "Photo d’un concurrent prise sur le web",
+  "questions": "Questions fréquentes des acheteurs",
+  "wrong_ai": "Pas cette image. Nous n’utilisons pas l’IA pour inventer des produits, des équipements ou des personnes. Les acheteurs veulent voir la réalité.",
+  "wrong_web": "Pas cette image. La photo d’une autre usine ne prouve rien sur la vôtre, et elle présente un risque de droits d’auteur.",
+  "wrong_mat": "Ce support est authentique, mais il convient mieux à un autre contenu. Regardez la ligne sous le titre et choisissez à nouveau.",
+  "right_mat": "C’est le bon. Passons au contenu suivant.",
+  "mats_done": "Les trois sont complets. Chaque mois, nous créons ainsi 15 publications et 15 vidéos courtes, et nous transformons les questions des acheteurs en articles pour votre site.",
+  "calendar": "Calendrier de contenu du mois prochain (exemple)",
+  "weekdays": [
+   "Lun",
+   "Mar",
+   "Mer",
+   "Jeu",
+   "Ven",
+   "Sam",
+   "Dim"
+  ],
+  "day": "Le {n}",
+  "st_wait": "À valider",
+  "st_ok": "Validé",
+  "st_fix": "En correction",
+  "st_live": "Programmé",
+  "approve": "Valider",
+  "change": "Faire modifier",
+  "change_q": "Que faut-il modifier ?",
+  "changes": [
+   "L’image",
+   "Le texte",
+   "La date"
+  ],
+  "change_got": "C’est noté : « {x} ». Nous faisons la modification et vous la montrons. Rien n’est publié avant votre validation.",
+  "change_back": "C’est modifié. Merci d’y jeter un nouveau coup d’œil.",
+  "cal_done": "Les trois sont validés et partent à la date prévue. Nous commençons généralement par Facebook et Instagram.",
+  "sim": "Exemple simulé avec un acheteur fictif",
+  "ours": "Notre réponse",
+  "ticks": [
+   "Saluer",
+   "Cerner le besoin",
+   "Obtenir les coordonnées"
+  ],
+  "wrong_reply1": "Il est trop tôt pour parler d’argent. Nous n’avons pas encore demandé ce dont l’acheteur a besoin : votre équipe commerciale ne pourrait pas établir un devis juste.",
+  "wrong_reply2": "Nous ne disons jamais cela. Prix, quantité minimale et délai : c’est à vous de répondre. Nous ne faisons pas de devis et ne négocions pas à votre place.",
+  "right_reply1": "Exact. On salue d’abord, puis on demande ce dont l’acheteur a besoin.",
+  "right_reply2": "Exact. Pour le prix, c’est votre équipe commerciale qui répond. Nous demandons d’abord les coordonnées de l’acheteur.",
+  "chat_done": "Les trois choses sont faites. Nous avons le nom de l’acheteur et un moyen de le joindre. C’est ce que nous appelons un prospect.",
+  "lead": "Prospect",
+  "lead_fields": [
+   "Nom",
+   "Type d’acheteur",
+   "Besoin",
+   "Quantité",
+   "Contact",
+   "Origine"
+  ],
+  "lead_from": "Message Facebook",
+  "lead_note": "Un prospect, c’est un nom et un moyen de joindre l’acheteur",
+  "send": "Transmettre au commercial",
+  "sent": "Transmis à votre équipe commerciale",
+  "sales": "Votre équipe commerciale",
+  "sales_steps": [
+   "Devis",
+   "Négociation",
+   "Conclusion"
+  ],
+  "sales_note": "Ces trois étapes restent entre vos mains. Nous ne promettons aucune commande.",
+  "month": "Comment se déroule un mois complet",
+  "month_steps": [
+   [
+    "Vers le 15",
+    "Rapport de stratégie, calendrier du mois suivant, bilan des données du mois précédent"
+   ],
+   [
+    "Du 16 au 21",
+    "Vous validez le calendrier du mois suivant"
+   ],
+   [
+    "Tout le mois",
+    "Publier, répondre aux demandes, transmettre les prospects"
+   ]
+  ],
+  "yours": "Vous faites trois choses par mois",
+  "yours_list": [
+   "Valider le calendrier une fois",
+   "Tourner un lot d’images",
+   "Prendre en main les acheteurs qui demandent un devis"
+  ],
+  "real": "L’analyse que nous avons faite pour ce client",
+  "real_posts": "publications de concurrents",
+  "real_searches": "recherches, menées comme le ferait un acheteur",
+  "real_pillars": "axes de contenu",
+  "real_plan": "sujets clés dans un plan de 13 semaines",
+  "cta_h": "À quoi cela ressemblerait-il pour votre usine ?",
+  "promise": "200 prospects garantis en trois mois, et remboursement si vous n’êtes pas satisfait",
+  "book": "Réserver un appel",
+  "price": "Voir l’offre et le prix",
+  "another": "Voir un autre cas",
+  "topics_h": "Sujets",
+  "bot": "Bot ToucHigh",
+  "got": "Compris",
+  "mute": "Masquer les conseils",
+  "unmute": "Afficher les conseils automatiquement",
+  "yes": "C'est celui-là.",
+  "replay": "Rejouer",
+  "close": "Fermer",
+  "reach": "Portée",
+  "engage": "Engagement",
+  "result": "Résultats"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Usine de batteries pour téléphones",
+   "intro": "Fabrique des batteries de rechange et les vend aux réparateurs, grossistes et acheteurs en marque propre à l’étranger.",
+   "topics": [
+    "Batteries externes, chargeurs rapides et protection du téléphone",
+    "Accessoires en gros pour boutiques de téléphonie",
+    "Publications qui mentionnent une usine",
+    "Batteries de téléphone pour grossistes et réparateurs"
+   ],
+   "gap": "Quatre concurrents ont mis en ligne 1 231 publications, et aucune ne parle de batteries de téléphone aux grossistes ou aux réparateurs. Le contenu de cette usine met donc ce sujet en avant.",
+   "buyers": [
+    [
+     "Gérant d’une boutique de réparation",
+     "Change des batteries chaque semaine"
+    ],
+    [
+     "Grossiste en pièces détachées",
+     "Beaucoup de modèles, réassort chaque mois"
+    ],
+    [
+     "Acheteur en marque propre",
+     "Veut une batterie à son propre nom"
+    ]
+   ],
+   "concerns": [
+    "Les batteries livrées auront-elles le modèle et la capacité annoncés ?",
+    "Il y a tant de modèles. Un seul fournisseur peut-il les couvrir ?",
+    "Est-ce une usine ou un intermédiaire ?"
+   ],
+   "pillars": [
+    [
+     "Des batteries que l’acheteur peut vérifier",
+     "Modèle, capacité nominale et grade des cellules, ligne par ligne"
+    ],
+    [
+     "Tous les modèles sur une seule liste",
+     "De l’iPhone 6 au 17 Pro Max, 39 modèles"
+    ],
+    [
+     "Un atelier que l’acheteur peut voir",
+     "Enduction des électrodes et assemblage, filmés pour les acheteurs"
+    ]
+   ],
+   "why": [
+    "Les réparateurs redoutent un produit différent de l’annonce, que le client rapporte. Des données qu’ils peuvent vérifier avant de commander valent mieux que les mots « bonne qualité ».",
+    "Les grossistes se réapprovisionnent par modèle. Envoyez-leur une seule liste, et ils savent tout de suite ce que vous pouvez couvrir.",
+    "Les acheteurs en marque propre ont besoin d’un fabricant capable de les livrer pendant des années. Voir la ligne de production les convainc plus qu’une affirmation."
+   ],
+   "mats": [
+    "Photo produit de la batterie",
+    "Vidéo de la ligne d’enduction"
+   ],
+   "needs": [
+    "Modèle et capacité nominale, avec une photo où l’étiquette est bien lisible",
+    "15 secondes qui montrent comment une batterie est fabriquée",
+    "Réponses à ce que les acheteurs cherchent avant de commander"
+   ],
+   "tr": {
+    "post": "Examinez la batterie avant de la commander.",
+    "video": "Elle finira dans un téléphone.",
+    "article": "Comment vérifier un fournisseur de batteries de téléphone avant votre première commande",
+    "alt": [
+     "Modèle. Capacité. Grade des cellules. Vérifiez les trois.",
+     "Une batterie de téléphone commence ici.",
+     "Batteries de téléphone : cinq questions à poser au fournisseur"
+    ],
+    "chat": [
+     [
+      "Bonjour, fournissez-vous des batteries d’iPhone ? J’ai deux boutiques de réparation.",
+      "Bonjour, merci pour votre message ! Oui, nous en fournissons. De quels modèles avez-vous le plus besoin, et combien par mois environ ?",
+      "Bonjour ! Voici notre liste de prix. Combien de cartons voulez-vous ?"
+     ],
+     [
+      "Surtout 12, 13 et 14, environ 300 par mois. Quel est votre meilleur prix ?",
+      "C’est noté, merci. Notre collègue du service commercial vous enverra le devis. Sur quel numéro WhatsApp ou à quelle adresse e-mail vous joindre ?",
+      "Pour 300 pièces, nous pouvons descendre très bas. Je confirme la commande ?"
+     ],
+     [
+      "WhatsApp, c’est le mieux : +44 7700 900123. Demandez Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Gérant de deux boutiques de réparation",
+    "Batteries pour iPhone 12, 13 et 14",
+    "Environ 300 par mois"
+   ]
+  },
+  "energy-storage": {
+   "name": "Usine de batteries domestiques",
+   "intro": "Fabrique des batteries domestiques et des unités tout-en-un pour les installateurs, les grossistes et les revendeurs à l’étranger.",
+   "topics": [
+    "Coupures de courant, secours et factures réduites",
+    "Comment choisir la bonne capacité",
+    "La fiabilité du fournisseur",
+    "Vidéos de vraies commandes emballées et expédiées"
+   ],
+   "gap": "Sur les 1 420 publications des cinq concurrents, 13 seulement sont des vidéos de vraies commandes emballées ou expédiées. Cette usine a déjà des images de ce type : nous commençons donc par là.",
+   "buyers": [
+    [
+     "Installateur solaire",
+     "Choisit et pose l’équipement chez les particuliers"
+    ],
+    [
+     "Petit grossiste",
+     "Veut tester le marché avec un premier lot"
+    ],
+    [
+     "Revendeur local",
+     "Vend là où le courant est souvent coupé"
+    ]
+   ],
+   "concerns": [
+    "Les particuliers me demandent quelle capacité il leur faut, et je ne suis pas sûr",
+    "Je n’ai jamais visité cette usine. Pourquoi verser un acompte ?",
+    "En cas de coupure, que pourra-t-elle alimenter ?"
+   ],
+   "pillars": [
+    [
+     "La bonne capacité pour chaque besoin",
+     "kW et kWh, et comment dimensionner un système, avec des mots qu’un particulier comprend"
+    ],
+    [
+     "Un fournisseur que l’acheteur peut vérifier",
+     "De vraies commandes emballées et expédiées, filmées pour les acheteurs"
+    ],
+    [
+     "Ce qui marche encore pendant une coupure",
+     "Les appareils qui continuent de fonctionner, en une seule image"
+    ]
+   ],
+   "why": [
+    "Les installateurs utilisent ce contenu avec les particuliers. Plus il est clair, plus ils vous recommandent.",
+    "À des milliers de kilomètres, les acheteurs croient ce qu’ils peuvent vérifier, pas les mots « la qualité avant tout ».",
+    "Les clients du revendeur redoutent la nuit où le courant est coupé. Citer des appareils marche mieux qu’aligner des caractéristiques."
+   ],
+   "mats": [
+    "Photo de l’unité tout-en-un",
+    "Vidéo de la mise en caisse"
+   ],
+   "needs": [
+    "kW et kWh expliqués, avec une photo où la puissance et la capacité sont bien lisibles",
+    "15 secondes sur l’emballage d’une commande",
+    "Réponses à ce que cherchent les installateurs et les particuliers"
+   ],
+   "tr": {
+    "post": "6,2 kW, c’est ce qu’elle peut alimenter en même temps. 16 kWh, c’est ce qu’elle stocke.",
+    "video": "Emballé, mis en caisse, prêt à partir.",
+    "article": "kW ou kWh ? Comment choisir la capacité d’une batterie domestique",
+    "alt": [
+     "16 kWh : combien de temps pour une maison ?",
+     "Voyez comment une commande quitte l’usine.",
+     "Quelle taille de batterie pour une maison ?"
+    ],
+    "chat": [
+     [
+      "Bonjour, j’installe des systèmes solaires. Avez-vous des batteries pour les maisons ?",
+      "Bonjour, merci de nous écrire ! Oui, nous en avons. De quelle capacité vos clients ont-ils besoin en général, et dans quel pays êtes-vous ?",
+      "Bonjour ! Voici notre liste de prix complète. Choisissez un modèle, s’il vous plaît."
+     ],
+     [
+      "Environ 16 kWh, en Afrique du Sud. Quels sont le prix et le délai pour 10 unités ?",
+      "Merci, c’est très utile. Notre collègue du service commercial vous répondra sur le prix et le délai. Sur quel numéro WhatsApp ou à quelle adresse e-mail vous joindre ?",
+      "10 unités, 25 jours, et je peux vous faire une remise. Marché conclu ?"
+     ],
+     [
+      "L’e-mail, c’est le mieux : thabo@example.com. Je m’appelle Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Installateur solaire, Afrique du Sud",
+    "Batteries domestiques d’environ 16 kWh",
+    "10 unités"
+   ]
+  },
+  "bathroom": {
+   "name": "Fournisseur de salles de bains seniors",
+   "intro": "Fournit des barres d’appui, des sièges de douche et des cadres d’aide au relevage pour toilettes aux revendeurs, aux maisons de retraite et aux acheteurs en marque propre à l’étranger.",
+   "topics": [
+    "Sourcing général cuisine et salle de bains",
+    "Publications destinées aux personnes âgées",
+    "Salles de bains seniors pour acheteurs professionnels"
+   ],
+   "gap": "Quatre concurrents ont mis en ligne 202 publications, et aucune ne parle de salles de bains seniors aux acheteurs professionnels. Les 22 publications destinées aux personnes âgées viennent toutes d’un concurrent japonais, en japonais. Ce fournisseur s’adresse donc aux acheteurs professionnels, en anglais.",
+   "buyers": [
+    [
+     "Revendeur de salles de bains",
+     "Compte sur ses commerciaux pour expliquer les produits"
+    ],
+    [
+     "Acheteur en maison de retraite",
+     "A des dizaines de salles de bains à équiper"
+    ],
+    [
+     "Acheteur en marque propre",
+     "Veut sa propre gamme pour seniors"
+    ]
+   ],
+   "concerns": [
+    "Mes commerciaux sont bloqués quand les clients demandent des détails",
+    "Est-ce sûr pour les personnes âgées, et voudront-elles s’en servir ?",
+    "Qui peut le fabriquer d’après mes plans, sous ma marque ?"
+   ],
+   "pillars": [
+    [
+     "Des outils qui aident les revendeurs à vendre",
+     "Fiches techniques, guides d’achat et photos produits"
+    ],
+    [
+     "Sécurité et autonomie dans la salle de bains",
+     "Se lever, se laver assis, y aller la nuit : un geste à la fois"
+    ],
+    [
+     "Un fournisseur en marque propre que l’on peut vérifier",
+     "Fabrication selon vos plans et avec votre logo, échantillons à voir au showroom sur rendez-vous"
+    ]
+   ],
+   "why": [
+    "Les revendeurs ont du mal à expliquer le produit. Des fiches et des modes d’emploi tout prêts leur servent immédiatement.",
+    "Les personnes âgées ne veulent pas être traitées comme des malades. Le contenu montre ce qu’elles peuvent encore faire et ne leur fait jamais peur avec les chutes.",
+    "Les acheteurs en marque propre demandent d’abord si vous pouvez travailler d’après un plan et montrer un échantillon. Le prix vient ensuite."
+   ],
+   "mats": [
+    "Photo du cadre de toilettes",
+    "Photo de la barre relevable"
+   ],
+   "needs": [
+    "Un geste : se lever des toilettes, avec une photo où les accoudoirs sont bien visibles",
+    "15 secondes sur l’endroit où poser une barre quand il n’y a pas de mur à côté des toilettes",
+    "Réponses à ce que cherchent les familles et les acheteurs"
+   ],
+   "tr": {
+    "post": "Se lever, à sa façon.",
+    "video": "Pas de mur à côté des toilettes ? Cette barre se relève et se fixe au mur de derrière.",
+    "article": "Quelle aide technique de salle de bains pour quel besoin",
+    "alt": [
+     "Un appui pour se lever.",
+     "Baissée quand il faut. Relevée le reste du temps.",
+     "Barre d’appui ou siège de douche ? Comment choisir"
+    ],
+    "chat": [
+     [
+      "Bonjour, nous gérons cinq maisons de retraite. Fournissez-vous des barres d’appui et des sièges de douche ?",
+      "Bonjour, merci de nous avoir contactés ! Oui, nous en fournissons. Quelles pièces équipez-vous, et combien environ ?",
+      "Bonjour ! Oui. Merci de verser un acompte et nous commençons."
+     ],
+     [
+      "Environ 60 salles de bains, à partir du printemps. Quelle est la quantité minimale, et quel est le prix ?",
+      "Merci. Notre collègue du service commercial vous répondra sur la quantité minimale et le prix. À quelle adresse e-mail ou sur quel numéro WhatsApp vous joindre ?",
+      "Minimum 100 pièces. Je peux vous faire 20 % de remise aujourd’hui."
+     ],
+     [
+      "Écrivez à helen@example.com, s’il vous plaît. Je suis Helen, du service achats."
+     ]
+    ]
+   },
+   "lead": [
+    "Acheteuse pour cinq maisons de retraite",
+    "Barres d’appui et sièges de douche",
+    "Environ 60 salles de bains"
+   ]
+  }
+ }
+}

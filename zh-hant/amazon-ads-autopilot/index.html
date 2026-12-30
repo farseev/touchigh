@@ -356,7 +356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="問題">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">問題</div><h2>把廣告交給AI不難，難的是知道該交什麼。</h2><p class="lead">亞馬遜的AI廣告智慧代理和自動投放讓開廣告變得很簡單；但沒有策略和護欄，花超利潤也同樣簡單。</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>ACoS高於利潤率就是虧損</h3><p>亞馬遜官方說明：要保持盈利，ACoS必須低於利潤率。平台報表顯示的是歸因銷售額，不是到手利潤。</p></div><div class="card"><div class="k">02</div><h3>只靠一個平台，風險集中</h3><p>當所有需求都來自亞馬遜廣告時，每一次成本上漲都直接壓在利潤上。Meta、Google和AI搜尋可以分散風險。</p></div><div class="card"><div class="k">03</div><h3>素材疲勞沒人盯</h3><p>沒有專職廣告人員時，疲勞的素材和跑偏的預算會一直跑下去，等發現時資料已經很難看。</p></div></div>
+<div class="sec-head"><div class="eyebrow">問題</div><h2>把廣告交給AI不難，難的是知道該交什麼。</h2><p class="lead">亞馬遜的AI廣告智慧代理和自動投放讓開廣告變得很簡單；但沒有策略和護欄，花超利潤也同樣簡單。</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>ACoS高於利潤率就是虧損</h3><p>要保持盈利，ACoS必須低於利潤率。平台報表顯示的是歸因銷售額，不是到手利潤。</p></div><div class="card"><div class="k">02</div><h3>只靠一個平台，風險集中</h3><p>當所有需求都來自亞馬遜廣告時，每一次成本上漲都直接壓在利潤上。Meta、Google和AI搜尋可以分散風險。</p></div><div class="card"><div class="k">03</div><h3>素材疲勞沒人盯</h3><p>沒有專職廣告人員時，疲勞的素材和跑偏的預算會一直跑下去，等發現時資料已經很難看。</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="ToucHigh怎麼幫您" style="padding-top:30px">
@@ -421,7 +421,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>@2026 ToucHigh 資料由ToucHigh引擎測得</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · 資料由ToucHigh引擎測得</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>被美國AI搜尋發現，讓美國社群自動運轉。</span>
     </div>
   </div>
@@ -429,13 +430,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +447,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static zh-Hant page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Lihat pemasaran antarabangsa sebuah kilang",
+  "case_label": "Kajian kes",
+  "case_note": "Pelanggan perintis, nama dirahsiakan",
+  "pics_note": "Gambar topik hanya ilustrasi",
+  "back": "Kembali ke laman web",
+  "language": "Bahasa",
+  "step_of": "Langkah {n} daripada {m}",
+  "steps": [
+   "Baca pesaing",
+   "Tetapkan strategi",
+   "Hasilkan kandungan",
+   "Siar mengikut pelan",
+   "Balas pertanyaan",
+   "Serahkan prospek"
+  ],
+  "we": "Kami lakukan",
+  "you": "Anda lakukan",
+  "get": "Anda terima",
+  "side": [
+   {
+    "we": "Enjin AI kami membaca hantaran dan iklan daripada maksimum 8 pesaing antarabangsa: kandungan mana yang mendapat interaksi, dan apa yang ditanya oleh pembeli",
+    "you": "Beritahu kami produk dan pasaran sasaran anda, dan tambah kami sebagai pentadbir akaun media sosial anda, tanpa bertukar kata laluan",
+    "get": "Analisis pesaing: topik yang kerap mereka bincangkan, dan topik yang hampir tidak mereka sentuh",
+    "when": "Bermula pada bulan pertama, dikemas kini setiap bulan"
+   },
+   {
+    "we": "Pasukan strategi menetapkan tiga hala tuju kandungan, menulis laporan strategi bulanan dan merancang kalendar kandungan bulan depan",
+    "you": "Baca, kemudian beritahu kami jika ada yang tidak anda setujui",
+    "get": "Laporan strategi setiap bulan, berserta kalendar kandungan bulan depan yang menunjukkan apa yang disiarkan pada setiap tarikh",
+    "when": "Sekitar 15 haribulan setiap bulan"
+   },
+   {
+    "we": "Menulis teks bahasa Inggeris, mereka bentuk hantaran, menyunting video, serta menambah sari kata bahasa Inggeris dan alih suara",
+    "you": "Rakam satu set bahan mengikut senarai kami. Telefon sudah memadai",
+    "get": "15 hantaran bahasa Inggeris dan 15 video pendek sebulan",
+    "when": "Sepanjang bulan"
+   },
+   {
+    "we": "Menyiar mengikut kalendar yang anda luluskan, dan menjaga akaun setiap hari",
+    "you": "Semak kalendar sebulan sekali dan beritahu jika ada yang perlu diubah",
+    "get": "Kandungan disiarkan di akaun media sosial anda sendiri, mengikut tarikh dalam kalendar",
+    "when": "Anda menyemak antara 16 dan 21 haribulan, dan kami menyiar pada bulan berikutnya"
+   },
+   {
+    "we": "Membalas komen dan mesej, dan hanya melakukan tiga perkara: menyapa, bertanya keperluan, mendapatkan butiran hubungan",
+    "you": "Jawab soalan tentang harga, kuantiti pesanan minimum dan tempoh penghantaran",
+    "get": "Satu prospek: nama pembeli dan satu cara untuk menghubunginya, berserta keperluan yang diberitahunya",
+    "when": "Sepanjang bulan"
+   },
+   {
+    "we": "Merekod prospek dan menyerahkannya kepada pasukan jualan anda. Menyemak hasil bulan itu dan menetapkan topik berikutnya",
+    "you": "Uruskan pembeli: sebut harga, rundingan dan urus niaga",
+    "get": "Nama setiap pembeli antarabangsa dan satu cara untuk menghubunginya, berserta semakan data bulanan: hantaran, capaian, interaksi dan prospek",
+    "when": "Prospek diserahkan terus, semakan sekitar 15 haribulan"
+   }
+  ],
+  "q": [
+   "Topik mana yang paling jarang dibincangkan oleh pesaing?",
+   "Apa kerisauan pembeli? Kandungan mana jawapannya?",
+   "Bahan mana yang sesuai untuk kandungan ini?",
+   "Kalendar kandungan bulan depan sedia untuk semakan anda",
+   "Pembeli melihat kandungan lalu menghantar mesej. Bagaimana membalasnya?",
+   "Serahkan prospek ini kepada pasukan jualan anda"
+  ],
+  "hint": [
+   "Ini hanya sebahagian daripada topik. Pilih satu untuk melihat berapa banyak hantaran yang dibuat oleh pesaing.",
+   "Pilih seorang pembeli, kemudian kerisauannya, kemudian kandungan yang menjawabnya.",
+   "Pilih satu bahan untuk setiap contoh kandungan. Gunakan bahan sebenar kilang sahaja.",
+   "Kandungan sebulan penuh sudah dirancang. Ini tiga daripadanya sebagai contoh. Untuk setiap satu, tekan “Luluskan” atau “Minta pindaan”.",
+   "Pilih balasan yang lebih sesuai antara dua pilihan ini.",
+   "Tekan “Serahkan kepada pasukan jualan”."
+  ],
+  "why": [
+   "Fahami dahulu, kemudian bertindak. Kami bermula dengan topik yang diminati pembeli tetapi jarang dibincangkan oleh pesaing.",
+   "Tiada apa yang disiarkan sesuka hati. Setiap kandungan menjawab satu kerisauan pembeli.",
+   "Produk sebenar dan bengkel sebenar ialah bahan paling meyakinkan yang ada pada sebuah kilang.",
+   "Tiada apa disiarkan sebelum anda luluskan.",
+   "Kami membalas komen dan mesej dalam bahasa Inggeris. Soalan tentang harga, kuantiti pesanan minimum dan tempoh penghantaran kami serahkan kepada anda.",
+   "Kami membawa pembeli kepada pasukan jualan anda. Tentang pesanan, anda yang berunding."
+  ],
+  "next": "Seterusnya",
+  "prev": "Kembali",
+  "help": "Lihat hasil",
+  "peers": "pesaing",
+  "days": "hari",
+  "posts": "hantaran",
+  "topic_posts": "{n} hantaran",
+  "gap_tag": "Paling jarang",
+  "crowded": "Pesaing sudah membuat {n} hantaran tentang topik ini, jadi ini bukan topik yang paling jarang mereka bincangkan. Topik ini masih boleh digunakan, dengan sudut yang berbeza. Cuba topik lain.",
+  "buyers": "Pembeli antarabangsa",
+  "concerns": "Kerisauan mereka",
+  "pillars": "Hala tuju kandungan",
+  "pick_buyer": "Pilih seorang pembeli dahulu",
+  "pick_concern": "Kemudian pilih kerisauannya",
+  "pick_pillar": "Sekarang pilih kandungan yang menjawabnya",
+  "wrong_concern": "Kurang tepat. Soalan itu lebih sesuai untuk pembeli lain: {x}.",
+  "wrong_pillar": "Kurang tepat. Hala tuju ini menjawab kerisauan yang lain: “{x}”",
+  "three_done": "Anda memadankan satu set, dan pasukan strategi memadankan dua set lagi. Kandungan bulan depan dibina berdasarkan ketiga-tiga hala tuju ini.",
+  "formats": [
+   "Hantaran",
+   "Video pendek",
+   "Artikel laman web"
+  ],
+  "material": "Bahan",
+  "trap_ai": "Gambar bengkel janaan AI",
+  "trap_web": "Gambar pesaing dari internet",
+  "questions": "Soalan lazim pembeli",
+  "wrong_ai": "Bukan yang ini. Kami tidak menggunakan AI untuk mencipta produk, peralatan atau orang yang tidak wujud. Pembeli mahu melihat yang sebenar.",
+  "wrong_web": "Bukan yang ini. Gambar milik pihak lain tidak membuktikan apa-apa tentang anda, dan ada risiko hak cipta.",
+  "wrong_mat": "Bahan ini memang sebenar, tetapi lebih sesuai untuk kandungan lain. Lihat keterangan di bawah tajuk ini dan pilih sekali lagi.",
+  "right_mat": "Sesuai. Kandungan seterusnya.",
+  "mats_done": "Ketiga-tiganya sudah dipadankan. Setiap bulan kami menghasilkan 15 hantaran dan 15 video pendek dengan cara ini, dan mengolah soalan pembeli menjadi artikel di laman web anda.",
+  "calendar": "Kalendar kandungan bulan depan (contoh)",
+  "weekdays": [
+   "Isn",
+   "Sel",
+   "Rab",
+   "Kha",
+   "Jum",
+   "Sab",
+   "Ahd"
+  ],
+  "day": "{n} haribulan",
+  "st_wait": "Untuk semakan",
+  "st_ok": "Diluluskan",
+  "st_fix": "Sedang dipinda",
+  "st_live": "Dijadualkan",
+  "approve": "Luluskan",
+  "change": "Minta pindaan",
+  "change_q": "Apa yang perlu dipinda?",
+  "changes": [
+   "Tukar gambar",
+   "Ubah teks",
+   "Tukar tarikh"
+  ],
+  "change_got": "Kami catat: {x}. Kami akan meminda dan menunjukkannya semula kepada anda. Tiada apa disiarkan sehingga anda luluskan.",
+  "change_back": "Sudah dipinda. Sila lihat sekali lagi.",
+  "cal_done": "Ketiga-tiganya sudah diluluskan dan akan disiarkan mengikut tarikhnya. Biasanya kami bermula dengan Facebook dan Instagram.",
+  "sim": "Contoh simulasi dengan pembeli rekaan",
+  "ours": "Balasan kami",
+  "ticks": [
+   "Sapa pembeli",
+   "Tanya keperluan",
+   "Minta butiran hubungan"
+  ],
+  "wrong_reply1": "Terlalu awal untuk bercakap tentang wang. Kami belum bertanya keperluan pembeli, jadi pasukan jualan anda belum dapat memberi sebut harga yang tepat.",
+  "wrong_reply2": "Kami tidak pernah berkata begini. Tentang harga, kuantiti pesanan minimum dan tempoh penghantaran, anda yang menjawab. Kami tidak memberi sebut harga atau berunding bagi pihak anda.",
+  "right_reply1": "Betul. Sapa dahulu, kemudian tanya apa yang diperlukan oleh pembeli.",
+  "right_reply2": "Betul. Tentang harga, pasukan jualan anda yang menjawab. Kami meminta butiran hubungan pembeli dahulu.",
+  "chat_done": "Ketiga-tiganya selesai. Kami sudah ada nama pembeli dan satu cara untuk menghubunginya. Itulah prospek.",
+  "lead": "Prospek",
+  "lead_fields": [
+   "Nama",
+   "Jenis pembeli",
+   "Keperluan",
+   "Kuantiti",
+   "Butiran hubungan",
+   "Sumber"
+  ],
+  "lead_from": "Mesej Facebook",
+  "lead_note": "Prospek bermaksud nama dan satu cara untuk menghubungi pembeli",
+  "send": "Serahkan kepada pasukan jualan",
+  "sent": "Sudah diserahkan kepada pasukan jualan anda",
+  "sales": "Pasukan jualan anda",
+  "sales_steps": [
+   "Sebut harga",
+   "Rundingan",
+   "Urus niaga"
+  ],
+  "sales_note": "Tiga langkah ini kekal di tangan anda. Kami tidak menjanjikan pesanan.",
+  "month": "Aliran kerja dalam sebulan",
+  "month_steps": [
+   [
+    "Sekitar 15 haribulan",
+    "Laporan strategi, kalendar kandungan bulan depan, semakan data bulan lalu"
+   ],
+   [
+    "16–21 haribulan",
+    "Anda menyemak kalendar bulan depan"
+   ],
+   [
+    "Sepanjang bulan",
+    "Menyiar, membalas pertanyaan, menyerahkan prospek"
+   ]
+  ],
+  "yours": "Tiga perkara yang anda lakukan setiap bulan",
+  "yours_list": [
+   "Menyemak kalendar sekali",
+   "Merakam satu set bahan",
+   "Menguruskan pembeli yang meminta sebut harga"
+  ],
+  "real": "Analisis yang kami buat untuk pelanggan ini",
+  "real_posts": "hantaran pesaing",
+  "real_searches": "carian, mengikut cara pembeli mencari",
+  "real_pillars": "hala tuju kandungan",
+  "real_plan": "topik utama dalam pelan 13 minggu",
+  "cta_h": "Bagaimana pula untuk kilang anda?",
+  "promise": "200 prospek dijamin dalam tiga bulan, dan wang dikembalikan jika anda tidak berpuas hati",
+  "book": "Tempah panggilan",
+  "price": "Lihat pakej dan harga",
+  "another": "Lihat kes lain",
+  "topics_h": "Topik",
+  "bot": "ToucHigh bot",
+  "got": "Faham",
+  "mute": "Sembunyikan tip",
+  "unmute": "Papar tip secara automatik",
+  "yes": "Itulah dia.",
+  "replay": "Main semula",
+  "close": "Tutup",
+  "reach": "Capaian",
+  "engage": "Penglibatan",
+  "result": "Hasil"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Kilang bateri telefon",
+   "intro": "Membuat bateri gantian telefon untuk kedai pembaikan, pemborong dan pembeli jenama sendiri di luar negara.",
+   "topics": [
+    "Bank kuasa, pengecas pantas dan pelindung telefon",
+    "Aksesori borong untuk kedai telefon",
+    "Hantaran yang menyebut kilang",
+    "Bateri telefon untuk pemborong dan kedai pembaikan"
+   ],
+   "gap": "Empat pesaing membuat 1,231 hantaran, dan tiada satu pun tentang bateri telefon untuk pemborong atau kedai pembaikan. Oleh itu, kandungan kilang ini mengutamakan topik tersebut.",
+   "buyers": [
+    [
+     "Pemilik kedai pembaikan",
+     "Menukar bateri setiap minggu"
+    ],
+    [
+     "Pemborong alat ganti",
+     "Banyak model, tambah stok setiap bulan"
+    ],
+    [
+     "Pembeli jenama sendiri",
+     "Mahu bateri dengan jenamanya sendiri"
+    ]
+   ],
+   "concerns": [
+    "Adakah model dan kapasiti bateri yang tiba sama seperti yang dinyatakan?",
+    "Modelnya banyak sekali. Bolehkah satu pembekal memenuhi semuanya?",
+    "Ini kilang atau orang tengah?"
+   ],
+   "pillars": [
+    [
+     "Bateri yang boleh disemak pembeli",
+     "Model, kapasiti terkadar dan gred sel, ditulis baris demi baris"
+    ],
+    [
+     "Semua model dalam satu senarai",
+     "iPhone 6 hingga 17 Pro Max, 39 model"
+    ],
+    [
+     "Bengkel yang boleh dilihat pembeli",
+     "Penyalutan elektrod dan pemasangan bateri, dirakam untuk pembeli"
+    ]
+   ],
+   "why": [
+    "Kedai pembaikan takut barang tidak seperti yang dinyatakan, lalu dipulangkan pelanggan. Fakta yang boleh disemak sebelum membuat pesanan lebih meyakinkan daripada kata-kata “kualiti bagus”.",
+    "Pemborong menambah stok mengikut model. Hantar satu senarai, dan mereka terus tahu apa yang boleh anda bekalkan.",
+    "Pembeli jenama sendiri memerlukan pengeluar yang boleh membekal bertahun-tahun. Melihat barisan pengeluaran lebih meyakinkan daripada sekadar dakwaan."
+   ],
+   "mats": [
+    "Gambar produk bateri",
+    "Rakaman barisan penyalutan elektrod"
+   ],
+   "needs": [
+    "Model dan kapasiti terkadar, dengan gambar yang menunjukkan label dengan jelas",
+    "15 saat yang menunjukkan cara bateri dibuat",
+    "Jawapan kepada apa yang dicari pembeli sebelum membuat pesanan"
+   ],
+   "tr": {
+    "post": "Kenali bateri itu sebelum anda membuat pesanan.",
+    "video": "Bateri ini akhirnya berada di dalam sebuah telefon.",
+    "article": "Cara menyemak pembekal bateri telefon sebelum pesanan pertama anda",
+    "alt": [
+     "Model. Kapasiti. Gred sel. Ketiga-tiganya boleh disemak.",
+     "Bateri telefon bermula di sini.",
+     "Hendak beli bateri telefon? Tanya pembekal lima perkara ini"
+    ],
+    "chat": [
+     [
+      "Hai, adakah anda membekalkan bateri iPhone? Saya ada dua kedai pembaikan.",
+      "Hai, terima kasih atas mesej anda! Ya, ada. Model mana yang paling anda perlukan, dan kira-kira berapa banyak sebulan?",
+      "Hai! Ini senarai harga kami. Berapa kotak yang anda mahu?"
+     ],
+     [
+      "Kebanyakannya 12, 13 dan 14, sekitar 300 sebulan. Berapa harga terbaik?",
+      "Baik, terima kasih. Kakitangan jualan kami akan menghantar sebut harga. WhatsApp atau e-mel mana yang paling mudah untuk menghubungi anda?",
+      "Untuk 300 unit, kami boleh beri harga yang sangat rendah. Boleh saya sahkan pesanan?"
+     ],
+     [
+      "WhatsApp paling mudah: +44 7700 900123. Minta bercakap dengan Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Pemilik kedai pembaikan, dua kedai",
+    "Bateri untuk iPhone 12, 13 dan 14",
+    "Sekitar 300 sebulan"
+   ]
+  },
+  "energy-storage": {
+   "name": "Kilang bateri storan rumah",
+   "intro": "Membuat bateri storan tenaga rumah dan unit all-in-one untuk pemasang, pemborong dan pengedar di luar negara.",
+   "topics": [
+    "Gangguan elektrik, kuasa sandaran dan penjimatan bil",
+    "Cara memilih kapasiti yang sesuai",
+    "Bolehkah pembekal dipercayai",
+    "Video pesanan sebenar yang dibungkus dan dihantar"
+   ],
+   "gap": "Daripada 1,420 hantaran lima pesaing, hanya 13 ialah video pesanan sebenar yang dibungkus atau dihantar. Kilang ini sudah ada rakaman seperti itu, jadi kami bermula di sini.",
+   "buyers": [
+    [
+     "Pemasang solar",
+     "Memilih dan memasang peralatan untuk pemilik rumah"
+    ],
+    [
+     "Pemborong kecil",
+     "Mahu menguji pasaran dengan stok pertama"
+    ],
+    [
+     "Pengedar tempatan",
+     "Menjual di kawasan yang kerap terputus bekalan elektrik"
+    ]
+   ],
+   "concerns": [
+    "Pemilik rumah tanya kapasiti yang diperlukan, dan saya tidak pasti",
+    "Saya tidak pernah melawat kilang ini. Mana berani saya membayar deposit?",
+    "Apabila elektrik terputus, apa yang boleh dihidupkan?"
+   ],
+   "pillars": [
+    [
+     "Kapasiti yang sesuai dengan keperluan",
+     "kW dan kWh, serta cara mengira kapasiti, dalam bahasa yang difahami pemilik rumah"
+    ],
+    [
+     "Pembekal yang boleh disemak pembeli",
+     "Pesanan sebenar yang dibungkus dan dihantar, dirakam untuk pembeli"
+    ],
+    [
+     "Apa yang masih berfungsi semasa elektrik terputus",
+     "Peralatan mana yang terus berfungsi, dalam satu gambar"
+    ]
+   ],
+   "why": [
+    "Pemasang menggunakan kandungan ini semasa bercakap dengan pemilik rumah. Semakin jelas kandungannya, semakin kerap mereka mengesyorkan anda.",
+    "Dari seberang laut, pembeli percaya pada perkara yang boleh mereka semak, bukan pada kata-kata “kualiti diutamakan”.",
+    "Pelanggan pengedar takut akan malam apabila elektrik terputus. Menyebut nama peralatan lebih berkesan daripada menyebut spesifikasi."
+   ],
+   "mats": [
+    "Foto unit all-in-one",
+    "Rakaman mengisi peti kayu"
+   ],
+   "needs": [
+    "Penerangan tentang kW dan kWh, dengan foto yang menunjukkan kuasa dan kapasiti dengan jelas",
+    "15 saat yang menunjukkan pembungkusan satu pesanan",
+    "Jawapan kepada apa yang dicari pemasang dan pemilik rumah"
+   ],
+   "tr": {
+    "post": "6.2 kW ialah kuasa yang boleh digunakan serentak. 16 kWh ialah tenaga yang boleh disimpan.",
+    "video": "Sudah dibungkus, dimasukkan ke dalam peti, sedia dihantar.",
+    "article": "kW atau kWh? Cara memilih kapasiti bateri rumah",
+    "alt": [
+     "Berapa lama 16 kWh cukup untuk sebuah rumah?",
+     "Lihat bagaimana satu pesanan meninggalkan kilang.",
+     "Berapa besar bateri rumah yang sesuai?"
+    ],
+    "chat": [
+     [
+      "Helo, saya memasang sistem solar. Adakah anda ada bateri untuk rumah?",
+      "Helo, terima kasih atas mesej anda! Ya, ada. Berapa kapasiti yang biasanya diperlukan oleh pelanggan anda, dan anda berada di negara mana?",
+      "Helo! Ini senarai harga penuh kami. Sila pilih satu."
+     ],
+     [
+      "Sekitar 16 kWh, di Afrika Selatan. Berapa harga dan tempoh penghantaran untuk 10 unit?",
+      "Terima kasih, maklumat ini sangat membantu. Kakitangan jualan kami akan menjawab tentang harga dan tempoh penghantaran. WhatsApp atau e-mel mana yang patut kami hubungi?",
+      "10 unit, 25 hari, dan saya boleh beri diskaun. Setuju?"
+     ],
+     [
+      "E-mel paling mudah: thabo@example.com. Nama saya Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Pemasang solar, Afrika Selatan",
+    "Bateri storan rumah sekitar 16 kWh",
+    "10 unit"
+   ]
+  },
+  "bathroom": {
+   "name": "Pembekal bilik air mesra warga emas",
+   "intro": "Membekalkan palang pemegang, kerusi mandi dan rangka bantu berdiri kepada pengedar, pusat jagaan warga emas dan pembeli jenama sendiri di luar negara.",
+   "topics": [
+    "Bekalan dapur dan bilik air secara umum",
+    "Hantaran untuk warga emas",
+    "Bilik air mesra warga emas untuk pembeli perniagaan"
+   ],
+   "gap": "Empat pesaing membuat 202 hantaran, dan tiada satu pun tentang bilik air mesra warga emas untuk pembeli perniagaan. Kesemua 22 hantaran untuk warga emas datang daripada satu pesaing Jepun, dalam bahasa Jepun. Oleh itu, pembekal ini menulis untuk pembeli perniagaan, dalam bahasa Inggeris.",
+   "buyers": [
+    [
+     "Pengedar kelengkapan bilik air",
+     "Bergantung pada jurujual sendiri untuk menerangkan produk"
+    ],
+    [
+     "Pegawai perolehan pusat jagaan",
+     "Ada berpuluh-puluh bilik air untuk dilengkapkan"
+    ],
+    [
+     "Pembeli jenama sendiri",
+     "Mahu rangkaian mesra warga emas dengan jenamanya sendiri"
+    ]
+   ],
+   "concerns": [
+    "Jurujual saya buntu apabila pelanggan bertanya tentang butiran",
+    "Adakah ia selamat untuk warga emas, dan mahukah mereka menggunakannya?",
+    "Siapa yang boleh membuatnya mengikut lukisan teknikal saya, dengan jenama saya?"
+   ],
+   "pillars": [
+    [
+     "Bahan yang membantu pengedar menjual",
+     "Helaian spesifikasi, panduan pemilihan dan foto produk"
+    ],
+    [
+     "Selamat dan berdikari di bilik air",
+     "Bangun berdiri, mandi sambil duduk, ke tandas pada waktu malam: diterangkan satu demi satu"
+    ],
+    [
+     "Pembekal jenama sendiri yang boleh disemak pembeli",
+     "Dibuat mengikut lukisan teknikal dan logo pembeli, sampel boleh dilihat di bilik pameran dengan temu janji"
+    ]
+   ],
+   "why": [
+    "Pengedar sukar menerangkan produk. Spesifikasi dan cara penggunaan yang sudah siap boleh terus mereka gunakan.",
+    "Warga emas tidak mahu dilayan seperti pesakit. Kandungan menunjukkan apa yang masih boleh mereka lakukan, dan tidak pernah menakut-nakutkan mereka dengan cerita terjatuh.",
+    "Pembeli jenama sendiri mula-mula bertanya sama ada anda boleh membuat mengikut lukisan teknikal dan menunjukkan sampel. Harga dibincangkan kemudian."
+   ],
+   "mats": [
+    "Gambar rangka bantu berdiri",
+    "Gambar palang pemegang lipat"
+   ],
+   "needs": [
+    "Satu pergerakan: bangun dari mangkuk tandas, dengan gambar yang menunjukkan perehat lengan dengan jelas",
+    "15 saat tentang tempat memasang palang apabila tiada dinding di sebelah mangkuk tandas",
+    "Jawapan kepada apa yang dicari keluarga dan pegawai perolehan"
+   ],
+   "tr": {
+    "post": "Bangun berdiri, dengan cara anda sendiri.",
+    "video": "Tiada dinding di sebelah mangkuk tandas? Palang ini boleh dilipat ke atas dan dipasang pada dinding di belakang.",
+    "article": "Alat bantu bilik air yang sesuai untuk setiap keperluan",
+    "alt": [
+     "Ada tempat berpaut apabila anda bangun.",
+     "Turunkan apabila perlu. Lipat apabila tidak digunakan.",
+     "Palang pemegang atau kerusi mandi? Cara memilih"
+    ],
+    "chat": [
+     [
+      "Selamat pagi, kami mengendalikan lima pusat jagaan warga emas. Adakah anda membekalkan palang pemegang dan kerusi mandi?",
+      "Selamat pagi, terima kasih kerana menghubungi kami! Ya, ada. Bilik mana yang akan dilengkapkan, dan kira-kira berapa banyak?",
+      "Selamat pagi! Ya, ada. Sila bayar deposit dan kami akan mula."
+     ],
+     [
+      "Sekitar 60 bilik air, bermula pada musim bunga. Berapa kuantiti pesanan minimum, dan berapa harganya?",
+      "Terima kasih. Kakitangan jualan kami akan menjawab tentang kuantiti pesanan minimum dan harga. E-mel atau WhatsApp mana yang paling mudah untuk anda?",
+      "Minimum 100 unit. Hari ini saya boleh beri diskaun 20%."
+     ],
+     [
+      "Sila hantar ke helen@example.com. Saya Helen, dari bahagian perolehan."
+     ]
+    ]
+   },
+   "lead": [
+    "Pegawai perolehan untuk lima pusat jagaan",
+    "Palang pemegang dan kerusi mandi",
+    "Sekitar 60 bilik air"
+   ]
+  }
+ }
+}

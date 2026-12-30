@@ -356,7 +356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="Ang problema">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">Ang problema</div><h2>Madaling ipasa sa AI ang ads. Ang mahirap ay malaman kung ano ang ipapasa.</h2><p class="lead">Pinadadali ng AI ads agent at automatic targeting ng Amazon ang paglulunsad. Kung walang strategy at guardrail, madali ring gumastos nang lampas sa margin.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Lugi ang ACoS na mas mataas sa margin</h3><p>Ayon mismo sa gabay ng Amazon, para kumita, dapat mas mababa ang ACoS kaysa sa profit margin mo. Attributed sales ang ipinapakita ng report ng platform, hindi ang aktuwal na kita.</p></div><div class="card"><div class="k">02</div><h3>Isang marketplace, isang mahinang punto</h3><p>Kapag galing lahat ng demand sa Amazon ads, bawat pagtaas ng gastos ay tumatama sa margin mo. Hinahati ng Meta, Google at AI search ang panganib.</p></div><div class="card"><div class="k">03</div><h3>Creative fatigue na walang nakakapansin</h3><p>Kapag walang may-ari ng ads, patuloy na tumatakbo ang pagod na creative at lumilihis na budget hanggang sa sumama ang mga numero.</p></div></div>
+<div class="sec-head"><div class="eyebrow">Ang problema</div><h2>Madaling ipasa sa AI ang ads. Ang mahirap ay malaman kung ano ang ipapasa.</h2><p class="lead">Pinadadali ng AI ads agent at automatic targeting ng Amazon ang paglulunsad. Kung walang strategy at guardrail, madali ring gumastos nang lampas sa margin.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Lugi ang ACoS na mas mataas sa margin</h3><p>Para kumita, dapat mas mababa ang ACoS kaysa sa profit margin mo. Attributed sales ang ipinapakita ng report ng platform, hindi ang aktuwal na kita.</p></div><div class="card"><div class="k">02</div><h3>Isang marketplace, isang mahinang punto</h3><p>Kapag galing lahat ng demand sa Amazon ads, bawat pagtaas ng gastos ay tumatama sa margin mo. Hinahati ng Meta, Google at AI search ang panganib.</p></div><div class="card"><div class="k">03</div><h3>Creative fatigue na walang nakakapansin</h3><p>Kapag walang may-ari ng ads, patuloy na tumatakbo ang pagod na creative at lumilihis na budget hanggang sa sumama ang mga numero.</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="Paano tumutulong ang ToucHigh" style="padding-top:30px">
@@ -421,7 +421,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · Sinukat gamit ang ToucHigh engine</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · Sinukat gamit ang ToucHigh engine</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>Makita sa AI search ng US. US social media na naka-autopilot.</span>
     </div>
   </div>
@@ -429,13 +430,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +447,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static fil page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

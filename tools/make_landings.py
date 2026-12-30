@@ -241,13 +241,14 @@ def build(P):
       </div>
     </div>
     <div class="foot-bot">
-      <span data-en="© 2026 ToucHigh · Measured with the ToucHigh engine" data-zh="© 2026 ToucHigh · 数据由ToucHigh引擎测得">© 2026 ToucHigh · 数据由ToucHigh引擎测得</span>
+      <span data-en="© 2026 ToucHigh · 深圳链帮科技有限公司 · Measured with the ToucHigh engine" data-zh="© 2026 ToucHigh · 深圳链帮科技有限公司 · 数据由ToucHigh引擎测得">© 2026 ToucHigh · 深圳链帮科技有限公司 · 数据由ToucHigh引擎测得</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span data-en="Get found in US AI search. Run US social on autopilot." data-zh="被美国AI搜索发现，让美国社媒自动运转。">被美国AI搜索发现，让美国社媒自动运转。</span>
     </div>
   </div>
 </footer>
 %s
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>
 """ % (t("p", P["foot_en"], P["foot_zh"], 'style="margin-top:12px;max-width:38ch;font-size:14px"'), P["key"], CAL, P["key"], SCRIPT % (CAL, P["key"]))
@@ -537,8 +538,8 @@ def amazon_body():
         "Amazon's AI ad agent and automatic targeting make it simple to launch. Without a strategy and guardrails, it is just as simple to spend past your margin.",
         "亚马逊的AI广告智能体和自动投放让开广告变得很简单；但没有策略和护栏，花超利润也同样简单。") +
         cards([
-            ("01", "ACoS above margin is a loss", "ACoS高于利润率就是亏损", "Amazon's own guidance: to stay profitable, ACoS has to sit below your profit margin. Platform reports show attributed sales, not take-home profit.",
-             "亚马逊官方说明：要保持盈利，ACoS必须低于利润率。平台报表显示的是归因销售额，不是到手利润。"),
+            ("01", "ACoS above margin is a loss", "ACoS高于利润率就是亏损", "To stay profitable, ACoS has to sit below your profit margin. Platform reports show attributed sales, not take-home profit.",
+             "要保持盈利，ACoS必须低于利润率。平台报表显示的是归因销售额，不是到手利润。"),
             ("02", "One marketplace, one point of failure", "只靠一个平台，风险集中", "When all demand comes from Amazon ads, every cost increase lands on your margin. Meta, Google and AI search spread the risk.",
              "当所有需求都来自亚马逊广告时，每一次成本上涨都直接压在利润上。Meta、Google和AI搜索可以分散风险。"),
             ("03", "Creative fatigue goes unnoticed", "素材疲劳没人盯", "Without a full-time ads person, tired creatives and drifting budgets keep running until the numbers are already bad.",
