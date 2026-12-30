@@ -15,11 +15,14 @@ What it produces (a plain static folder; upload its contents to the web root of 
     points to it.
   * ICP / public-security filing numbers, the China team's first-party tracker snippet (track.js) and
     search-engine verification tags come from tools/china_config.json and are added when filled in.
+  * What touchigh.com should say or do differently from touchigh.ai is listed in tools/china_edits.json.
+    Never edit the `china` branch by hand: the next push to main replaces it.
 
 The repo is the single source: touchigh.ai is served from main by GitHub Pages, and the GitHub Action
 .github/workflows/china-edition.yml runs this script on every push and publishes the result to the
 `china` branch (download: https://github.com/farseev/touchigh/archive/refs/heads/china.zip).
 """
+import hashlib
 import json
 import os
 import re
@@ -30,6 +33,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AI, COM = "https://touchigh.ai", "https://touchigh.com"
 CFG_FILE = os.path.join(ROOT, "tools", "china_config.json")
+EDITS_FILE = os.path.join(ROOT, "tools", "china_edits.json")
 
 # Not part of the public site (repo tooling and docs)
 SKIP_TOP = {".git", ".github", "tools", "CNAME", "AEO-GEO-README.md", "CHANGES-BLOG.md", "CHANGES-PRO.md",
@@ -113,8 +117,26 @@ def trim_language_blocks(s):
     return s
 
 
+def china_edits():
+    """tools/china_edits.json -> {file: [(find, replace)]}"""
+    out = {}
+    for e in json.load(open(EDITS_FILE, encoding="utf-8"))["edits"] if os.path.exists(EDITS_FILE) else []:
+        out.setdefault(e["file"], []).append((e["find"], e["replace"]))
+    return out
+
+
+def edit(s, rel, edits):
+    """Apply the edits of one file. Each text must be there exactly once, so an edit can't get lost without notice."""
+    for find, replace in edits:
+        if s.count(find) != 1:
+            sys.exit("china_edits.json: this text is in %s %d times instead of once: %s" % (rel, s.count(find), find[:80]))
+        s = s.replace(find, replace)
+    return s
+
+
 def main(out):
     cfg = json.load(open(CFG_FILE, encoding="utf-8")) if os.path.exists(CFG_FILE) else {}
+    edits = china_edits()
     files = [f for f in tracked_files() if f.split("/")[0] not in SKIP_TOP and os.path.exists(os.path.join(ROOT, f))]
     if os.path.exists(out):
         shutil.rmtree(out)
@@ -165,14 +187,30 @@ def main(out):
         if cfg.get(key):
             verify += '<meta name="%s" content="%s" />\n' % (name, cfg[key])
 
+    missing = sorted(set(edits) - set(files))
+    if missing:
+        sys.exit("china_edits.json: not a file of the China edition: " + ", ".join(missing))
+    # scripts and styles first: touchigh.com may cache them for 7 days, so an edited one gets a new ?v= on every page
+    edited, fresh = {}, []
+    for rel in edits:
+        if not rel.endswith(".html"):
+            edited[rel] = edit(open(os.path.join(ROOT, rel), encoding="utf-8").read(), rel, edits[rel])
+            tag = hashlib.sha256(edited[rel].encode("utf-8")).hexdigest()[:8]
+            fresh.append((re.compile(r'(/%s)(?:\?v=([\w.-]+))?(?=["\'])' % re.escape(rel)), tag))
+
     n_zh = n_en = n_html = 0
     for rel in files:
         src, dst = os.path.join(ROOT, rel), os.path.join(out, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
+        if rel in edited:
+            open(dst, "w", encoding="utf-8").write(edited[rel])
+            continue
         if not rel.endswith(".html"):
             shutil.copy2(src, dst)
             continue
-        s = open(src, encoding="utf-8").read()
+        s = edit(open(src, encoding="utf-8").read(), rel, edits.get(rel, []))
+        for ref, tag in fresh:
+            s = ref.sub(lambda m: "%s?v=%scn-%s" % (m.group(1), m.group(2) + "-" if m.group(2) else "", tag), s)
         n_html += 1
         s = trim_language_blocks(s)
         # Google Fonts -> self-hosted
@@ -218,6 +256,8 @@ def main(out):
         s = open(feed, encoding="utf-8").read()
         open(feed, "w", encoding="utf-8").write(rewrite_urls(s))
 
+    if edits:
+        print("China-only edits: " + ", ".join("%s (%d)" % (f, len(e)) for f, e in sorted(edits.items())))
     print("China edition: %d pages (%d Simplified Chinese, %d English; other languages excluded) -> %s"
           % (n_html, n_zh, n_en, out))
 

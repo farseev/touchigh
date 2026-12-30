@@ -32,8 +32,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAL = "https://calendly.com/a-touchigh/30min"
 E = html.escape
 CJK = ("zh-Hans", "zh-Hant", "ja")
-LEAD_FORM = '<script src="/assets/js/lead-form.js?v=2" defer></script>'   # raise v when the script changes: touchigh.com may cache it for 7 days
-GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">', '<script src="/assets/js/campaign-game.js?v=2" defer></script>')
+LEAD_FORM = '<script src="/assets/js/lead-form.js?v=4" defer></script>'   # raise v when the script changes: touchigh.com may cache it for 7 days
+GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=3">', '<script src="/assets/js/campaign-game.js?v=2" defer></script>')
 CSS_ID = "th-blog-chrome"
 # Width (px) below which the nav links fold into the menu button, per language: header width the language needs
 # with 14 px links (measured in Chromium, 2026-12-16) plus 10 px; never below the stylesheet's own 900 px.
@@ -122,7 +122,7 @@ def home_parts():
         cols.append(((_attr(h4, "data-zh"), _attr(h4, "data-en")),
                      [(_attr(t, "data-href-zh") or _attr(t, "href"), z, e, 'target="_blank"' in t) for t, z, e in links(n.group(1))]))
     tag = re.search(r"<footer.*?(<p\s[^>]*>)", foot, re.S).group(1)
-    bot = re.findall(r"(<span\s[^>]*data-zh=[^>]*>)", foot)[-1]
+    copy, bot = re.findall(r"(<(?:span|bdi)\s[^>]*data-zh=[^>]*>)", foot)[-2:]   # © line with the company name, tagline
     ready = s.index('data-en="Ready when you are"')
     h2 = re.search(r"(<h2\s[^>]*>)", s[ready:]).group(1)
     p = re.search(r"(<p\s[^>]*data-zh=[^>]*>)", s[ready + len(h2):]).group(1)
@@ -130,6 +130,7 @@ def home_parts():
         "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav)],
         "cols": cols,
         "tag": (_attr(tag, "data-zh"), _attr(tag, "data-en")),
+        "copy": (_attr(copy, "data-zh"), _attr(copy, "data-en")),
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),
         "cta_h": (_attr(h2, "data-zh-html"), _attr(h2, "data-en-html")),
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
@@ -202,9 +203,9 @@ def footer_html(hl):
     return ('<footer>\n  <div class="wrap">\n    <div class="foot-grid">\n'
             '      <div><a class="brand" href="%s"><img src="/touchigh-lockup-on-dark.svg" alt="ToucHigh" width="143" height="28"></a>'
             '<p style="margin-top:12px;max-width:38ch;font-size:14px">%s</p></div>\n%s\n    </div>\n'
-            '    <div class="foot-bot"><span>© 2026 ToucHigh</span>'
+            '    <div class="foot-bot"><span><bdi dir="ltr">%s</bdi></span>'
             '<a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no">粤ICP备2024295011号-4</a>'
-            '<span>%s</span></div>\n  </div>\n</footer>') % (home_url(hl), T(hl, H["tag"]), "\n".join(cols), T(hl, H["bot"]))
+            '<span>%s</span></div>\n  </div>\n</footer>') % (home_url(hl), T(hl, H["tag"]), "\n".join(cols), T(hl, H["copy"]), T(hl, H["bot"]))
 
 
 def cta(hl):

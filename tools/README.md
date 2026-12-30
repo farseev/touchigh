@@ -32,10 +32,18 @@ GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing patter
 `assets/js/ta.js` with the button's location: count this one as the conversion). Campaign builder (shown to visitors as "Try your first campaign", never as a game; engine `assets/js/campaign-game.js`,
 wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
+On touchigh.com `ta.js` passes the same events to the China team's `track.js` and to Baidu Tongji (`_trackEvent`: category
+`booking` for the booking button, form and booked meeting, `site` for the rest; label = location), so a new event needs only the `gtag` call.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
 `book_call_click`, then `lead_form_go` as the questionnaire (`WEB_FORM_URL` in that file) opens. `lead_form_open` belongs to
-the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. After changing `lead-form.js`, raise its `?v=` in
-`index.html`, `tools/blog_chrome.py` and `tools/make_landings.py`: touchigh.com may cache scripts for 7 days.
+the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. With `PUSH` set, or once the receiver at `SUBMIT_URL` answers, Chinese
+pages open our own form instead: `lead_form_open` when it opens, `generate_lead` (`form: 'booking'`) when the receiver has stored the booking
+(without receiver: when WeCom has answered), `lead_form_error` when it could not be sent. The receiver: `tools/BOOKING-API-zh.md`. After changing `lead-form.js`, raise its `?v=` in
+`index.html`, `tools/blog_chrome.py`, `tools/make_landings.py` and by hand in the Chinese legal pages: touchigh.com may cache scripts for 7 days.
+
+**Changes for touchigh.com only.** The `china` branch is built from main on every push and replaced each time, so an edit made
+in that branch is lost. Add it to `tools/china_edits.json` instead: the file, the text to find (as in this repo, there exactly once,
+otherwise the build stops) and the text to put there. Look at the result with `python3 tools/build_china.py <new folder>`: it replaces everything in that folder.
 
 Before replacing a page's HTML (a redesign, an export from a design tool), run both checks on the result:
 the `onclick` handlers, the booking code and the phone menu are easy to lose and nothing looks broken on a desktop.

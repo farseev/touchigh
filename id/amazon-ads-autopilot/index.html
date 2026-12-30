@@ -356,7 +356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="Masalahnya">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">Masalahnya</div><h2>Menyerahkan iklan ke AI itu mudah. Mengetahui apa yang diserahkan, tidak.</h2><p class="lead">Agen iklan AI Amazon dan penargetan otomatis membuat peluncuran jadi mudah. Tanpa strategi dan batasan, sama mudahnya untuk membelanjakan melebihi margin Anda.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>ACoS di atas margin berarti rugi</h3><p>Panduan Amazon sendiri: agar tetap untung, ACoS harus berada di bawah margin laba Anda. Laporan platform menunjukkan penjualan yang diatribusikan, bukan laba bersih yang Anda bawa pulang.</p></div><div class="card"><div class="k">02</div><h3>Satu marketplace, satu titik lemah</h3><p>Saat semua permintaan datang dari iklan Amazon, setiap kenaikan biaya langsung menekan margin Anda. Meta, Google, dan pencarian AI menyebarkan risikonya.</p></div><div class="card"><div class="k">03</div><h3>Kejenuhan materi luput dari perhatian</h3><p>Tanpa orang iklan penuh waktu, materi kreatif yang sudah jenuh dan anggaran yang melenceng terus berjalan sampai angkanya sudah buruk.</p></div></div>
+<div class="sec-head"><div class="eyebrow">Masalahnya</div><h2>Menyerahkan iklan ke AI itu mudah. Mengetahui apa yang diserahkan, tidak.</h2><p class="lead">Agen iklan AI Amazon dan penargetan otomatis membuat peluncuran jadi mudah. Tanpa strategi dan batasan, sama mudahnya untuk membelanjakan melebihi margin Anda.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>ACoS di atas margin berarti rugi</h3><p>Agar tetap untung, ACoS harus berada di bawah margin laba Anda. Laporan platform menunjukkan penjualan yang diatribusikan, bukan laba bersih yang Anda bawa pulang.</p></div><div class="card"><div class="k">02</div><h3>Satu marketplace, satu titik lemah</h3><p>Saat semua permintaan datang dari iklan Amazon, setiap kenaikan biaya langsung menekan margin Anda. Meta, Google, dan pencarian AI menyebarkan risikonya.</p></div><div class="card"><div class="k">03</div><h3>Kejenuhan materi luput dari perhatian</h3><p>Tanpa orang iklan penuh waktu, materi kreatif yang sudah jenuh dan anggaran yang melenceng terus berjalan sampai angkanya sudah buruk.</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="Bagaimana ToucHigh membantu" style="padding-top:30px">
@@ -421,7 +421,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · Diukur dengan mesin ToucHigh</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · Diukur dengan mesin ToucHigh</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>Ditemukan di pencarian AI AS. Jalankan media sosial AS secara otomatis.</span>
     </div>
   </div>
@@ -429,13 +430,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +447,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static id page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

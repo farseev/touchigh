@@ -356,7 +356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="El problema">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">El problema</div><h2>Dejar los anuncios a la IA es fácil. Saber qué dejarle no lo es.</h2><p class="lead">El agente de anuncios con IA de Amazon y la segmentación automática facilitan el lanzamiento. Sin estrategia ni límites, es igual de fácil gastar más allá de tu margen.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Un ACoS por encima del margen es pérdida</h3><p>La propia guía de Amazon: para ser rentable, el ACoS tiene que estar por debajo de tu margen de beneficio. Los informes de la plataforma muestran ventas atribuidas, no el beneficio que te llevas.</p></div><div class="card"><div class="k">02</div><h3>Un marketplace, un único punto débil</h3><p>Cuando toda la demanda viene de los anuncios de Amazon, cada subida de costes recae en tu margen. Meta, Google y la búsqueda con IA reparten el riesgo.</p></div><div class="card"><div class="k">03</div><h3>La fatiga creativa pasa desapercibida</h3><p>Sin una persona dedicada a los anuncios, las creatividades gastadas y los presupuestos desviados siguen funcionando hasta que los números ya están mal.</p></div></div>
+<div class="sec-head"><div class="eyebrow">El problema</div><h2>Dejar los anuncios a la IA es fácil. Saber qué dejarle no lo es.</h2><p class="lead">El agente de anuncios con IA de Amazon y la segmentación automática facilitan el lanzamiento. Sin estrategia ni límites, es igual de fácil gastar más allá de tu margen.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Un ACoS por encima del margen es pérdida</h3><p>Para ser rentable, el ACoS tiene que estar por debajo de tu margen de beneficio. Los informes de la plataforma muestran ventas atribuidas, no el beneficio que te llevas.</p></div><div class="card"><div class="k">02</div><h3>Un marketplace, un único punto débil</h3><p>Cuando toda la demanda viene de los anuncios de Amazon, cada subida de costes recae en tu margen. Meta, Google y la búsqueda con IA reparten el riesgo.</p></div><div class="card"><div class="k">03</div><h3>La fatiga creativa pasa desapercibida</h3><p>Sin una persona dedicada a los anuncios, las creatividades gastadas y los presupuestos desviados siguen funcionando hasta que los números ya están mal.</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="Cómo ayuda ToucHigh" style="padding-top:30px">
@@ -421,7 +421,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · Medido con el motor de ToucHigh</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · Medido con el motor de ToucHigh</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>Aparece en la búsqueda con IA de EE. UU. Gestiona tus redes en EE. UU. en piloto automático.</span>
     </div>
   </div>
@@ -429,13 +430,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +447,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static es page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>
