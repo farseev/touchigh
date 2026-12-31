@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Como uma fábrica faz marketing no exterior",
+  "case_label": "Caso de cliente",
+  "case_note": "Cliente piloto, nome omitido",
+  "pics_note": "As imagens dos temas são ilustrativas",
+  "back": "Voltar ao site",
+  "language": "Idioma",
+  "step_of": "Etapa {n} de {m}",
+  "steps": [
+   "Analisar a concorrência",
+   "Definir a estratégia",
+   "Criar conteúdo",
+   "Publicar como planejado",
+   "Responder consultas",
+   "Entregar leads"
+  ],
+  "we": "Nós fazemos",
+  "you": "Você faz",
+  "get": "Você recebe",
+  "side": [
+   {
+    "we": "Nosso motor de IA lê posts e anúncios de até 8 concorrentes internacionais: o que gera engajamento e o que os compradores perguntam",
+    "you": "Informar seus produtos e mercados-alvo e nos adicionar como administradores das suas contas sociais, sem compartilhar senhas",
+    "get": "Uma análise da concorrência: quais temas ela aborda muito e em quais quase não toca",
+    "when": "Começa no mês 1, com atualização todo mês"
+   },
+   {
+    "we": "A equipe de estratégia define três linhas de conteúdo, escreve o relatório de estratégia mensal e monta o calendário de conteúdo do mês seguinte",
+    "you": "Ler e nos dizer do que você discorda",
+    "get": "Um relatório de estratégia todo mês, mais o calendário de conteúdo do mês seguinte, que mostra o que sai em cada dia",
+    "when": "Por volta do dia 15 de cada mês"
+   },
+   {
+    "we": "Escrevemos os textos em inglês, criamos os posts, editamos os vídeos e colocamos legendas e locução em inglês",
+    "you": "Gravar um lote de imagens conforme nossa lista de cenas. Basta um celular",
+    "get": "15 posts em inglês e 15 vídeos curtos por mês",
+    "when": "O mês todo"
+   },
+   {
+    "we": "Publicamos conforme o calendário que você aprovou e cuidamos das contas no dia a dia",
+    "you": "Revisar o calendário uma vez por mês e pedir as mudanças que quiser",
+    "get": "O conteúdo sai nas suas próprias contas de redes sociais, nas datas do calendário",
+    "when": "Você revisa entre os dias 16 e 21, e publicamos no mês seguinte"
+   },
+   {
+    "we": "Respondemos a comentários e mensagens e fazemos só três coisas: cumprimentar, perguntar do que o comprador precisa e obter o contato dele",
+    "you": "Responder às perguntas sobre preço, pedido mínimo e prazo de entrega",
+    "get": "Um lead: o nome do comprador e uma forma de contato, junto com o que ele nos disse que precisa",
+    "when": "O mês todo"
+   },
+   {
+    "we": "Registramos o lead e o passamos à sua equipe de vendas. Revisamos o mês e definimos os próximos temas",
+    "you": "Assumir o comprador: orçar, negociar e fechar",
+    "get": "O nome de cada comprador internacional e uma forma de contato, mais uma revisão mensal de dados: posts, alcance, engajamento e leads",
+    "when": "Leads assim que chegam, revisão por volta do dia 15"
+   }
+  ],
+  "q": [
+   "Qual tema a concorrência menos aborda?",
+   "O que preocupa o comprador, e que conteúdo responde a isso?",
+   "Que material combina com este conteúdo?",
+   "O calendário do mês que vem está pronto para a sua revisão",
+   "Um comprador viu o conteúdo e mandou uma mensagem. Como respondemos?",
+   "Passe este lead à sua equipe de vendas"
+  ],
+  "hint": [
+   "Estes são só alguns dos temas. Clique em um para ver quantos posts a concorrência fez.",
+   "Clique em um comprador, depois na preocupação dele e, por fim, no conteúdo que responde a ela.",
+   "Escolha um material para cada conteúdo de exemplo. Use só materiais reais da fábrica.",
+   "O mês inteiro está planejado. Aqui estão três conteúdos como exemplo. Em cada um, clique em “Aprovar” ou “Pedir ajuste”.",
+   "Escolha a melhor das duas respostas.",
+   "Clique em “Passar para vendas”."
+  ],
+  "why": [
+   "Primeiro olhar, depois agir. Começamos pelos temas que interessam aos compradores e que a concorrência quase não aborda.",
+   "Nada é publicado por impulso. Cada conteúdo responde a uma preocupação do comprador.",
+   "Produtos reais e uma oficina real são o material mais convincente que uma fábrica tem.",
+   "Nada vai ao ar antes da sua aprovação.",
+   "Respondemos em inglês aos comentários e mensagens. As perguntas sobre preço, pedido mínimo e prazo de entrega nós repassamos a você.",
+   "Levamos o comprador até a sua equipe de vendas. Conquistar o pedido é com você."
+  ],
+  "next": "Avançar",
+  "prev": "Voltar",
+  "help": "Ver resultado",
+  "peers": "concorrentes",
+  "days": "dias",
+  "posts": "posts",
+  "topic_posts": "{n} posts",
+  "gap_tag": "Menos abordado",
+  "crowded": "A concorrência já fez {n} posts sobre isso, então não é o tema que ela menos aborda. Ainda dá para usar, com outro enfoque. Tente outro tema.",
+  "buyers": "Compradores internacionais",
+  "concerns": "O que os preocupa",
+  "pillars": "Linhas de conteúdo",
+  "pick_buyer": "Escolha primeiro um comprador",
+  "pick_concern": "Agora escolha a preocupação dele",
+  "pick_pillar": "Agora escolha o conteúdo que responde a ela",
+  "wrong_concern": "Quase. Essa pergunta combina mais com outro comprador: {x}.",
+  "wrong_pillar": "Quase. Esta linha responde a outra preocupação: “{x}”",
+  "three_done": "Você montou uma combinação, e a equipe de estratégia, as outras duas. O conteúdo do mês que vem se baseia nestas três linhas.",
+  "formats": [
+   "Post",
+   "Vídeo curto",
+   "Artigo do site"
+  ],
+  "material": "Materiais",
+  "trap_ai": "Imagem de oficina criada por IA",
+  "trap_web": "Foto de concorrente tirada da internet",
+  "questions": "Perguntas comuns do comprador",
+  "wrong_ai": "Esta não. Não usamos IA para inventar produtos, equipamentos ou pessoas. Os compradores querem ver o que é real.",
+  "wrong_web": "Esta não. A foto de outra empresa não prova nada sobre a sua e traz risco de direitos autorais.",
+  "wrong_mat": "Este material é real, mas combina mais com outro conteúdo. Confira a linha abaixo do título e escolha de novo.",
+  "right_mat": "Isso mesmo. Vamos ao próximo.",
+  "mats_done": "Os três estão prontos. É assim que fazemos, todo mês, 15 posts e 15 vídeos curtos e transformamos as perguntas dos compradores em artigos para o seu site.",
+  "calendar": "Calendário de conteúdo do mês que vem (exemplo)",
+  "weekdays": [
+   "Seg",
+   "Ter",
+   "Qua",
+   "Qui",
+   "Sex",
+   "Sáb",
+   "Dom"
+  ],
+  "day": "Dia {n}",
+  "st_wait": "Para revisar",
+  "st_ok": "Aprovado",
+  "st_fix": "Em ajuste",
+  "st_live": "Agendado",
+  "approve": "Aprovar",
+  "change": "Pedir ajuste",
+  "change_q": "O que precisa mudar?",
+  "changes": [
+   "A imagem",
+   "O texto",
+   "A data"
+  ],
+  "change_got": "Anotado: “{x}”. Vamos fazer o ajuste e mostrar de novo. Nada vai ao ar até você aprovar.",
+  "change_back": "Ajuste feito. Dê mais uma olhada, por favor.",
+  "cal_done": "Os três estão aprovados e saem na data marcada. Normalmente começamos pelo Facebook e pelo Instagram.",
+  "sim": "Exemplo simulado com um comprador fictício",
+  "ours": "Nossa resposta",
+  "ticks": [
+   "Cumprimentar",
+   "Entender a necessidade",
+   "Obter o contato"
+  ],
+  "wrong_reply1": "É cedo para falar de dinheiro. Ainda não perguntamos do que o comprador precisa, então sua equipe de vendas não conseguiria fazer um orçamento correto.",
+  "wrong_reply2": "Nunca dizemos isso. Quem responde sobre preço, pedido mínimo e prazo de entrega é você. Não fazemos orçamentos nem negociamos em seu nome.",
+  "right_reply1": "Certo. Primeiro cumprimentamos, depois perguntamos do que o comprador precisa.",
+  "right_reply2": "Certo. Quem responde sobre preço é a sua equipe de vendas. Nós pedimos primeiro o contato do comprador.",
+  "chat_done": "As três coisas estão feitas. Temos o nome do comprador e uma forma de contato. Isso é um lead.",
+  "lead": "Lead",
+  "lead_fields": [
+   "Nome",
+   "Tipo de comprador",
+   "Necessidade",
+   "Quantidade",
+   "Contato",
+   "Origem"
+  ],
+  "lead_from": "Mensagem do Facebook",
+  "lead_note": "Um lead é um nome e uma forma de contato",
+  "send": "Passar para vendas",
+  "sent": "Passado à sua equipe de vendas",
+  "sales": "Sua equipe de vendas",
+  "sales_steps": [
+   "Orçar",
+   "Negociar",
+   "Fechar"
+  ],
+  "sales_note": "Estas três etapas ficam com você. Não prometemos pedidos.",
+  "month": "Como funciona um mês completo",
+  "month_steps": [
+   [
+    "Por volta do dia 15",
+    "Relatório de estratégia, calendário do mês seguinte e revisão de dados do mês anterior"
+   ],
+   [
+    "Dias 16–21",
+    "Você revisa o calendário do mês seguinte"
+   ],
+   [
+    "O mês todo",
+    "Publicar, responder consultas e passar os leads"
+   ]
+  ],
+  "yours": "Você faz três coisas por mês",
+  "yours_list": [
+   "Revisar o calendário uma vez",
+   "Gravar um lote de imagens",
+   "Assumir os compradores que pedem orçamento"
+  ],
+  "real": "A análise que fizemos para este cliente",
+  "real_posts": "posts de concorrentes",
+  "real_searches": "buscas, feitas como um comprador faria",
+  "real_pillars": "linhas de conteúdo",
+  "real_plan": "temas-chave em um plano de 13 semanas",
+  "cta_h": "Como seria isso na sua fábrica?",
+  "promise": "200 leads garantidos em três meses e reembolso se não ficar satisfeito",
+  "book": "Agendar conversa",
+  "price": "Ver o pacote e o preço",
+  "another": "Ver outro caso",
+  "topics_h": "Temas",
+  "bot": "Bot da ToucHigh",
+  "got": "Entendi",
+  "mute": "Ocultar dicas",
+  "unmute": "Mostrar dicas automaticamente",
+  "yes": "É esse.",
+  "replay": "Rever",
+  "close": "Fechar",
+  "reach": "Alcance",
+  "engage": "Engajamento",
+  "result": "Resultados"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Fábrica de baterias para celular",
+   "intro": "Produz baterias de reposição e vende para assistências técnicas, atacadistas e compradores de marca própria no exterior.",
+   "topics": [
+    "Power banks, carregadores rápidos e proteção para celular",
+    "Acessórios no atacado para lojas de celular",
+    "Posts que mencionam uma fábrica",
+    "Baterias de celular para atacadistas e assistências técnicas"
+   ],
+   "gap": "Quatro concorrentes fizeram 1.231 posts, e nenhum fala de baterias de celular com atacadistas ou assistências técnicas. Por isso, o conteúdo desta fábrica dá prioridade a esse tema.",
+   "buyers": [
+    [
+     "Dono de assistência técnica",
+     "Troca baterias toda semana"
+    ],
+    [
+     "Atacadista de peças",
+     "Muitos modelos, repõe todo mês"
+    ],
+    [
+     "Comprador de marca própria",
+     "Quer uma bateria com o próprio nome"
+    ]
+   ],
+   "concerns": [
+    "As baterias que chegarem terão o modelo e a capacidade anunciados?",
+    "São muitos modelos. Um só fornecedor consegue atender?",
+    "É uma fábrica ou um intermediário?"
+   ],
+   "pillars": [
+    [
+     "Baterias que o comprador pode conferir",
+     "Modelo, capacidade nominal e grau da célula, linha por linha"
+    ],
+    [
+     "Todos os modelos em uma lista",
+     "Do iPhone 6 ao 17 Pro Max, 39 modelos"
+    ],
+    [
+     "Uma oficina que o comprador pode ver",
+     "Revestimento dos eletrodos e montagem, gravados para compradores"
+    ]
+   ],
+   "why": [
+    "As assistências técnicas têm medo de receber algo diferente do anunciado e o cliente devolver. Dados que elas podem conferir antes do pedido funcionam melhor do que as palavras “boa qualidade”.",
+    "Atacadistas repõem por modelo. Mande uma lista, e eles sabem na hora o que você consegue atender.",
+    "Compradores de marca própria precisam de um fabricante que possa fornecer por anos. Ver a linha de produção convence mais do que uma afirmação."
+   ],
+   "mats": [
+    "Foto de produto da bateria",
+    "Vídeo da linha de revestimento"
+   ],
+   "needs": [
+    "Modelo e capacidade nominal, com uma foto em que a etiqueta esteja bem legível",
+    "15 segundos que mostrem como se faz uma bateria",
+    "Respostas ao que os compradores pesquisam antes de pedir"
+   ],
+   "tr": {
+    "post": "Conheça a bateria antes de fazer o pedido.",
+    "video": "Ela vai parar dentro de um celular.",
+    "article": "Como verificar um fornecedor de baterias de celular antes do primeiro pedido",
+    "alt": [
+     "Modelo. Capacidade. Grau da célula. Confira os três.",
+     "Uma bateria de celular começa aqui.",
+     "Vai comprar baterias de celular? Faça estas cinco perguntas ao fornecedor"
+    ],
+    "chat": [
+     [
+      "Oi, vocês fornecem baterias de iPhone? Tenho duas assistências técnicas.",
+      "Oi, obrigado pela mensagem! Sim, fornecemos. De quais modelos você mais precisa e quantas por mês, mais ou menos?",
+      "Oi! Aqui está nossa lista de preços. Quantas caixas você quer?"
+     ],
+     [
+      "Principalmente 12, 13 e 14, umas 300 por mês. Qual é o melhor preço de vocês?",
+      "Entendido, obrigado. Nosso colega de vendas vai enviar o orçamento. Qual é o melhor WhatsApp ou e-mail para falar com você?",
+      "Para 300 peças, conseguimos um preço bem baixo. Posso confirmar o pedido?"
+     ],
+     [
+      "Melhor pelo WhatsApp: +44 7700 900123. Pergunte pelo Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Dono de duas assistências técnicas",
+    "Baterias para iPhone 12, 13 e 14",
+    "Cerca de 300 por mês"
+   ]
+  },
+  "energy-storage": {
+   "name": "Fábrica de baterias residenciais",
+   "intro": "Produz baterias residenciais e unidades tudo em um para instaladores, atacadistas e revendedores no exterior.",
+   "topics": [
+    "Quedas de energia, backup e contas mais baixas",
+    "Como escolher a capacidade certa",
+    "A confiabilidade do fornecedor",
+    "Vídeos de pedidos reais sendo embalados e enviados"
+   ],
+   "gap": "Dos 1.420 posts dos cinco concorrentes, só 13 são vídeos de pedidos reais sendo embalados ou enviados. Esta fábrica já tem imagens assim, então começamos por aqui.",
+   "buyers": [
+    [
+     "Instalador solar",
+     "Escolhe e instala o equipamento para os moradores"
+    ],
+    [
+     "Pequeno atacadista",
+     "Quer testar o mercado com um primeiro lote"
+    ],
+    [
+     "Revendedor local",
+     "Vende onde falta luz com frequência"
+    ]
+   ],
+   "concerns": [
+    "Os moradores perguntam de que capacidade precisam, e eu não tenho certeza",
+    "Nunca visitei esta fábrica. Por que eu pagaria um sinal?",
+    "Quando faltar luz, o que ela vai alimentar?"
+   ],
+   "pillars": [
+    [
+     "A capacidade certa para cada caso",
+     "kW e kWh, e como dimensionar um sistema, em palavras que o morador entende"
+    ],
+    [
+     "Um fornecedor que o comprador pode conferir",
+     "Pedidos reais sendo embalados e enviados, gravados para compradores"
+    ],
+    [
+     "O que ainda funciona quando falta luz",
+     "Quais aparelhos continuam ligados, em uma só imagem"
+    ]
+   ],
+   "why": [
+    "Os instaladores usam este conteúdo com os moradores. Quanto mais claro for, mais eles recomendam você.",
+    "Do outro lado do oceano, os compradores confiam no que podem conferir, não nas palavras “qualidade em primeiro lugar”.",
+    "Os clientes do revendedor têm medo da noite em que a luz acaba. Citar aparelhos funciona melhor do que listar especificações."
+   ],
+   "mats": [
+    "Foto da unidade tudo em um",
+    "Vídeo da embalagem em caixas"
+   ],
+   "needs": [
+    "kW e kWh explicados, com uma foto em que a potência e a capacidade estejam bem legíveis",
+    "15 segundos de um pedido sendo embalado",
+    "Respostas ao que instaladores e moradores pesquisam"
+   ],
+   "tr": {
+    "post": "6,2 kW é o quanto ela alimenta ao mesmo tempo. 16 kWh é o quanto ela armazena.",
+    "video": "Embalado, na caixa de madeira e pronto para envio.",
+    "article": "kW ou kWh? Como escolher a capacidade de uma bateria residencial",
+    "alt": [
+     "16 kWh: quanto tempo duram em uma casa?",
+     "Veja como um pedido sai da fábrica.",
+     "Qual o tamanho certo de uma bateria residencial?"
+    ],
+    "chat": [
+     [
+      "Olá, eu instalo sistemas solares. Vocês têm baterias para residências?",
+      "Olá, obrigado por escrever! Sim, temos. De que capacidade seus clientes costumam precisar, e em que país você está?",
+      "Olá! Aqui está nossa lista de preços completa. Escolha um modelo, por favor."
+     ],
+     [
+      "Cerca de 16 kWh, na África do Sul. Qual é o preço e o prazo de entrega para 10 unidades?",
+      "Obrigado, isso ajuda. Nosso colega de vendas vai responder sobre preço e prazo de entrega. Em qual WhatsApp ou e-mail ele deve falar com você?",
+      "10 unidades, 25 dias, e posso dar um desconto. Fechado?"
+     ],
+     [
+      "Melhor por e-mail: thabo@example.com. Meu nome é Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Instalador solar, África do Sul",
+    "Baterias residenciais de cerca de 16 kWh",
+    "10 unidades"
+   ]
+  },
+  "bathroom": {
+   "name": "Fornecedor de banheiros para idosos",
+   "intro": "Fornece barras de apoio, assentos para banho e suportes para levantar do vaso sanitário a revendedores, casas de repouso e compradores de marca própria no exterior.",
+   "topics": [
+    "Compras gerais de cozinha e banheiro",
+    "Posts feitos para idosos",
+    "Banheiros para idosos, voltados a compradores profissionais"
+   ],
+   "gap": "Quatro concorrentes fizeram 202 posts, e nenhum fala de banheiros para idosos com compradores profissionais. Os 22 posts feitos para idosos são todos de um concorrente japonês, em japonês. Por isso, este fornecedor fala com compradores profissionais, em inglês.",
+   "buyers": [
+    [
+     "Revendedor de itens para banheiro",
+     "Depende dos próprios vendedores para explicar os produtos"
+    ],
+    [
+     "Comprador em casa de repouso",
+     "Tem dezenas de banheiros para equipar"
+    ],
+    [
+     "Comprador de marca própria",
+     "Quer a própria linha para idosos"
+    ]
+   ],
+   "concerns": [
+    "Meus vendedores travam quando o cliente pede detalhes",
+    "É seguro para idosos, e eles vão querer usar?",
+    "Quem consegue fabricar pelo meu desenho, com a minha marca?"
+   ],
+   "pillars": [
+    [
+     "Ferramentas que ajudam o revendedor a vender",
+     "Fichas técnicas, guias de compra e fotos de produto"
+    ],
+    [
+     "Segurança e autonomia no banheiro",
+     "Levantar, tomar banho sentado, ir ao banheiro à noite: uma ação de cada vez"
+    ],
+    [
+     "Um fornecedor de marca própria que dá para conferir",
+     "Feito com o seu desenho e o seu logotipo, com amostras no showroom mediante agendamento"
+    ]
+   ],
+   "why": [
+    "Os revendedores têm dificuldade para explicar o produto. Fichas e instruções de uso prontas são algo que eles podem usar na hora.",
+    "Os idosos não querem ser tratados como pacientes. O conteúdo mostra o que eles ainda conseguem fazer e nunca os assusta com quedas.",
+    "Compradores de marca própria perguntam primeiro se você consegue fabricar a partir de um desenho e apresentar uma amostra. O preço vem depois."
+   ],
+   "mats": [
+    "Foto do suporte para levantar",
+    "Foto da barra articulada"
+   ],
+   "needs": [
+    "Uma ação: levantar do vaso sanitário, com uma foto em que os apoios de braço apareçam bem",
+    "15 segundos sobre onde vai a barra quando não há parede ao lado do vaso sanitário",
+    "Respostas ao que famílias e compradores pesquisam"
+   ],
+   "tr": {
+    "post": "Levantar, do seu jeito.",
+    "video": "Não há parede ao lado do vaso? Esta barra é articulada e se fixa na parede de trás.",
+    "article": "Qual apoio de banheiro escolher para cada necessidade",
+    "alt": [
+     "Um apoio na hora de levantar.",
+     "Abaixada quando precisa. Levantada quando não.",
+     "Barra de apoio ou assento para banho? Como escolher"
+    ],
+    "chat": [
+     [
+      "Bom dia, administramos cinco casas de repouso. Vocês fornecem barras de apoio e assentos para banho?",
+      "Bom dia, obrigado pelo contato! Sim, fornecemos. Quais ambientes vocês vão equipar e quantos são, mais ou menos?",
+      "Bom dia! Sim. Pague um sinal, por favor, e nós começamos."
+     ],
+     [
+      "Cerca de 60 banheiros, a partir da primavera. Qual é o pedido mínimo e o preço?",
+      "Obrigado. Nosso colega de vendas vai responder sobre o pedido mínimo e o preço. Qual é o melhor e-mail ou WhatsApp para você?",
+      "Mínimo de 100 peças. Hoje posso dar 20% de desconto."
+     ],
+     [
+      "Escreva para helen@example.com, por favor. Sou a Helen, de compras."
+     ]
+    ]
+   },
+   "lead": [
+    "Compradora de cinco casas de repouso",
+    "Barras de apoio e assentos para banho",
+    "Cerca de 60 banheiros"
+   ]
+  }
+ }
+}

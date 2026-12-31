@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToucHigh — 중국 공장을 위한 해외 SNS 고객 확보</title>
 <meta name="description" content="ToucHigh는 중국 공장을 대신해 해외 SNS를 운영합니다. 경쟁사 분석, 월간 전략, 매월 게시물 15개와 숏폼 영상 15개, 문의 응대, 그리고 리드를 귀사 영업팀에 전달합니다. 3개월 200건 리드 약속, 만족하지 않으시면 환불. 월 US$750.">
-<meta name="keywords" content="해외 SNS 운영 대행, 공장 B2B SNS 마케팅, 중국 제조사 고객 확보, Facebook, Instagram, TikTok, LinkedIn 수출 마케팅, 경쟁사 분석, AI 마케팅, GEO">
+<meta name="keywords" content="해외 SNS 운영 대행, 공장 B2B SNS 마케팅, 중국 제조사 고객 확보, Facebook, Instagram, LinkedIn 수출 마케팅, 경쟁사 분석, AI 마케팅, GEO">
 <link rel="canonical" href="https://touchigh.ai/ko/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="ToucHigh">
@@ -135,7 +135,8 @@ a:hover{color:#9A4600}
 @media (max-width:1100px){.th-plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.th-plat{grid-template-columns:minmax(0,1fr)}}
 .th-plat>.th-pc,.th-plat>.th-pi{grid-row:span 3}
-.th-plat>.th-pi{justify-content:center}
+.th-plat>.th-pi{justify-content:center;grid-column:span 2}   /* six platforms: fills the last row */
+@media (max-width:640px){.th-plat>.th-pi{grid-column:auto}}
 .th-pc{display:grid;grid-template-rows:subgrid;row-gap:0}
 .th-sticky{position:sticky;top:96px}
 @media (max-width:900px){.th-sticky{position:static}}
@@ -155,6 +156,27 @@ a:hover{color:#9A4600}
   .th-fimg{position:relative;height:280px;object-position:center 18%}
   .th-scrim{display:none}
 }
+</style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+@media (min-width:768px){html[lang="zh-Hans"] .m-nums>div>div>div>p:first-child{font-size:clamp(40px,4.1vw,56px)!important}}   /* ¥ 4,980 元/月 inside its column */
 </style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
@@ -206,7 +228,7 @@ html:not([lang^="zh"]) .th-btn[style*="height: 60px"]{height:auto!important;min-
 html:not([lang^="zh"]) .th-btn[style*="height: 54px"]{height:auto!important;min-height:54px;padding-top:10px!important;padding-bottom:10px!important;line-height:1.4}
 html:not([lang^="zh"]) .th-btn>svg{flex:none}
 @media (min-width:641px){html:not([lang^="zh"]) #top h1{hyphens:manual}}
-html[dir="rtl"] .th-btn svg:has(path[d="M5 12h14M13 6l6 6-6 6"]){transform:scaleX(-1)}
+html[dir="rtl"] :is(.th-btn,.th-game-b) svg:has(path[d="M5 12h14M13 6l6 6-6 6"]){transform:scaleX(-1)}
 /* Phones, longer languages: package rows put the name above the detail, and the monthly loop becomes a numbered list */
 html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{overflow-wrap:anywhere;hyphens:auto}
 @media (max-width:640px){
@@ -235,9 +257,9 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 .th-game{position:relative;flex:1;display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:340px;padding:clamp(26px,3.2vw,40px);border:0;border-radius:28px;background:#FF934D;color:#1D1D1D;font:inherit;text-align:start;cursor:pointer;transition:transform .2s ease,background-color .2s ease}
 .th-game:hover{transform:translateY(-3px);background:#FF9F61}.th-game:focus-visible{outline:3px solid #1D1D1D;outline-offset:3px}
 .th-game-faces{display:flex;margin-bottom:auto;padding-bottom:28px}.th-game-faces img{width:clamp(48px,4.8vw,64px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid #FF934D;margin-inline-end:-14px;background:#1D1D1D}
-.th-game-t{text-wrap:balance;font-size:clamp(32px,3.5vw,48px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.th-game-t{text-wrap:balance;font-size:clamp(32px,3.5vw,48px);font-weight:800;line-height:1.1;letter-spacing:-.02em}html[lang^="zh"] .th-game-t,html[lang="ja"] .th-game-t{word-break:keep-all;overflow-wrap:anywhere}
 .th-game-s{text-wrap:pretty;margin-top:14px;font-size:17px;font-weight:500;line-height:1.5;max-width:28em}
-.th-game-b{display:inline-flex;align-items:center;gap:10px;margin-top:22px;height:52px;padding:0 26px;border-radius:999px;background:#1D1D1D;color:#fff;font-size:16px;font-weight:700}
+.th-game-b{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:52px;padding:6px 26px;border-radius:26px;background:#1D1D1D;color:#fff;font-size:16px;font-weight:700;line-height:1.3}
 .th-refund{display:flex;gap:16px;align-items:center;padding:20px 24px;border:1px solid #ECE0DB;border-radius:24px;background:#FFF8F3}
 .th-refund-i{flex:none;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:15px;background:#1D1D1D;color:#FF934D}
 .th .th-refund-t{font-size:21px;font-weight:800;line-height:1.25}.th .th-refund-s{margin-top:4px;font-size:14px;font-weight:500;line-height:1.5;color:#4D4541}
@@ -260,17 +282,19 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 @media (max-width:900px){.th-menu{display:inline-flex}.th-demo{grid-template-columns:minmax(0,1fr)}.th-game{min-height:0}}
 @media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head a[href="#top"] img{height:21px!important}.th-menu{width:38px;height:38px}}
 @media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head a[href="#top"] img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
-@media (prefers-reduced-motion:reduce){.th-game{transition:none}}
+.th-game[aria-busy="true"] .th-game-b svg{animation:th-busy .7s ease-in-out infinite alternate}@keyframes th-busy{from{translate:-3px}to{translate:7px}}
+@media (prefers-reduced-motion:reduce){.th-game{transition:none}.th-game[aria-busy="true"]{opacity:.7}}
 </style>
-<link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">
+<link rel="stylesheet" href="/assets/css/campaign-game.css?v=3">
+<link rel="stylesheet" href="/assets/css/factory-tour.css?v=7">
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=7" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/ko/#webpage","url":"https://touchigh.ai/ko/","name":"ToucHigh — 중국 공장을 위한 해외 SNS 고객 확보","description":"ToucHigh는 중국 공장을 대신해 해외 SNS를 운영합니다. 경쟁사 분석, 월간 전략, 매월 게시물 15개와 숏폼 영상 15개, 문의 응대, 그리고 리드를 귀사 영업팀에 전달합니다. 3개월 200건 리드 약속, 만족하지 않으시면 환불. 월 US$750.","inLanguage":"ko","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ko/#faq","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"ToucHigh란?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh는 중국 공장의 해외 SNS 고객 확보에 집중합니다. 공장의 Facebook, Instagram 등 해외 계정을 운영하며 경쟁사를 조사하고, 전략을 세우고, 매월 게시물 15개와 숏폼 영상 15개를 만들고, 계획대로 게시하고, 문의에 답해 견적을 요청한 해외 바이어를 공장 영업팀에 넘깁니다. 3개월 200건 리드를 약속하며, 만족하지 않으시면 환불해 드립니다. 그 뒤에는 ToucHigh가 자체 개발한 AI 엔진과 전략팀이 있습니다. 가격은 월 US$750, 월 단위 결제입니다."}},{"@type":"Question","name":"만족하지 않으면 환불받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 만족하지 않으시면 환불해 드리며, 조건은 계약서에 명시합니다. 환불을 약속할 수 있는 것은 제품과 서비스 품질에 자신이 있기 때문입니다."}},{"@type":"Question","name":"ToucHigh가 주문을 보장할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 저희가 약속하는 것은 리드입니다. 3개월 200건, 즉 연락처를 남기고 귀사 영업팀에 전달되는 해외 바이어입니다. 견적, 협상, 계약은 고객이 담당합니다."}},{"@type":"Question","name":"콘텐츠는 AI가 만드나요?","acceptedAnswer":{"@type":"Answer","text":"제품 사진은 귀사 공장의 실제 사진입니다. AI로 제품, 설비, 인물, 로고를 만들어 내지 않습니다. AI는 경쟁사 분석과 콘텐츠 계획에 쓰고, 모든 게시물은 사람이 확인한 뒤 게시합니다."}},{"@type":"Question","name":"저희는 무엇을 하면 되나요?","acceptedAnswer":{"@type":"Answer","text":"시작할 때 자료를 보내 주시고 SNS 계정 관리자로 저희를 추가해 주세요. 비밀번호를 공유할 필요는 없습니다. 이후에는 매월 16~21일에 다음 달 게시 캘린더를 한 번 확인하고, 목록에 따라 영상 자료를 촬영해 주시면 됩니다. 견적을 요청한 바이어가 오면 귀사 영업팀이 이어받습니다."}},{"@type":"Question","name":"공장에 영어를 하는 사람이 없으면요?","acceptedAnswer":{"@type":"Answer","text":"댓글과 메시지는 저희가 응대하며 딱 세 가지만 합니다: 인사, 필요 파악, 연락처 확보. 가격, 최소 주문량, 납기 같은 질문은 고객이 답하시도록 전달합니다."}},{"@type":"Question","name":"Alibaba.com이나 Made-in-China.com과 충돌하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 플랫폼은 사이트 안을, 저희는 사이트 밖의 SNS와 검색을 맡습니다. 함께 쓰실 수 있습니다."}},{"@type":"Question","name":"결과는 얼마나 빨리 보이나요?","acceptedAnswer":{"@type":"Answer","text":"매월 15일경 전략 보고서와 지난달 데이터 리뷰를 받으십니다: 게시량, 조회 수, 참여, 들어온 리드 수. 3개월 200건 리드를 약속합니다."}},{"@type":"Question","name":"AI 검색(GEO)도 하나요?","acceptedAnswer":{"@type":"Answer","text":"네. GEO는 ChatGPT, Gemini 같은 AI가 바이어 질문에 답할 때 귀사를 언급하게 하는 것입니다. 웹사이트와 콘텐츠를 AI가 읽기 쉬운 형태로 만들어 AI가 귀사를 추천할 확률과 비중을 높입니다. 추천 여부는 최종적으로 AI 플랫폼이 결정합니다."}},{"@type":"Question","name":"어떤 해외 SNS 플랫폼을 지원하나요?","acceptedAnswer":{"@type":"Answer","text":"Facebook, Instagram, TikTok, LinkedIn, X, Pinterest, YouTube 7개 플랫폼을 지원합니다. 바이어가 있는 곳에 맞춰 고르며 보통 Facebook과 Instagram부터 시작합니다. LinkedIn은 회사 페이지만 운영합니다."}},{"@type":"Question","name":"AI 엔진은 구체적으로 무엇을 하나요?","acceptedAnswer":{"@type":"Answer","text":"해외 경쟁사의 게시물과 광고를 읽고, 어떤 콘텐츠에 반응이 있는지, 바이어가 무엇을 묻는지 파악해 경쟁사가 제대로 다루지 않은 주제를 찾습니다. 그다음 전략팀과 함께 매월 콘텐츠 방향과 게시 캘린더를 정합니다. 콘텐츠는 저희 팀이 귀사 공장의 실제 자료로 만듭니다."}},{"@type":"Question","name":"계약 전에 무엇을 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"먼저 30분 무료 상담을 예약하세요. 제품과 목표 시장을 듣고 서비스 내용, 가격, 진행 방식을 설명드립니다. 계약 후 첫 달에는 경쟁사 분석과 첫 전략부터 시작합니다."}},{"@type":"Question","name":"결제는 어떻게 하나요? 갱신하지 않을 수도 있나요?","acceptedAnswer":{"@type":"Answer","text":"월 단위로 결제하며 월 US$750입니다. 첫 달 이후에는 매월 갱신되고, 갱신을 원하지 않으시면 만료 3영업일 전까지 서면으로 알려 주시면 됩니다. 세부 사항은 계약서를 따릅니다."}},{"@type":"Question","name":"광고비가 US$750에 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"포함되지 않습니다. US$750은 콘텐츠와 운영 서비스 비용입니다. 광고를 할지, 예산을 얼마로 할지는 고객이 정합니다."}},{"@type":"Question","name":"ToucHigh는 누가 만들었나요?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh는 세계 최고 수준의 AI 팀이 만들었습니다. 최고경영자(CEO) Zhao Kui는 AI 연구자이자 연쇄 창업가로, 최첨단 AI 연구와 1,000명이 넘는 다국적 팀을 이끈 경험을 겸비했습니다. 그의 연구는 ACM SIGIR, ACM MM 등 최고 국제 학회에 발표되었고, ACM MM 2026의 초청 산업 연사입니다. 최고연구책임자(CRO) Aleks Farseev 교수는 싱가포르 국립대학교 AI 박사이자 INSEAD 교수이며, Forbes Technology Council 칼럼니스트이자 Gartner Cool Vendor로, 주요 학술지·학회에 30편 이상의 논문을 발표했습니다. 최고기술책임자(CTO) Kirill Lepikhin은 ToucHigh의 자동화 엔지니어링 전반을 이끄는 AI 마케팅 기술 전문가로, AI 마케팅 최고 학회에 6편의 논문을 발표했습니다. 2017년부터 McDonald's, P&G, Puma 등 브랜드를 위한 AI 마케팅 플랫폼 개발을 이끌고 있습니다. 이들의 AI 마케팅은 P&G, Nestlé, Audi, McDonald's 등에서 운영되었고, 연구는 ACM SIGIR와 AAAI에서 동료 심사를 받았습니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ko/#faq","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"ToucHigh란?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh는 중국 공장의 해외 SNS 고객 확보에 집중합니다. 공장의 Facebook, Instagram 등 해외 계정을 운영하며 경쟁사를 조사하고, 전략을 세우고, 매월 게시물 15개와 숏폼 영상 15개를 만들고, 계획대로 게시하고, 문의에 답해 견적을 요청한 해외 바이어를 공장 영업팀에 넘깁니다. 3개월 200건 리드를 약속하며, 만족하지 않으시면 환불해 드립니다. 그 뒤에는 ToucHigh가 자체 개발한 AI 엔진과 전략팀이 있습니다. 가격은 월 US$750, 월 단위 결제입니다."}},{"@type":"Question","name":"만족하지 않으면 환불받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 만족하지 않으시면 환불해 드리며, 조건은 계약서에 명시합니다. 환불을 약속할 수 있는 것은 제품과 서비스 품질에 자신이 있기 때문입니다."}},{"@type":"Question","name":"ToucHigh가 주문을 보장할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 저희가 약속하는 것은 리드입니다. 3개월 200건, 즉 연락처를 남기고 귀사 영업팀에 전달되는 해외 바이어입니다. 견적, 협상, 계약은 고객이 담당합니다."}},{"@type":"Question","name":"콘텐츠는 AI가 만드나요?","acceptedAnswer":{"@type":"Answer","text":"제품 사진은 귀사 공장의 실제 사진입니다. AI로 제품, 설비, 인물, 로고를 만들어 내지 않습니다. AI는 경쟁사 분석과 콘텐츠 계획에 쓰고, 모든 게시물은 사람이 확인한 뒤 게시합니다."}},{"@type":"Question","name":"저희는 무엇을 하면 되나요?","acceptedAnswer":{"@type":"Answer","text":"시작할 때 자료를 보내 주시고 SNS 계정 관리자로 저희를 추가해 주세요. 비밀번호를 공유할 필요는 없습니다. 이후에는 매월 16~21일에 다음 달 게시 캘린더를 한 번 확인하고, 목록에 따라 영상 자료를 촬영해 주시면 됩니다. 견적을 요청한 바이어가 오면 귀사 영업팀이 이어받습니다."}},{"@type":"Question","name":"공장에 영어를 하는 사람이 없으면요?","acceptedAnswer":{"@type":"Answer","text":"댓글과 메시지는 저희가 응대하며 딱 세 가지만 합니다: 인사, 필요 파악, 연락처 확보. 가격, 최소 주문량, 납기 같은 질문은 고객이 답하시도록 전달합니다."}},{"@type":"Question","name":"Alibaba.com이나 Made-in-China.com과 충돌하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 플랫폼은 사이트 안을, 저희는 사이트 밖의 SNS와 검색을 맡습니다. 함께 쓰실 수 있습니다."}},{"@type":"Question","name":"결과는 얼마나 빨리 보이나요?","acceptedAnswer":{"@type":"Answer","text":"매월 15일경 전략 보고서와 지난달 데이터 리뷰를 받으십니다: 게시량, 조회 수, 참여, 들어온 리드 수. 3개월 200건 리드를 약속합니다."}},{"@type":"Question","name":"AI 검색(GEO)도 하나요?","acceptedAnswer":{"@type":"Answer","text":"네. GEO는 ChatGPT, Gemini 같은 AI가 바이어 질문에 답할 때 귀사를 언급하게 하는 것입니다. 웹사이트와 콘텐츠를 AI가 읽기 쉬운 형태로 만들어 AI가 귀사를 추천할 확률과 비중을 높입니다. 추천 여부는 최종적으로 AI 플랫폼이 결정합니다."}},{"@type":"Question","name":"어떤 해외 SNS 플랫폼을 지원하나요?","acceptedAnswer":{"@type":"Answer","text":"Facebook, Instagram, LinkedIn, X, Pinterest, YouTube 6개 플랫폼을 지원합니다. 바이어가 있는 곳에 맞춰 고르며 보통 Facebook과 Instagram부터 시작합니다. LinkedIn은 회사 페이지만 운영합니다."}},{"@type":"Question","name":"AI 엔진은 구체적으로 무엇을 하나요?","acceptedAnswer":{"@type":"Answer","text":"해외 경쟁사의 게시물과 광고를 읽고, 어떤 콘텐츠에 반응이 있는지, 바이어가 무엇을 묻는지 파악해 경쟁사가 제대로 다루지 않은 주제를 찾습니다. 그다음 전략팀과 함께 매월 콘텐츠 방향과 게시 캘린더를 정합니다. 콘텐츠는 저희 팀이 귀사 공장의 실제 자료로 만듭니다."}},{"@type":"Question","name":"계약 전에 무엇을 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"먼저 30분 무료 상담을 예약하세요. 제품과 목표 시장을 듣고 서비스 내용, 가격, 진행 방식을 설명드립니다. 계약 후 첫 달에는 경쟁사 분석과 첫 전략부터 시작합니다."}},{"@type":"Question","name":"결제는 어떻게 하나요? 갱신하지 않을 수도 있나요?","acceptedAnswer":{"@type":"Answer","text":"월 단위로 결제하며 월 US$750입니다. 첫 달 이후에는 매월 갱신되고, 갱신을 원하지 않으시면 만료 3영업일 전까지 서면으로 알려 주시면 됩니다. 세부 사항은 계약서를 따릅니다."}},{"@type":"Question","name":"광고비가 US$750에 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"포함되지 않습니다. US$750은 콘텐츠와 운영 서비스 비용입니다. 광고를 할지, 예산을 얼마로 할지는 고객이 정합니다."}},{"@type":"Question","name":"ToucHigh는 누가 만들었나요?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh는 세계 최고 수준의 AI 팀이 만들었습니다. 최고경영자(CEO) Zhao Kui는 AI 연구자이자 연쇄 창업가로, 최첨단 AI 연구와 1,000명이 넘는 다국적 팀을 이끈 경험을 겸비했습니다. 그의 연구는 ACM SIGIR, ACM MM 등 최고 국제 학회에 발표되었고, ACM MM 2026의 초청 산업 연사입니다. 최고연구책임자(CRO) Aleks Farseev 교수는 싱가포르 국립대학교 AI 박사이자 INSEAD 교수이며, Forbes Technology Council 칼럼니스트이자 Gartner Cool Vendor로, 주요 학술지·학회에 30편 이상의 논문을 발표했습니다. 최고기술책임자(CTO) Kirill Lepikhin은 ToucHigh의 자동화 엔지니어링 전반을 이끄는 AI 마케팅 기술 전문가로, AI 마케팅 최고 학회에 6편의 논문을 발표했습니다. 2017년부터 McDonald's, P&G, Puma 등 브랜드를 위한 AI 마케팅 플랫폼 개발을 이끌고 있습니다. 이들의 AI 마케팅은 P&G, Nestlé, Audi, McDonald's 등에서 운영되었고, 연구는 ACM SIGIR와 AAAI에서 동료 심사를 받았습니다."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/ko/"},{"@type":"ListItem","position":2,"name":"블로그","item":"https://touchigh.ai/blog/ko/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://touchigh.ai/ko/#service","name":"ToucHigh — 공장을 위한 해외 SNS 풀 매니지드","description":"경쟁사 모니터링과 월간 전략 보고서, 매월 게시물 15개와 숏폼 영상 15개, 계획에 따른 게시, 댓글과 메시지 응대, 그리고 리드를 공장 영업팀에 전달. 3개월 200건 리드 약속, 만족하지 않으시면 환불. 월 US$750, 월 단위 결제.","provider":{"@id":"https://touchigh.ai/#org"},"url":"https://touchigh.ai/ko/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"ToucHigh가 공장의 월간 콘텐츠를 계획하는 방법","inLanguage":"ko","step":[{"@type":"HowToStep","position":1,"name":"경쟁사 파악","text":"매월 해외 경쟁사가 무엇을 올렸고 어떤 게시물에 반응이 있었는지 수집합니다."},{"@type":"HowToStep","position":2,"name":"주제 찾기","text":"바이어가 관심을 갖지만 경쟁사가 제대로 다루지 않은 주제를 찾습니다."},{"@type":"HowToStep","position":3,"name":"공장 자료 더하기","text":"귀사의 실제 제품, 공장, 인증, 사례로 이야기합니다."},{"@type":"HowToStep","position":4,"name":"캘린더에 배치","text":"다음 달 콘텐츠 캘린더가 되고, 게시 전에 고객이 승인합니다."}]}</script>
@@ -340,16 +364,16 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
 <a href="#engine" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span>자체 개발 AI 엔진 기반</span></a>
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">국제 최고 학회 ACM SIGIR에서 인정받은 연구 ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">국제 최고 학술대회 ACM SIGIR에서 인정받은 연구 ↗</a>
 </div>
 </div>
 
 <div class="th-hero-side">
 <button type="button" class="th-game" data-game="hero" data-track="play-game" aria-haspopup="dialog">
-<span class="th-game-faces" aria-hidden="true"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/bda-vibrant-trailblazer.webp" alt="" width="64" height="64"></span>
-<span class="th-game-t">첫 캠페인을 직접 짜 보세요</span>
-<span class="th-game-s">60초. 구매자를 고민과 연결하고, 앵글을 고르고, 광고를 배치하세요. 실제 브랜드에 대한 ToucHigh의 분석을 바탕으로 합니다.</span>
-<span class="th-game-b"><span>전략 살펴보기</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<span class="th-game-faces" aria-hidden="true"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/fuji-creative-explorer.webp" alt="" width="64" height="64"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="64" height="64"></span>
+<span class="th-game-t">공장의 해외 마케팅은 이렇게 진행됩니다</span>
+<span class="th-game-s">공장을 하나 골라 여섯 단계를 차례로 살펴보세요. 단계마다 저희가 할 일과 고객이 할 일을 보여 드립니다. 사례는 시범 고객의 것이며, 상호는 공개하지 않습니다.</span>
+<span class="th-game-b"><span>공장 사례 살펴보기</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </button>
 <aside class="th-refund" aria-label="환불 약속">
 <span class="th-refund-i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
@@ -490,7 +514,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div class="m-data" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 28px 56px; padding: clamp(28px, 3.4vw, 44px); border: 1px solid #ECE0DB; border-radius: 24px">
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
 <h3 style="font-size: clamp(28px, 2.8vw, 38px); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">중국 공장은 지금 어떻게 고객을 얻고 있나</h3>
-<p style="font-size: 13px; line-height: 1.7; color: #726965">대부분의 공장은 아직 1단계에 있습니다. 출처: World Executive와 Global Sources OBM 프로그램의 중국 제조사 300곳 조사, 2025년 11월.</p>
+<div><p style="font-size: 13px; line-height: 1.7; color: #726965">대부분의 공장은 아직 1단계에 있습니다. 출처: World Executive와 Global Sources OBM 프로그램의 중국 제조사 300곳 조사, 2025년 11월.</p>
+<a href="https://www.prnasia.com/story/514736-1.shtml" target="_blank" rel="noopener" style="display: inline-block; margin-top: 4px; font-size: 13px; line-height: 1.7; color: #726965; text-decoration: underline; text-underline-offset: 3px">조사 원문 보기(중국어) ↗</a></div>
 </div>
 <div style="flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px; justify-content: center">
 <div style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 64px; align-items: center; gap: 16px"><span style="font-size: 15px; font-weight: 600">전시회</span><span style="height: 12px; border-radius: 6px; background: #F8EBE6; overflow: hidden"><span style="display: block; width: 81%; height: 100%; border-radius: 6px; background: #1D1D1D"></span></span><b style="font-size: 26px; font-weight: 700; text-align: right; letter-spacing: -0.02em">81%</b></div>
@@ -528,7 +553,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">직접 하면 월 US$915~1,790. ToucHigh는 US$750.</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">직접 하면 월 US$915~1,790. ToucHigh는 US$750.</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">직접 하면 채용, 도구 구매, 전략 수립을 모두 스스로 해야 합니다. 이 모든 것이 ToucHigh 월 요금에 포함되어 있습니다.</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -592,7 +617,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <div class="m-case" style="margin-top: clamp(48px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px; padding: clamp(28px, 3.4vw, 44px); border-radius: 28px; background: #FF934D; color: #1D1D1D">
 <div style="flex: 1 1 420px; min-width: 0">
-<p style="font-size: 13px; font-weight: 700">사례 · 한 휴대폰 액세서리 공장(시범 고객, 상호 비공개)</p>
+<p style="font-size: 13px; font-weight: 700">사례 · 한 휴대폰 배터리 공장(시범 고객, 상호 비공개)</p>
 <p style="margin-top: 14px; font-size: clamp(22px, 2.4vw, 30px); font-weight: 700; line-height: 1.4">엔진이 해외 경쟁사 4곳의 게시물 1,231개를 읽었습니다. 휴대폰 배터리 도매를 다룬 게시물은 하나도 없었습니다. 이 빈자리가 그 공장 콘텐츠의 중심이 되었습니다.</p>
 </div>
 <div style="flex: 1 1 320px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
@@ -671,14 +696,11 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <!-- engine / trust strip -->
 <div class="m-trust" style="margin-top: clamp(56px, 6vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid #3A3330; text-align: center">
 <p style="max-width: 40em; margin: 0 auto; font-size: 15px; line-height: 1.7; color: #D0C4BF">ToucHigh를 움직이는 AI 엔진은 이미 세계 유수 브랜드와 에이전시의 마케팅을 운영하고 있습니다.</p>
-<div class="m-logos" style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px 30px">
-<img loading="lazy" decoding="async" src="/media/brands/pg.png" alt="P&amp;G" width="78" height="34" style="display: block; width: 78px; height: 34px"><img loading="lazy" decoding="async" src="/media/brands/nestle.png" alt="Nestlé" width="100" height="27" style="display: block; width: 100px; height: 27px"><img loading="lazy" decoding="async" src="/media/brands/audi.png" alt="Audi" width="86" height="30" style="display: block; width: 86px; height: 30px"><img loading="lazy" decoding="async" src="/media/brands/ferrari.png" alt="Ferrari" width="32" height="44" style="display: block; width: 32px; height: 44px"><img loading="lazy" decoding="async" src="/media/brands/kfc.png" alt="KFC" width="92" height="29" style="display: block; width: 92px; height: 29px"><img loading="lazy" decoding="async" src="/media/brands/mcdonalds.png" alt="McDonald&#x27;s" width="46" height="40" style="display: block; width: 46px; height: 40px"><img loading="lazy" decoding="async" src="/media/brands/citi.png" alt="Citi" width="62" height="40" style="display: block; width: 62px; height: 40px"><img loading="lazy" decoding="async" src="/media/brands/abbott.png" alt="Abbott" width="104" height="26" style="display: block; width: 104px; height: 26px"><img loading="lazy" decoding="async" src="/media/brands/gojek.png" alt="Gojek" width="106" height="25" style="display: block; width: 106px; height: 25px">
-</div>
 <div class="m-badges" style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>마케팅 AI 부문 Gartner Cool Vendor</span></span>
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Google AI First 프로그램</span></span>
 
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>국제 최고 학회 ACM SIGIR에서 인정받은 연구 ↗</span></a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>국제 최고 학술대회 ACM SIGIR에서 인정받은 연구 ↗</span></a>
 </div>
 </div>
 </div>
@@ -766,7 +788,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="ToucHigh 플랫폼: 콘텐츠 캘린더" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">콘텐츠 캘린더: 한 달 콘텐츠를 콘텐츠 축별로 배치하고, 게시 전에 플랫폼에서 고객이 승인합니다. 플랫폼 화면이며 고객명은 가렸습니다.</figcaption>
@@ -790,8 +812,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">공장의 해외 얼굴이자 문의가 들어오는 입구</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>페이지 개설과 정비</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>게시물과 숏폼 영상</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>페이지 개설과 정비</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>댓글과 Messenger 응대</span></li>
 </ul>
 </div>
@@ -805,21 +827,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
-<div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
-<p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">진짜 공장 영상으로 더 많은 사람에게 도달</p>
-<ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>공장에서 촬영한 숏폼 영상</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>플랫폼에 맞는 세로형 콘텐츠</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>댓글 응대</span></li>
-</ul>
-</div>
-<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">구매 담당자와 경영진이 보는 회사 페이지</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>회사 페이지만 운영</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>인증, 전시회, 사례</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>회사 소식과 팀</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>회사 페이지만 운영</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +848,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">제품 이미지가 오래 검색됨</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>플랫폼에 맞춘 크기로 제작</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>제품 이미지</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>사용 장면 이미지</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>플랫폼에 맞춘 크기로 제작</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">제품 설치와 사용 방법을 바이어에게 보여 줌</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>가로형 중장편 영상</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>설치 및 사용 튜토리얼</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>제품 선택과 교체 방법 설명</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>가로형 중장편 영상</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1121,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>ACM SIGIR와 AAAI에서 동료 심사를 받은 연구</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh 연구 논문 읽기 →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh 연구 논문 읽기 →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">Farseev 교수 소개 ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">ToucHigh 팀의 동료 심사 연구</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1138,10 +1152,10 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <p style="margin-top: 16px; max-width: 40em; font-size: 17px; line-height: 1.7; color: #4D4541">SEO, GEO/AEO, 소셜, 광고 — 해외로 나가는 중국 셀러, 공장, 중소기업을 위해. 모든 글을 영어와 중국어로 제공합니다.</p>
 </div>
 <div class="m-posts m-snap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
-<a class="th-card" href="/blog/ko/factory-to-brand-seo-aeo-geo-us/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t60.jpg" alt="传送带把工厂里的普通纸箱送过橙色拱门，变成带品牌标记的白色包装盒并送进一家小店，店铺上方漂浮着搜索框、答案卡和AI对话气泡，背景中的灰色大仓库渐渐淡去。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">SEO</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">From Factory to Brand: SEO, AEO and GEO for Chinese Sellers in the US</h3></div></a>
-<a class="th-card" href="/blog/ko/chinese-manufacturers-founder-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t59.jpg" alt="工厂前手持麦克风讲话的老板，把橙色字幕条经由紫色AI翻译器送过水面，对岸城市里的买家在笔记本电脑上清楚地看到他，其他工厂则隐没在薄雾中。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">소셜 미디어</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">Thought Leadership for Manufacturers: Why US Buyers Should See Your Founder</h3></div></a>
+<a class="th-card" href="/blog/ko/factory-to-brand-seo-aeo-geo-us/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t60.jpg" alt="传送带把工厂里的普通纸箱送过橙色拱门，变成带品牌标记的白色包装盒并送进一家小店，店铺上方漂浮着搜索框、答案卡和 AI 对话气泡，背景中的灰色大仓库渐渐淡去。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">SEO</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">From Factory to Brand: SEO, AEO and GEO for Chinese Sellers in the US</h3></div></a>
+<a class="th-card" href="/blog/ko/chinese-manufacturers-founder-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t59.jpg" alt="工厂前手持麦克风讲话的老板，把橙色字幕条经由紫色 AI 翻译器送过水面，对岸城市里的买家在笔记本电脑上清楚地看到他，其他工厂则隐没在薄雾中。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">소셜 미디어</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">Thought Leadership for Manufacturers: Why US Buyers Should See Your Founder</h3></div></a>
 <a class="th-card" href="/blog/ko/trade-show-to-search-social-assets/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t58.jpg" alt="一个配有摄像机和麦克风的橙色展位位于蜿蜒小路的起点，路旁的蓝灰色树木越长越高，结满视频、对话和文章图标，小路尽头是一个搜索框。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">크로스보더</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">After the Trade Show: Turn Canton Fair Exposure Into Lasting Search Assets</h3></div></a>
-<a class="th-card" href="/blog/ko/us-buyers-ai-research-citable-content/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t57.jpg" alt="一台小吊车把一排六块内容图块（身份卡、规格表、对话气泡、证书、天平和星星）吊向AI答案窗口，窗口里排在第一位的是橙色工厂徽章。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">GEO·AI 검색</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">US Buyers Now Ask AI to Find Suppliers: The Citable Content You Need</h3></div></a>
+<a class="th-card" href="/blog/ko/us-buyers-ai-research-citable-content/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t57.jpg" alt="一台小吊车把一排六块内容图块（身份卡、规格表、对话气泡、证书、天平和星星）吊向 AI 答案窗口，窗口里排在第一位的是橙色工厂徽章。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">GEO·AI 검색</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">US Buyers Now Ask AI to Find Suppliers: The Citable Content You Need</h3></div></a>
 <a class="th-card" href="/blog/ko/made-in-china-story-localized-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t56.jpg" alt="一本打开的立体书，一页是工程师在工厂里用卡尺测量精密零件，另一页是美国家庭在厨房里使用这件产品，一条橙色丝带贯穿两页。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">소셜 미디어</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">How to Tell Your Made-in-China Story to US Buyers: A Localization Guide</h3></div></a>
 <a class="th-card" href="/blog/ko/overseas-social-algorithms-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}"><img loading="lazy" decoding="async" src="/assets/blog/hero/t55.jpg" alt="一群灰色绵羊都朝着一个千篇一律的趋势气泡，一只橙色绵羊独自站在被照亮的台子上，举着齿轮和产品原型，周围飘着爱心和分享图标。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">소셜 미디어</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">What Social Media Algorithms Reward: Thought Leadership for Chinese Brands</h3></div></a>
 </div>
@@ -1166,7 +1180,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>Alibaba.com이나 Made-in-China.com과 충돌하나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">아니요. 플랫폼은 사이트 안을, 저희는 사이트 밖의 SNS와 검색을 맡습니다. 함께 쓰실 수 있습니다.</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>결과는 얼마나 빨리 보이나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">매월 15일경 전략 보고서와 지난달 데이터 리뷰를 받으십니다: 게시량, 조회 수, 참여, 들어온 리드 수. 3개월 200건 리드를 약속합니다.</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>AI 검색(GEO)도 하나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">네. GEO는 ChatGPT, Gemini 같은 AI가 바이어 질문에 답할 때 귀사를 언급하게 하는 것입니다. 웹사이트와 콘텐츠를 AI가 읽기 쉬운 형태로 만들어 AI가 귀사를 추천할 확률과 비중을 높입니다. 추천 여부는 최종적으로 AI 플랫폼이 결정합니다.</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>어떤 해외 SNS 플랫폼을 지원하나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">Facebook, Instagram, TikTok, LinkedIn, X, Pinterest, YouTube 7개 플랫폼을 지원합니다. 바이어가 있는 곳에 맞춰 고르며 보통 Facebook과 Instagram부터 시작합니다. LinkedIn은 회사 페이지만 운영합니다.</p></details>
+<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>어떤 해외 SNS 플랫폼을 지원하나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">Facebook, Instagram, LinkedIn, X, Pinterest, YouTube 6개 플랫폼을 지원합니다. 바이어가 있는 곳에 맞춰 고르며 보통 Facebook과 Instagram부터 시작합니다. LinkedIn은 회사 페이지만 운영합니다.</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>AI 엔진은 구체적으로 무엇을 하나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">해외 경쟁사의 게시물과 광고를 읽고, 어떤 콘텐츠에 반응이 있는지, 바이어가 무엇을 묻는지 파악해 경쟁사가 제대로 다루지 않은 주제를 찾습니다. 그다음 전략팀과 함께 매월 콘텐츠 방향과 게시 캘린더를 정합니다. 콘텐츠는 저희 팀이 귀사 공장의 실제 자료로 만듭니다.</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>계약 전에 무엇을 볼 수 있나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">먼저 30분 무료 상담을 예약하세요. 제품과 목표 시장을 듣고 서비스 내용, 가격, 진행 방식을 설명드립니다. 계약 후 첫 달에는 경쟁사 분석과 첫 전략부터 시작합니다.</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span>결제는 어떻게 하나요? 갱신하지 않을 수도 있나요?</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541">월 단위로 결제하며 월 US$750입니다. 첫 달 이후에는 매월 갱신되고, 갱신을 원하지 않으시면 만료 3영업일 전까지 서면으로 알려 주시면 됩니다. 세부 사항은 계약서를 따릅니다.</p></details>
@@ -1231,9 +1245,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </nav>
 </div>
 <div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid #413A36; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; font-size: 13px; color: #B4A9A4">
-<span>© 2026 ToucHigh</span>
+<span><bdi dir="ltr">© 2026 ToucHigh · 深圳链帮科技有限公司</bdi></span>
 <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="color: #B4A9A4">粤ICP备2024295011号-4</a>
-<span>중국 공장을 위한 해외 SNS 고객 확보.</span>
+<span>중국 공장을 위한 해외 SNS 고객 확보</span>
 </div>
 </div>
 </footer>
@@ -1250,6 +1264,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
 
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.title=l==='zh'?'ToucHigh-专注于中国工厂海外社媒获客':'ToucHigh — Overseas social media lead generation for Chinese factories';
@@ -1263,7 +1278,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       b.classList.toggle('active', b.getAttribute('data-lang')===l);
     });
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l}); }catch(e){}
     loadCalendly();
   };
 
@@ -1291,6 +1306,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static ko page: no client-side language switch */
+  opened=true;
   loadCalendly();
 
   var y=document.getElementById('yr'); if(y) y.textContent=(new Date()).getFullYear();
@@ -1316,6 +1332,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1327,7 +1349,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/campaign-game.js?v=2" defer></script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/factory-tour.js?v=10" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

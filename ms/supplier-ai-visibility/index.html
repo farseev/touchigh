@@ -286,6 +286,8 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 .reads a span{font-size:14px;color:var(--g500)}
 .pro-band{background:var(--ink);color:#fff;border-radius:var(--r-l);padding:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
 .pro-band h2{color:#fff}.pro-band p{color:var(--g200)}
+html[lang^="zh"] :is(h1,h2,h3,.reads b){text-wrap:pretty}
+html[lang^="zh"] h1 .accent{display:inline-block}
 .pro-band .checks li{color:#fff}
 .pro-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}
 @media(max-width:960px){.reads{grid-template-columns:1fr}.pro-band{grid-template-columns:1fr;padding:28px}}
@@ -343,7 +345,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_hero')"><span>Dapatkan audit keterlihatan AI anda</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_hero'})}catch(e){}">Lihat ToucHigh PRO</a></div>
         <div class="trust"><b>Diukur dengan enjin ToucHigh</b><span class="sep">·</span><span>GEO + Media sosial bermula di bawah US$800 sebulan</span><span class="sep">·</span><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color:var(--o-d);font-weight:600" onclick="try{gtag('event','paper_click',{location:'supplier_page'})}catch(e){}">Disemak rakan sebaya di ACM SIGIR ↗</a></div>
       </div>
-      <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/seo</span></div><video poster="/media/article.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh menukar carian tren menjadi artikel GEO, dirakam daripada produk sebenar."><source src="/media/article.webm" type="video/webm"><source src="/media/article.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>Dirakam daripada produk sebenar: satu carian tren ditukar menjadi artikel GEO lengkap.</span></p></div>
+      <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">pro.touchigh.ai</span></div><video poster="/media/article.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh menukar carian tren menjadi artikel GEO, dirakam daripada produk sebenar."><source src="/media/article.webm" type="video/webm"><source src="/media/article.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>Dirakam daripada produk sebenar: satu carian tren ditukar menjadi artikel GEO lengkap.</span></p></div>
     </div>
   </div>
 </section>
@@ -420,7 +422,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · Diukur dengan enjin ToucHigh</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · Diukur dengan enjin ToucHigh</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>Ditemui dalam carian AI AS. Jalankan media sosial AS secara automatik.</span>
     </div>
   </div>
@@ -428,13 +431,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'supplier'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'supplier'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -444,11 +448,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static ms page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

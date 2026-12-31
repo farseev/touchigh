@@ -286,6 +286,8 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 .reads a span{font-size:14px;color:var(--g500)}
 .pro-band{background:var(--ink);color:#fff;border-radius:var(--r-l);padding:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
 .pro-band h2{color:#fff}.pro-band p{color:var(--g200)}
+html[lang^="zh"] :is(h1,h2,h3,.reads b){text-wrap:pretty}
+html[lang^="zh"] h1 .accent{display:inline-block}
 .pro-band .checks li{color:#fff}
 .pro-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}
 @media(max-width:960px){.reads{grid-template-columns:1fr}.pro-band{grid-template-columns:1fr;padding:28px}}
@@ -343,7 +345,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>Réserver un appel stratégique de 30 min</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">Voir ToucHigh PRO</a></div>
         <div class="trust"><b>Mesuré avec le moteur ToucHigh</b><span class="sep">·</span><span>Amazon · Meta · Google</span><span class="sep">·</span><span>Enregistré sur le produit réel</span></div>
       </div>
-      <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/ads</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Ads Autopilot de ToucHigh ajuste les budgets Amazon, Meta et Google, enregistré sur le produit réel."><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>Enregistré sur le produit réel : budgets Amazon, Meta et Google ajustés automatiquement au ROAS.</span></p></div>
+      <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">pro.touchigh.ai</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Ads Autopilot de ToucHigh ajuste les budgets Amazon, Meta et Google, enregistré sur le produit réel."><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>Enregistré sur le produit réel : budgets Amazon, Meta et Google ajustés automatiquement au ROAS.</span></p></div>
     </div>
   </div>
 </section>
@@ -356,7 +358,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 <section id="problem" aria-label="Le problème">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">Le problème</div><h2>Confier ses publicités à l'IA est facile. Savoir quoi lui confier ne l'est pas.</h2><p class="lead">L'agent publicitaire IA d'Amazon et le ciblage automatique simplifient le lancement. Sans stratégie ni garde-fous, il est tout aussi simple de dépenser au-delà de sa marge.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Un ACoS au-dessus de la marge, c'est une perte</h3><p>Selon le propre guide d'Amazon, pour rester rentable, l'ACoS doit être inférieur à votre marge bénéficiaire. Les rapports de la plateforme montrent des ventes attribuées, pas le bénéfice qui vous reste.</p></div><div class="card"><div class="k">02</div><h3>Une marketplace, un point de fragilité</h3><p>Quand toute la demande vient des publicités Amazon, chaque hausse de coûts pèse sur votre marge. Meta, Google et la recherche IA répartissent le risque.</p></div><div class="card"><div class="k">03</div><h3>La fatigue créative passe inaperçue</h3><p>Sans personne dédiée aux publicités, les visuels usés et les budgets qui dérivent continuent de tourner jusqu'à ce que les chiffres soient déjà mauvais.</p></div></div>
+<div class="sec-head"><div class="eyebrow">Le problème</div><h2>Confier ses publicités à l'IA est facile. Savoir quoi lui confier ne l'est pas.</h2><p class="lead">L'agent publicitaire IA d'Amazon et le ciblage automatique simplifient le lancement. Sans stratégie ni garde-fous, il est tout aussi simple de dépenser au-delà de sa marge.</p></div><div class="grid g3"><div class="card"><div class="k">01</div><h3>Un ACoS au-dessus de la marge, c'est une perte</h3><p>Pour rester rentable, l'ACoS doit être inférieur à votre marge bénéficiaire. Les rapports de la plateforme montrent des ventes attribuées, pas le bénéfice qui vous reste.</p></div><div class="card"><div class="k">02</div><h3>Une marketplace, un point de fragilité</h3><p>Quand toute la demande vient des publicités Amazon, chaque hausse de coûts pèse sur votre marge. Meta, Google et la recherche IA répartissent le risque.</p></div><div class="card"><div class="k">03</div><h3>La fatigue créative passe inaperçue</h3><p>Sans personne dédiée aux publicités, les visuels usés et les budgets qui dérivent continuent de tourner jusqu'à ce que les chiffres soient déjà mauvais.</p></div></div>
   </div>
 </section>
 <section id="how" aria-label="Ce que fait ToucHigh" style="padding-top:30px">
@@ -421,7 +423,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       </div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 ToucHigh · Mesuré avec le moteur ToucHigh</span>
+      <span>© 2026 ToucHigh · 深圳链帮科技有限公司 · Mesuré avec le moteur ToucHigh</span>
+      <a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="display:inline;margin:0;font-size:13px;color:var(--g300)">粤ICP备2024295011号-4</a>
       <span>Soyez trouvé dans la recherche IA aux États-Unis. Pilotez vos réseaux américains en automatique.</span>
     </div>
   </div>
@@ -429,13 +432,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <script>
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'amazon'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -445,11 +449,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static fr page: no client-side language switch */
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
-<script src="/assets/js/lead-form.js?v=2" defer></script>
+<script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

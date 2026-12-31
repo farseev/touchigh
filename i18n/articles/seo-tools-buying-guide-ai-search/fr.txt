@@ -33,7 +33,7 @@ Un panneau perforé blanc ne porte que trois outils orange, une loupe, une jauge
 
 <h2 id="what-should-seo-tools-measure-now-that-ai-overviews-have-exp">Que doivent mesurer les outils SEO maintenant que les AI Overviews se sont étendus ?</h2>
 <p>Choisir un outil SEO (optimisation pour les moteurs de recherche) consistait autrefois à comparer classements de mots-clés, backlinks et scores de santé du site. Tout cela compte encore, mais ne suffit plus. Quand un résumé IA trône au-dessus des résultats, être premier ne garantit pas que les clients lisent ce que vous voulez qu'ils lisent.</p>
-<p>La conclusion de Search Engine Land est sans détour : les marques doivent désormais gérer la façon dont l'IA de Google les décrit, et pas seulement faire classer leur nom. Pour les petites entreprises de Hong Kong et de Taïwan, et surtout pour les marques qui se préparent à vendre aux États-Unis, cela ajoute une question à la liste des outils : qui surveille la façon dont ChatGPT, Perplexity, Google AI Overviews et Gemini répondent aux questions me concernant ?</p>
+<p>La conclusion de Search Engine Land est sans détour : les marques doivent désormais gérer la façon dont l'IA de Google les décrit, et pas seulement faire classer leur nom. Pour les petites entreprises de Hong Kong et de Taïwan (Chine), et surtout pour les marques qui se préparent à vendre aux États-Unis, cela ajoute une question à la liste des outils : qui surveille la façon dont ChatGPT, Perplexity, Google AI Overviews et Gemini répondent aux questions me concernant ?</p>
 <p>Ce travail est souvent appelé GEO (Generative Engine Optimization) : aider les moteurs de réponse IA à comprendre correctement votre contenu et à vouloir le citer. Il ne remplace pas le SEO. Il s'appuie dessus.</p>
 
 <h2 id="your-branded-searches-now-open-with-an-ai-summary-which-thre">Vos recherches de marque s'ouvrent désormais sur un résumé IA. Quelles sont les trois choses à vérifier en premier ?</h2>
@@ -77,7 +77,7 @@ Un panneau perforé blanc ne porte que trois outils orange, une loupe, une jauge
 
 <h2 id="what-should-you-ask-a-vendor-before-you-pay">Que demander à un fournisseur avant de payer ?</h2>
 <ul>
-<li><strong>Puis-je voir les données par marché ?</strong> Les résultats de recherche et les réponses de l'IA diffèrent entre Hong Kong, Taïwan et les États-Unis : l'outil doit donc afficher les données des marchés que vous visez.</li>
+<li><strong>Puis-je voir les données par marché ?</strong> Les résultats de recherche et les réponses de l'IA diffèrent d'un marché à l'autre : l'outil doit donc afficher les données des marchés que vous visez.</li>
 <li><strong>Me donnez-vous seulement des rapports, ou me dites-vous quoi faire ensuite ?</strong> Ce qui manque généralement aux petites équipes, ce ne sont pas les données, mais de savoir quelle page corriger en premier.</li>
 <li><strong>Suivez-vous les réponses de l'IA ?</strong> Maintenant que les résumés IA apparaissent aussi sur tant de recherches de marque, c'est une question de base.</li>
 <li><strong>Pouvez-vous gérer à la fois du contenu en chinois traditionnel et en anglais ?</strong> Les marques de Hong Kong et de Taïwan qui partent aux États-Unis doivent entretenir des sites dans les deux langues.</li>

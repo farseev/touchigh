@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "Lihat cara pabrik menggarap pasar luar negeri",
+  "case_label": "Studi kasus",
+  "case_note": "Klien percontohan, nama dirahasiakan",
+  "pics_note": "Gambar topik hanya ilustrasi",
+  "back": "Kembali ke situs web",
+  "language": "Bahasa",
+  "step_of": "Langkah {n} dari {m}",
+  "steps": [
+   "Membaca pesaing",
+   "Menetapkan strategi",
+   "Membuat konten",
+   "Posting sesuai rencana",
+   "Membalas pertanyaan",
+   "Menyerahkan prospek"
+  ],
+  "we": "Kami mengerjakan",
+  "you": "Anda mengerjakan",
+  "get": "Anda mendapatkan",
+  "side": [
+   {
+    "we": "Mesin AI kami membaca postingan dan iklan dari maksimal 8 pesaing internasional: konten mana yang mendapat interaksi, dan apa yang ditanyakan pembeli",
+    "you": "Beri tahu kami produk dan pasar sasaran Anda, lalu tambahkan kami sebagai admin akun media sosial Anda, tanpa bertukar kata sandi",
+    "get": "Analisis pesaing: topik mana yang sering mereka bahas, dan mana yang hampir tidak mereka sentuh",
+    "when": "Mulai bulan pertama, diperbarui setiap bulan"
+   },
+   {
+    "we": "Tim strategi menetapkan tiga arah konten, menulis laporan strategi bulanan, dan menyusun kalender konten bulan depan",
+    "you": "Baca, lalu sampaikan jika ada yang tidak Anda setujui",
+    "get": "Laporan strategi setiap bulan, ditambah kalender konten bulan depan yang menunjukkan apa yang tayang pada tanggal berapa",
+    "when": "Sekitar tanggal 15 setiap bulan"
+   },
+   {
+    "we": "Menulis teks bahasa Inggris, mendesain postingan, menyunting video, serta menambahkan subtitel bahasa Inggris dan sulih suara",
+    "you": "Rekam satu set materi sesuai daftar kami. Cukup pakai ponsel",
+    "get": "15 postingan bahasa Inggris dan 15 video pendek per bulan",
+    "when": "Sepanjang bulan"
+   },
+   {
+    "we": "Memposting sesuai kalender yang Anda setujui, dan merawat akun sehari-hari",
+    "you": "Tinjau kalender sebulan sekali dan sampaikan jika ada yang perlu diubah",
+    "get": "Konten tayang di akun media sosial Anda sendiri, sesuai tanggal di kalender",
+    "when": "Anda meninjau antara tanggal 16 dan 21, lalu kami memposting di bulan berikutnya"
+   },
+   {
+    "we": "Membalas komentar dan pesan, dan hanya melakukan tiga hal: menyapa, menanyakan kebutuhan, mendapatkan kontak",
+    "you": "Jawab pertanyaan soal harga, jumlah pesanan minimum, dan waktu pengiriman",
+    "get": "Satu prospek: nama pembeli dan satu cara untuk menghubunginya, beserta kebutuhan yang ia sampaikan",
+    "when": "Sepanjang bulan"
+   },
+   {
+    "we": "Mencatat prospek dan menyerahkannya ke tim penjualan Anda. Meninjau hasil sebulan dan menetapkan topik berikutnya",
+    "you": "Tangani pembeli: penawaran harga, negosiasi, hingga kesepakatan",
+    "get": "Nama setiap pembeli internasional dan satu cara untuk menghubunginya, ditambah tinjauan data bulanan: postingan, jangkauan, interaksi, dan prospek",
+    "when": "Prospek diserahkan begitu masuk, tinjauan sekitar tanggal 15"
+   }
+  ],
+  "q": [
+   "Topik mana yang paling jarang dibahas pesaing?",
+   "Apa kekhawatiran pembeli? Konten mana jawabannya?",
+   "Materi mana yang cocok untuk konten ini?",
+   "Kalender konten bulan depan siap Anda tinjau",
+   "Pembeli melihat konten lalu mengirim pesan. Bagaimana membalasnya?",
+   "Serahkan prospek ini ke tim penjualan Anda"
+  ],
+  "hint": [
+   "Ini hanya sebagian topik. Pilih satu untuk melihat berapa postingan yang dibuat pesaing.",
+   "Pilih satu pembeli, lalu kekhawatirannya, lalu konten yang menjawabnya.",
+   "Pilih satu materi untuk setiap contoh konten. Gunakan hanya materi asli pabrik.",
+   "Konten sebulan penuh sudah direncanakan. Ini tiga di antaranya sebagai contoh. Untuk setiap konten, tekan “Setujui” atau “Minta perubahan”.",
+   "Pilih balasan yang lebih tepat dari dua pilihan ini.",
+   "Tekan “Serahkan ke tim penjualan”."
+  ],
+  "why": [
+   "Pahami dulu, baru bertindak. Kami mulai dari topik yang diminati pembeli tetapi jarang dibahas pesaing.",
+   "Tidak ada yang diposting asal-asalan. Setiap konten menjawab satu kekhawatiran pembeli.",
+   "Produk asli dan bengkel asli adalah materi terkuat yang dimiliki pabrik.",
+   "Tidak ada yang tayang sebelum Anda setujui.",
+   "Kami membalas komentar dan pesan dalam bahasa Inggris. Pertanyaan soal harga, jumlah pesanan minimum, dan waktu pengiriman kami teruskan kepada Anda.",
+   "Kami membawa pembeli ke tim penjualan Anda. Soal pesanan, Anda yang bernegosiasi."
+  ],
+  "next": "Lanjut",
+  "prev": "Kembali",
+  "help": "Lihat hasil",
+  "peers": "pesaing",
+  "days": "hari",
+  "posts": "postingan",
+  "topic_posts": "{n} postingan",
+  "gap_tag": "Paling jarang",
+  "crowded": "Pesaing sudah membuat {n} postingan tentang topik ini, jadi ini bukan topik yang paling jarang mereka bahas. Topik ini tetap bisa dipakai, dengan sudut pandang lain. Coba topik lain.",
+  "buyers": "Pembeli internasional",
+  "concerns": "Kekhawatiran mereka",
+  "pillars": "Arah konten",
+  "pick_buyer": "Pilih satu pembeli dulu",
+  "pick_concern": "Lalu pilih kekhawatirannya",
+  "pick_pillar": "Sekarang pilih konten yang menjawabnya",
+  "wrong_concern": "Belum tepat. Pertanyaan itu lebih cocok untuk pembeli lain: {x}.",
+  "wrong_pillar": "Belum tepat. Arah ini menjawab kekhawatiran lain: “{x}”",
+  "three_done": "Anda mencocokkan satu set, dan tim strategi mencocokkan dua set lainnya. Konten bulan depan disusun berdasarkan ketiga arah ini.",
+  "formats": [
+   "Postingan",
+   "Video pendek",
+   "Artikel situs web"
+  ],
+  "material": "Materi",
+  "trap_ai": "Gambar bengkel buatan AI",
+  "trap_web": "Gambar pesaing dari internet",
+  "questions": "Pertanyaan umum dari pembeli",
+  "wrong_ai": "Bukan yang ini. Kami tidak memakai AI untuk mengarang produk, peralatan, atau orang. Pembeli ingin melihat yang asli.",
+  "wrong_web": "Bukan yang ini. Gambar milik pihak lain tidak membuktikan apa pun tentang Anda, dan ada risiko hak cipta.",
+  "wrong_mat": "Materi ini asli, tetapi lebih cocok untuk konten lain. Lihat keterangan di bawah judul ini, lalu pilih lagi.",
+  "right_mat": "Cocok. Lanjut ke konten berikutnya.",
+  "mats_done": "Ketiganya sudah cocok. Setiap bulan kami membuat 15 postingan dan 15 video pendek dengan cara ini, dan mengolah pertanyaan pembeli menjadi artikel di situs web Anda.",
+  "calendar": "Kalender konten bulan depan (contoh)",
+  "weekdays": [
+   "Sen",
+   "Sel",
+   "Rab",
+   "Kam",
+   "Jum",
+   "Sab",
+   "Min"
+  ],
+  "day": "Tanggal {n}",
+  "st_wait": "Menunggu Anda",
+  "st_ok": "Disetujui",
+  "st_fix": "Sedang diubah",
+  "st_live": "Terjadwal",
+  "approve": "Setujui",
+  "change": "Minta perubahan",
+  "change_q": "Apa yang perlu diubah?",
+  "changes": [
+   "Ganti gambar",
+   "Ubah teks",
+   "Ganti tanggal"
+  ],
+  "change_got": "Kami catat: {x}. Kami akan mengubahnya lalu menunjukkannya lagi kepada Anda. Tidak ada yang tayang sebelum Anda setujui.",
+  "change_back": "Sudah diubah. Silakan lihat sekali lagi.",
+  "cal_done": "Ketiganya sudah disetujui dan akan tayang sesuai tanggalnya. Biasanya kami mulai dengan Facebook dan Instagram.",
+  "sim": "Contoh simulasi dengan pembeli fiktif",
+  "ours": "Balasan kami",
+  "ticks": [
+   "Sapa pembeli",
+   "Tanyakan kebutuhan",
+   "Minta kontak"
+  ],
+  "wrong_reply1": "Terlalu dini untuk bicara uang. Kebutuhan pembeli belum kami tanyakan, jadi tim penjualan Anda belum bisa memberi penawaran yang tepat.",
+  "wrong_reply2": "Kami tidak pernah mengatakan ini. Soal harga, jumlah pesanan minimum, dan waktu pengiriman, Anda yang menjawab. Kami tidak membuat penawaran harga atau bernegosiasi atas nama Anda.",
+  "right_reply1": "Tepat. Sapa dulu, lalu tanyakan apa yang dibutuhkan pembeli.",
+  "right_reply2": "Tepat. Soal harga, tim penjualan Anda yang menjawab. Kami meminta kontak pembeli dulu.",
+  "chat_done": "Ketiganya selesai. Kami sudah mendapatkan nama pembeli dan satu cara untuk menghubunginya. Itulah prospek.",
+  "lead": "Prospek",
+  "lead_fields": [
+   "Nama",
+   "Jenis pembeli",
+   "Kebutuhan",
+   "Jumlah",
+   "Kontak",
+   "Sumber"
+  ],
+  "lead_from": "Pesan Facebook",
+  "lead_note": "Prospek berarti nama dan satu cara menghubungi pembeli",
+  "send": "Serahkan ke tim penjualan",
+  "sent": "Sudah diserahkan ke tim penjualan Anda",
+  "sales": "Tim penjualan Anda",
+  "sales_steps": [
+   "Penawaran",
+   "Negosiasi",
+   "Kesepakatan"
+  ],
+  "sales_note": "Ketiga langkah ini tetap di tangan Anda. Kami tidak menjanjikan pesanan.",
+  "month": "Alur kerja selama sebulan",
+  "month_steps": [
+   [
+    "Sekitar tanggal 15",
+    "Laporan strategi, kalender konten bulan depan, tinjauan data bulan lalu"
+   ],
+   [
+    "Tanggal 16–21",
+    "Anda meninjau kalender bulan depan"
+   ],
+   [
+    "Sepanjang bulan",
+    "Memposting, membalas pertanyaan, menyerahkan prospek"
+   ]
+  ],
+  "yours": "Tiga hal yang Anda lakukan setiap bulan",
+  "yours_list": [
+   "Meninjau kalender sekali",
+   "Merekam satu set materi",
+   "Menangani pembeli yang meminta penawaran"
+  ],
+  "real": "Analisis yang kami kerjakan untuk klien ini",
+  "real_posts": "postingan pesaing",
+  "real_searches": "pencarian, seperti cara pembeli mencari",
+  "real_pillars": "arah konten",
+  "real_plan": "topik utama dalam rencana 13 minggu",
+  "cta_h": "Seperti apa jadinya untuk pabrik Anda?",
+  "promise": "200 prospek dijamin dalam tiga bulan, dan uang kembali jika Anda tidak puas",
+  "book": "Jadwalkan panggilan",
+  "price": "Lihat paket dan harga",
+  "another": "Lihat kasus lain",
+  "topics_h": "Topik",
+  "bot": "ToucHigh bot",
+  "got": "Mengerti",
+  "mute": "Sembunyikan tips",
+  "unmute": "Tampilkan tips otomatis",
+  "yes": "Itu dia.",
+  "replay": "Putar ulang",
+  "close": "Tutup",
+  "reach": "Jangkauan",
+  "engage": "Engagement",
+  "result": "Hasil"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Pabrik baterai ponsel",
+   "intro": "Membuat baterai ponsel pengganti untuk toko servis, pedagang grosir, dan pembeli private label di luar negeri.",
+   "topics": [
+    "Power bank, pengisi daya cepat, dan pelindung ponsel",
+    "Aksesori grosir untuk toko ponsel",
+    "Postingan yang menyebut pabrik",
+    "Baterai ponsel untuk pedagang grosir dan toko servis"
+   ],
+   "gap": "Empat pesaing membuat 1.231 postingan, dan tidak satu pun membahas baterai ponsel untuk pedagang grosir atau toko servis. Karena itu, konten pabrik ini mengutamakan topik tersebut.",
+   "buyers": [
+    [
+     "Pemilik toko servis",
+     "Mengganti baterai setiap minggu"
+    ],
+    [
+     "Pedagang grosir suku cadang",
+     "Banyak model, tambah stok setiap bulan"
+    ],
+    [
+     "Pembeli private label",
+     "Ingin baterai dengan mereknya sendiri"
+    ]
+   ],
+   "concerns": [
+    "Apakah model dan kapasitas baterai yang datang sesuai keterangannya?",
+    "Modelnya banyak sekali. Apa satu pemasok bisa memenuhi semuanya?",
+    "Ini pabrik atau perantara?"
+   ],
+   "pillars": [
+    [
+     "Baterai yang bisa dicek pembeli",
+     "Model, kapasitas nominal, dan grade sel, ditulis baris demi baris"
+    ],
+    [
+     "Semua model dalam satu daftar",
+     "iPhone 6 sampai 17 Pro Max, 39 model"
+    ],
+    [
+     "Bengkel yang bisa dilihat pembeli",
+     "Pelapisan elektroda dan perakitan, direkam untuk pembeli"
+    ]
+   ],
+   "why": [
+    "Toko servis takut barang tidak sesuai keterangan lalu dikembalikan pelanggan. Fakta yang bisa dicek sebelum memesan lebih meyakinkan daripada kata-kata “kualitas bagus”.",
+    "Pedagang grosir menambah stok per model. Kirim satu daftar, dan mereka langsung tahu apa yang bisa Anda penuhi.",
+    "Pembeli private label butuh produsen yang bisa memasok bertahun-tahun. Melihat lini produksinya lebih meyakinkan daripada sekadar klaim."
+   ],
+   "mats": [
+    "Gambar produk baterai",
+    "Rekaman lini pelapisan elektroda"
+   ],
+   "needs": [
+    "Model dan kapasitas nominal, dengan gambar yang labelnya terbaca jelas",
+    "15 detik yang menunjukkan cara baterai dibuat",
+    "Jawaban atas hal yang dicari pembeli sebelum memesan"
+   ],
+   "tr": {
+    "post": "Kenali baterainya sebelum Anda memesan.",
+    "video": "Baterai ini nantinya ada di dalam sebuah ponsel.",
+    "article": "Cara memeriksa pemasok baterai ponsel sebelum pesanan pertama Anda",
+    "alt": [
+     "Model. Kapasitas. Grade sel. Ketiganya bisa dicek.",
+     "Baterai ponsel dimulai dari sini.",
+     "Mau beli baterai ponsel? Tanyakan lima hal ini ke pemasok"
+    ],
+    "chat": [
+     [
+      "Halo, apakah Anda memasok baterai iPhone? Saya punya dua toko servis.",
+      "Halo, terima kasih atas pesannya! Ya, ada. Model apa yang paling Anda butuhkan, dan kira-kira berapa banyak per bulan?",
+      "Halo! Ini daftar harga kami. Mau berapa dus?"
+     ],
+     [
+      "Kebanyakan 12, 13, dan 14, sekitar 300 per bulan. Berapa harga terbaiknya?",
+      "Baik, terima kasih. Rekan kami di bagian penjualan akan mengirim penawarannya. WhatsApp atau email mana yang paling mudah untuk menghubungi Anda?",
+      "Untuk 300 buah, kami bisa beri harga sangat rendah. Saya konfirmasi pesanannya sekarang?"
+     ],
+     [
+      "Paling mudah lewat WhatsApp: +44 7700 900123. Cari saja Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Pemilik toko servis, dua toko",
+    "Baterai untuk iPhone 12, 13, dan 14",
+    "Sekitar 300 per bulan"
+   ]
+  },
+  "energy-storage": {
+   "name": "Pabrik baterai penyimpanan rumah",
+   "intro": "Membuat baterai penyimpanan energi rumah dan unit all-in-one untuk pemasang, pedagang grosir, dan dealer di luar negeri.",
+   "topics": [
+    "Listrik padam, daya cadangan, dan hemat tagihan",
+    "Cara memilih kapasitas yang tepat",
+    "Apakah pemasok bisa dipercaya",
+    "Video pesanan nyata yang dikemas dan dikirim"
+   ],
+   "gap": "Dari 1.420 postingan kelima pesaing, hanya 13 yang berupa video pengemasan atau pengiriman pesanan sungguhan. Pabrik ini sudah punya rekaman seperti itu, jadi kami mulai dari sini.",
+   "buyers": [
+    [
+     "Pemasang panel surya",
+     "Memilih dan memasang perangkat untuk pemilik rumah"
+    ],
+    [
+     "Pedagang grosir kecil",
+     "Ingin menguji pasar dengan kiriman pertama"
+    ],
+    [
+     "Dealer lokal",
+     "Berjualan di daerah yang listriknya sering padam"
+    ]
+   ],
+   "concerns": [
+    "Pemilik rumah bertanya butuh kapasitas berapa, dan saya tidak yakin",
+    "Saya belum pernah ke pabrik ini. Mana berani saya membayar uang muka?",
+    "Saat listrik padam, apa saja yang bisa tetap menyala?"
+   ],
+   "pillars": [
+    [
+     "Kapasitas yang sesuai kebutuhan",
+     "kW dan kWh, serta cara menghitung kapasitas, dengan bahasa yang dipahami pemilik rumah"
+    ],
+    [
+     "Pemasok yang bisa dicek pembeli",
+     "Pesanan nyata yang dikemas dan dikirim, direkam untuk pembeli"
+    ],
+    [
+     "Yang tetap menyala saat listrik padam",
+     "Peralatan mana yang terus berfungsi, dalam satu gambar"
+    ]
+   ],
+   "why": [
+    "Pemasang memakai konten ini saat berbicara dengan pemilik rumah. Makin jelas isinya, makin sering mereka merekomendasikan Anda.",
+    "Dari seberang lautan, pembeli percaya pada hal yang bisa mereka cek, bukan pada kata-kata “kualitas nomor satu”.",
+    "Pelanggan dealer takut pada malam saat listrik padam. Menyebut nama peralatan lebih mengena daripada menyebut spesifikasi."
+   ],
+   "mats": [
+    "Foto unit all-in-one",
+    "Rekaman packing peti kayu"
+   ],
+   "needs": [
+    "Penjelasan kW dan kWh, dengan foto yang memperlihatkan daya dan kapasitas dengan jelas",
+    "15 detik yang memperlihatkan pengemasan satu pesanan",
+    "Jawaban atas hal yang dicari pemasang dan pemilik rumah"
+   ],
+   "tr": {
+    "post": "6,2 kW adalah daya yang bisa dipakai sekaligus. 16 kWh adalah energi yang bisa disimpan.",
+    "video": "Sudah dikemas, masuk peti, siap dikirim.",
+    "article": "kW atau kWh? Cara memilih kapasitas baterai rumah",
+    "alt": [
+     "Berapa lama 16 kWh cukup untuk satu rumah?",
+     "Lihat bagaimana satu pesanan meninggalkan pabrik.",
+     "Seberapa besar baterai rumah yang pas?"
+    ],
+    "chat": [
+     [
+      "Halo, saya memasang sistem tenaga surya. Apakah Anda punya baterai untuk rumah?",
+      "Halo, terima kasih atas pesannya! Ya, ada. Berapa kapasitas yang biasanya dibutuhkan pelanggan Anda, dan Anda di negara mana?",
+      "Halo! Ini daftar harga lengkap kami. Silakan pilih satu."
+     ],
+     [
+      "Sekitar 16 kWh, di Afrika Selatan. Berapa harga dan waktu pengiriman untuk 10 unit?",
+      "Terima kasih, informasinya sangat membantu. Rekan kami di bagian penjualan akan menjawab soal harga dan waktu pengiriman. WhatsApp atau email mana yang bisa kami hubungi?",
+      "10 unit, 25 hari, dan saya bisa beri diskon. Sepakat?"
+     ],
+     [
+      "Paling mudah lewat email: thabo@example.com. Nama saya Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Pemasang panel surya, Afrika Selatan",
+    "Baterai rumah sekitar 16 kWh",
+    "10 unit"
+   ]
+  },
+  "bathroom": {
+   "name": "Pemasok alat kamar mandi lansia",
+   "intro": "Memasok pegangan kamar mandi, kursi mandi, dan rangka bantu berdiri untuk dealer, panti lansia, dan pembeli private label di luar negeri.",
+   "topics": [
+    "Pengadaan umum produk dapur dan kamar mandi",
+    "Postingan untuk lansia",
+    "Kamar mandi ramah lansia untuk pembeli bisnis"
+   ],
+   "gap": "Empat pesaing membuat 202 postingan, dan tidak satu pun membahas kamar mandi ramah lansia untuk pembeli bisnis. Ke-22 postingan untuk lansia semuanya dari satu pesaing Jepang, dalam bahasa Jepang. Karena itu, pemasok ini berbicara kepada pembeli bisnis, dalam bahasa Inggris.",
+   "buyers": [
+    [
+     "Dealer alat kamar mandi",
+     "Mengandalkan tenaga penjualnya untuk menjelaskan produk"
+    ],
+    [
+     "Staf pengadaan panti lansia",
+     "Punya puluhan kamar mandi untuk dilengkapi"
+    ],
+    [
+     "Pembeli private label",
+     "Ingin lini produk ramah lansia dengan mereknya sendiri"
+    ]
+   ],
+   "concerns": [
+    "Tenaga penjual saya bingung saat pelanggan menanyakan detail",
+    "Apakah aman untuk lansia, dan apakah mereka mau memakainya?",
+    "Siapa yang bisa membuatnya sesuai gambar teknik saya, dengan merek saya?"
+   ],
+   "pillars": [
+    [
+     "Bahan yang membantu dealer menjual",
+     "Lembar spesifikasi, panduan memilih, dan foto produk"
+    ],
+    [
+     "Aman dan mandiri di kamar mandi",
+     "Berdiri, mandi sambil duduk, ke toilet malam hari: dibahas satu per satu"
+    ],
+    [
+     "Pemasok private label yang bisa dicek",
+     "Dibuat sesuai gambar teknik dan logo pembeli, sampel bisa dilihat di showroom dengan janji temu"
+    ]
+   ],
+   "why": [
+    "Dealer kesulitan menjelaskan produk. Spesifikasi dan cara pakai yang sudah jadi bisa langsung mereka gunakan.",
+    "Lansia tidak mau diperlakukan seperti pasien. Kontennya menunjukkan apa yang masih bisa mereka lakukan, dan tidak pernah menakut-nakuti mereka soal terjatuh.",
+    "Pembeli private label lebih dulu bertanya apakah Anda bisa membuat sesuai gambar teknik dan menunjukkan sampel. Harga belakangan."
+   ],
+   "mats": [
+    "Gambar rangka bantu berdiri",
+    "Gambar pegangan lipat"
+   ],
+   "needs": [
+    "Satu gerakan: bangun dari kloset, dengan gambar yang memperlihatkan sandaran lengannya dengan jelas",
+    "15 detik tentang letak pegangan saat tidak ada dinding di samping kloset",
+    "Jawaban atas hal yang dicari keluarga dan staf pengadaan"
+   ],
+   "tr": {
+    "post": "Bangun berdiri, dengan cara Anda sendiri.",
+    "video": "Tidak ada dinding di samping kloset? Pegangan ini bisa dilipat ke atas dan dipasang di dinding belakang.",
+    "article": "Alat bantu kamar mandi yang tepat untuk setiap kebutuhan",
+    "alt": [
+     "Ada pegangan saat Anda berdiri.",
+     "Turunkan saat dipakai. Lipat saat tidak.",
+     "Pegangan atau kursi mandi? Cara memilihnya"
+    ],
+    "chat": [
+     [
+      "Selamat pagi, kami mengelola lima panti lansia. Apakah Anda memasok pegangan kamar mandi dan kursi mandi?",
+      "Selamat pagi, terima kasih sudah menghubungi kami! Ya, ada. Ruangan mana yang akan dilengkapi, dan kira-kira berapa banyak?",
+      "Selamat pagi! Ada. Silakan bayar uang muka, lalu kami mulai."
+     ],
+     [
+      "Sekitar 60 kamar mandi, mulai musim semi. Berapa jumlah pesanan minimum, dan berapa harganya?",
+      "Terima kasih. Rekan kami di bagian penjualan akan menjawab soal jumlah pesanan minimum dan harga. Email atau WhatsApp mana yang paling mudah untuk Anda?",
+      "Minimum 100 buah. Hari ini saya bisa beri diskon 20%."
+     ],
+     [
+      "Silakan kirim ke helen@example.com. Saya Helen, dari bagian pengadaan."
+     ]
+    ]
+   },
+   "lead": [
+    "Staf pengadaan untuk lima panti lansia",
+    "Pegangan kamar mandi dan kursi mandi",
+    "Sekitar 60 kamar mandi"
+   ]
+  }
+ }
+}

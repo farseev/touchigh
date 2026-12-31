@@ -1,0 +1,481 @@
+{
+ "ui": {
+  "title": "So vermarktet sich eine Fabrik international",
+  "case_label": "Kundenbeispiel",
+  "case_note": "Pilotkunde, Name nicht genannt",
+  "pics_note": "Die Bilder zu den Themen sind Beispielbilder",
+  "back": "Zurück zur Website",
+  "language": "Sprache",
+  "step_of": "Schritt {n} von {m}",
+  "steps": [
+   "Wettbewerber analysieren",
+   "Strategie festlegen",
+   "Inhalte erstellen",
+   "Nach Plan posten",
+   "Anfragen beantworten",
+   "Leads übergeben"
+  ],
+  "we": "Wir machen",
+  "you": "Sie machen",
+  "get": "Sie erhalten",
+  "side": [
+   {
+    "we": "Unsere KI-Engine liest Beiträge und Anzeigen von bis zu 8 internationalen Wettbewerbern: worauf Menschen reagieren und was Einkäufer fragen",
+    "you": "Produkte und Zielmärkte nennen und uns als Admins Ihrer Social-Media-Accounts hinzufügen, ohne Passwörter weiterzugeben",
+    "get": "Eine Wettbewerbsanalyse: welche Themen oft vorkommen und welche kaum",
+    "when": "Ab Monat 1, jeden Monat aktualisiert"
+   },
+   {
+    "we": "Das Strategieteam legt drei Inhaltsrichtungen fest, schreibt den monatlichen Strategiebericht und plant den Inhaltskalender für den nächsten Monat",
+    "you": "Durchlesen und uns sagen, was Sie anders sehen",
+    "get": "Jeden Monat ein Strategiebericht, dazu der Inhaltskalender für den nächsten Monat: Er zeigt, was an welchem Tag erscheint",
+    "when": "Um den 15. jedes Monats"
+   },
+   {
+    "we": "Englische Texte schreiben, Beiträge gestalten, Videos schneiden, englische Untertitel und Voice-over ergänzen",
+    "you": "Material nach unserer Drehliste drehen. Ein Handy genügt",
+    "get": "15 englische Beiträge und 15 Kurzvideos pro Monat",
+    "when": "Den ganzen Monat"
+   },
+   {
+    "we": "Nach dem Kalender veröffentlichen, den Sie freigegeben haben, und die Accounts laufend pflegen",
+    "you": "Einmal im Monat den Kalender prüfen und Änderungswünsche nennen",
+    "get": "Die Inhalte erscheinen auf Ihren eigenen Social-Media-Accounts, an den im Kalender geplanten Tagen",
+    "when": "Sie prüfen vom 16. bis 21., wir posten im Folgemonat"
+   },
+   {
+    "we": "Kommentare und Nachrichten beantworten und nur drei Dinge tun: begrüßen, den Bedarf klären, Kontaktdaten einholen",
+    "you": "Fragen zu Preis, Mindestmenge und Lieferzeit beantworten",
+    "get": "Ein Lead: Name des Einkäufers und ein Kontaktweg, dazu der Bedarf, den er uns genannt hat",
+    "when": "Den ganzen Monat"
+   },
+   {
+    "we": "Den Lead erfassen und an Ihr Vertriebsteam übergeben. Den Monat auswerten und die nächsten Themen festlegen",
+    "you": "Den Einkäufer übernehmen: Angebot, Verhandlung und Abschluss",
+    "get": "Von jedem internationalen Einkäufer den Namen und einen Kontaktweg, dazu monatlich eine Datenauswertung: Beiträge, Reichweite, Engagement, Leads",
+    "when": "Leads laufend, Auswertung um den 15."
+   }
+  ],
+  "q": [
+   "Welches Thema behandeln Wettbewerber am seltensten?",
+   "Welche Sorge hat der Einkäufer, und was räumt sie aus?",
+   "Welches Material passt zu diesem Inhalt?",
+   "Der Kalender für den nächsten Monat liegt zur Prüfung bereit",
+   "Ein Einkäufer hat den Inhalt gesehen und schreibt eine Nachricht. Was antworten wir?",
+   "Übergeben Sie diesen Lead an Ihr Vertriebsteam"
+  ],
+  "hint": [
+   "Das sind nur einige der Themen. Klicken Sie eines an und sehen Sie, wie viele Beiträge die Wettbewerber dazu veröffentlicht haben.",
+   "Klicken Sie auf einen Einkäufer, dann auf seine Sorge, dann auf den Inhalt, der sie ausräumt.",
+   "Wählen Sie für jeden Beispielinhalt ein Material. Verwenden Sie nur echtes Material der Fabrik.",
+   "Der ganze Monat ist geplant. Hier sind drei Inhalte als Beispiel. Klicken Sie jeweils auf „Freigeben“ oder „Ändern lassen“.",
+   "Wählen Sie die bessere der beiden Antworten.",
+   "Klicken Sie auf „An Vertrieb geben“."
+  ],
+  "why": [
+   "Erst hinsehen, dann handeln. Wir beginnen mit Themen, die Einkäufer interessieren und die Wettbewerber kaum behandeln.",
+   "Nichts wird aus einer Laune heraus gepostet. Jeder Inhalt räumt eine Sorge eines Einkäufers aus.",
+   "Echte Produkte und eine echte Werkstatt sind das überzeugendste Material, das eine Fabrik hat.",
+   "Nichts geht raus, bevor Sie es freigeben.",
+   "Wir antworten auf Kommentare und Nachrichten auf Englisch. Fragen zu Preis, Mindestmenge und Lieferzeit leiten wir an Sie weiter.",
+   "Wir bringen den Einkäufer zu Ihrem Vertriebsteam. Den Auftrag gewinnen Sie selbst."
+  ],
+  "next": "Weiter",
+  "prev": "Zurück",
+  "help": "Ergebnis zeigen",
+  "peers": "Wettbewerber",
+  "days": "Tage",
+  "posts": "Beiträge",
+  "topic_posts": "{n} Beiträge",
+  "gap_tag": "Am seltensten",
+  "crowded": "Dazu haben die Wettbewerber schon {n} Beiträge veröffentlicht. Es ist also nicht das Thema, das sie am seltensten behandeln. Wir können es trotzdem nutzen, aber mit einem anderen Blickwinkel. Probieren Sie ein anderes Thema.",
+  "buyers": "Internationale Einkäufer",
+  "concerns": "Was ihnen Sorgen macht",
+  "pillars": "Inhaltsrichtungen",
+  "pick_buyer": "Wählen Sie zuerst einen Einkäufer",
+  "pick_concern": "Wählen Sie jetzt seine Sorge",
+  "pick_pillar": "Wählen Sie jetzt den Inhalt, der sie ausräumt",
+  "wrong_concern": "Nicht ganz. Diese Frage passt besser zu einem anderen Einkäufer: {x}.",
+  "wrong_pillar": "Nicht ganz. Diese Richtung räumt eine andere Sorge aus: „{x}“",
+  "three_done": "Sie haben eine Kombination gefunden, das Strategieteam die beiden anderen. Auf diesen drei Richtungen bauen die Inhalte des nächsten Monats auf.",
+  "formats": [
+   "Beitrag",
+   "Kurzvideo",
+   "Website-Artikel"
+  ],
+  "material": "Material",
+  "trap_ai": "KI-Bild einer Werkstatt",
+  "trap_web": "Bild der Konkurrenz aus dem Netz",
+  "questions": "Häufige Fragen von Einkäufern",
+  "wrong_ai": "Dieses nicht. Wir erfinden mit KI keine Produkte, Anlagen oder Personen. Einkäufer wollen sehen, was es wirklich gibt.",
+  "wrong_web": "Dieses nicht. Ein fremdes Bild beweist nichts über Ihre Fabrik und birgt ein Urheberrechtsrisiko.",
+  "wrong_mat": "Dieses Material ist echt, passt aber besser zu einem anderen Inhalt. Lesen Sie die Zeile unter dem Titel und wählen Sie noch einmal.",
+  "right_mat": "Das passt. Weiter zum nächsten Inhalt.",
+  "mats_done": "Alle drei sind fertig. So erstellen wir jeden Monat 15 Beiträge und 15 Kurzvideos und machen aus Fragen von Einkäufern Artikel für Ihre Website.",
+  "calendar": "Inhaltskalender für den nächsten Monat (Beispiel)",
+  "weekdays": [
+   "Mo",
+   "Di",
+   "Mi",
+   "Do",
+   "Fr",
+   "Sa",
+   "So"
+  ],
+  "day": "Tag {n}",
+  "st_wait": "Zur Prüfung",
+  "st_ok": "Freigegeben",
+  "st_fix": "Wird geändert",
+  "st_live": "Eingeplant",
+  "approve": "Freigeben",
+  "change": "Ändern lassen",
+  "change_q": "Was soll geändert werden?",
+  "changes": [
+   "Bild",
+   "Text",
+   "Datum"
+  ],
+  "change_got": "Notiert: {x}. Wir ändern es und zeigen es Ihnen noch einmal. Nichts geht raus, bis Sie es freigeben.",
+  "change_back": "Geändert. Bitte sehen Sie es sich noch einmal an.",
+  "cal_done": "Alle drei sind freigegeben und gehen am geplanten Tag raus. Meist beginnen wir mit Facebook und Instagram.",
+  "sim": "Simuliertes Beispiel mit fiktivem Einkäufer",
+  "ours": "Unsere Antwort",
+  "ticks": [
+   "Begrüßen",
+   "Bedarf klären",
+   "Kontaktdaten einholen"
+  ],
+  "wrong_reply1": "Zu früh, um über Geld zu sprechen. Wir haben noch nicht gefragt, was der Einkäufer braucht. Ihr Vertriebsteam könnte so kein genaues Angebot machen.",
+  "wrong_reply2": "Das sagen wir nie. Fragen zu Preis, Mindestmenge und Lieferzeit beantworten Sie. Wir erstellen keine Angebote und verhandeln nicht für Sie.",
+  "right_reply1": "Richtig. Erst begrüßen, dann fragen, was der Einkäufer braucht.",
+  "right_reply2": "Richtig. Den Preis nennt Ihr Vertriebsteam. Wir fragen zuerst nach den Kontaktdaten des Einkäufers.",
+  "chat_done": "Alle drei Schritte sind erledigt. Wir haben den Namen des Einkäufers und eine Kontaktmöglichkeit. Das ist ein Lead.",
+  "lead": "Lead",
+  "lead_fields": [
+   "Name",
+   "Einkäufertyp",
+   "Bedarf",
+   "Menge",
+   "Kontakt",
+   "Quelle"
+  ],
+  "lead_from": "Facebook-Nachricht",
+  "lead_note": "Ein Lead ist ein Name und ein Kontaktweg",
+  "send": "An Vertrieb geben",
+  "sent": "An Ihr Vertriebsteam übergeben",
+  "sales": "Ihr Vertriebsteam",
+  "sales_steps": [
+   "Angebot",
+   "Verhandlung",
+   "Abschluss"
+  ],
+  "sales_note": "Diese drei Schritte bleiben bei Ihnen. Wir sagen keine Aufträge zu.",
+  "month": "So läuft ein ganzer Monat ab",
+  "month_steps": [
+   [
+    "Um den 15.",
+    "Strategiebericht, Kalender für den nächsten Monat, Datenauswertung des Vormonats"
+   ],
+   [
+    "16.–21.",
+    "Sie prüfen den Kalender für den nächsten Monat"
+   ],
+   [
+    "Den ganzen Monat",
+    "Veröffentlichen, Anfragen beantworten, Leads übergeben"
+   ]
+  ],
+  "yours": "Ihre drei Aufgaben im Monat",
+  "yours_list": [
+   "Den Kalender einmal prüfen",
+   "Material drehen",
+   "Einkäufer übernehmen, die ein Angebot wollen"
+  ],
+  "real": "Unsere Analyse für diesen Kunden",
+  "real_posts": "Beiträge von Wettbewerbern",
+  "real_searches": "Suchanfragen, wie ein Einkäufer sie eingeben würde",
+  "real_pillars": "Inhaltsrichtungen",
+  "real_plan": "Kernthemen in einem 13-Wochen-Plan",
+  "cta_h": "Wie sähe das für Ihre Fabrik aus?",
+  "promise": "200 Leads in drei Monaten zugesagt, Geld zurück bei Unzufriedenheit",
+  "book": "Gespräch buchen",
+  "price": "Paket und Preis ansehen",
+  "another": "Weiteres Beispiel",
+  "topics_h": "Themen",
+  "bot": "ToucHigh-Bot",
+  "got": "Verstanden",
+  "mute": "Tipps ausblenden",
+  "unmute": "Tipps automatisch zeigen",
+  "yes": "Genau der.",
+  "replay": "Nochmal ansehen",
+  "close": "Schließen",
+  "reach": "Reichweite",
+  "engage": "Engagement",
+  "result": "Ergebnisse"
+ },
+ "cases": {
+  "phone-battery": {
+   "name": "Fabrik für Handyakkus",
+   "intro": "Stellt Ersatzakkus für Handys her und beliefert Reparaturshops, Großhändler und Eigenmarken-Einkäufer im Ausland.",
+   "topics": [
+    "Powerbanks, Schnellladegeräte und Handyschutz",
+    "Zubehör im Großhandel für Handyshops",
+    "Beiträge, die eine Fabrik erwähnen",
+    "Handyakkus für Großhändler und Reparaturshops"
+   ],
+   "gap": "Vier Wettbewerber haben 1.231 Beiträge veröffentlicht, und in keinem einzigen geht es um Handyakkus für Großhändler oder Reparaturshops. Deshalb stellt diese Fabrik genau dieses Thema in den Vordergrund.",
+   "buyers": [
+    [
+     "Inhaber eines Reparaturshops",
+     "Tauscht jede Woche Akkus"
+    ],
+    [
+     "Teilegroßhändler",
+     "Viele Modelle, bestellt jeden Monat nach"
+    ],
+    [
+     "Eigenmarken-Einkäufer",
+     "Will einen Akku unter eigenem Namen"
+    ]
+   ],
+   "concerns": [
+    "Stimmen Modell und Kapazität der gelieferten Akkus mit den Angaben überein?",
+    "So viele Modelle. Kann ein Lieferant sie alle abdecken?",
+    "Ist das eine Fabrik oder ein Zwischenhändler?"
+   ],
+   "pillars": [
+    [
+     "Akkus, die Einkäufer prüfen können",
+     "Modell, Nennkapazität und Zellgüte, Zeile für Zeile"
+    ],
+    [
+     "Alle Modelle auf einer Liste",
+     "iPhone 6 bis 17 Pro Max, 39 Modelle"
+    ],
+    [
+     "Eine Werkstatt, die Einkäufer sehen können",
+     "Elektrodenbeschichtung und Montage, für Einkäufer gefilmt"
+    ]
+   ],
+   "why": [
+    "Reparaturshops fürchten Ware, die nicht den Angaben entspricht und vom Kunden zurückkommt. Angaben, die sie vor der Bestellung prüfen können, wirken besser als die Worte „gute Qualität“.",
+    "Großhändler bestellen nach Modell nach. Schicken Sie eine Liste, und sie wissen sofort, was Sie abdecken können.",
+    "Eigenmarken-Einkäufer brauchen einen Hersteller, der über Jahre liefern kann. Die Produktionslinie zu sehen überzeugt sie mehr als jede Behauptung."
+   ],
+   "mats": [
+    "Produktbild des Akkus",
+    "Video der Beschichtung"
+   ],
+   "needs": [
+    "Modell und Nennkapazität, mit einem Bild, auf dem das Etikett gut lesbar ist",
+    "15 Sekunden, die zeigen, wie ein Akku entsteht",
+    "Antworten auf das, was Einkäufer vor der Bestellung suchen"
+   ],
+   "tr": {
+    "post": "Lernen Sie den Akku kennen, bevor Sie ihn bestellen.",
+    "video": "Am Ende steckt er in einem Handy.",
+    "article": "So prüfen Sie einen Lieferanten für Handyakkus vor der ersten Bestellung",
+    "alt": [
+     "Modell. Kapazität. Zellgüte. Alles drei prüfbar.",
+     "Hier entsteht ein Handyakku.",
+     "Handyakkus kaufen? Diese fünf Fragen an den Lieferanten"
+    ],
+    "chat": [
+     [
+      "Hallo, liefern Sie iPhone-Akkus? Ich habe zwei Reparaturshops.",
+      "Hallo, danke für Ihre Nachricht! Ja, das tun wir. Welche Modelle brauchen Sie am meisten, und wie viele ungefähr im Monat?",
+      "Hallo! Hier ist unsere Preisliste. Wie viele Kartons möchten Sie?"
+     ],
+     [
+      "Vor allem 12, 13 und 14, etwa 300 im Monat. Was ist Ihr bester Preis?",
+      "Verstanden, danke. Unser Kollege aus dem Vertrieb schickt Ihnen das Angebot. Unter welcher WhatsApp-Nummer oder E-Mail-Adresse erreichen wir Sie am besten?",
+      "Bei 300 Stück können wir sehr weit runtergehen. Soll ich den Auftrag bestätigen?"
+     ],
+     [
+      "Am besten per WhatsApp: +44 7700 900123. Fragen Sie nach Owen."
+     ]
+    ]
+   },
+   "lead": [
+    "Inhaber von zwei Reparaturshops",
+    "Akkus für iPhone 12, 13 und 14",
+    "Etwa 300 im Monat"
+   ]
+  },
+  "energy-storage": {
+   "name": "Fabrik für Heimspeicher",
+   "intro": "Stellt Batteriespeicher und All-in-one-Geräte für Privathäuser her und beliefert Installateure, Großhändler und Händler im Ausland.",
+   "topics": [
+    "Stromausfall, Notstrom und niedrigere Stromkosten",
+    "Die richtige Speichergröße wählen",
+    "Wie verlässlich ein Lieferant ist",
+    "Videos von echten Aufträgen beim Verpacken und Versand"
+   ],
+   "gap": "Unter den 1.420 Beiträgen der fünf Wettbewerber sind nur 13 Videos, in denen echte Aufträge verpackt oder versendet werden. Diese Fabrik hat solche Aufnahmen schon, deshalb beginnen wir hier.",
+   "buyers": [
+    [
+     "Solarinstallateur",
+     "Wählt die Technik für Hausbesitzer aus und baut sie ein"
+    ],
+    [
+     "Kleiner Großhändler",
+     "Will den Markt mit einer ersten Charge testen"
+    ],
+    [
+     "Händler vor Ort",
+     "Verkauft dort, wo der Strom oft ausfällt"
+    ]
+   ],
+   "concerns": [
+    "Hausbesitzer fragen, welche Größe sie brauchen, und ich bin nicht sicher",
+    "Ich war noch nie in dieser Fabrik. Warum sollte ich eine Anzahlung leisten?",
+    "Wenn der Strom ausfällt, was läuft dann noch damit?"
+   ],
+   "pillars": [
+    [
+     "Die passende Größe für jeden Bedarf",
+     "kW und kWh und wie man ein System auslegt, so erklärt, dass Hausbesitzer es verstehen"
+    ],
+    [
+     "Ein Lieferant, den Einkäufer prüfen können",
+     "Echte Aufträge beim Verpacken und Versand, für Einkäufer gefilmt"
+    ],
+    [
+     "Was bei Stromausfall noch läuft",
+     "Welche Geräte weiterlaufen, in einem Bild"
+    ]
+   ],
+   "why": [
+    "Installateure zeigen diese Inhalte den Hausbesitzern. Je klarer sie sind, desto eher empfehlen die Installateure Sie weiter.",
+    "Aus der Ferne vertrauen Einkäufer dem, was sie prüfen können, nicht den Worten „Qualität zuerst“.",
+    "Die Kunden des Händlers fürchten die Nacht, in der der Strom ausfällt. Konkrete Geräte zu nennen wirkt besser als technische Daten."
+   ],
+   "mats": [
+    "Foto des All-in-one-Geräts",
+    "Video vom Verpacken in Kisten"
+   ],
+   "needs": [
+    "kW und kWh erklärt, mit einem Foto, auf dem Leistung und Kapazität gut lesbar sind",
+    "15 Sekunden, in denen ein Auftrag verpackt wird",
+    "Antworten auf das, was Installateure und Hausbesitzer suchen"
+   ],
+   "tr": {
+    "post": "6,2 kW: So viel kann er gleichzeitig versorgen. 16 kWh: So viel speichert er.",
+    "video": "Verpackt, in der Holzkiste, versandbereit.",
+    "article": "kW oder kWh? So wählen Sie die Größe eines Heimspeichers",
+    "alt": [
+     "16 kWh: Wie lange reicht das für ein Haus?",
+     "So verlässt ein Auftrag die Fabrik.",
+     "Wie groß sollte ein Heimspeicher sein?"
+    ],
+    "chat": [
+     [
+      "Hallo, ich installiere Solaranlagen. Haben Sie Batteriespeicher für Privathäuser?",
+      "Hallo, danke für Ihre Nachricht! Ja, haben wir. Welche Größe brauchen Ihre Kunden meistens, und in welchem Land sind Sie?",
+      "Hallo! Hier ist unsere komplette Preisliste. Bitte wählen Sie etwas aus."
+     ],
+     [
+      "Etwa 16 kWh, in Südafrika. Was kosten 10 Stück, und wie lang ist die Lieferzeit?",
+      "Danke, das hilft uns. Unser Kollege aus dem Vertrieb antwortet Ihnen zu Preis und Lieferzeit. Unter welcher WhatsApp-Nummer oder E-Mail-Adresse erreicht er Sie?",
+      "10 Stück, 25 Tage, und ich kann Ihnen einen Rabatt geben. Abgemacht?"
+     ],
+     [
+      "Am besten per E-Mail: thabo@example.com. Ich heiße Thabo."
+     ]
+    ]
+   },
+   "lead": [
+    "Solarinstallateur, Südafrika",
+    "Heimspeicher mit etwa 16 kWh",
+    "10 Stück"
+   ]
+  },
+  "bathroom": {
+   "name": "Anbieter für altersgerechte Bäder",
+   "intro": "Liefert Haltegriffe, Duschsitze und WC-Aufstehhilfen an Händler, Pflegeheime und Eigenmarken-Einkäufer im Ausland.",
+   "topics": [
+    "Allgemeiner Einkauf für Küche und Bad",
+    "Beiträge für ältere Menschen",
+    "Altersgerechte Bäder für gewerbliche Einkäufer"
+   ],
+   "gap": "Vier Wettbewerber haben 202 Beiträge veröffentlicht, und in keinem einzigen geht es um altersgerechte Bäder für gewerbliche Einkäufer. Die 22 Beiträge für ältere Menschen stammen alle von einem japanischen Wettbewerber, auf Japanisch. Deshalb spricht dieser Anbieter gewerbliche Einkäufer an, auf Englisch.",
+   "buyers": [
+    [
+     "Sanitärhändler",
+     "Verlässt sich darauf, dass der eigene Vertrieb die Produkte erklärt"
+    ],
+    [
+     "Einkäufer im Pflegeheim",
+     "Muss Dutzende Bäder ausstatten"
+    ],
+    [
+     "Eigenmarken-Einkäufer",
+     "Will ein eigenes altersgerechtes Sortiment"
+    ]
+   ],
+   "concerns": [
+    "Meine Verkäufer kommen ins Stocken, wenn Kunden nach Details fragen",
+    "Ist es sicher für ältere Menschen, und werden sie es benutzen wollen?",
+    "Wer fertigt nach meiner Zeichnung und unter meiner Marke?"
+   ],
+   "pillars": [
+    [
+     "Material, das Händlern beim Verkaufen hilft",
+     "Datenblätter, Kaufratgeber und Produktfotos"
+    ],
+    [
+     "Sicher und selbstständig im Bad",
+     "Aufstehen, im Sitzen duschen, nachts ins Bad: eine Handlung nach der anderen"
+    ],
+    [
+     "Ein Eigenmarken-Lieferant, den Einkäufer prüfen können",
+     "Nach Ihrer Zeichnung und mit Ihrem Logo, Muster im Showroom nach Terminvereinbarung"
+    ]
+   ],
+   "why": [
+    "Händlern fällt es schwer, das Produkt zu erklären. Fertige Datenblätter und Anleitungen können sie sofort einsetzen.",
+    "Ältere Menschen wollen nicht wie Patienten behandelt werden. Die Inhalte zeigen, was sie noch selbst können, und machen ihnen nie Angst vor Stürzen.",
+    "Eigenmarken-Einkäufer fragen zuerst, ob Sie nach Zeichnung fertigen und ein Muster zeigen können. Der Preis kommt danach."
+   ],
+   "mats": [
+    "Bild der WC-Aufstehhilfe",
+    "Bild des Klappgriffs"
+   ],
+   "needs": [
+    "Eine Handlung: vom WC aufstehen, mit einem Bild, das die Armlehnen gut zeigt",
+    "15 Sekunden dazu, wohin der Griff kommt, wenn neben dem WC keine Wand ist",
+    "Antworten auf das, was Angehörige und Einkäufer suchen"
+   ],
+   "tr": {
+    "post": "Aufstehen, so wie Sie es möchten.",
+    "video": "Keine Wand neben dem WC? Dieser Griff lässt sich hochklappen und wird an der Wand dahinter befestigt.",
+    "article": "Welches Hilfsmittel im Bad für welchen Bedarf",
+    "alt": [
+     "Ein fester Halt beim Aufstehen.",
+     "Unten, wenn man ihn braucht. Oben, wenn nicht.",
+     "Haltegriff oder Duschsitz? So wählen Sie"
+    ],
+    "chat": [
+     [
+      "Guten Morgen, wir betreiben fünf Pflegeheime. Liefern Sie Haltegriffe und Duschsitze?",
+      "Guten Morgen, danke für Ihre Anfrage! Ja, das tun wir. Welche Räume statten Sie aus, und wie viele sind es ungefähr?",
+      "Guten Morgen! Ja. Bitte leisten Sie eine Anzahlung, dann fangen wir an."
+     ],
+     [
+      "Etwa 60 Bäder, Beginn im Frühjahr. Wie hoch ist die Mindestmenge, und was kostet es?",
+      "Danke. Unser Kollege aus dem Vertrieb antwortet Ihnen zu Mindestmenge und Preis. Unter welcher E-Mail-Adresse oder WhatsApp-Nummer erreichen wir Sie am besten?",
+      "Mindestens 100 Stück. Heute kann ich Ihnen 20 % Rabatt geben."
+     ],
+     [
+      "Bitte schreiben Sie an helen@example.com. Ich bin Helen aus dem Einkauf."
+     ]
+    ]
+   },
+   "lead": [
+    "Einkäuferin für fünf Pflegeheime",
+    "Haltegriffe und Duschsitze",
+    "Etwa 60 Bäder"
+   ]
+  }
+ }
+}

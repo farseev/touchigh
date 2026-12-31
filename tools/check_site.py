@@ -4,7 +4,8 @@
 Checks every HTML page for: click tracking, booking and the phone menu (check_interactions), JSON-LD that parses, exactly one <h1>, a canonical whose target exists and
 points back at the page's own file (self-canonical), hreflang targets that exist (and a reciprocal
 cluster), lang/dir attributes, and internal links / assets that resolve to files. Also validates every
-sitemap*.xml as XML and checks that each <loc> resolves. Exit code 1 on any error.
+sitemap*.xml as XML, checks that each <loc> resolves, and that the factory tour has the same fields in
+every language (check_factory_tour). Exit code 1 on any error.
 """
 import glob
 import json
@@ -208,6 +209,37 @@ def check_sitemaps():
                     errors.append("%s: <loc> %s missing" % (rel, loc.text))
 
 
+def check_factory_tour():
+    """assets/game/factory/: every language has the same fields and placeholders as English, and every picture exists."""
+    base = os.path.join(ROOT, "assets", "game", "factory")
+    load = lambda name: json.load(open(os.path.join(base, name + ".json"), encoding="utf-8"))
+    en, cases = load("en"), load("cases")
+
+    def walk(a, b, path, rel):
+        if type(a) is not type(b) or (isinstance(a, list) and len(a) != len(b)) or (isinstance(a, dict) and set(a) != set(b)):
+            errors.append("%s: %s has another shape than en.json" % (rel, path or "the file"))
+        elif isinstance(a, dict):
+            for k in a:
+                walk(a[k], b[k], path + "." + k, rel)
+        elif isinstance(a, list):
+            for i, x in enumerate(a):
+                walk(x, b[i], "%s[%d]" % (path, i), rel)
+        elif sorted(re.findall(r"\{\w+\}", a)) != sorted(re.findall(r"\{\w+\}", b)) or (not b.strip() and ".tr." not in path):
+            errors.append("%s: %s is empty or lost a placeholder" % (rel, path))
+
+    for hl in L:
+        name = {"zh-Hans": "zh"}.get(hl, hl.lower())
+        rel = "assets/game/factory/%s.json" % name
+        try:
+            walk(en, load(name), "", rel)
+        except (OSError, ValueError) as e:
+            errors.append("%s: %s" % (rel, e))
+    for name, c in cases["cases"].items():
+        for m in ["f/" + p for p in c["mats"][:2] + c["alt"] + [c["art"]]] + ["p/" + p for p in c["faces"]]:
+            if not os.path.exists(os.path.join(ROOT, "assets", "game", "img", *(m + ".webp").split("/"))):
+                errors.append("factory tour, %s: picture %s is missing" % (name, m))
+
+
 def main():
     hmap = {}
     files = [f for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True) if "/.git/" not in f and "/tools/" not in f]
@@ -215,6 +247,7 @@ def main():
         check_page(f, hmap)
     check_clusters(hmap)
     check_sitemaps()
+    check_factory_tour()
     for xf in glob.glob(os.path.join(ROOT, "**", "feed.xml"), recursive=True):
         try:
             ET.parse(xf)

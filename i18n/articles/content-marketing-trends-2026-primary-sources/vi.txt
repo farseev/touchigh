@@ -37,7 +37,7 @@ Một robot nhỏ màu trắng có mắt tím vươn qua chồng giấy photocop
 
 <h2 id="what-counts-as-primary-data-and-why-is-it-now-the-ticket-to">Thế nào là "dữ liệu gốc", và vì sao giờ đó là tấm vé để được AI trích dẫn?</h2>
 <p>Dữ liệu gốc là nội dung chỉ bạn mới tạo ra được: thông số và kết quả thử nghiệm sản phẩm của chính bạn, quy luật bạn nhận thấy trong đơn hàng và chăm sóc khách hàng, những gì bạn thấy tại xưởng, các so sánh bạn tự thực hiện. Ngược lại, đóng gói lại bài viết của người khác là nội dung thứ cấp.</p>
-<p>Từ góc nhìn của AI, trích dẫn nguồn gốc an toàn hơn vì câu trả lời có thể truy ngược về nơi xuất phát. Với doanh nghiệp nhỏ, đó là tin tốt: bạn không cần ngân sách của thương hiệu lớn, chỉ cần thói quen sắp xếp dữ liệu bạn vẫn xử lý mỗi ngày. Hãy hình dung một cửa hàng đồ thú cưng ở Đài Loan biến một năm câu hỏi của khách thành "10 câu hỏi người mới nuôi thú cưng hỏi nhiều nhất". Không ai khác trên internet có danh sách đó.</p>
+<p>Từ góc nhìn của AI, trích dẫn nguồn gốc an toàn hơn vì câu trả lời có thể truy ngược về nơi xuất phát. Với doanh nghiệp nhỏ, đó là tin tốt: bạn không cần ngân sách của thương hiệu lớn, chỉ cần thói quen sắp xếp dữ liệu bạn vẫn xử lý mỗi ngày. Hãy hình dung một cửa hàng đồ thú cưng biến một năm câu hỏi của khách thành "10 câu hỏi người mới nuôi thú cưng hỏi nhiều nhất". Không ai khác trên internet có danh sách đó.</p>
 <p>Dữ liệu gốc mỗi ngành mỗi khác:</p>
 <ul>
 <li><strong>Nhà hàng:</strong> đơn hàng thay đổi thế nào theo thực đơn theo mùa, và các câu hỏi về chất gây dị ứng mà thực khách hỏi nhiều nhất.</li>

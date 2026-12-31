@@ -161,6 +161,16 @@ def tr(tm, text):
     return tm.get(sid(text))
 
 
+def side(body, hl):
+    """Take out the parts this language does not show: data-no-zh is not on Chinese pages, data-zh-only is only there."""
+    rx = re.compile(r"<([a-zA-Z][a-zA-Z0-9]*)\b[^<>]*\s%s(?=[\s>])[^<>]*>" % ("data-no-zh" if hl.startswith("zh") else "data-zh-only"))
+    while True:
+        m = rx.search(body)
+        if not m:
+            return re.sub(r"(<[^<>]*?)\sdata-(?:no-zh|zh-only)(?=[\s>])", r"\1", body)
+        body = body[:m.start()] + body[find_close(body, m.group(1), m.end())[1]:].lstrip("\n")
+
+
 def localize_body(body, hl, tm, missing):
     out, i = [], 0
     for m in _START.finditer(body):
@@ -187,9 +197,9 @@ def localize_body(body, hl, tm, missing):
         elif "href" in a and a["href"].startswith("/") and tag.lower() == "a":
             newraw = re.sub(r'\shref="[^"]*"', ' href="%s"' % map_path(a["href"], hl), newraw, count=1)
         content_key = "data-en-html" if "data-en-html" in a else ("data-en" if "data-en" in a else None)
-        if content_key:
-            en = a[content_key]
-            t = tr(tm, en)
+        if content_key or "data-zh-hant" in a:
+            en = a.get(content_key, a.get("data-zh-hant"))
+            t = tr(tm, en) if content_key else en
             if t is None:
                 missing.add(en)
                 t = en
@@ -197,7 +207,9 @@ def localize_body(body, hl, tm, missing):
                     t = html.escape(t, quote=False)
             elif content_key == "data-en":
                 t = html.escape(t, quote=False)
-            newraw = re.sub(r'\sdata-(en|zh)(-html)?="[^"]*"', "", newraw)
+            if hl == "zh-Hant" and "data-zh-hant" in a:   # one English sentence with two Chinese ones, or a Chinese-only part
+                t = html.escape(a["data-zh-hant"], quote=False)
+            newraw = re.sub(r'\sdata-(en|zh)(-html|-hant)?="[^"]*"', "", newraw)
             cs, ce = find_close(body, tag, m.end())
             out.append(body[i:m.start()])
             out.append("<%s%s%s>%s" % (tag, newraw, m.group(3), t))
@@ -221,7 +233,7 @@ def jsonld_for(page, hl, tm, url, src):
     blocks.append({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": P["title"],
                    "description": P["description"], "inLanguage": hl, "isPartOf": {"@id": SITE + "/#website"},
                    "about": {"@id": SITE + "/#org"}, "primaryImageOfPage": SITE + "/og-cover-en.jpg",
-                   "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#top h1", "#top h1 + p"] if page == "home" else [".hero h1", ".hero .lead"]}})
+                   "speakable": {"@type": "SpeakableSpecification", "cssSelector": (["#top h1"] if hl == "zh-Hant" else ["#top h1", "#top h1 + p"]) if page == "home" else [".hero h1", ".hero .lead"]}})
     faq = re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>", src, re.S)
     if faq:
         blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": hl, "mainEntity": [
@@ -311,6 +323,7 @@ def render(page, hl, tm):
     # --- body
     global seg_set
     seg_set = set(page_segments(page))
+    body = side(body, hl)
     body = localize_body(body, hl, tm, missing)
     # screenshots with a per-language interface: Chinese pages keep the Chinese one, the rest use the English one
     def _src(m):

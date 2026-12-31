@@ -25,6 +25,7 @@ html{scroll-padding:72px 0 80px;-webkit-text-size-adjust:100%}  /* room for the 
 /* Chinese: titles break after punctuation, not inside a word */
 html[lang^="zh"] #main :is(.m-head h2,.m-h3,.th-game-t,.th-refund-s,.m-quote){word-break:keep-all;overflow-wrap:anywhere}
 #main .m-sub{margin:8px 0 20px!important;font-size:15px!important}
+html[lang^="zh"] #main .m-nosub{margin-bottom:18px!important}
 #main .m-note{margin-top:14px!important;font-size:12px!important;line-height:1.7!important}
 #main li>span:last-child{min-width:0}
 
@@ -99,6 +100,8 @@ html:not([lang^="zh"]) #main #top .m-steps>li>div{align-self:start}
 #main .m-nums>div>div>div:nth-child(even){padding-inline-start:20px!important;border-inline-start:1px solid #413A36!important}
 #main .m-nums>div>div>div:nth-child(-n+2){border-bottom:1px solid #413A36!important}
 #main .m-nums>div>div>div>p:first-child{font-size:40px!important}
+html[lang^="zh"] #main .m-nums>div>div>div>p:first-child{font-size:clamp(28px,8.7vw,40px)!important}   /* ¥ 4,980 元/月 in half a phone, also with a wider font */
+html[lang^="zh"] #main .m-nums>div>div>div:last-child>p:first-child>span:last-child{font-size:.32em!important;margin-inline-start:4px!important}
 #main .m-nums>div>div>div>p:nth-child(2){margin-top:10px!important;font-size:15px!important}
 #main .m-nums>div>div>div>p:nth-child(3){margin-top:2px!important;font-size:13px!important;line-height:1.55!important}
 #main .m-nums>div>p{margin-top:14px!important;font-size:12px!important}
@@ -236,8 +239,8 @@ html:not([lang^="zh"]) #main .m-svc{grid-template-columns:minmax(0,1fr)!importan
 #main .m-line svg{flex:none}
 #main .m-cal{margin-top:26px!important}
 
-/* ---- 7 platforms: tap a logo ---- */
-.m-ptabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:12px}
+/* ---- 6 platforms: tap a logo ---- */
+.m-ptabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-bottom:12px}
 .m-ptabs button{display:flex;align-items:center;justify-content:center;height:52px;padding:0;border:1.5px solid var(--ln);border-radius:14px;background:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .m-ptabs button[aria-selected="true"]{border-color:var(--o);background:#FFF1EA}
 .m-ptabs img{width:26px;height:26px;object-fit:contain}
